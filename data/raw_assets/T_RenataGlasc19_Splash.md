@@ -1,0 +1,11 @@
+# T_RenataGlasc19_Splash
+
+## Exports
+- 0: T_RenataGlasc19_Splash (16521 bytes)
+  - hex(head): `040409030001000080000000bf4020d71a3d374a85723a925e552300320000000005000500010000000100000001000000000000004c40000000000000000000000000000000000000000000000001000080000000010000000800000050465f445854310000000000010000000000000021080008aa2aaaaa210821080000000021102108ffffffff41102108ffffffffa1100108ffffffff41102208aaaaaaaa42284100ffffffff62284100ffffffff62104110ffbfbfbf61104210ffffffff62284100ffffffff61284200ffffffff42286200ffffffff6210621000000000e2104210ffffffff82106310aaa8a8a8a4188210ffffffff8318a310ffffff`
+  - ascii: `PF_DXT1`, `*+ut`, `X`JR`, ``JBg1`, `E)f)`, `E)&!`, `G)\VUU`, `*RUp`, `1f)x`, `1f)U_^^`, `f)%)`, `G)"!`, `%5p[`, `[/S*`, `dUU_R5l`, `RKjJ`, `g1__`, `-kF)`, `1f)_^`, `1f)UU_`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

@@ -1,0 +1,114 @@
+# DA_DrMundo19_UniqueTrait_ContractItem
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (298 bytes)
+  - hex: `00030000000000010000000021000000313942333246394634303345424139303844383845414231463638413137363700f1000000557365206f6e2061206368616d70696f6e20746f207369676e207468656d2061732061205265636f7264696e67204172746973742e2054686579206761696e203c54465443757276655461626c6520726f773d22486561646c696e657244412220666f726d61743d2270657263656e74222f3e2044616d61676520416d7020616e64207468656972206b696c6c73206772616e742044722e204d756e646f207065726d616e656e74204865616c74682e0d0a0d0a3c52756c65733e42656e6368206f722073656c6c20746865206368616d70696f6e20746f2072656d6f76652074686520636f6e7472616374213c2f3e0000000000`
+  - ascii: `19B32F9F403EBA908D88EAB1F68A1767`, `Use on a champion to sign them as a Recording Artist. They gain <TFTCurveTable row="HeadlinerDA" format="percent"/> Damage Amp and their kills grant Dr. Mundo permanent Health.`, `<Rules>Bench or sell the champion to remove the contract!</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `000303000000000000000d000000000000000000000000000000`
+- 8: IdentifierComponent (47 bytes)
+  - hex: `00051b00000054465431395f4d756e646f556e697175655f436f6e7472616374000003070000000000000000000000`
+  - ascii: `TFT19_MundoUnique_Contract`
+- 9: DA_DrMundo19_UniqueTrait_ContractItem (196 bytes)
+  - hex: `0204841e010201050100030000000a0000000000000008000000000000000900000000000000020000000009010000000f0000000200030e000000000000000000000000000000050000000000000000000000000901000000100000000200030e000000000000000100000000000000060000000000000000000000630000000600000011000000090000000e000000080000001200000007000000140000000d00000003000000050000000b0000000c00000013000000010000000400000000000000`
+- 10: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704feffffff010000000200000000000000`
+- 11: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (85 bytes)
+  - hex: `000300000000000100000000210000003442434636363932343333383438464632423545414639303041433443333635001c00000044722e204d756e646f2773205265636f726420436f6e74726163740000000000`
+  - ascii: `4BCF6692433848FF2B5EAF900AC4C365`, `Dr. Mundo's Record Contract`
+- 14: TFTRemoveIfMatchesTagRequirements (125 bytes)
+  - hex: `00030203010401030200000000030b0000000000000000030c00000000000000060000000001010200014b00000020414e59282053657431392e54726169742e5265636f72644d6f67756c2e4973506c6174696e756d2c2053657431392e54726169742e5265636f72644d6f67756c2e49735374617220290000000000`
+  - ascii: ` ANY( Set19.Trait.RecordMogul.IsPlatinum, Set19.Trait.RecordMogul.IsStar )`
+- 15: TFTRemoveMatchingActorDataTargetRule (14 bytes)
+  - hex: `000301000000d3ffffff00000000`
+- 16: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000004000000000000000000000000000000`
+- 17: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Set_19/Champions/DrMundo/UniqueTrait/Abilities/GA_DrMundo19_UniqueTrait_Headliner)
+- 1: PkgImport(pkg=1 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_Headliner)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTRemoveIfMatchesTagRequirements <- /Script/TFTTarget
+- 19: TFTRemoveMatchingActorDataTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=1 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_Headliner)
+- 23: PkgImport(pkg=1 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_Headliner)
+- 24: /Script/GameplayTags
+- 25: /Script/TFTAbility
+- 26: /Script/TFTDamage
+- 27: /Script/TFTData
+- 28: /Script/TFTDrag
+- 29: /Script/TFTItem
+- 30: /Script/TFTShop
+- 31: /Script/TFTTarget
+- 32: /Script/TFTTooltip
+- 33: /Script/TFTView
+- 34: Null
+- 35: Null
+- 36: Null
+- 37: GameplayTag <- /Script/GameplayTags
+- 38: PkgImport(pkg=1 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_Headliner)
+- 39: PkgImport(pkg=1 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_Headliner)
+- 40: PkgImport(pkg=1 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_Headliner)
+- 41: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 43: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: PkgImport(pkg=0 -> /Set_19/Champions/DrMundo/DA_DrMundo19)
+- 45: PkgImport(pkg=1 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_Headliner)
+- 46: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: Default__TFTItemData <- /Script/TFTItem
+- 53: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: PkgImport(pkg=1 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_Headliner)
+- 57: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: PkgImport(pkg=1 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_Headliner)
+- 59: Default__TFTRemoveIfMatchesTagRequirements <- /Script/TFTTarget
+- 60: Default__TFTRemoveMatchingActorDataTargetRule <- /Script/TFTTarget
+- 61: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 63: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 64: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

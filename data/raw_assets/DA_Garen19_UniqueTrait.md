@@ -1,0 +1,112 @@
+# DA_Garen19_UniqueTrait
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000600000000000000`
+- 1: CalculationDataComponent (26 bytes)
+  - hex: `0103010000000000000007000000000000000000000000000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (330 bytes)
+  - hex: `00030000000000010000000021000000353831383246304334304233384234383437454438414234443833304133463400110100004174203c54465443757276655461626c6520726f773d22556e6971756554726169745f4865616c74685468726573686f6c642220666f726d61743d2270222f3e204865616c74682c206761696e20536869656c6420666f72203c54465443757276655461626c6520726f773d22556e6971756554726169745f536869656c644475726174696f6e222f3e207365636f6e647320657175616c20746f203c54465443757276655461626c6520726f773d22556e6971756554726169745f50657263656e744865616c536869656c645265706561742220666f726d61743d2270222f3e206f66204865616c696e6720616e6420536869656c64696e67207265636569766564207468697320636f6d6261742e0000000000`
+  - ascii: `58182F0C40B38B4847ED8AB4D830A3F4`, `At <TFTCurveTable row="UniqueTrait_HealthThreshold" format="p"/> Health, gain Shield for <TFTCurveTable row="UniqueTrait_ShieldDuration"/> seconds equal to <TFTCurveTable row="UniqueTrait_PercentHealShieldRepeat" format="p"/> of Healing and Shielding received this combat.`
+- 5: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000001000000ffffffff04f1568b1f0e034ab32124f6c48572cd05000000000000000d000000000016000000000302000000000000000600000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 6: IconComponent (26 bytes)
+  - hex: `000303000000000000000c000000000000000000000000000000`
+- 7: IdentifierComponent (43 bytes)
+  - hex: `00051700000044415f476172656e31395f556e6971756554726169740000030a0000000000000000000000`
+  - ascii: `DA_Garen19_UniqueTrait`
+- 8: MusicGenreComponent (26 bytes)
+  - hex: `0003000000000000000008000000000000000000000000000000`
+- 9: NameComponent (67 bytes)
+  - hex: `000300000000000100000000210000003434323936323336344543393739373845394542394541363931383939454242000a00000053796e7468776176650000000000`
+  - ascii: `442962364EC97978E9EB9EA691899EBB`, `Synthwave`
+- 10: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 13: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 14: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 15: DA_Garen19_UniqueTrait (106 bytes)
+  - hex: `002603020105010000000d00000000000000080000000a00000007000000050000001100000015000000140000000b000000020000001700000016000000120000000d0000000e000000130000000f00000004000000090000000c000000010000000300000000000000`
+- 16: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 17: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 18: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 19: PostTierDescriptionComponent (257 bytes)
+  - hex: `00030000000000010000000021000000343246414232303541343446343938394138344145334644394636394435354400c80000003c544654436f6e646974696f6e616c5374796c652061747472696275746549643d225446545472616974417474726962757465732e537461636b32222076616c75653d223022206163746976655374796c653d2268696465223e3c72756c65733e536869656c64204761696e6564204c61737420436f6d6261743a203c2f3e3c5446544174747269627574652061747472696275746549443d225446545472616974417474726962757465732e537461636b3222207374796c653d2272756c6573222f3e3c2f3e0000000000`
+  - ascii: `42FAB205A44F4989A84AE3FD9F69D55D`, `<TFTConditionalStyle attributeId="TFTTraitAttributes.Stack2" value="0" activeStyle="hide"><rules>Shield Gained Last Combat: </><TFTAttribute attributeID="TFTTraitAttributes.Stack2" style="rules"/></>`
+- 20: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 21: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 22: TiersComponent (73 bytes)
+  - hex: `0003010000008017e000030b000000000000000b000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c0100000000000000000000`
+
+## Imports
+- 0: ChronoDef <- /Script/RGIChronoRuntime
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 12: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 13: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 14: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 15: TFTTraitData <- /Script/TFTTrait
+- 16: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 17: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 18: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 19: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 20: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 21: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 22: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 23: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 24: /Script/GameplayTags
+- 25: /Script/RGIChronoRuntime
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTMusic
+- 30: /Script/TFTTooltip
+- 31: /Script/TFTTrait
+- 32: /Script/TFTView
+- 33: GameplayTag <- /Script/GameplayTags
+- 34: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 35: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 36: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 37: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 38: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 39: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 40: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 41: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 42: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 43: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 44: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 45: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 46: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 47: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 48: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: Default__TFTTraitData <- /Script/TFTTrait
+- 50: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

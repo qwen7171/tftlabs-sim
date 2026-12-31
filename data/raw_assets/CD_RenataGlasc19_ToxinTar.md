@@ -1,0 +1,47 @@
+# CD_RenataGlasc19_ToxinTar
+
+## Exports
+- 0: CD_RenataGlasc19_ToxinTar (56 bytes)
+  - hex: `0102040302000000000500000000010000000a000000000000000000704101000000800501010000008005020a0000000000000000000000`
+- 1: root (46 bytes)
+  - hex: `020504000000090000000b0000000c0000000a000000040000000300000004000000050000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000008000000000000000000000000000000`
+- 7: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000009000000000000000000000000000000`
+- 8: TFTNiagaraChronoModule (65 bytes)
+  - hex: `080203020f040103000302000000000000000c0000000000000000000000000301020503070000000000000001800502018007020169ac4d3e0300000000000000`
+- 9: TFTNiagaraChronoModule (75 bytes)
+  - hex: `08020302060407040103000305000000000000000d00000000000000000000000003000405030003020700000000000000010103000000800502018007020169ac4d3e0600000000000000`
+- 10: TFTNiagaraChronoModule (106 bytes)
+  - hex: `0802030207020704010300020706010303000000000000000e00000000000000000000000101010100030102010202050600000000000000f3ffd20c4752493dffffffffffff53bd00000000008056c001010100000080050201800702010000803f0400000000000000`
+  - ascii: `GRI=`
+- 11: TFTNiagaraDataChannelChronoModule (119 bytes)
+  - hex: `000209020704010300060a0304000000000000000b0000000000000000000000f6ffffff010100000000050f0000000000000080136c01000702018003010700000000000000000000000000f03f000000000000f03f000000000000f03f0102000000800502018007020151ac4d3e0500000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 7: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 8: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 9: PkgImport(pkg=0 -> /VFX_Shared/VFX/Spells/SpellTars/NS_NDC_TFT_GenericSpells_SpellTar_DarkMagic)
+- 10: /Script/RGIChronoRuntime
+- 11: /Script/TFTChrono
+- 12: /Script/TFTNiagara
+- 13: Null
+- 14: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 15: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 16: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara

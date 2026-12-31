@@ -1,0 +1,56 @@
+# DA_Syndra19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (199 bytes)
+  - hex: `000300000000000100000000210000003646363343463846343234373535444342454630373141463446413932323431008e0000003c54465443757276655461626c6520726f773d22537461724c6576656c73222f3e20756e697175652073746172206c6576656c73206f66203c696d672069643d2249636f6e2e4f6365616e536f6e67222f3e20426561636820506f70206f72203c696d672069643d2249636f6e2e43686f72656f67726170686572222f3e2043686f72656f677261706865722e0000000000`
+  - ascii: `6F63CF8F424755DCBEF071AF4FA92241`, `<TFTCurveTable row="StarLevels"/> unique star levels of <img id="Icon.OceanSong"/> Beach Pop or <img id="Icon.Choreographer"/> Choreographer.`
+- 2: TFTGameplayAbilityRef (211 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000002000000f6ffffff3d729d012f37ab45b2470b0c01fd1dd60c000000000000000d010100000000f9fffffff30f3684b6559f4da335c367e6ab4c510b000000000000000d000000000042000000000502000000030000000000000007000000000000000000000002000000000000000600000000000000000000000100000000000000080000000000000000000000020000003d729d012f37ab45b2470b0c01fd1dd6f30f3684b6559f4da335c367e6ab4c5100000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Syndra19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (173 bytes)
+  - hex: `0005010300050000803f0005f4ffffff0a000000000000000005020000000300000005000000000000000001000000002800000044415f53796e64726131395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e00490000007b56616c75657d2f7b526571756972656456616c75657d20756e697175652073746172206c6576656c73206f6620426561636820506f70206f722043686f72656f677261706865720000000000`
+  - ascii: `DA_Syndra19_Unlock_MilestoneDescription`, `{Value}/{RequiredValue} unique star levels of Beach Pop or Choreographer`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTTraitData <- /Script/TFTTrait
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/Syndra/CT_Syndra19_UnlockCurve)
+- 12: /Script/TFTAbility
+- 13: /Script/TFTData
+- 14: /Script/TFTQuest
+- 15: /Script/TFTTooltip
+- 16: /Script/TFTTrait
+- 17: /Script/TFTView
+- 18: Null
+- 19: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 20: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 22: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 24: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: Default__TFTQuestData <- /Script/TFTQuest
+- 26: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

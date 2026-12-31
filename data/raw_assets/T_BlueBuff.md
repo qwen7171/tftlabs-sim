@@ -1,0 +1,11 @@
+# T_BlueBuff
+
+## Exports
+- 0: T_BlueBuff (8329 bytes)
+  - hex(head): `04040903800000008000000044114112733bda4ba9d489f9636fcf52320000000005000500010000000100000001000000000000004c20000000000000000000000000000000000000000000008000000080000000010000000800000050465f4458543100000000000100000000000000a6188418adada9aba518a720a0aaaa5aa728a618bfafafbf4b2984203fffffff8d29c62024dc57554b212c20575450702e282c205555af0b2f282c2055ff0a0071302c20d5ab0a020f290c215f7ff8e8cb208520fefefcfca828a620fafbffffa628c718aaaaaaaac628a718aaaaaaaa2729a420ffeaaaaae5208418f0f00000e5208318ffffba80c520a318ffffab`
+  - ascii: `PF_DXT1`, `WUK!, WTPp.(, UU`, `/(, U`, `q0, `, `UWZ+ `, ```(1`, `P0- `, `p0- +`, ` V\\x`, `(0 ~`, `ZjUU`, `^Vp `, `Cp)U`, `:.)U`, `:k!U`, `/s:[!`, `y*u T_`, `/W,*J U`, ` UUU`, `UUWT`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

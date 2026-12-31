@@ -1,0 +1,129 @@
+# DA_Alistar19_UniqueTrait
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000600000000000000`
+- 1: CalculationDataComponent (26 bytes)
+  - hex: `0103010000000000000007000000000000000000000000000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (373 bytes)
+  - hex: `000300000000000100000000210000003642434244314234344239453733444144444444323439434346463341344332003c010000436f6d6261742073746172743a20496620796f7572207374726f6e6765737420416c697374617220686173206f766572203c54465443757276655461626c6520726f773d22436f756e7472795f4865616c74685468726573686f6c64222f3e20626f6e7573204865616c74682c206865206761696e73203c54465443757276655461626c6520726f773d22436f756e7472795f4475726162696c6974792220666f726d61743d2270222f3e204475726162696c6974792e0d0a0d0a3c52756c65733e43757272656e743a3c2f3e203c544654417474726962757465207374796c653d2272756c6573222061747472696275746549443d225446545472616974417474726962757465732e537461636b37222f3e203c52756c65733e426f6e75733c2f3e203c696d672069643d2249636f6e2e4865616c7468222f3e0000000000`
+  - ascii: `6BCBD1B44B9E73DADDDD249CCFF3A4C2`, `Combat start: If your strongest Alistar has over <TFTCurveTable row="Country_HealthThreshold"/> bonus Health, he gains <TFTCurveTable row="Country_Durability" format="p"/> Durability.`, `<Rules>Current:</> <TFTAttribute style="rules" attributeID="TFTTraitAttributes.Stack7"/> <Rules>Bonus</> <img id="Icon.Health"/>`
+- 5: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000001000000fbffffff04f1568b1f0e034ab32124f6c48572cd05000000000000000d000000000016000000000302000000000000000600000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 6: IconComponent (26 bytes)
+  - hex: `000303000000000000000c000000000000000000000000000000`
+- 7: IdentifierComponent (45 bytes)
+  - hex: `00051900000044415f416c697374617231395f556e6971756554726169740000030a0000000000000000000000`
+  - ascii: `DA_Alistar19_UniqueTrait`
+- 8: MusicGenreComponent (26 bytes)
+  - hex: `0003000000000000000008000000000000000000000000000000`
+- 9: NameComponent (65 bytes)
+  - hex: `0003000000000001000000002100000046444133393244393437324244393938454436354336383738413644363637380008000000436f756e7472790000000000`
+  - ascii: `FDA392D9472BD998ED65C6878A6D6678`, `Country`
+- 10: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 13: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 14: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 15: DA_Alistar19_UniqueTrait (106 bytes)
+  - hex: `002603020105010000000d00000000000000080000000a00000007000000050000001100000015000000140000000b000000020000001700000016000000120000000d0000000e000000130000000f00000004000000090000000c000000010000000300000000000000`
+- 16: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 17: EffectDataComponent (44 bytes)
+  - hex: `00030100000000038011c80100000018000000fdffffff000000008007018005038003010300000000000000`
+- 18: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 19: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 20: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 21: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 22: TiersComponent (73 bytes)
+  - hex: `0003010000008017e000030b000000000000000b000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c0100000000000000000000`
+- 23: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103cdffffff0100000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Set_19/Champions/Alistar/GA_Alistar19_Passive)
+- 1: PkgImport(pkg=4 -> /Set_19/Champions/Alistar/UniqueTrait/GA_Alistar19_UniqueTrait_Tracker)
+- 2: PkgImport(pkg=1 -> /Set_19/Champions/Alistar/UniqueTrait/GE_Alistar19_UniqueTrait_ApplyUnitTrackerGA)
+- 3: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: TFTAbilityDataComponent <- /Script/TFTAbility
+- 6: TFTCalcDataComponent <- /Script/TFTAbility
+- 7: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 8: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 9: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 10: TFTCommentDataComponent <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 18: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 19: TFTTraitData <- /Script/TFTTrait
+- 20: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 21: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 22: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 23: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 24: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 25: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 26: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 27: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 28: PkgImport(pkg=1 -> /Set_19/Champions/Alistar/UniqueTrait/GE_Alistar19_UniqueTrait_ApplyUnitTrackerGA)
+- 29: PkgImport(pkg=1 -> /Set_19/Champions/Alistar/UniqueTrait/GE_Alistar19_UniqueTrait_ApplyUnitTrackerGA)
+- 30: PkgImport(pkg=1 -> /Set_19/Champions/Alistar/UniqueTrait/GE_Alistar19_UniqueTrait_ApplyUnitTrackerGA)
+- 31: /Script/GameplayTags
+- 32: /Script/RGIChronoRuntime
+- 33: /Script/TFTAbility
+- 34: /Script/TFTDamage
+- 35: /Script/TFTData
+- 36: /Script/TFTMusic
+- 37: /Script/TFTTooltip
+- 38: /Script/TFTTrait
+- 39: /Script/TFTView
+- 40: Null
+- 41: Null
+- 42: Null
+- 43: Null
+- 44: Null
+- 45: GameplayTag <- /Script/GameplayTags
+- 46: PkgImport(pkg=1 -> /Set_19/Champions/Alistar/UniqueTrait/GE_Alistar19_UniqueTrait_ApplyUnitTrackerGA)
+- 47: PkgImport(pkg=1 -> /Set_19/Champions/Alistar/UniqueTrait/GE_Alistar19_UniqueTrait_ApplyUnitTrackerGA)
+- 48: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 50: PkgImport(pkg=3 -> /Set_19/Champions/Alistar/DA_Alistar19)
+- 51: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 55: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 58: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 59: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: Default__TFTTraitData <- /Script/TFTTrait
+- 65: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)

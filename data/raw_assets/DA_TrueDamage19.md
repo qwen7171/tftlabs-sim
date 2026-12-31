@@ -1,0 +1,301 @@
+# DA_TrueDamage19
+
+## Exports
+- 0: DF_TrueDamage19_IsSideA_New_C (6 bytes)
+  - hex: `000100000000`
+- 1: DF_TrueDamage19_IsLossSide_C (6 bytes)
+  - hex: `000100000000`
+- 2: DF_TrueDamage19_IsSideB_C (6 bytes)
+  - hex: `000100000000`
+- 3: DF_TrueDamage19_IsWinSide_C (6 bytes)
+  - hex: `000100000000`
+- 4: DF_TrueDamage19_PrismaticQuestCompletedAndIsLossSide_C (6 bytes)
+  - hex: `000100000000`
+- 5: DF_TrueDamage19_PrismaticQuestCompletedAndIsLossSide_C (6 bytes)
+  - hex: `000100000000`
+- 6: DF_TrueDamage19_PrismaticQuestCompletedAndIsWinSide_C (6 bytes)
+  - hex: `000100000000`
+- 7: DF_TrueDamage19_PrismaticQuestCompletedAndIsWinSide_C (6 bytes)
+  - hex: `000100000000`
+- 8: DF_TrueDamage19_PrismaticQuestNotCompletedAndIsLossSide_C (6 bytes)
+  - hex: `000100000000`
+- 9: DF_TrueDamage19_PrismaticQuestNotCompletedAndIsLossSide_C (6 bytes)
+  - hex: `000100000000`
+- 10: DF_TrueDamage19_PrismaticQuestNotCompletedAndIsWinSide_C (6 bytes)
+  - hex: `000100000000`
+- 11: DF_TrueDamage19_PrismaticQuestNotCompletedAndIsWinSide_C (6 bytes)
+  - hex: `000100000000`
+- 12: AbilityComponent (87 bytes)
+  - hex: `000201020103000300000000010000000007090000004c6576656c4d617800010000001400000000000000e2ffffffe2ffffff0000c04001000000fcffffff040000001e0000001f000000200000002100000000000000`
+  - ascii: `LevelMax`
+- 13: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105013a00000000000000`
+- 14: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105013a00000000000000`
+- 15: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105013a00000000000000`
+- 16: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105013a00000000000000`
+- 17: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105013a00000000000000`
+- 18: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105013a00000000000000`
+- 19: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105013a00000000000000`
+- 20: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105013a00000000000000`
+- 21: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 22: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 23: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 24: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 25: CalculationDataComponent (26 bytes)
+  - hex: `010304000000000000000c000000000000000000000000000000`
+- 26: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 27: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 28: DescriptionComponent (586 bytes)
+  - hex: `00050000000000010000000021000000394331433144323234344541414432384135413134343834313832393643464500d40000005768696c65206f6e2074686520412d536964652c206561726e20426c696e6720666f722077696e6e696e6720706c6179657220636f6d6261742e204f6e2074686520422d536964652c206561726e20426c696e6720666f72206c6f73696e672e0d0a0d0a4576657279203c54465443757276655461626c6520726f773d22526f756e64734265747765656e436173686f757473222f3e20726f756e64732c2063686f6f736520746f20636f6e7665727420426c696e6720696e746f2072657761726473206f72204b65657020526973696e672e0000000000000100000000210000003338423234363333343836394133423035414143424641344234353345364633000a010000547275652044616d616765206368616e6765732065666665637473207768656e206f6e2074686520412d53696465206f7220422d536964652e20426f7468207369646573206772616e7420426c696e672e204576657279203c54465443757276655461626c6520726f773d22526f756e64734265747765656e436173686f757473222f3e20726f756e64732c2063686f6f736520746f20636f6e7665727420426c696e6720696e746f2072657761726473206f72204b65657020526973696e672e0d0a0d0a412d53696465206561726e7320426c696e6720666f722077696e732c207768696c652074686520422d53696465206561726e73206d6f726520666f72206c6f73696e672e0000000000`
+  - ascii: `9C1C1D2244EAAD28A5A1448418296CFE`, `While on the A-Side, earn Bling for winning player combat. On the B-Side, earn Bling for losing.`, `Every <TFTCurveTable row="RoundsBetweenCashouts"/> rounds, choose to convert Bling into rewards or Keep Rising.`, `38B246334869A3B05AACBFA4B453E6F3`, `True Damage changes effects when on the A-Side or B-Side. Both sides grant Bling. Every <TFTCurveTable row="RoundsBetweenCashouts"/> rounds, choose to convert Bling into rewards or Keep Rising.`, `A-Side earns Bling for wins, while the B-Side earns more for losing.`
+- 29: TFTGameplayAbilityRef (174 bytes)
+  - hex: `0004010305000000000000000f000000000000000000000001000000020000008bffffff330f0e8f273ad74f813938bf83d2c82418000000000000000b0000000000e4ffffffe6ec0e40f2c5e44f89cdec8187b9469517000000000000000f00000000002e000000000500000000009070c000000000007087c00000000000000000070000000000000012000000000000000000000001000000330f0e8f273ad74f813938bf83d2c82400000000`
+- 30: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003060000000000000011000000000000000000000000000000`
+- 31: TFTGameplayAbilityRef (88 bytes)
+  - hex: `000508000000000000000e000000000000000000000001000000010000008affffff2c774fb890bbd648b260175aaea721640a000000000000000b00000000001000000000030005c9ffffff0a0000000000000000000000`
+- 32: TFTGameplayAbilityRef (154 bytes)
+  - hex: `0004010302000000000000001000000000000000000000000100000002000000e8fffffff4980d5276079948a237c6e6faba450c09000000000000000d0000000000000000003c98262b41b0c74fae84ef5c1ad5b92815000000000000000300000000001a000000000503000000000000000b00000000000000000000000300000001000000f4980d5276079948a237c6e6faba450c00000000`
+- 33: TFTGameplayAbilityRef (6 bytes)
+  - hex: `040100000000`
+- 34: IconComponent (26 bytes)
+  - hex: `000301000000000000001b000000000000000000000000000000`
+- 35: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f5472756544616d6167653139000003130000000000000000000000`
+  - ascii: `DA_TrueDamage19`
+- 36: MusicGenreComponent (26 bytes)
+  - hex: `000300000000000000000d000000000000000000000000000000`
+- 37: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000003536423831383635343445423533324636354237463439414537464541323444000c000000547275652044616d6167650000000000`
+  - ascii: `56B8186544EB532F65B7F49AE7FEA24D`, `True Damage`
+- 38: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 39: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 40: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 41: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 42: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 43: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 44: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 45: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 46: RichTextCurveTableComponent (26 bytes)
+  - hex: `000304000000000000000c000000000000000000000000000000`
+- 47: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030400000000000000`
+- 48: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030c00000000000000`
+- 49: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030800000000000000`
+- 50: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030200000000000000`
+- 51: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030a00000000000000`
+- 52: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030600000000000000`
+- 53: TelemetryComponent (123 bytes)
+  - hex: `0103020000000005000706000000537461636b00010000001900000000000000d5ffffffd5ffffff110000005472756544616d61676531395f526570000005000707000000537461636b3200010000001a00000000000000d5ffffffd5ffffff130000005472756544616d61676531395f426c696e670000000000`
+  - ascii: `Stack`, `TrueDamage19_Rep`, `Stack2`, `TrueDamage19_Bling`
+- 54: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 55: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 56: CustomButtonComponent (334 bytes)
+  - hex: `0005010000000000010000000021000000344539383237383134344337424339314339393534303933453836323041413900140100003c544654436f6e646974696f6e616c5374796c65207461673d225472616974546167732e566172696174696f6e2e5472756544616d61676531392e57696e5369646522206163746976655374796c653d2253657431395472756544616d6167652220696e6163746976655374796c653d2268696465223e20466c697020746f20422d536964653c2f3e3c544654436f6e646974696f6e616c5374796c65207461673d225472616974546167732e566172696174696f6e2e5472756544616d61676531392e4c6f73735369646522206163746976655374796c653d2253657431395472756544616d6167652220696e6163746976655374796c653d2268696465223e20466c697020746f20412d536964653c2f3e0000000000`
+  - ascii: `4E98278144C7BC91C9954093E8620AA9`, `<TFTConditionalStyle tag="TraitTags.Variation.TrueDamage19.WinSide" activeStyle="Set19TrueDamage" inactiveStyle="hide"> Flip to B-Side</><TFTConditionalStyle tag="TraitTags.Variation.TrueDamage19.LossSide" activeStyle="Set19TrueDamage" inactiveStyle="hide"> Flip to A-Side</>`
+- 57: DA_TrueDamage19 (106 bytes)
+  - hex: `002603020105010000001c000000000000002400000026000000230000001d0000003b0000003f0000003e0000002f0000001a00000041000000400000003c00000037000000380000003d000000390000001c00000025000000360000000d0000001b00000000000000`
+- 58: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 59: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 60: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 61: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 62: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 63: PrismaticQuestComponent (217 bytes)
+  - hex: `000501000201030000000000010000000021000000374244444233424134383930334239443345363437354141343233323633433600bfffffff5700690074006800200054007200750065002000440061006d006100670065002000350020006100630074006900760065002c002000770069006e00a00061006e00640020006c006f0073006500a00070006c006100790065007200200063006f006d006200610074007300200069006e0020006f0072006400650072003a00000001000000800d3072ffffff022200000000000000ff0000000000000000`
+  - ascii: `7BDDB3BA48903B9D3E6475AA423263C6`
+- 64: TiersComponent (2936 bytes)
+  - hex(head): `0003060000008017800001160000000000000016000000000000000000000000000000000100000000210000003537413439353032344636434539463933454238393241463734353345314446000c0100000d0a3c4272696768743e412d536964653a2057696e3c2f3e0d0a332920547275652044616d616765206d656d62657273206465616c203c54465443757276655461626c6520726f773d2253696465425f426f6e7573544450657263656e742220666f726d61743d2270222f3e20626f6e757320747275652064616d6167652e204761696e203c54465443757276655461626c6520726f773d2253696465425f426c696e674761696e4f6e4b696c6c`
+  - ascii: `57A495024F6CE9F93EB892AF7453E1DF`, `<Bright>A-Side: Win</>`, `3) True Damage members deal <TFTCurveTable row="SideB_BonusTDPercent" format="p"/> bonus true damage. Gain <TFTCurveTable row="SideB_BlingGainOnKill"/> Bling on kill + <TFTCurveTable row="SideB_BlingGainOnWin" column="1"/> if you win combat.`, `9C129503417492EF5C5908B5C1CD44CA`, `3) ???`, `6AB710B4476D936EB42907A05881E7D2`, `5) <TFTCurveTable column="2" row="SideB_BonusTDPercent" format="p"/> true damage. <TFTCurveTable column="2" row="SideB_BlingGainOnKill"/> Bling on kill + <TFTCurveTable row="SideB_BlingGainOnWin" column="2"/> if you win combat.`, `089DC168467939E618B6A6A95A1DC136`, `5) ???`, `87A19A334D6F45C6F35E6581A0CC0DFA`, `5) <TFTCurveTable column="3" row="SideB_BonusTDPercent" format="p"/> true damage. <TFTCurveTable column="3" row="SideB_BlingGainOnKill"/> Bling on kill + <TFTCurveTable row="SideB_BlingGainOnWin" column="3"/> if you win combat.`, `<colorRadiant>Prismatic:</> KNOW MY NAME blasts from the record player! `, `<rules>True Damage members deal 99% bonus true damage and earn double the bling.</>`, `089DC168467939E618B6A6A95A1DC136`, `5) ???`, `5B01768F4BB1BFFF91DA60AF6124D4E0`, `<Bright>B-Side: Lose</>`, `3) After losing, gain <TFTCurveTable row="SideA_BlingGainOnLoss"/> Bling + <TFTCurveTable row="SideA_RepGainOnLoss"/> per consecutive loss on the B-Side. If you win, lose <TFTCurveTable row="SideA_BlingPercentLossOnWin" format="p"/> of your Bling.`, `FA120CA74C9675846F26E9B3D64BDAD2`, `5) Each round after combat, heal <TFTCurveTable column="2" row="SideA_HealEachRound"/> player Health and gain <TFTCurveTable column="2" row="SideA_XPGainEachRound"/> XP.`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/TrueDamage/Trait/GE_TrueDamage19_ActivateWinSide)
+- 1: PkgImport(pkg=10 -> /Set_19/Traits/TrueDamage/Trait/BlingRewardManager/GA_TrueDamage19_BlingRewardManager)
+- 2: PkgImport(pkg=4 -> /Set_19/Traits/TrueDamage/Trait/BlingRewardManager/GE_TrueDamage19_GrantBlingRewardManagerGA)
+- 3: PkgImport(pkg=0 -> /Set_19/Traits/TrueDamage/Trait/GE_TrueDamage19_ActivateWinSide)
+- 4: PkgImport(pkg=1 -> /Set_19/Traits/TrueDamage/Trait/LossSide/DF_TrueDamage19_IsLossSide)
+- 5: PkgImport(pkg=15 -> /Set_19/Traits/TrueDamage/Trait/LossSide/XPHPManager/GA_TrueDamage19_HealAndGainXP)
+- 6: PkgImport(pkg=21 -> /Set_19/Traits/TrueDamage/Trait/LossSide/XPHPManager/GE_TrueDamage19_GrantHealandXPGA)
+- 7: PkgImport(pkg=5 -> /Set_19/Traits/TrueDamage/Trait/PrismaticQuest/DF_TrueDamage19_PrismaticQuestCompletedAndIsLossSide)
+- 8: PkgImport(pkg=18 -> /Set_19/Traits/TrueDamage/Trait/PrismaticQuest/DF_TrueDamage19_PrismaticQuestCompletedAndIsWinSide)
+- 9: PkgImport(pkg=6 -> /Set_19/Traits/TrueDamage/Trait/PrismaticQuest/DF_TrueDamage19_PrismaticQuestNotCompletedAndIsLossSide)
+- 10: PkgImport(pkg=20 -> /Set_19/Traits/TrueDamage/Trait/PrismaticQuest/DF_TrueDamage19_PrismaticQuestNotCompletedAndIsWinSide)
+- 11: PkgImport(pkg=7 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideA/GA_TrueDamage19_TDBoardStomp)
+- 12: PkgImport(pkg=22 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideA/GE_TrueDamage19_GrantTDBoardStompGA)
+- 13: PkgImport(pkg=23 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideB/GA_TrueDamage19_Giantize)
+- 14: PkgImport(pkg=11 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideB/GA_TrueDamage19_GoldOnKill)
+- 15: PkgImport(pkg=3 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideB/GE_TrueDamage19_GrantGiantizeGA)
+- 16: PkgImport(pkg=14 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideB/GE_TrueDamage19_GrantGoldOnKillGA)
+- 17: PkgImport(pkg=2 -> /Set_19/Traits/TrueDamage/Trait/WinSide/BonusTrueDamage/GA_TrueDamage19_DealBonusTD)
+- 18: PkgImport(pkg=16 -> /Set_19/Traits/TrueDamage/Trait/WinSide/BonusTrueDamage/GE_TrueDamage19_GrantBonusTDGA)
+- 19: PkgImport(pkg=9 -> /Set_19/Traits/TrueDamage/Trait/WinSide/BonusTrueDamage/GE_TrueDamage19_Omnivamp)
+- 20: PkgImport(pkg=17 -> /Set_19/Traits/TrueDamage/Trait/WinSide/DF_TrueDamage19_IsWinSide)
+- 21: PkgImport(pkg=8 -> /Set_19/Traits/TrueDamage/Trait/WinSide/ExecuteEnemies/GA_TrueDamage19_ExecuteEnemies)
+- 22: PkgImport(pkg=19 -> /Set_19/Traits/TrueDamage/Trait/WinSide/ExecuteEnemies/GE_TrueDamage19_GrantExecuteGA)
+- 23: ChronoDef <- /Script/RGIChronoRuntime
+- 24: TFTAbilityDataComponent <- /Script/TFTAbility
+- 25: TFTCalcDataComponent <- /Script/TFTAbility
+- 26: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 27: TFTGameplayEffect <- /Script/TFTAbility
+- 28: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 29: TFTLevelAttributes <- /Script/TFTActor
+- 30: TFTScriptedArmyDataTableFilter <- /Script/TFTArmy
+- 31: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 32: TFTCommentDataComponent <- /Script/TFTData
+- 33: TFTDescriptionDataComponent <- /Script/TFTData
+- 34: TFTIconDataComponent <- /Script/TFTData
+- 35: TFTIdentifierDataComponent <- /Script/TFTData
+- 36: TFTNameDataComponent <- /Script/TFTData
+- 37: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 38: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 39: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 40: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 41: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 42: TFTTraitAttributes <- /Script/TFTTrait
+- 43: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 44: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 45: TFTTraitData <- /Script/TFTTrait
+- 46: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 47: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 48: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 49: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 50: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 51: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 52: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 53: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 54: PkgImport(pkg=12 -> /Set_19/Traits/TrueDamage/Trait/Cashouts/CT_TrueDamage19_Breakpoints)
+- 55: PkgImport(pkg=1 -> /Set_19/Traits/TrueDamage/Trait/LossSide/DF_TrueDamage19_IsLossSide)
+- 56: PkgImport(pkg=17 -> /Set_19/Traits/TrueDamage/Trait/WinSide/DF_TrueDamage19_IsWinSide)
+- 57: PkgImport(pkg=5 -> /Set_19/Traits/TrueDamage/Trait/PrismaticQuest/DF_TrueDamage19_PrismaticQuestCompletedAndIsLossSide)
+- 58: PkgImport(pkg=18 -> /Set_19/Traits/TrueDamage/Trait/PrismaticQuest/DF_TrueDamage19_PrismaticQuestCompletedAndIsWinSide)
+- 59: PkgImport(pkg=6 -> /Set_19/Traits/TrueDamage/Trait/PrismaticQuest/DF_TrueDamage19_PrismaticQuestNotCompletedAndIsLossSide)
+- 60: PkgImport(pkg=20 -> /Set_19/Traits/TrueDamage/Trait/PrismaticQuest/DF_TrueDamage19_PrismaticQuestNotCompletedAndIsWinSide)
+- 61: PkgImport(pkg=4 -> /Set_19/Traits/TrueDamage/Trait/BlingRewardManager/GE_TrueDamage19_GrantBlingRewardManagerGA)
+- 62: PkgImport(pkg=16 -> /Set_19/Traits/TrueDamage/Trait/WinSide/BonusTrueDamage/GE_TrueDamage19_GrantBonusTDGA)
+- 63: PkgImport(pkg=19 -> /Set_19/Traits/TrueDamage/Trait/WinSide/ExecuteEnemies/GE_TrueDamage19_GrantExecuteGA)
+- 64: PkgImport(pkg=3 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideB/GE_TrueDamage19_GrantGiantizeGA)
+- 65: PkgImport(pkg=14 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideB/GE_TrueDamage19_GrantGoldOnKillGA)
+- 66: PkgImport(pkg=21 -> /Set_19/Traits/TrueDamage/Trait/LossSide/XPHPManager/GE_TrueDamage19_GrantHealandXPGA)
+- 67: PkgImport(pkg=22 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideA/GE_TrueDamage19_GrantTDBoardStompGA)
+- 68: PkgImport(pkg=0 -> /Set_19/Traits/TrueDamage/Trait/GE_TrueDamage19_ActivateWinSide)
+- 69: PkgImport(pkg=4 -> /Set_19/Traits/TrueDamage/Trait/BlingRewardManager/GE_TrueDamage19_GrantBlingRewardManagerGA)
+- 70: PkgImport(pkg=16 -> /Set_19/Traits/TrueDamage/Trait/WinSide/BonusTrueDamage/GE_TrueDamage19_GrantBonusTDGA)
+- 71: PkgImport(pkg=19 -> /Set_19/Traits/TrueDamage/Trait/WinSide/ExecuteEnemies/GE_TrueDamage19_GrantExecuteGA)
+- 72: PkgImport(pkg=3 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideB/GE_TrueDamage19_GrantGiantizeGA)
+- 73: PkgImport(pkg=14 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideB/GE_TrueDamage19_GrantGoldOnKillGA)
+- 74: PkgImport(pkg=21 -> /Set_19/Traits/TrueDamage/Trait/LossSide/XPHPManager/GE_TrueDamage19_GrantHealandXPGA)
+- 75: PkgImport(pkg=22 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideA/GE_TrueDamage19_GrantTDBoardStompGA)
+- 76: PkgImport(pkg=9 -> /Set_19/Traits/TrueDamage/Trait/WinSide/BonusTrueDamage/GE_TrueDamage19_Omnivamp)
+- 77: /Script/CoreUObject
+- 78: /Script/Engine
+- 79: /Script/GameplayAbilities
+- 80: /Script/GameplayTags
+- 81: /Script/RGIChronoRuntime
+- 82: /Script/TFTAbility
+- 83: /Script/TFTActor
+- 84: /Script/TFTArmy
+- 85: /Script/TFTDamage
+- 86: /Script/TFTData
+- 87: /Script/TFTMusic
+- 88: /Script/TFTTarget
+- 89: /Script/TFTTooltip
+- 90: /Script/TFTTrait
+- 91: /Script/TFTView
+- 92: Null
+- 93: Null
+- 94: Null
+- 95: Null
+- 96: Null
+- 97: Null
+- 98: Null
+- 99: Null
+- 100: Null
+- 101: Null
+- 102: Null
+- 103: Null
+- 104: Null
+- 105: Null
+- 106: Null
+- 107: Null
+- 108: Null
+- 109: Null
+- 110: Null
+- 111: Null
+- 112: Null
+- 113: Null
+- 114: Null
+- 115: Null
+- 116: Vector <- /Script/CoreUObject
+- 117: CurveTableRowHandle <- /Script/Engine
+- 118: GameplayAttribute <- /Script/GameplayAbilities
+- 119: GameplayTag <- /Script/GameplayTags
+- 120: TFTScriptedArmyDataFilter <- /Script/TFTArmy
+- 121: PkgImport(pkg=0 -> /Set_19/Traits/TrueDamage/Trait/GE_TrueDamage19_ActivateWinSide)
+- 122: PkgImport(pkg=4 -> /Set_19/Traits/TrueDamage/Trait/BlingRewardManager/GE_TrueDamage19_GrantBlingRewardManagerGA)
+- 123: PkgImport(pkg=21 -> /Set_19/Traits/TrueDamage/Trait/LossSide/XPHPManager/GE_TrueDamage19_GrantHealandXPGA)
+- 124: PkgImport(pkg=22 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideA/GE_TrueDamage19_GrantTDBoardStompGA)
+- 125: PkgImport(pkg=3 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideB/GE_TrueDamage19_GrantGiantizeGA)
+- 126: PkgImport(pkg=14 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/SideB/GE_TrueDamage19_GrantGoldOnKillGA)
+- 127: PkgImport(pkg=16 -> /Set_19/Traits/TrueDamage/Trait/WinSide/BonusTrueDamage/GE_TrueDamage19_GrantBonusTDGA)
+- 128: PkgImport(pkg=19 -> /Set_19/Traits/TrueDamage/Trait/WinSide/ExecuteEnemies/GE_TrueDamage19_GrantExecuteGA)
+- 129: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 130: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 131: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 132: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 133: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 134: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 135: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 136: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 137: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 138: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 139: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 140: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 141: PkgImport(pkg=13 -> /Set_19/Traits/TrueDamage/Trait/PrismaticQuest/DA_TrueDamage19_Quest_PrismaticQuest_LWLWW)
+- 142: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 143: PkgImport(pkg=19 -> /Set_19/Traits/TrueDamage/Trait/WinSide/ExecuteEnemies/GE_TrueDamage19_GrantExecuteGA)
+- 144: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 145: Default__TFTScriptedArmyDataTableFilter <- /Script/TFTArmy
+- 146: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 147: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 148: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 149: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 150: Default__TFTTraitData <- /Script/TFTTrait
+- 151: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 152: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 153: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 154: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 155: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 156: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 157: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

@@ -1,0 +1,95 @@
+# DA_DemonVision19_RockAllNite
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `0403020000000a0000000b00000000000000`
+- 1: RockAllNite_PunkRockAllies (11 bytes)
+  - hex: `010501cbffffff00000000`
+- 2: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007cbffffff050100000000`
+- 3: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007cbffffff050200000000`
+- 4: DA_DemonVision19_RockAllNite (240 bytes)
+  - hex: `020a010203100102010503000000000000000f000000000000000000000000030e00000000000000030000000b000000000000000d000000000000000c00000000000000010000008011c80100000002000000ffffffff0000000080070180050380030103000000cbffffff0200000000070000000000000000030000000005010000000d00000000000000010000000a0000000000000000070000000000000000040000000005010000000c00000000000000010000000a000000000000000e0000000f0000000d00000011000000060000000c000000080000000900000010000000010000000700000000000000`
+- 5: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 6: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 7: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 8: DescriptionComponent (326 bytes)
+  - hex: `000300000000000100000000210000003032464646444234344446324232414635393345344139364634394334363945000d010000526f636b206368616d70696f6e73206761696e203c54465443757276655461626c6520726f773d224172726976616c41747461636b44616d616765222f3e252041747461636b2044616d61676520616e64204162696c69747920506f7765722e204576657279203c54465443757276655461626c6520726f773d2252616d70496e74657276616c5365636f6e6473222f3e207365636f6e64732074686520496e6665726e616c2049646f6c206c697665732c2074686579206761696e203c54465443757276655461626c6520726f773d2252616d7050657263656e74222f3e25206d6f72652e204761696e20612056617275732c20616e204f6c61662c20616e6420612043616d696c6c652e0000000000`
+  - ascii: `02FFFDB44DF2B2AF593E4A96F49C469E`, `Rock champions gain <TFTCurveTable row="ArrivalAttackDamage"/>% Attack Damage and Ability Power. Every <TFTCurveTable row="RampIntervalSeconds"/> seconds the Infernal Idol lives, they gain <TFTCurveTable row="RampPercent"/>% more. Gain a Varus, an Olaf, and a Camille.`
+- 9: TFTGameplayAbilityRef_Bench (161 bytes)
+  - hex: `0004010308000000000000001800000000000000000000000100000001000000f4ffffff22928f9f48e19b46b7fb1d4ec399281715000000000000000d010100000000420000000003030000000200000000000000140000000000000000000000010000000000000013000000000000000000000000000000000000001000000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 10: TFTGameplayAbilityRef_Coordinator (196 bytes)
+  - hex: `000504000000000000001700000000000000000000000100000003000000edffffff1ed41894bf371c48b62945d1634de21e16000000000000000d0000000000dcffffffa24e9529d596d4468974f805630e051b1c000000000000000b0000000000f7ffffffe61ec56699f4474188c9e583f0e918221a000000000000000d000000000038000000000706000000000000001100000000000000000000000005ecffffff1b00000000000000070000000000000012000000000000000000000000000000`
+- 11: TagsComponent (18 bytes)
+  - hex: `000301000000090000000000000000000000`
+- 12: IconComponent (26 bytes)
+  - hex: `000305000000000000001d000000000000000000000000000000`
+- 13: IdentifierComponent (49 bytes)
+  - hex: `00051d00000044415f44656d6f6e566973696f6e31395f526f636b416c6c4e697465000003190000000000000000000000`
+  - ascii: `DA_DemonVision19_RockAllNite`
+- 14: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000003539334132464543344232384632393246434244423641454432304635444135000e000000526f636b20416c6c204e6974650000000000`
+  - ascii: `593A2FEC4B28F292FCBDB6AED20F5DA5`, `Rock All Nite`
+- 15: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 16: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/DemonVision/Augment/RockAllNite/GE_DemonVision19_RockAllNite_Buff)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTChampionData <- /Script/TFTChampion
+- 9: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 10: TFTCommentDataComponent <- /Script/TFTData
+- 11: TFTData <- /Script/TFTData
+- 12: TFTDescriptionDataComponent <- /Script/TFTData
+- 13: TFTIconDataComponent <- /Script/TFTData
+- 14: TFTIdentifierDataComponent <- /Script/TFTData
+- 15: TFTNameDataComponent <- /Script/TFTData
+- 16: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: TFTTraitData <- /Script/TFTTrait
+- 19: PkgImport(pkg=2 -> /Set_19/Traits/DemonVision/Augment/RockAllNite/CT_DemonVision19_RockAllNite)
+- 20: PkgImport(pkg=0 -> /Set_19/Traits/DemonVision/Augment/RockAllNite/GE_DemonVision19_RockAllNite_Buff)
+- 21: /Script/Engine
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTArmy
+- 25: /Script/TFTAugment
+- 26: /Script/TFTChampion
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTTarget
+- 30: /Script/TFTTooltip
+- 31: /Script/TFTTrait
+- 32: Null
+- 33: Null
+- 34: Null
+- 35: CurveTableRowHandle <- /Script/Engine
+- 36: GameplayTag <- /Script/GameplayTags
+- 37: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 39: Default__TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 40: Default__TFTAugmentData <- /Script/TFTAugment
+- 41: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 46: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 52: PkgImport(pkg=1 -> /Set_19/Traits/DemonVision/Trait/DA_DemonVision19)

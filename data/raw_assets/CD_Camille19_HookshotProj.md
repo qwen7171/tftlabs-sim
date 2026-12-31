@@ -1,0 +1,53 @@
+# CD_Camille19_HookshotProj
+
+## Exports
+- 0: CD_Camille19_HookshotProj (56 bytes)
+  - hex: `01020403020000000005000000000100000005000000000000002054503e0100000080050101000000800502050000000000000000000000`
+  - ascii: ` TP>`
+- 1: root (46 bytes)
+  - hex: `01020103020000008007010300000005000000800701040000000600000002000000050000000600000000000000`
+- 2: Left (37 bytes)
+  - hex: `0002010500030100000000050b000000010100000009000000010000000700000000000000`
+- 3: Right (37 bytes)
+  - hex: `0002010500030100000000050c00000001010000000a000000010000000800000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 8: TFTChronoModuleProjectile (121 bytes)
+  - hex: `0202030206020e0401030103070000000000000001020e0201020602030306000000000000000003055c143326a691bcfdffffffffffefbf065c143326a6913c485d8a85ce77333900000000000000000800000000000000000000000d0000000000a0400380050201800702010000803f0700000000000000`
+- 9: TFTChronoModuleProjectile (131 bytes)
+  - hex: `0204020206020e04010301030a000000000000000103020000000000000001020e0201020602030306000000000000000003055c143326a691bcfdffffffffffefbf065c143326a6913c485d8a85ce77333901000000000000000900000000000000000000000e0000000000a0400380050201800702010000803f0800000000000000`
+- 10: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000030000000000000000000000`
+- 11: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000040000000000000000000000`
+- 12: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000614500000000`
+- 13: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000614500000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoTagCondition <- /Script/TFTChrono
+- 8: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 9: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 10: /Script/GameplayTags
+- 11: /Script/RGIChronoRuntime
+- 12: /Script/TFTChrono
+- 13: /Script/TFTMovement
+- 14: /Script/TFTProjectile
+- 15: GameplayTag <- /Script/GameplayTags
+- 16: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 17: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 18: Default__TFTFixedSpeedMovement <- /Script/TFTMovement

@@ -1,0 +1,11 @@
+# DA_DrMundo19_UniqueTrait_ContratItem_AlreadyContractedToast
+
+## Exports
+- 0: DA_DrMundo19_UniqueTrait_ContratItem_AlreadyContractedToast (101 bytes)
+  - hex: `800202030100000000000100000000210000003045424142304439344334463541364638344345433438453633324436343630002900000054686973206368616d70696f6e20697320616c726561647920756e64657220636f6e74726163742e0000000000`
+  - ascii: `0EBAB0D94C4F5A6F84CEC48E632D6460`, `This champion is already under contract.`
+
+## Imports
+- 0: TFTToastData <- /Script/TFTToast
+- 1: /Script/TFTToast
+- 2: Default__TFTToastData <- /Script/TFTToast

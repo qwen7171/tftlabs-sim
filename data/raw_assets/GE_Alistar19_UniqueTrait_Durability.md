@@ -1,0 +1,36 @@
+# GE_Alistar19_UniqueTrait_Durability
+
+## Exports
+- 0: GE_Alistar19_UniqueTrait_Durability_C (104 bytes)
+  - hex: `140100000000fbffffff000000000000000000000000000000000000000000008400fdffffff0200000000000000000000000000000000000000040000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__GE_Alistar19_UniqueTrait_Durability_C (21 bytes)
+  - hex: `000224030102000000030000000400000000000000`
+- 2: TFTChronoEffectComponent (10 bytes)
+  - hex: `0003feffffff00000000`
+- 3: TFTModifierEffectComponent (327 bytes)
+  - hex: `0007000719000000496e636f6d696e6744616d6167654d756c7469706c69657200010000000300000000000000f8fffffff8ffffff06000302000000800702800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301800702800b010007000080bf0005f7ffffff01000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `IncomingDamageMultiplier`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=0 -> /Set_19/Champions/Alistar/Chronos/CD_Alistar19_Grit)
+- 2: Object <- /Script/CoreUObject
+- 3: BlueprintGeneratedClass <- /Script/Engine
+- 4: TFTGameplayEffect <- /Script/TFTAbility
+- 5: TFTModifierEffectComponent <- /Script/TFTAbility
+- 6: TFTChronoEffectComponent <- /Script/TFTChrono
+- 7: TFTDamageAttributes <- /Script/TFTDamage
+- 8: PkgImport(pkg=1 -> /Set_19/Champions/Alistar/CT_Alistar19)
+- 9: /Script/CoreUObject
+- 10: /Script/Engine
+- 11: /Script/GameplayAbilities
+- 12: /Script/TFTAbility
+- 13: /Script/TFTChrono
+- 14: /Script/TFTDamage
+- 15: Null
+- 16: Null
+- 17: GameplayAttribute <- /Script/GameplayAbilities
+- 18: Default__TFTChronoEffectComponent <- /Script/TFTChrono
+- 19: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 20: Default__TFTModifierEffectComponent <- /Script/TFTAbility

@@ -1,0 +1,100 @@
+# DA_CyberneticImplants_Gold
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000a00000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddBenchUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: TFTArmyMatchesGameplayTagQueryDataTableFilter (83 bytes)
+  - hex: `00030104010301000000000316000000000000000500000000010301002e000000204e4f4e45282054726169742e41726d79546167732e486173566572746963616c4d61676963547261697420290000000000`
+  - ascii: ` NONE( Trait.ArmyTags.HasVerticalMagicTrait )`
+- 4: DA_CyberneticImplants_Gold (217 bytes)
+  - hex: `02080202010201100102010500000000000000000c0000000000000000000000000308000000000000000200000007000000000000000600000000000000010000008011c00400000002000000030000000f00000010000000ffffffff000000000100070000803f8005038003010300000001000000000700000000000000000400000000050000000001000000050000000000000001000000000501010000000b000000000000000d0000000e0000000c00000012000000060000000b000000080000000900000011000000010000000700000000000000`
+- 5: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 6: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 7: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 8: DescriptionComponent (223 bytes)
+  - hex: `00030000000000010000000021000000433030373738304234453135454541304242444630443837433546423530334400a6000000596f7572206368616d70696f6e7320686f6c64696e6720616e206974656d206761696e203c54465443757276655461626c6520726f773d22485046726f6d476f6c64222f3e204865616c746820616e64203c54465443757276655461626c6520726f773d22414446726f6d476f6c642220666f726d61743d2270657263656e74222f3e2041747461636b2044616d6167652e204761696e206120422e462e2053776f72642e0000000000`
+  - ascii: `C007780B4E15EEA0BBDF0D87C5FB503D`, `Your champions holding an item gain <TFTCurveTable row="HPFromGold"/> Health and <TFTCurveTable row="ADFromGold" format="percent"/> Attack Damage. Gain a B.F. Sword.`
+- 9: TFTGameplayAbilityRef (282 bytes)
+  - hex: `0004010304000000000000001000000000000000000000000100000005000000f5ffffff6b59d0aeda9d2d46bccf5eda722be37e0f000000000000000d010100000000f0ffffffeb518e1659cd25418cb19899d599229712000000000000000d0000000000ddffffff436325fd3c0f4147991f0dd9365f8ac213000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41400000000000000010000000000c9ffffff3624ad98a7ac8d449573279b84e34cef17000000000000000a000000000033000000800b080100000002000000000000000e000000000000000000000003000000000000000d000000000000000000000080050301010000006b59d0aeda9d2d46bccf5eda722be37e00000000`
+- 10: TagsComponent (26 bytes)
+  - hex: `0003020000000a00000000000000090000000000000000000000`
+- 11: IconComponent (26 bytes)
+  - hex: `0003010000000000000015000000000000000000000000000000`
+- 12: IdentifierComponent (47 bytes)
+  - hex: `00051b00000044415f43796265726e65746963496d706c616e74735f476f6c64000003110000000000000000000000`
+  - ascii: `DA_CyberneticImplants_Gold`
+- 13: NameComponent (77 bytes)
+  - hex: `000300000000000100000000210000004638314141314639343431464137413537324336334642423637323944363839001400000043796265726e6574696320496d706c616e74730000000000`
+  - ascii: `F81AA1F9441FA7A572C63FBB6729D689`, `Cybernetic Implants`
+- 14: TFTRemoveIfNotHasItemsTargetRule (6 bytes)
+  - hex: `020100000000`
+- 15: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Item_Shared/Augment/CyberneticImplants/GE_CyberneticImplants_Gold)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTArmyMatchesGameplayTagQueryDataTableFilter <- /Script/TFTArmy
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTData <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTLootData <- /Script/TFTLoot
+- 16: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 17: TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 18: TFTRemoveIfNotHasItemsTargetRule <- /Script/TFTTarget
+- 19: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: PkgImport(pkg=1 -> /Item_Shared/Augment/CyberneticImplants/GE_CyberneticImplants_Gold)
+- 22: Null
+- 23: /Script/Engine
+- 24: /Script/GameplayTags
+- 25: /Script/TFTAbility
+- 26: /Script/TFTArmy
+- 27: /Script/TFTAugment
+- 28: /Script/TFTDamage
+- 29: /Script/TFTData
+- 30: /Script/TFTLoot
+- 31: /Script/TFTTarget
+- 32: /Script/TFTTooltip
+- 33: Null
+- 34: CurveTableRowHandle <- /Script/Engine
+- 35: GameplayTag <- /Script/GameplayTags
+- 36: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 38: Default__TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 39: Default__TFTArmyMatchesGameplayTagQueryDataTableFilter <- /Script/TFTArmy
+- 40: Default__TFTAugmentData <- /Script/TFTAugment
+- 41: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 46: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: Default__TFTRemoveIfNotHasItemsTargetRule <- /Script/TFTTarget
+- 51: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 52: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 53: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 54: PkgImport(pkg=0 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

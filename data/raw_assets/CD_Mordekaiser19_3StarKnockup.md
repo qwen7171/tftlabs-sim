@@ -1,0 +1,67 @@
+# CD_Mordekaiser19_3StarKnockup
+
+## Exports
+- 0: CD_Mordekaiser19_3StarKnockup (64 bytes)
+  - hex: `01020405020000000005000000000100000003000000000000000000803f01000000800501010000008005020300000000000000010000000300000000000000`
+- 1: root (54 bytes)
+  - hex: `0205050000000f0000000d0000000b000000090000000a00000005000000060000000400000007000000050000000800000000000000`
+- 2: ChronoParameterDefComponent (65 bytes)
+  - hex: `00030100000080112a0500000000000000000016430000803f0000803f0000803f0000803f07000000000000000700000000000000000000000000000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 8: EventChronoModule (44 bytes)
+  - hex: `0702020204040103030000000200000000000000800702018495023e80070201ecfb683e0500000000000000`
+- 9: EventChronoModule (44 bytes)
+  - hex: `070202020404010304000000040000000000000080070201c9f2263f80070201638c403f0800000000000000`
+- 10: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e5ffffff000000000000803f0200000080050201800702010000803f0700000000000000`
+- 11: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103010301000000010000000000000000000000`
+- 12: TFTChronoModuleMovement (106 bytes)
+  - hex: `0102010282020202030209060102070401030100030003010e0000000103000000000000000100030100000000050c000000010100000080090c0c0000004d6f64652e4865696768740005000000000000000100000080050201800702010000803f0400000000000000`
+  - ascii: `Mode.Height`
+- 13: TFTFixedTimeKnockupMovement (10 bytes)
+  - hex: `00030000164300000000`
+- 14: TFTNiagaraDataChannelChronoModule (106 bytes)
+  - hex: `00021104010300060a030000000000000000060000000000000000000000f0ffffff01010000000005080000000000000080132e0100070101800301000000000000f03f000000000000f03f000000000000f03f010180050201800702010000803f0600000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: EventChronoModule <- /Script/RGIChronoRuntime
+- 10: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 11: TFTChronoModuleMovement <- /Script/TFTChrono
+- 12: TFTFixedTimeKnockupMovement <- /Script/TFTMovement
+- 13: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 14: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 15: PkgImport(pkg=0 -> /Set_19/Champions/Mordekaiser/VFX/NS/NDC_NS_Mordekaiser19_Tar)
+- 16: /Script/GameplayTags
+- 17: /Script/RGIChronoAudioRuntime
+- 18: /Script/RGIChronoRuntime
+- 19: /Script/TFTChrono
+- 20: /Script/TFTMovement
+- 21: /Script/TFTNiagara
+- 22: Null
+- 23: Null
+- 24: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: PkgImport(pkg=1 -> /Set_19/Champions/BaronNashor/Audio/A_sfx_Baron19_Spell_Knockup_Cue)
+- 27: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 28: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 29: Default__TFTFixedTimeKnockupMovement <- /Script/TFTMovement
+- 30: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara

@@ -1,0 +1,102 @@
+# BP_Glitterbomb_Prop
+
+## Exports
+- 0: BP_Glitterbomb_Prop_C (108 bytes)
+  - hex: `08030900000000000000f3ffffff000000000000000000000000000000000000000004008400fbffffff0200000000000000000000000000000000000000030000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__BP_Glitterbomb_Prop_C (72 bytes)
+  - hex: `0102011810023d0312000000030000000c0000000d0000000f000000060000001400000013000000110000000b00000005000000100000000e0000000a0000000700000000000000`
+- 2: CapsuleComponent (14 bytes)
+  - hex: `7903070000000000000000000000`
+- 3: DefaultSceneRoot_GEN_VARIABLE (10 bytes)
+  - hex: `2f010000000000000000`
+- 4: DynamicScaleComponent (14 bytes)
+  - hex: `0103070000000000000000000000`
+- 5: HealthBarPlacementComponent (14 bytes)
+  - hex: `0103120000000000000000000000`
+- 6: RootComponent (10 bytes)
+  - hex: `2f010000000000000000`
+- 7: SCS_Node (40 bytes)
+  - hex: `00040705f8ffffff0400000070dac1456b05334f9c75cd9f9bd79473010000000000000000000000`
+- 8: SimpleConstructionScript (10 bytes)
+  - hex: `02030800000000000000`
+- 9: AbilitySystemComponent (10 bytes)
+  - hex: `33010000000000000000`
+- 10: ChronoComponent (16 bytes)
+  - hex: `020300030b0000000000000000000000`
+- 11: DragComponent (14 bytes)
+  - hex: `7903070000000000000000000000`
+- 12: GridComponent (10 bytes)
+  - hex: `12010000000000000000`
+- 13: HealthBarActorComponent (10 bytes)
+  - hex: `10010000000000000000`
+- 14: ItemHolderComponent (16 bytes)
+  - hex: `030301030f0000000000000000000000`
+- 15: MaterialComponent (10 bytes)
+  - hex: `1a010000000000000000`
+- 16: MovementComponent (10 bytes)
+  - hex: `19010000000000000000`
+- 17: MeshComponent (32 bytes)
+  - hex: `050243047f002103feffffffd4ffffffd4ffffff050000000000000000000000`
+- 18: TooltipTriggerComponent (10 bytes)
+  - hex: `12010000000000000000`
+- 19: TraitDataComponent (10 bytes)
+  - hex: `10010000000000000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Character_TeemoMushroom_Base/ABP_TeemoMushroom_Skin0)
+- 1: PkgImport(pkg=0 -> /Character_TeemoMushroom_Base/ABP_TeemoMushroom_Skin0)
+- 2: Default__BlueprintGeneratedClass <- /Script/Engine
+- 3: CapsuleComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 4: Object <- /Script/CoreUObject
+- 5: BlueprintGeneratedClass <- /Script/Engine
+- 6: CapsuleComponent <- /Script/Engine
+- 7: SceneComponent <- /Script/Engine
+- 8: SCS_Node <- /Script/Engine
+- 9: SimpleConstructionScript <- /Script/Engine
+- 10: TFTAbilitySystemComponent <- /Script/TFTAbility
+- 11: TFTSkeletalMeshComponent <- /Script/TFTAnimation
+- 12: TFTCharacter <- /Script/TFTCharacter
+- 13: TFTHealthBarActorComponent <- /Script/TFTCharacter
+- 14: TFTChronoComponent <- /Script/TFTChrono
+- 15: TFTDragComponent <- /Script/TFTDrag
+- 16: TFTGridComponent <- /Script/TFTGrid
+- 17: TFTItemHolderComponent <- /Script/TFTItem
+- 18: TFTMaterialComponent <- /Script/TFTMaterial
+- 19: TFTMovementComponent <- /Script/TFTMovement
+- 20: TFTTooltipTriggerComponent <- /Script/TFTTooltip
+- 21: TFTTraitDynamicComponent <- /Script/TFTTrait
+- 22: Null
+- 23: /Script/CoreUObject
+- 24: /Script/Engine
+- 25: /Script/TFTAbility
+- 26: /Script/TFTAnimation
+- 27: /Script/TFTCharacter
+- 28: /Script/TFTChrono
+- 29: /Script/TFTDrag
+- 30: /Script/TFTGrid
+- 31: /Script/TFTItem
+- 32: /Script/TFTMaterial
+- 33: /Script/TFTMovement
+- 34: /Script/TFTTooltip
+- 35: /Script/TFTTrait
+- 36: Null
+- 37: Default__SceneComponent <- /Script/Engine
+- 38: DynamicScaleComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 39: HealthBarPlacementComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 40: RootComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 41: Default__SCS_Node <- /Script/Engine
+- 42: Default__SimpleConstructionScript <- /Script/Engine
+- 43: PkgImport(pkg=1 -> /Set_19/Traits/GlitterBomb/Trait/Prop/SK_Glitterbomb_Prop)
+- 44: AbilitySystemComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 45: Default__TFTCharacter <- /Script/TFTCharacter
+- 46: ChronoComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 47: DragComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 48: GridComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 49: HealthBarActorComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 50: ItemHolderComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 51: MaterialComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 52: MovementComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 53: MeshComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 54: TooltipTriggerComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 55: TraitDataComponent <- Default__TFTCharacter <- /Script/TFTCharacter

@@ -1,0 +1,34 @@
+# DT_Oceansong19_EconAugmentStage5_Special
+
+## Exports
+- 0: DT_Oceansong19_EconAugmentStage5_Special (213 bytes)
+  - hex: `030305000000800d0202000000000000000500000000000000000000000100000001000000020000000100000007000000800d02000000000000000006000000000000000000000001000000010000000300000000000000800d02010000000000000007000000000000000000000001000000010000000400000000000000800d0203000000000000000900000000000000000000000100000001000000060000000100000008000000800d0204000000000000000800000000000000000000000500000001000000050000000000000000000000`
+- 1: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000444000000000`
+- 2: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `00030000000000002e4000000000`
+- 3: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 4: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 5: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `00030000000000002e4000000000`
+- 6: TFTItemTagDataTableFilter (30 bytes)
+  - hex: `0005010000000b00000000000000010000000c0000000000000000000000`
+- 7: TFTShopTierDataTableFilter (18 bytes)
+  - hex: `0003010000000a0000000000000000000000`
+
+## Imports
+- 0: TFTDataTable <- /Script/TFTData
+- 1: TFTDefaultWeightCalculation <- /Script/TFTData
+- 2: TFTItemTagDataTableFilter <- /Script/TFTItem
+- 3: TFTShopTierDataTableFilter <- /Script/TFTShop
+- 4: /Script/GameplayTags
+- 5: /Script/TFTData
+- 6: /Script/TFTItem
+- 7: /Script/TFTShop
+- 8: GameplayTag <- /Script/GameplayTags
+- 9: Default__TFTDataTable <- /Script/TFTData
+- 10: Default__TFTDefaultWeightCalculation <- /Script/TFTData
+- 11: Default__TFTItemTagDataTableFilter <- /Script/TFTItem
+- 12: Default__TFTShopTierDataTableFilter <- /Script/TFTShop

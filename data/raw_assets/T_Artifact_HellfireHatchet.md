@@ -1,0 +1,11 @@
+# T_Artifact_HellfireHatchet
+
+## Exports
+- 0: T_Artifact_HellfireHatchet (8329 bytes)
+  - hex(head): `04040903800000008000000057b83d81d2f0724cb2c5f4ec5f9c6b60320000000005000500010000000100000001000000000000004c20000000000000000000000000000000000000000000008000000080000000010000000800000050465f445854310000000000010000000000000082206310bfaf2f2a82208318fffef880a2286318359f5f7fe24863182a2b2db52271c2480d2fbefb6289026982020b2d81a142810d2db7b7e2a161a12f2fbf83a2a1c299bffdfff8c1b182917fff2f2f63b22191f5575ec0419902695870c0822269c24057565c58c248c240565eaaa1c348c2407dd5555fc248c338aaaaaaaac340c240ffffffffc248c330fefaaa`
+  - ascii: `PF_DXT1`, `@WV\X`, ` ~zzp`, `//**`, `UW^z`, `H__~x`, `0-%%5"y`, `B0UW\``, ` zzz`, `____`, `UUU\c`, `H++-`, `!8U^x`, `^zxx`, `~|x`c`, `B0\``, `UUW\CPc`, `UUWX`, `A8UU^x#Qb0`, `0_~zxB0`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

@@ -1,0 +1,57 @@
+# CD_Annie19_Attack
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eeffffff00000000`
+- 1: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eeffffff00000000`
+- 2: CD_Annie19_Attack (59 bytes)
+  - hex: `01020403040000000005000000000100000006000000000000000000c03f010000008005010100000000050600000000000000ffffffff00000000`
+- 3: root (31 bytes)
+  - hex: `0102010301000000800701050000000a000000010000000a00000000000000`
+- 4: AttackGroup (44 bytes)
+  - hex: `0004010300030100000000050e00000001010000008007010600000007000000010000000700000000000000`
+- 5: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000050f00000001020000000b0000000c00000002000000090000000800000000000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 10: TFTChronoModuleAnimation (111 bytes)
+  - hex: `01020202020203041d02030401030000c03f0100030000000000000000030000000000000000000000020000008007040700000000000000b3cda53e80070408000000000000009a99193f0100000080090a010000008fc2f53c0180050201800702010000803f0900000000000000`
+- 11: TFTChronoModuleAnimation (117 bytes)
+  - hex: `010202020202030419020302030401030000c03f010003010000000000000004000000000000000000000002000000800704070000000000000098e0943e80070408000000000000009a99193f0100000080090a020000008fc2f53c010000000180050201800702010000803f0800000000000000`
+- 12: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000005000000000000000000000000000000`
+- 13: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 14: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: ChronoGroup <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 12: TFTSequenceCondition <- /Script/TFTChrono
+- 13: /Script/Engine
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTChrono
+- 16: Null
+- 17: PkgImport(pkg=0 -> /Set_19/Champions/Annie/Chronos/Audio/A_sfx_Annie19_Attack_Cast_Cue)
+- 18: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 19: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 20: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 21: Default__TFTSequenceCondition <- /Script/TFTChrono

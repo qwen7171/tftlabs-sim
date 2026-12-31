@@ -1,0 +1,58 @@
+# BP_Config_Augment19
+
+## Exports
+- 0: BP_Config_Augment19_C (104 bytes)
+  - hex: `140100000000faffffff000000000000000000000000000000000000000000008400feffffff09000000000000000000000000000000000000000a0000000000000001000000020000000100000004000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__BP_Config_Augment19_C (128 bytes)
+  - hex: `0302010b0000c6420300000000000000050000000000000000000000010000000000000007000000000000000000000000000000000000000600000000000000000000000200000000000000080000000000000000000000080000000a0000000900000006000000070000000500000003000000040000000800000000000000`
+- 2: TFTAugmentAssociatedTraitDataFilter (30 bytes)
+  - hex: `000503000000e9ffffffe7ffffffe8ffffff01000000e0ffffff00000000`
+- 3: TFTAugmentCategoryLimitDataFilter (6 bytes)
+  - hex: `000100000000`
+- 4: TFTAugmentExcludedTagsDataFilter (6 bytes)
+  - hex: `010100000000`
+- 5: TFTAugmentPreviousOfferingDataFilter (6 bytes)
+  - hex: `000100000000`
+- 6: TFTAugmentRequiredTagsDataFilter (6 bytes)
+  - hex: `000100000000`
+- 7: TFTAugmentRequirementsDataFilter (6 bytes)
+  - hex: `000100000000`
+- 8: TFTAugmentRoundVariantDataFilter (6 bytes)
+  - hex: `000100000000`
+- 9: TFTAugmentTierDataFilter (6 bytes)
+  - hex: `000100000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: Object <- /Script/CoreUObject
+- 2: BlueprintGeneratedClass <- /Script/Engine
+- 3: TFTAugmentAssociatedTraitDataFilter <- /Script/TFTAugment
+- 4: TFTAugmentCategoryLimitDataFilter <- /Script/TFTAugment
+- 5: TFTAugmentConfig <- /Script/TFTAugment
+- 6: TFTAugmentExcludedTagsDataFilter <- /Script/TFTAugment
+- 7: TFTAugmentPreviousOfferingDataFilter <- /Script/TFTAugment
+- 8: TFTAugmentRequiredTagsDataFilter <- /Script/TFTAugment
+- 9: TFTAugmentRequirementsDataFilter <- /Script/TFTAugment
+- 10: TFTAugmentRoundVariantDataFilter <- /Script/TFTAugment
+- 11: TFTAugmentTierDataFilter <- /Script/TFTAugment
+- 12: /Script/CoreUObject
+- 13: /Script/Engine
+- 14: /Script/TFTAugment
+- 15: Null
+- 16: Null
+- 17: Null
+- 18: Null
+- 19: Default__TFTAugmentAssociatedTraitDataFilter <- /Script/TFTAugment
+- 20: Default__TFTAugmentCategoryLimitDataFilter <- /Script/TFTAugment
+- 21: Default__TFTAugmentConfig <- /Script/TFTAugment
+- 22: PkgImport(pkg=2 -> /Set_19/Traits/Heartsteel/Augment/SmallSquad/DA_Augment19_Heartsteel_SmallSquad)
+- 23: PkgImport(pkg=0 -> /Set_19/Traits/Jazz/Augment/DA_19_JazzCirclet)
+- 24: PkgImport(pkg=3 -> /Set_19/Traits/Jazz/Augment/DA_19_JazzCrown)
+- 25: Default__TFTAugmentExcludedTagsDataFilter <- /Script/TFTAugment
+- 26: Default__TFTAugmentPreviousOfferingDataFilter <- /Script/TFTAugment
+- 27: Default__TFTAugmentRequiredTagsDataFilter <- /Script/TFTAugment
+- 28: Default__TFTAugmentRequirementsDataFilter <- /Script/TFTAugment
+- 29: Default__TFTAugmentRoundVariantDataFilter <- /Script/TFTAugment
+- 30: Default__TFTAugmentTierDataFilter <- /Script/TFTAugment
+- 31: PkgImport(pkg=1 -> /Set_19/Traits/Manager/Trait/DA_Manager19)

@@ -1,0 +1,56 @@
+# DA_Round_Encounter
+
+## Exports
+- 0: BP_RoundIcon_Encounter_C (10 bytes)
+  - hex: `0803ffffffff00000000`
+- 1: ArmyDataComponent (6 bytes)
+  - hex: `030100000000`
+- 2: TFTDisableShopRoundModifier (6 bytes)
+  - hex: `000100000000`
+- 3: TFTHideTraitTrackerRoundModifier (6 bytes)
+  - hex: `000100000000`
+- 4: PhasesDataComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 5: TFTPhaseViewStateRoundModifier (68 bytes)
+  - hex: `0003000000000300000004000000000000000003070000000000000003000000000000000003070000000000000005000000000000000003070000000000000000000000`
+- 6: DA_Round_Encounter (134 bytes)
+  - hex: `0006010201020107020500000003000000080000000400000009000000060000000100000000000000000100000000210000003332373236434137344143393838353131424330313042433136384430324130000a000000456e636f756e74657200010000000000000006000000000000000000000005000000020000000a00000000000000`
+  - ascii: `32726CA74AC988511BC010BC168D02A0`, `Encounter`
+- 7: TFTScoutingRoundModifier (6 bytes)
+  - hex: `000100000000`
+- 8: TFTTacticianGreetingRoundModifier (6 bytes)
+  - hex: `000100000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_Shared/Rounds/Icons/Encounter/BP_RoundIcon_Encounter)
+- 1: PkgImport(pkg=0 -> /Set_Shared/Rounds/Icons/Encounter/BP_RoundIcon_Encounter)
+- 2: TFTArmyDataComponent <- /Script/TFTArmy
+- 3: TFTPhaseDataComponent <- /Script/TFTRound
+- 4: TFTPhaseViewStateRoundModifier <- /Script/TFTRound
+- 5: TFTRoundData <- /Script/TFTRound
+- 6: TFTScoutingRoundModifier <- /Script/TFTScouting
+- 7: TFTDisableShopRoundModifier <- /Script/TFTShop
+- 8: TFTTacticianGreetingRoundModifier <- /Script/TFTTactician
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTHideTraitTrackerRoundModifier <- /Script/TFTTrait
+- 11: /Script/GameplayTags
+- 12: /Script/TFTArmy
+- 13: /Script/TFTRound
+- 14: /Script/TFTScouting
+- 15: /Script/TFTShop
+- 16: /Script/TFTTactician
+- 17: /Script/TFTTooltip
+- 18: /Script/TFTTrait
+- 19: Null
+- 20: GameplayTag <- /Script/GameplayTags
+- 21: ArmyDataComponent <- Default__TFTRoundData <- /Script/TFTRound
+- 22: Default__TFTDisableShopRoundModifier <- /Script/TFTShop
+- 23: Default__TFTHideTraitTrackerRoundModifier <- /Script/TFTTrait
+- 24: PhasesDataComponent <- Default__TFTRoundData <- /Script/TFTRound
+- 25: Default__TFTPhaseViewStateRoundModifier <- /Script/TFTRound
+- 26: Default__TFTRoundData <- /Script/TFTRound
+- 27: Default__TFTScoutingRoundModifier <- /Script/TFTScouting
+- 28: Default__TFTTacticianGreetingRoundModifier <- /Script/TFTTactician
+- 29: TooltipComponent <- Default__TFTRoundData <- /Script/TFTRound

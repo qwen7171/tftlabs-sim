@@ -1,0 +1,106 @@
+# DA_Artifact_SilvermereDawn
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000900000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (449 bytes)
+  - hex: `000300000000000100000000210000003643344546424542343842424237343432333839434538363236383441453836003cffffff4700720061006e0074007300200069006d006d0075006e00690074007900200074006f0020005300740075006e007300200061006e0064002000740068006500200068006f006c00640065007200270073002000610074007400610063006b00730020005300740075006e0020007400680065002000740061007200670065007400200066006f00720020003c00540046005400430075007200760065005400610062006c006500200072006f0077003d0022005300740075006e004400750072006100740069006f006e0022002f003e0020007300650063006f006e00640073002e000d000a000d000a00540068006500200068006f006c00640065007200192073002000410074007400610063006b0020005300700065006500640020006900730020006c006f0063006b006500640020006100740020003c00540046005400430075007200760065005400610062006c006500200072006f0077003d002200410074007400610063006b005300700065006500640043006100700022002f003e002e00000000000000`
+  - ascii: `6C4EFBEB48BBB7442389CE862684AE86`
+- 7: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 8: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 10: IdentifierComponent (47 bytes)
+  - hex: `00051b00000044415f41727469666163745f53696c7665726d6572654461776e000003050000000000000000000000`
+  - ascii: `DA_Artifact_SilvermereDawn`
+- 11: DA_Artifact_SilvermereDawn (88 bytes)
+  - hex: `0202071a0102010501000000060000000000000007000000110000000b000000100000000a0000001200000008000000140000000f00000004000000060000000d0000000e00000013000000010000000500000000000000`
+- 12: ItemEffectsComponent (40 bytes)
+  - hex: `000302000000800704ffffffff0100000002000000800704feffffff010000000300000000000000`
+- 13: StatLineComponent (340 bytes)
+  - hex: `000300000000000100000000210000003037323339383431343937354441314538423730374639353346393137413441001b0100003c54465443757276655461626c6520726f773d2241747461636b44616d6167652220666f726d61743d2270657263656e742220747970653d2273746174222069636f6e3d2269636f6e2e4144222f3e203c54465443757276655461626c6520726f773d2241726d6f722220747970653d2273746174222069636f6e3d2269636f6e2e41726d6f72222f3e203c54465443757276655461626c6520726f773d224d616769635265736973742220747970653d2273746174222069636f6e3d2269636f6e2e4d52222f3e203c54465443757276655461626c6520726f773d224f6d6e6976616d70222069636f6e3d2269636f6e2e4f6d6e6976616d702220747970653d22737461742220666f726d61743d2270657263656e74222f3e0000000000`
+  - ascii: `072398414975DA1E8B707F953F917A4A`, `<TFTCurveTable row="AttackDamage" format="percent" type="stat" icon="icon.AD"/> <TFTCurveTable row="Armor" type="stat" icon="icon.Armor"/> <TFTCurveTable row="MagicResist" type="stat" icon="icon.MR"/> <TFTCurveTable row="Omnivamp" icon="icon.Omnivamp" type="stat" format="percent"/>`
+- 14: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 15: NameComponent (73 bytes)
+  - hex: `000300000000000100000000210000004546354346343131343134354335413439443532314139343742383639333438001000000053696c7665726d657265204461776e0000000000`
+  - ascii: `EF5CF4114145C5A49D521A947B869348`, `Silvermere Dawn`
+- 16: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 17: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_SilvermereDawn/GE_Artifact_SilvermereDawn_Stats)
+- 1: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_SilvermereDawn/GE_Artifact_SilvermereDawn_Unstunnable)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_SilvermereDawn/GE_Artifact_SilvermereDawn_Stats)
+- 22: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_SilvermereDawn/GE_Artifact_SilvermereDawn_Unstunnable)
+- 23: Null
+- 24: Null
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTDrag
+- 30: /Script/TFTItem
+- 31: /Script/TFTShop
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: /Script/TFTView
+- 35: GameplayTag <- /Script/GameplayTags
+- 36: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_SilvermereDawn/GE_Artifact_SilvermereDawn_Unstunnable)
+- 37: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 39: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 45: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: Default__TFTItemData <- /Script/TFTItem
+- 48: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_SilvermereDawn/GE_Artifact_SilvermereDawn_Unstunnable)
+- 53: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

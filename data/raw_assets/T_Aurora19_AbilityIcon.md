@@ -1,0 +1,11 @@
+# T_Aurora19_AbilityIcon
+
+## Exports
+- 0: T_Aurora19_AbilityIcon (2977 bytes)
+  - hex(head): `040409034000000040000000e44d31509aab04498e4b84b9e4e5ce9f2b000000000500050001000000010000000100000000000000640b000000000000000000000000000000000000000000004000000040000000010000000800000050465f44585431000000000007000000000000000c32ad212a0b0d258d712e428d2db5f5ee6154437878f8f0544b9844bfd7565c374d6d2a5f7aea0ab1432b2af5bdaf2cb4540e3bd5bd2b0a1d6ff243f52d0b8b9f77343c577ef8e23a3db32b55ffaa28bc65151cf5aba0a8bc3df93455aa8000df5e05112aca7218af9abc6e270e95556eba2d3a5c565755ec31ab21e068f0a80b2a8e213fbe7aaa4e4aec29020b0b`
+  - ascii: `PF_DXT1`, `aTCxx`, `V\7Mm*_z`, `w4<W~`, `-:\VWU`, `f:=UW~`, `>wUWXr`, `9VT\X`, `oZSK~|\X`, `XS~w`, `EZX^`, `Nj( `, `)Pppp`, `}U\T`, ``x\>`, `%%-2`, `}n^xxx~`, `UUTW`, `UTTT`, `PR%%`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

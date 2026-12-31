@@ -1,0 +1,55 @@
+# CD_Artifact_ZhonyasParadox_Effect
+
+## Exports
+- 0: CD_Artifact_ZhonyasParadox_Effect (59 bytes)
+  - hex: `010204030200000000050000000001000000040000000000000000008040010000008005010100000000050400000000000000ffffffff00000000`
+- 1: root (62 bytes)
+  - hex: `0205060000000a0000000e0000000c0000000b0000000d0000000f0000000600000008000000070000000600000005000000040000000900000000000000`
+- 2: ChronoPreviewActorProviderClassPath (67 bytes)
+  - hex: `0003390000002f4368617261637465725f52656e6761725f426173652f42505f52656e6761725f536b696e302e42505f52656e6761725f536b696e305f430000000000`
+  - ascii: `/Character_Rengar_Base/BP_Rengar_Skin0.BP_Rengar_Skin0_C`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 9: TFTChronoModuleMaterialParam (40 bytes)
+  - hex: `020205021804010300000000000000000000803f80050201800702013333333f0800000000000000`
+  - ascii: `333?`
+- 10: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d0207040103010700000000000000dbf75c3fb614803ef854ce3c0000803f0300000080050201800702013333333f0500000000000000`
+  - ascii: `333?`
+- 11: TFTChronoModuleMaterialParam (56 bytes)
+  - hex: `02020502050409020704010306000000000000000000803f9a9919400000003f0200000080050201800702013333333f0600000000000000`
+  - ascii: `333?`
+- 12: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d0207040103010800000000000000dbc0693fdbf75c3fe65cea3d0000803f0400000080050201800702013333333f0400000000000000`
+  - ascii: `333?`
+- 13: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `0202050210020704010301000000000000000000803f0100000080050201800702013333333f0700000000000000`
+  - ascii: `333?`
+- 14: TFTNiagaraChronoModule (75 bytes)
+  - hex: `0502020203020702070401030100030200000000000000050000000000000000000000000301020405030000000000000001010500000080050201800702010000803f0900000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoPreviewActorProviderClassPath <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoPreviewActorProviderClassPath <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 9: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 10: /Script/RGIChronoRuntime
+- 11: /Script/TFTChrono
+- 12: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 13: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

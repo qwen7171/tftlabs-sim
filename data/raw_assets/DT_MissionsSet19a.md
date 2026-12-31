@@ -1,0 +1,90 @@
+# DT_MissionsSet19a
+
+## Exports
+- 0: DT_MissionsSet19a (7696 bytes)
+  - hex(head): `0003d1ffffff00000000120000001900000000000000801fd81500000000000100000000210000003446343934334139384130373436384641304243363436393845374638443532000a000000426561742044726f70000140323c405140c7731a4a92b4b67761f70100000080136c00100000003139615f42505f496c6c62656174730000000000000100000000210000003644363939424345383934323436343839323332333642433531354433333531005f0000004561726e20343020706f696e74732e204561726e203120706f696e7420666f72206561636820756e6971756520496c6c6265617473206368616d70696f6e206669656c646564206475`
+  - ascii: `4F4943A98A07468FA0BC64698E7F8D52`, `Beat Drop`, `@2<@Q@`, `19a_BP_Illbeats`, `6D699BCE89424648923236BC515D3351`, `Earn 40 points. Earn 1 point for each unique Illbeats champion fielded during a player combat.`, `1d2aa725-6f15-45e4-83ae-b6e6c39ae96d`, `8D5392CF3BF24FA8A9B1C675D4445FF6`, `Prismatic Crescendo`, `19a_BP_Prismatic`, `ED5FA7448CA44AD892E55DC86B85034C`, `Activate a Prismatic trait`, `1d2aa725-6f15-45e4-83ae-b6e6c39ae96d`, `2057FCDE80FE435686A090427F119401`, `Victory Tour`, `19a_BP_WinStreak`, `F6C0C6395BFB4731BE23BF4D176B7AC3`, `Get a 6+ win streak`, `1d2aa725-6f15-45e4-83ae-b6e6c39ae96d`, `BA0F34B42D3242438C4BF6FBAE00F04B`
+
+## Imports
+- 0: PkgImport(pkg=12 -> /Set_19/Champions/Alistar/Effects/GE_Alistar19_UniqueTraitDR)
+- 1: PkgImport(pkg=0 -> /Set_19/Champions/Amumu/UniqueTrait/GE_Amumu19_UniqueTrait_ArmorMR)
+- 2: PkgImport(pkg=3 -> /Set_19/Champions/Nunu/UniqueTrait/Abilities/GA_Nunu19_UniqueTrait_TakedownManager)
+- 3: PkgImport(pkg=2 -> /Set_19/Champions/Seraphine/Effects/GE_Seraphine19_SuperstarTag)
+- 4: PkgImport(pkg=4 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GA_TwistedFate19_UniqueTrait)
+- 5: PkgImport(pkg=5 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_UniqueTrait)
+- 6: PkgImport(pkg=9 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ApplyStatGainGA)
+- 7: PkgImport(pkg=6 -> /Set_19/Traits/Manager/Trait/GA_Manager19_StatGain)
+- 8: PkgImport(pkg=15 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ApplyStatGainGA)
+- 9: PkgImport(pkg=11 -> /Set_19/Champions/Nunu/UniqueTrait/Chronos/CD_Nunu19_UniqueTrait_BoardDiscoFever)
+- 10: DataTable <- /Script/Engine
+- 11: TFTTraitAttributes <- /Script/TFTTrait
+- 12: Default__DataTable <- /Script/Engine
+- 13: PkgImport(pkg=9 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ApplyStatGainGA)
+- 14: PkgImport(pkg=15 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ApplyStatGainGA)
+- 15: PkgImport(pkg=3 -> /Set_19/Champions/Nunu/UniqueTrait/Abilities/GA_Nunu19_UniqueTrait_TakedownManager)
+- 16: PkgImport(pkg=5 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_UniqueTrait)
+- 17: PkgImport(pkg=12 -> /Set_19/Champions/Alistar/Effects/GE_Alistar19_UniqueTraitDR)
+- 18: PkgImport(pkg=0 -> /Set_19/Champions/Amumu/UniqueTrait/GE_Amumu19_UniqueTrait_ArmorMR)
+- 19: PkgImport(pkg=9 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ApplyStatGainGA)
+- 20: PkgImport(pkg=15 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ApplyStatGainGA)
+- 21: PkgImport(pkg=2 -> /Set_19/Champions/Seraphine/Effects/GE_Seraphine19_SuperstarTag)
+- 22: PkgImport(pkg=5 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_UniqueTrait)
+- 23: /Script/Engine
+- 24: /Script/GameplayAbilities
+- 25: /Script/GameplayTags
+- 26: /Script/TFTMissions
+- 27: /Script/TFTTrait
+- 28: Null
+- 29: Null
+- 30: Null
+- 31: Null
+- 32: Null
+- 33: Null
+- 34: Null
+- 35: Null
+- 36: Null
+- 37: Null
+- 38: Null
+- 39: Null
+- 40: Null
+- 41: Null
+- 42: Null
+- 43: Null
+- 44: GameplayAttribute <- /Script/GameplayAbilities
+- 45: GameplayTag <- /Script/GameplayTags
+- 46: TFTMissionRow <- /Script/TFTMissions
+- 47: TFTMissionTrackerDefinitionAccumulateCombatPoints <- /Script/TFTMissions
+- 48: TFTMissionTrackerDefinitionAccumulateTraitAttribute <- /Script/TFTMissions
+- 49: TFTMissionTrackerDefinitionBuildOrAcquireItems <- /Script/TFTMissions
+- 50: TFTMissionTrackerDefinitionCompleteMatch <- /Script/TFTMissions
+- 51: TFTMissionTrackerDefinitionCountActiveBonusRounds <- /Script/TFTMissions
+- 52: TFTMissionTrackerDefinitionCountArmyAdditions <- /Script/TFTMissions
+- 53: TFTMissionTrackerDefinitionCountChampionExecutes <- /Script/TFTMissions
+- 54: TFTMissionTrackerDefinitionCountChampionKills <- /Script/TFTMissions
+- 55: TFTMissionTrackerDefinitionCountGrantedItems <- /Script/TFTMissions
+- 56: TFTMissionTrackerDefinitionCountShopPurchases <- /Script/TFTMissions
+- 57: TFTMissionTrackerDefinitionCountTraitChronoEvents <- /Script/TFTMissions
+- 58: TFTMissionTrackerDefinitionDealDamage <- /Script/TFTMissions
+- 59: TFTMissionTrackerDefinitionReachBoardConditions <- /Script/TFTMissions
+- 60: TFTMissionTrackerDefinitionReceiveChampionEffect <- /Script/TFTMissions
+- 61: TFTMissionTrackerDefinitionUnlockChampion <- /Script/TFTMissions
+- 62: TFTMissionTrackerDefinitionUseCustomMission <- /Script/TFTMissions
+- 63: TFTMissionTrackerDefinitionWinConsecutiveCombats <- /Script/TFTMissions
+- 64: PkgImport(pkg=9 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ApplyStatGainGA)
+- 65: PkgImport(pkg=15 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ApplyStatGainGA)
+- 66: PkgImport(pkg=2 -> /Set_19/Champions/Seraphine/Effects/GE_Seraphine19_SuperstarTag)
+- 67: PkgImport(pkg=5 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_UniqueTrait)
+- 68: PkgImport(pkg=9 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ApplyStatGainGA)
+- 69: PkgImport(pkg=15 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ApplyStatGainGA)
+- 70: PkgImport(pkg=10 -> /Set_19/Champions/Alistar/DA_Alistar19)
+- 71: PkgImport(pkg=13 -> /Set_19/Champions/Amumu/DA_Amumu19)
+- 72: PkgImport(pkg=12 -> /Set_19/Champions/Alistar/Effects/GE_Alistar19_UniqueTraitDR)
+- 73: PkgImport(pkg=0 -> /Set_19/Champions/Amumu/UniqueTrait/GE_Amumu19_UniqueTrait_ArmorMR)
+- 74: PkgImport(pkg=5 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_UniqueTrait)
+- 75: PkgImport(pkg=7 -> /Set_19/Missions/Missions_Set19_ConvergenceFest/Stats/DA_ChampionsUnlockedStat)
+- 76: PkgImport(pkg=12 -> /Set_19/Champions/Alistar/Effects/GE_Alistar19_UniqueTraitDR)
+- 77: PkgImport(pkg=9 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ApplyStatGainGA)
+- 78: PkgImport(pkg=15 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ApplyStatGainGA)
+- 79: PkgImport(pkg=1 -> /Set_19/Champions/DrMundo/UniqueTrait/DA_DrMundo19_UniqueTrait)
+- 80: PkgImport(pkg=8 -> /Set_19/Champions/Nunu/UniqueTrait/DA_Nunu19_UniqueTrait)
+- 81: PkgImport(pkg=14 -> /Set_19/Traits/Collab/Trait/DA_Collab19)

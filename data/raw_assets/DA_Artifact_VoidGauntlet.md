@@ -1,0 +1,99 @@
+# DA_Artifact_VoidGauntlet
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (351 bytes)
+  - hex: `000300000000000100000000210000003045453736324646343831324437413546424437444142373339383031384534002601000053746f7265203c54465443757276655461626c6520726f773d224865616c746853746f7265496e697469616c2220666f726d61743d2270657263656e74222f3e206d6178204865616c746820706c7573203c54465443757276655461626c6520726f773d224865616c746853746f72655469636b416d6f756e742220666f726d61743d2270657263656e74222f3e206d6f7265206576657279207365636f6e642e204f6e2064656174682c20756e6c65617368207468652073746f726564204865616c7468206173206d616769632064616d6167652073706c6974206265747765656e20656e656d6965732077697468696e20342068657865732e0d0a0d0a3c72756c65733e556e69717565202d206f6e6c79203120706572206368616d70696f6e3c2f3e0000000000`
+  - ascii: `0EE762FF4812D7A5FBD7DAB7398018E4`, `Store <TFTCurveTable row="HealthStoreInitial" format="percent"/> max Health plus <TFTCurveTable row="HealthStoreTickAmount" format="percent"/> more every second. On death, unleash the stored Health as magic damage split between enemies within 4 hexes.`, `<rules>Unique - only 1 per champion</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003030000000000000009000000000000000000000000000000`
+- 9: IdentifierComponent (45 bytes)
+  - hex: `00051900000044415f41727469666163745f566f69644761756e746c6574000003070000000000000000000000`
+  - ascii: `DA_Artifact_VoidGauntlet`
+- 10: DA_Artifact_VoidGauntlet (114 bytes)
+  - hex: `02020202041a0102010501000000080000000000000001000000010000000000000005000000000000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (214 bytes)
+  - hex: `000300000000000100000000210000004131364533383342343938374345393042353846443042363234383942443136009d0000003c54465443757276655461626c6520726f773d224865616c7468426173652220747970653d2273746174222069636f6e3d2269636f6e2e4865616c7468222f3e203c54465443757276655461626c6520726f773d224475726162696c697479426173652220747970653d2273746174222069636f6e3d2269636f6e2e447572612220666f726d61743d22696e76657274656450657263656e74222f3e0000000000`
+  - ascii: `A16E383B4987CE90B58FD0B62489BD16`, `<TFTCurveTable row="HealthBase" type="stat" icon="icon.Health"/> <TFTCurveTable row="DurabilityBase" type="stat" icon="icon.Dura" format="invertedPercent"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000003642384146353433343544344241393131463936393142383730304442324444000e000000566f6964204761756e746c65740000000000`
+  - ascii: `6B8AF54345D4BA911F9691B8700DB2DD`, `Void Gauntlet`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_VoidGauntlet/GE_Artifact_VoidGauntlet)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_VoidGauntlet/GE_Artifact_VoidGauntlet)
+- 21: Null
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTDrag
+- 27: /Script/TFTItem
+- 28: /Script/TFTShop
+- 29: /Script/TFTTarget
+- 30: /Script/TFTTooltip
+- 31: /Script/TFTView
+- 32: GameplayTag <- /Script/GameplayTags
+- 33: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 35: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 41: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: Default__TFTItemData <- /Script/TFTItem
+- 44: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

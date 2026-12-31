@@ -1,0 +1,52 @@
+# BP_GoldCoin
+
+## Exports
+- 0: BP_GoldCoin_C (108 bytes)
+  - hex: `08030600000000000000f6ffffff000000000000000000000000000000000000000004008400fdffffff0200000000000000000000000000000000000000030000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__BP_GoldCoin_C (30 bytes)
+  - hex: `000615023d030700000008000000feffffff090000000400000000000000`
+- 2: DefaultSceneRoot_GEN_VARIABLE (10 bytes)
+  - hex: `2f010000000000000000`
+- 3: RootComponent (10 bytes)
+  - hex: `2f010000000000000000`
+- 4: SCS_Node (40 bytes)
+  - hex: `00040705fbffffff03000000841580b2686d0a4fbd017410014ea6c3010000000000000000000000`
+- 5: SimpleConstructionScript (10 bytes)
+  - hex: `02030500000000000000`
+- 6: SphereComponent (40 bytes)
+  - hex: `78020503040000009a999999999909409a999999999909409a999999999909400000000000000000`
+- 7: TacticianHasteSphereComponent (14 bytes)
+  - hex: `7803040000000000000000000000`
+- 8: AbilitySystemComponent (10 bytes)
+  - hex: `33010000000000000000`
+- 9: MovementComponent (10 bytes)
+  - hex: `19010000000000000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=0 -> /Set_Shared/Loot/CD_GoldCoin)
+- 2: Object <- /Script/CoreUObject
+- 3: BlueprintGeneratedClass <- /Script/Engine
+- 4: SceneComponent <- /Script/Engine
+- 5: SCS_Node <- /Script/Engine
+- 6: SimpleConstructionScript <- /Script/Engine
+- 7: SphereComponent <- /Script/Engine
+- 8: TFTAbilitySystemComponent <- /Script/TFTAbility
+- 9: TFTLoot <- /Script/TFTLoot
+- 10: TFTMovementComponent <- /Script/TFTMovement
+- 11: /Script/CoreUObject
+- 12: /Script/Engine
+- 13: /Script/TFTAbility
+- 14: /Script/TFTLoot
+- 15: /Script/TFTMovement
+- 16: Null
+- 17: Default__SceneComponent <- /Script/Engine
+- 18: RootComponent <- Default__TFTLoot <- /Script/TFTLoot
+- 19: Default__SCS_Node <- /Script/Engine
+- 20: Default__SimpleConstructionScript <- /Script/Engine
+- 21: SphereComponent <- Default__TFTLoot <- /Script/TFTLoot
+- 22: TacticianHasteSphereComponent <- Default__TFTLoot <- /Script/TFTLoot
+- 23: AbilitySystemComponent <- Default__TFTLoot <- /Script/TFTLoot
+- 24: Default__TFTLoot <- /Script/TFTLoot
+- 25: MovementComponent <- Default__TFTLoot <- /Script/TFTLoot

@@ -1,0 +1,58 @@
+# CD_Sett19_FlyAway_HeroAugment
+
+## Exports
+- 0: CD_Sett19_FlyAway_HeroAugment (56 bytes)
+  - hex: `010204030200000000050000000001000000040000000000000017f57f400100000080050101000000800502040000000000000000000000`
+- 1: root (65 bytes)
+  - hex: `0107010000008007010300000004000000040000000a000000090000000f0000000b00000005000000040000000600000007000000080000000500000000000000`
+- 2: WouldLoveAShatteringEffectOnTheKilledUnit (6 bytes)
+  - hex: `050100000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 8: TFTChronoModuleMaterialParam (47 bytes)
+  - hex: `0204040210020704010305000000000000000a0000803f0200000080050201800702010000803f0700000000000000`
+- 9: TFTChronoModuleMovement (39 bytes)
+  - hex: `030205021102070401030d000000010100000080050201800702010000803f0600000000000000`
+- 10: TFTChronoModuleProjectile (111 bytes)
+  - hex: `020402020d0207040103020300000000000000000000000000000000000000000000594002030000000000000000000000000000000000000000000059400102160506000000000000000002010301000016430e0000000400000080050201800702010000803f0500000000000000`
+- 11: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 12: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000fa4400000000`
+- 13: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000fa4400000000`
+- 14: TFTNiagaraChronoModule (79 bytes)
+  - hex: `830204020302070207040103010002070701000000000000000700000000000000000000000101010003010205030200000000000000010300000080050201800702010000803f0800000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 8: TFTChronoModuleMovement <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 12: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: /Script/TFTMovement
+- 16: /Script/TFTProjectile
+- 17: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 18: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 19: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 20: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 21: Default__TFTFixedSpeedMovement <- /Script/TFTMovement
+- 22: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

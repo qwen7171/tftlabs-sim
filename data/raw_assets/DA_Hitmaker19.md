@@ -1,0 +1,134 @@
+# DA_Hitmaker19
+
+## Exports
+- 0: AbilityComponent (22 bytes)
+  - hex: `04030300000008000000090000000a00000000000000`
+- 1: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 2: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 3: CalculationDataComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (230 bytes)
+  - hex: `00030000000000010000000021000000373037343645384134303234313430413846423643364241303943313646363000ad0000004869746d616b657273206761696e203c54465443757276655461626c6520726f773d224261736541442220666f726d61743d2270657263656e742220636f6c756d6e3d2231222f3e2041747461636b2044616d6167652e20546865204869746d616b657273207769746820746865206d6f7374206974656d73206265636f6d65204269672053686f74732c206761696e696e67206576656e206d6f72652041747461636b2044616d6167652e0000000000`
+  - ascii: `70746E8A4024140A8FB6C6BA09C16F60`, `Hitmakers gain <TFTCurveTable row="BaseAD" format="percent" column="1"/> Attack Damage. The Hitmakers with the most items become Big Shots, gaining even more Attack Damage.`
+- 7: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010305000000000000000b00000000000000000000000100000001000000feffffff04f1568b1f0e034ab32124f6c48572cd06000000000000000d000000000016000000000301000000000000000700000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 8: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000303000000000000000a000000000000000000000000000000`
+- 9: TFTGameplayAbilityRef (197 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000003000000d7ffffffd8a311cd9d2c49409261e57641d9bdf610000000000000000b0000000000000000000f2bdb84624d7d4fb74578f72f67b302110000000000000003000000000000000000c847edfd4289dd428aee33c39f3621c70e00000000000000010000000000130000008007040100000012000000000000000300000002000000d8a311cd9d2c49409261e57641d9bdf60f2bdb84624d7d4fb74578f72f67b30200000000`
+  - ascii: `bM}O`, `bM}O`
+- 10: IconComponent (26 bytes)
+  - hex: `000300000000000000000f000000000000000000000000000000`
+- 11: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f4869746d616b657231390000030c0000000000000000000000`
+  - ascii: `DA_Hitmaker19`
+- 12: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (66 bytes)
+  - hex: `00030000000000010000000021000000363132383833394234353433323534394535323632453930394133384330344300090000004869746d616b65720000000000`
+  - ascii: `6128839B45432549E5262E909A38C04C`, `Hitmaker`
+- 14: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 15: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 16: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000008000000000000000000000000000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 19: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 20: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 21: DA_Hitmaker19 (106 bytes)
+  - hex: `0026030201050100000013000000000000000c0000000e0000000b00000007000000170000001b0000001a00000011000000040000001d0000001c0000001800000013000000140000001900000015000000060000000d00000012000000010000000500000000000000`
+- 22: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 23: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 24: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 25: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 26: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 27: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 28: TiersComponent (564 bytes)
+  - hex: `0003020000008017e000010d000000000000000d0000000000000000000000000000000001000000002100000030413030314239433443303330384136453731433842393136383041314338340088000000283229203c54465443757276655461626c6520726f773d224e756d4869746d616b6572732220636f6c756d6e3d2231222f3e204269672053686f742c203c54465443757276655461626c6520726f773d22426f6e757341442220666f726d61743d2270657263656e74222069636f6e3d2269636f6e2e41442220636f6c756d6e3d2231222f3e200000000000ff0000000000000000000000000200000003000000010000008011c802000000020000000f000000ffffffff00000000800701800503800301030000008017e000040d000000000000000d0000000000000000000000000000000001000000002100000043304638354644363442343039393839333439363838383137424438364236370088000000283429203c54465443757276655461626c6520726f773d224e756d4869746d616b6572732220636f6c756d6e3d2232222f3e204269672053686f74732c203c54465443757276655461626c6520726f773d22426f6e757341442220666f726d61743d2270657263656e74222069636f6e3d2269636f6e2e41442220636f6c756d6e3d2232222f3e0000000000ff00000000000000000000000004000000e8030000010000008011c8020000000300000010000000ffffffff000000008007018005038003010300000000000000`
+  - ascii: `0A001B9C4C0308A6E71C8B91680A1C84`, `(2) <TFTCurveTable row="NumHitmakers" column="1"/> Big Shot, <TFTCurveTable row="BonusAD" format="percent" icon="icon.AD" column="1"/> `, `C0F85FD64B409989349688817BD86B67`, `(4) <TFTCurveTable row="NumHitmakers" column="2"/> Big Shots, <TFTCurveTable row="BonusAD" format="percent" icon="icon.AD" column="2"/>`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/Hitmaker/Trait/GE_19_Hitmaker_BaseAD)
+- 1: ChronoDef <- /Script/RGIChronoRuntime
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 13: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 14: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 15: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 16: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 17: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 18: TFTTraitData <- /Script/TFTTrait
+- 19: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 20: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 21: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 22: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 23: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 24: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 25: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 26: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 27: PkgImport(pkg=0 -> /Set_19/Traits/Hitmaker/Trait/GE_19_Hitmaker_BaseAD)
+- 28: /Script/GameplayTags
+- 29: /Script/RGIChronoRuntime
+- 30: /Script/TFTAbility
+- 31: /Script/TFTDamage
+- 32: /Script/TFTData
+- 33: /Script/TFTMusic
+- 34: /Script/TFTTarget
+- 35: /Script/TFTTooltip
+- 36: /Script/TFTTrait
+- 37: /Script/TFTView
+- 38: Null
+- 39: GameplayTag <- /Script/GameplayTags
+- 40: GameplayTagContainer <- /Script/GameplayTags
+- 41: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 42: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 43: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 44: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 45: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 46: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 47: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 48: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 50: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 53: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 58: Default__TFTTraitData <- /Script/TFTTrait
+- 59: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

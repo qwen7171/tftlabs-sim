@@ -1,0 +1,53 @@
+# DA_Pentakill19_Quest_PrismaticQuestCarryKills
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (209 bytes)
+  - hex: `0003000000000001000000002100000034393045363434383446314430433739434637304632384436443338353330320098000000546865204c696768746272696e676572206b696c6c73203c54465443757276655461626c6520726f773d2243617272794b696c6c73526571222f3e20656e656d6965732e7b53657431392e507269736d6174696351756573742e546f6f6c7469702e536c6f74357d3c72756c65733e7b53657431392e507269736d6174696351756573742e546f6f6c7469702e536c6f7431307d3c2f3e0000000000`
+  - ascii: `490E64484F1D0C79CF70F28D6D385302`, `The Lightbringer kills <TFTCurveTable row="CarryKillsReq"/> enemies.{Set19.PrismaticQuest.Tooltip.Slot5}<rules>{Set19.PrismaticQuest.Tooltip.Slot10}</>`
+- 2: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010302000000000000000600000000000000000000000100000001000000f9ffffff38f418fc8228c442a50ad096eedcebfb07000000000000000d000000000016000000000301000000000000000500000000000000000000000100000038f418fc8228c442a50ad096eedcebfb00000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Pentakill19_Quest_PrismaticQuestCarryKills (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (28 bytes)
+  - hex: `0003010300050000803f0005f5ffffff030000000000000000000000`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 10: PkgImport(pkg=0 -> /Set_19/Traits/Pentakill/Trait/PrismaticQuest/CT_Pentakill19_PrismaticQuest)
+- 11: /Script/TFTAbility
+- 12: /Script/TFTData
+- 13: /Script/TFTQuest
+- 14: /Script/TFTTooltip
+- 15: /Script/TFTView
+- 16: Null
+- 17: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 18: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 19: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 20: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTQuestData <- /Script/TFTQuest
+- 24: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

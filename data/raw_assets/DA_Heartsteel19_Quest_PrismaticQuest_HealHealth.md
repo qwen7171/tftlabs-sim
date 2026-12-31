@@ -1,0 +1,60 @@
+# DA_Heartsteel19_Quest_PrismaticQuest_HealHealth
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (123 bytes)
+  - hex: `00030000000000010000000021000000323746383741303634433935313641443835464130413931344446304230394500420000004865616c20666f72203c54465443757276655461626c6520726f773d224865616c74684865616c65645265712220636f6c756d6e3d2231222f3e206865616c74680000000000`
+  - ascii: `27F87A064C9516AD85FA0A914DF0B09E`, `Heal for <TFTCurveTable row="HealthHealedReq" column="1"/> health`
+- 2: TFTGameplayAbilityRef (284 bytes)
+  - hex: `0004010302000000000000000600000000000000000000000100000003000000f8ffffff3b6905e0a84285449d6e4d60394ee94d0a000000000000000d0000000000eaffffff79d11e706d94fb459c515575fdf71d9209000000000000000b0000000000e9ffffffdd82b6daa994d64aa7212e2f5fd56e6f03000000000000000b01010000000059000000000701000000000000000500000000000000000000000005f4ffffff0700000000000000010000000007170000004865616c74684865616c656454686973436f6d62617400010000000800000000000000fcfffffffcffffff030000003b6905e0a84285449d6e4d60394ee94d79d11e706d94fb459c515575fdf71d92dd82b6daa994d64aa7212e2f5fd56e6f00000000`
+  - ascii: `nM`9N`, `!./_`, `HealthHealedThisCombat`, `nM`9N`, `!./_`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Heartsteel19_Quest_PrismaticQuest_HealHealth (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (28 bytes)
+  - hex: `0003010300050000803f0005f4ffffff070000000000000000000000`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDamageTrackingAttributes <- /Script/TFTDamage
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Traits/Heartsteel/Trait/PrismaticQuest/CT_Heartsteel19_PrismaticQuest)
+- 12: /Script/Engine
+- 13: /Script/GameplayAbilities
+- 14: /Script/TFTAbility
+- 15: /Script/TFTDamage
+- 16: /Script/TFTData
+- 17: /Script/TFTQuest
+- 18: /Script/TFTTooltip
+- 19: /Script/TFTView
+- 20: Null
+- 21: CurveTableRowHandle <- /Script/Engine
+- 22: GameplayAttribute <- /Script/GameplayAbilities
+- 23: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 24: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 26: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: Default__TFTQuestData <- /Script/TFTQuest
+- 30: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 31: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 32: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

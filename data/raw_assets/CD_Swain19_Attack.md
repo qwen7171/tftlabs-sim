@@ -1,0 +1,94 @@
+# CD_Swain19_Attack
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e7ffffff00000000`
+- 1: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e7ffffff00000000`
+- 2: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e7ffffff00000000`
+- 3: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e7ffffff00000000`
+- 4: CD_Swain19_Attack (59 bytes)
+  - hex: `0102040306000000000500000000010000000b0000000000000033331340010000008005010100000000050b00000000000000ffffffff00000000`
+- 5: root (56 bytes)
+  - hex: `010702000000800701070000000d000000800701090000000b0000000100000014000000030000000d0000000c0000000b00000000000000`
+- 6: Not Shapeshifted (44 bytes)
+  - hex: `0004010300030100000000051500000001010000008007010800000010000000010000001000000000000000`
+- 7: ChronoGroup (45 bytes)
+  - hex: `0002010500030100000000051c00000001020000001800000017000000020000000e0000000f00000000000000`
+- 8: Transformed (44 bytes)
+  - hex: `0004010300030100000000051600000001010000008007010a00000011000000010000001100000000000000`
+- 9: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000051d00000001020000001a0000001900000002000000120000001300000000000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 16: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 17: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 18: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 19: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e8ffffff00000000d294783f0100000080050201800702015e28d83e0c00000000000000`
+- 20: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103010301000000090000000000000000000000`
+- 21: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103000301000000090000000000000000000000`
+- 22: TFTChronoModuleAnimation (117 bytes)
+  - hex: `01020202020203041902030203040103333313400100030100000000000000080000000000000000000000020000008007040c000000000000005c8fc23e8007040d000000000000001f856b3f0100000080090a010000009a99993e010000000180050201800702010000803f0f00000000000000`
+- 23: TFTChronoModuleAnimation (111 bytes)
+  - hex: `01020202020203041d0203040103333313400100030000000000000000070000000000000000000000020000008007040c000000000000005c8fc23e8007040d000000000000001f856b3f0100000080090a020000009a99993e0180050201800702010000803f0e00000000000000`
+- 24: TFTChronoModuleAnimation (117 bytes)
+  - hex: `01020202020203041902030203040103111111400100030300000000000000060000000000000000000000020000008007040c000000000000005c8fc23e8007040d000000000000001f856b3f0100000080090a030000009a99993e01000000018005020180070201344a7c3f1300000000000000`
+  - ascii: `4J|?`
+- 25: TFTChronoModuleAnimation (111 bytes)
+  - hex: `01020202020203041d0203040103111111400100030200000000000000050000000000000000000000020000008007040c000000000000005c8fc23e8007040d000000000000001f856b3f0100000080090a040000009a99993e018005020180070201344a7c3f1200000000000000`
+  - ascii: `4J|?`
+- 26: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `000304000000000000000a000000000000000000000000000000`
+- 27: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+- 28: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: ChronoGroup <- /Script/RGIChronoRuntime
+- 9: ChronoTrack <- /Script/RGIChronoRuntime
+- 10: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 11: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 12: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 13: TFTSequenceCondition <- /Script/TFTChrono
+- 14: /Script/Engine
+- 15: /Script/GameplayTags
+- 16: /Script/RGIChronoAudioRuntime
+- 17: /Script/RGIChronoRuntime
+- 18: /Script/TFTChrono
+- 19: Null
+- 20: Null
+- 21: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 22: GameplayTag <- /Script/GameplayTags
+- 23: PkgImport(pkg=0 -> /Set_19/Champions/Swain/Chronos/Audio/A_sfx_Swain19_Attack_Cast_Cue)
+- 24: PkgImport(pkg=1 -> /Set_19/Champions/Swain/Chronos/Audio/A_sfx_Swain19_Attack_Missile_Cue)
+- 25: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 26: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 27: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 28: Default__TFTSequenceCondition <- /Script/TFTChrono

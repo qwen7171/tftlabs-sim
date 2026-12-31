@@ -1,0 +1,54 @@
+# DA_Akali_TrueDamage19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (196 bytes)
+  - hex: `000300000000000100000000210000004232354535373242343141453945313736354445303941373633323043334344008b0000004561726e203c54465443757276655461626c6520726f773d22506f696e74735265717569726564222f3e203c696d672069643d2249636f6e2e5472756544616d616765222f3e20547275652044616d61676520426c696e6720776974686f7574203c696d672069643d2249636f6e2e4b4441222f3e204b2f444120416b616c6920756e6c6f636b65642e0000000000`
+  - ascii: `B25E572B41AE9E1765DE09A76320C3CD`, `Earn <TFTCurveTable row="PointsRequired"/> <img id="Icon.TrueDamage"/> True Damage Bling without <img id="Icon.KDA"/> K/DA Akali unlocked.`
+- 2: TFTGameplayAbilityRef (167 bytes)
+  - hex: `0004010302000000000000000500000000000000000000000100000002000000f9ffffff5437d193c452d24f83831ad77a187d3c08000000000000000d000000000000000000c856b9ece6bd444087820100c6c381d60700000000000000010000000000170000000005010000000000000004000000000000000000000001020000005437d193c452d24f83831ad77a187d3cc856b9ece6bd444087820100c6c381d600000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Akali_TrueDamage19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (181 bytes)
+  - hex: `0005010300050000803f0005f5ffffff060000000000000000050200000064000000c80000000000000000010000000021000000373845363146423234353332353631383645334646353936354335353345374600580000007b56616c75657d2f7b526571756972656456616c75657d20547275652044616d61676520426c696e6720776974686f757420416b616c6920283c696d672069643d2249636f6e2e4b4441222f3e2920756e6c6f636b65640000000000`
+  - ascii: `78E61FB2453256186E3FF5965C553E7F`, `{Value}/{RequiredValue} True Damage Bling without Akali (<img id="Icon.KDA"/>) unlocked`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 10: PkgImport(pkg=0 -> /Set_19/Champions/Akali_TrueDamage/CT_Akali_TrueDamage19_UnlockCurve)
+- 11: /Script/TFTAbility
+- 12: /Script/TFTData
+- 13: /Script/TFTQuest
+- 14: /Script/TFTTooltip
+- 15: /Script/TFTView
+- 16: Null
+- 17: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 18: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 19: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 20: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTQuestData <- /Script/TFTQuest
+- 24: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

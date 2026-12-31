@@ -1,0 +1,54 @@
+# Enums
+
+## gamefiles에 값이 있는 enum
+- `EAttributeBasedFloatCalculationType`: AttributeBaseValue, AttributeMagnitude
+- `EChronoParameterType`: Bool, Color, Scalar, Texture, Vector
+- `EChronoReference`: Owner, Spawned1, Target
+- `EChronoSpace`: World
+- `ECollisionEnabled`: QueryOnly
+- `EGameplayEffectAttributeCaptureSource`: Source, Target
+- `EGameplayEffectMagnitudeCalculation`: AttributeBased, CustomCalculationClass, ScalableFloat
+- `EGameplayModEvaluationChannel`: Channel0, Channel1, Channel2
+- `EGameplayModOp`: AddBase, AddFinal, DivideAdditive, Maximum, Minimum, MultiplyAdditive, MultiplyCompound, Override
+- `ENUM_TraitActivationPlayRule`: NewEnumerator1, NewEnumerator3
+- `ENUM_WhenToSpawnLootFromBoardVisitor`: NewEnumerator2
+- `ETFTArmorySetDataType`: Item
+- `ETFTArmyLocation`: Board
+- `ETFTAttributeFilterType`: GreaterThan, GreaterThanOrEqual
+- `ETFTAugmentTagFilterLifetime`: Game, Round
+- `ETFTChampionPlacement`: None
+- `ETFTCollisionShape`: Capsule
+- `ETFTDataTablePickStrategy`: All, Normal, Repeat, Unique
+- `ETFTDataValueFormat`: None, Percent
+- `ETFTFloatingLabelAnchorPoint`: Center, Top
+- `ETFTGrantContentDeliveryDestination`: Bench, Loot
+- `ETFTGrantContentFallbackDeliveryPolicy`: Loot, Overflow
+- `ETFTHasSpecificItemsMatchType`: Any
+- `ETFTItemEffectLifetime`: Default, WhileEquipped
+- `ETFTItemEquipErrorToastType`: DataAsset, Tag
+- `ETFTLootDistributionStrategy`: Clustered
+- `ETFTLootReturnBehavior`: Collect
+- `ETFTManaBarColor`: Ammo, Rage, Time
+- `ETFTMissionCategoryType`: Event, Weekly
+- `ETFTNiagaraState`: Visible
+- `ETFTPhaseProgressionType`: Timed
+- `ETFTPhaseType`: Combat, CombatArrival, CombatCeremony, CombatCleanup, CombatDeparture, Planning, PlanningArrival, PlanningCeremony, PlanningDeparture
+- `ETFTRoundType`: Combat
+- `ETFTShopItemRarity`: Empty, FiveCost, FourCost, OneCost, ThreeCost, TwoCost
+- `ETFTSpatialWidgetFormFactor`: Mobile, PC
+- `ETFTTargetEffectLevelType`: FromDataScalableFloat, SourceActorLevel
+- `ETFTToastDisplayStyle`: Breadcrumb
+- `ETFTTooltipAlignment`: Bottom, Left
+- `ETFTTooltipAnchorType`: Actor
+- `ETFTTooltipNestedAnchorMode`: Default
+- `ETFTTooltipPlacement`: Right, Top
+- `ETFTTraitPrismaticQuestSubquestProgressDisplayStyle`: None, ProgressBar
+- `ETFTTraitProgressionDisplayStyle`: Hidden
+- `ETFTTraitSourceVisibility`: ShowAsTraitSource, ShowAsTraitSourceIfActive
+- `ETFTTraitTierPrestige`: Bronze, Count, Gold, Prismatic, Silver, Unique
+- `E_ActorToCheckAttributeOn`: NewEnumerator1
+- `E_LocationToSpawnLootFrom`: NewEnumerator0, NewEnumerator1
+- `E_RoamingMovement_MovementType`: NewEnumerator0
+- `E_TargetLocationToSpawnLootTo`: NewEnumerator1
+
+## notes/imports에서 본 enum 타입

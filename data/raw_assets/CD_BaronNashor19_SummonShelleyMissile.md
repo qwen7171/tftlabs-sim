@@ -1,0 +1,54 @@
+# CD_BaronNashor19_SummonShelleyMissile
+
+## Exports
+- 0: CD_BaronNashor19_SummonShelleyMissile (56 bytes)
+  - hex: `0102040302000000000500000000010000000400000000000000cc3e8b3f0100000080050101000000800502040000000000000000000000`
+- 1: root (54 bytes)
+  - hex: `0205050000000d000000090000000a0000000e0000000800000005000000070000000500000003000000040000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005eeffffff00000000e008893f04000000800502018007020190ef7b3f0600000000000000`
+- 8: TFTChronoModuleProjectile (106 bytes)
+  - hex: `06020d020704010301020e020102060309000000000000000003000000000000000000000000000000800000000000000000000000000000f03f02000000000000000700000000000000000000000b000000010000008005020180070201dfee473f0500000000000000`
+- 9: TFTChronoModuleProjectile (106 bytes)
+  - hex: `06020d020704010301020e02010206030a000000000000000003000000000000000000000000000000800000000000000000000000000000f03f01000000000000000600000000000000000000000c000000020000008005020180070201dfee473f0300000000000000`
+- 10: TFTFixedTimeWithHeightMovement (11 bytes)
+  - hex: `8005020000c84300000000`
+- 11: TFTFixedTimeWithHeightMovement (11 bytes)
+  - hex: `8005020000c84300000000`
+- 12: TFTNiagaraChronoModule (86 bytes)
+  - hex: `080203020f04010300020707000000000000000005000000000000000000000001010100030302030300000000008056c00000000000000000000000000000000001800502018007020149b4d93e0700000000000000`
+- 13: TFTNiagaraChronoModule (70 bytes)
+  - hex: `0802030207020704010300030300000000000000080000000000000000000000000300020603000302010300000080070201dfee473f800702010000803f0400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 8: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 9: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 10: /Script/RGIChronoAudioRuntime
+- 11: /Script/RGIChronoRuntime
+- 12: /Script/TFTChrono
+- 13: /Script/TFTMovement
+- 14: /Script/TFTProjectile
+- 15: Null
+- 16: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 17: PkgImport(pkg=0 -> /Set_19/Champions/BaronNashor/Audio/A_sfx_Baron19_Spell_Throw_Cue)
+- 18: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 19: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 20: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

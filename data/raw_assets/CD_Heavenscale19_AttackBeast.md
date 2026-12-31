@@ -1,0 +1,68 @@
+# CD_Heavenscale19_AttackBeast
+
+## Exports
+- 0: CD_Heavenscale19_AttackBeast (56 bytes)
+  - hex: `0102040302000000000500000000010000000b000000000000000c97034001000000800501010000008005020b0000000000000000000000`
+- 1: root (62 bytes)
+  - hex: `0205060000000d000000110000000c000000090000000a0000000b0000000600000005000000040000000300000008000000070000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: EventChronoModule (44 bytes)
+  - hex: `800604020202830481052901cdcccc3e030000000900000000000000800702018f403e3f0800000000000000`
+- 9: TFTChronoModuleAnimation (85 bytes)
+  - hex: `010285041d0207040102040302abaa2a3f00020503010000000000000006000000000000000000000001030103cdcc4c3e040000008007020157d22c3f80070201553a783f07000000010000000500000000000000`
+  - ascii: `U:x?`
+- 10: TFTChronoModuleAnimation (81 bytes)
+  - hex: `010285041d02070401020503027777773f00020503000000000000000005000000000000000000000001030103cdcc4c3e05000000800502018007020157d22c3f06000000010000000400000000000000`
+  - ascii: `www?`
+- 11: TFTChronoModuleFacing (39 bytes)
+  - hex: `010204020602070401030f000000010200000080050201800702010000803f0300000000000000`
+- 12: TFTChronoModuleProjectile (86 bytes)
+  - hex: `020402021504010300050003020700000000000000000500030108000000000000001202060303000000000000000c000000000000000000000010000000800702018f403e3f80070201553a783f0500000000000000`
+  - ascii: `U:x?`
+- 13: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `000302000000000000000a000000000000000000000000000000`
+- 14: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 15: TFTFixedTimeMovement (6 bytes)
+  - hex: `010100000000`
+- 16: TFTNiagaraChronoModule (71 bytes)
+  - hex: `0802030287040604010302000304000000000000000d000000000000000000000000030002060300030201010000008007020157d22c3f80070201bd45393f0400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: EventChronoModule <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoModuleFacing <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: TFTFaceTargetMovement <- /Script/TFTMovement
+- 12: TFTFixedTimeMovement <- /Script/TFTMovement
+- 13: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 14: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: /Script/TFTMovement
+- 18: /Script/TFTProjectile
+- 19: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 20: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 21: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 22: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 23: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 24: Default__TFTFixedTimeMovement <- /Script/TFTMovement
+- 25: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

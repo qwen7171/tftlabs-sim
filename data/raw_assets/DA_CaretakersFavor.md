@@ -1,0 +1,69 @@
+# DA_CaretakersFavor
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_CaretakersFavor (78 bytes)
+  - hex: `0304071001020105000305000000000000000100000004000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (164 bytes)
+  - hex: `000300000000000100000000210000003235384342433146343236343535414433443246304539463139443634453544006b0000004761696e206120636f6d706f6e656e7420616e76696c207768656e20796f75207265616368206c6576656c20352c20362c20372c20616e6420382e0d0a0d0a3c52756c65733e436f6d706f6e656e7420616e76696c73206f6666657220342063686f696365732e3c2f3e0000000000`
+  - ascii: `258CBC1F426455AD3D2F0E9F19D64E5D`, `Gain a component anvil when you reach level 5, 6, 7, and 8.`, `<Rules>Component anvils offer 4 choices.</>`
+- 6: TFTGameplayAbilityRef (94 bytes)
+  - hex: `000501000000000000000700000000000000000000000100000001000000f3fffffffd67a704b7ee1c4cb439067255c1791009000000000000000d0000000000160000000003000000000000000006000000000000000000000000000000`
+- 7: TagsComponent (18 bytes)
+  - hex: `000301000000030000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000302000000000000000a000000000000000000000000000000`
+- 9: IdentifierComponent (39 bytes)
+  - hex: `00051300000044415f4361726574616b6572734661766f72000003080000000000000000000000`
+  - ascii: `DA_CaretakersFavor`
+- 10: NameComponent (75 bytes)
+  - hex: `00030000000000010000000021000000423439353037373234374241314235324443333430333941443634413633304100120000004361726574616b65722773204661766f720000000000`
+  - ascii: `B495077247BA1B52DC34039AD64A630A`, `Caretaker's Favor`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTLootData <- /Script/TFTLoot
+- 13: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 14: /Script/GameplayTags
+- 15: /Script/TFTAbility
+- 16: /Script/TFTAugment
+- 17: /Script/TFTDamage
+- 18: /Script/TFTData
+- 19: /Script/TFTLoot
+- 20: /Script/TFTTooltip
+- 21: GameplayTag <- /Script/GameplayTags
+- 22: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 23: Default__TFTAugmentData <- /Script/TFTAugment
+- 24: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 25: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 26: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 29: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

@@ -1,0 +1,59 @@
+# GE_BaronNashor19_Knockup
+
+## Exports
+- 0: AdditionalEffectsGameplayEffectComponent (21 bytes)
+  - hex: `000501010000000005fbffffff0000000000000000`
+- 1: GE_BaronNashor19_Knockup_C (104 bytes)
+  - hex: `140100000000f3ffffff000000000000000000000000000000000000000000008400f9ffffff0600000000000000000000000000000000000000070000000000000001000000030000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 2: Default__GE_BaronNashor19_Knockup_C (142 bytes)
+  - hex: `000408020a0201060b03020002030303010300030500000000000000010000000005fbffffff0000000000050100000004000000000000000100000004000000000000000003010000000300000000000000010301000000010000000000000000030100000001000000000000000600000004000000060000000800000001000000050000000700000000000000`
+- 3: TargetTagRequirementsGameplayEffectComponent (48 bytes)
+  - hex: `000701030100000001000000000000000003010000000300000000000000000301000000010000000000000000000000`
+- 4: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000040000000000000001000000040000000000000000000000`
+- 5: TFTCancelAbilitiesWithTagEffectComponent (18 bytes)
+  - hex: `000301000000020000000000000000000000`
+- 6: TFTChronoEffectComponent (10 bytes)
+  - hex: `0003faffffff00000000`
+- 7: TFTRestrictToPhaseGameplayEffectComponent (13 bytes)
+  - hex: `00020103000200000900000000`
+
+## Imports
+- 0: Default__AdditionalEffectsGameplayEffectComponent <- /Script/GameplayAbilities
+- 1: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 2: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 3: Default__BlueprintGeneratedClass <- /Script/Engine
+- 4: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 5: PkgImport(pkg=0 -> /Set_19/Champions/BaronNashor/BaronNashor/Chronos/Spell/CD_BaronNashor19_Knockup)
+- 6: Object <- /Script/CoreUObject
+- 7: BlueprintGeneratedClass <- /Script/Engine
+- 8: AdditionalEffectsGameplayEffectComponent <- /Script/GameplayAbilities
+- 9: TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 10: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 11: TFTCancelAbilitiesWithTagEffectComponent <- /Script/TFTAbility
+- 12: TFTGameplayEffect <- /Script/TFTAbility
+- 13: TFTChronoEffectComponent <- /Script/TFTChrono
+- 14: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 15: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 16: /Script/CoreUObject
+- 17: /Script/Engine
+- 18: /Script/GameplayAbilities
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTChrono
+- 22: /Script/TFTRound
+- 23: Null
+- 24: Null
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: Default__TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 27: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 28: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 29: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 30: Default__TFTCancelAbilitiesWithTagEffectComponent <- /Script/TFTAbility
+- 31: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 32: Default__TFTChronoEffectComponent <- /Script/TFTChrono
+- 33: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 34: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 35: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 36: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)

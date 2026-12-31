@@ -1,0 +1,108 @@
+# DA_ExtraBuckles
+
+## Exports
+- 0: GA_GrantDataAsLoot_C (31 bytes)
+  - hex: `0102010501000000c8ffffff0005eaffffff1a000000000000000100000000`
+- 1: AbilityComponent (18 bytes)
+  - hex: `040302000000090000000a00000000000000`
+- 2: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 3: DA_ExtraBuckles (345 bytes)
+  - hex: `010a040201100102010500000000000100000000210000003237464431453244344446424234334135364232463242334641354434323034005f0000003c52756c65733e44616d6167652054616b656e3a3c2f3e203c544654417474726962757465207374796c653d2272756c6573222061747472696275746549643d225446544175676d656e74417474726962757465732e537461636b222f3e0000000000000000000f000000000000000000000000030800000000000000010000000700000000000000010000008011c003000000030000000f00000012000000feffffff000000000100070000803f80050380030103000000010000000005010500000009000000000000000e000000000000000b000000000000000c000000000000000a000000000000000d0000000e0000000c00000011000000050000000b000000070000000800000010000000020000000600000000000000`
+  - ascii: `27FD1E2D4DFBB43A56B2F2B3FA5D4204`, `<Rules>Damage Taken:</> <TFTAttribute style="rules" attributeId="TFTAugmentAttributes.Stack"/>`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (198 bytes)
+  - hex: `000300000000000100000000210000003832373333344630344242373837383643303246454441354536413531453533008d0000004761696e2061204769616e7427732042656c742e20416674657220796f7572206368616d70696f6e732074616b65203c54465443757276655461626c6520726f773d2244616d61676554616b656e526571222f3e2064616d6167652c20676574203c54465443757276655461626c6520726f773d224e756d436173686f75744c6f6f74222f3e206d6f72652e0000000000`
+  - ascii: `827334F04BB78786C02FEDA5E6A51E53`, `Gain a Giant's Belt. After your champions take <TFTCurveTable row="DamageTakenReq"/> damage, get <TFTCurveTable row="NumCashoutLoot"/> more.`
+- 8: TFTGameplayAbilityRef (148 bytes)
+  - hex: `0004010301000000000000001500000000000000000000000100000002000000d6ffffffe1507aa611e4cc4590765d86cf880c9712000000000000000b0000000000fdffffffe86ec5319f7c824d800791293d83848117000000000000000c00000000001400000000050005eaffffff13000000000000000100000001000000e86ec5319f7c824d800791293d83848100000000`
+- 9: TFTGameplayAbilityRef (282 bytes)
+  - hex: `0004010305000000000000001600000000000000000000000100000005000000f3ffffff6b59d0aeda9d2d46bccf5eda722be37e14000000000000000d010100000000eeffffffeb518e1659cd25418cb19899d599229719000000000000000d0000000000d6ffffff436325fd3c0f4147991f0dd9365f8ac21b000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41c00000000000000010000000000c1ffffff3624ad98a7ac8d449573279b84e34cef1e000000000000000a000000000033000000800b08010000000300000000000000110000000000000000000000040000000000000010000000000000000000000080050301010000006b59d0aeda9d2d46bccf5eda722be37e00000000`
+- 10: TagsComponent (26 bytes)
+  - hex: `0003020000000d00000000000000060000000000000000000000`
+- 11: IconComponent (26 bytes)
+  - hex: `000302000000000000001d000000000000000000000000000000`
+- 12: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f45787472614275636b6c6573000003180000000000000000000000`
+  - ascii: `DA_ExtraBuckles`
+- 13: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000004341413733374346343433384236423635323830334139454438334437304644000e0000004578747261204275636b6c65730000000000`
+  - ascii: `CAA737CF4438B6B652803A9ED83D70FD`, `Extra Buckles`
+- 14: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 15: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 16: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 17: TR_Remove_IfNotGameplayChampion_C (6 bytes)
+  - hex: `010100000000`
+
+## Imports
+- 0: PkgImport(pkg=4 -> /Item_Shared/Augment/ExtraBuckles/GA_ExtraBuckles_DamageTracker)
+- 1: PkgImport(pkg=2 -> /Item_Shared/Augment/ExtraBuckles/GE_ExtraBuckles)
+- 2: PkgImport(pkg=6 -> /Set_Shared/Loot/GA_GrantDataAsLoot)
+- 3: PkgImport(pkg=5 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_IfNotGameplayChampion)
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 7: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 8: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 9: TFTAugmentData <- /Script/TFTAugment
+- 10: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 11: TFTCommentDataComponent <- /Script/TFTData
+- 12: TFTData <- /Script/TFTData
+- 13: TFTDescriptionDataComponent <- /Script/TFTData
+- 14: TFTIconDataComponent <- /Script/TFTData
+- 15: TFTIdentifierDataComponent <- /Script/TFTData
+- 16: TFTNameDataComponent <- /Script/TFTData
+- 17: TFTLootData <- /Script/TFTLoot
+- 18: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 19: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: PkgImport(pkg=0 -> /Item_Shared/Augment/ExtraBuckles/CT_ExtraBuckles)
+- 22: PkgImport(pkg=2 -> /Item_Shared/Augment/ExtraBuckles/GE_ExtraBuckles)
+- 23: PkgImport(pkg=6 -> /Set_Shared/Loot/GA_GrantDataAsLoot)
+- 24: PkgImport(pkg=2 -> /Item_Shared/Augment/ExtraBuckles/GE_ExtraBuckles)
+- 25: Null
+- 26: Null
+- 27: Null
+- 28: Null
+- 29: /Script/Engine
+- 30: /Script/GameplayTags
+- 31: /Script/TFTAbility
+- 32: /Script/TFTAugment
+- 33: /Script/TFTDamage
+- 34: /Script/TFTData
+- 35: /Script/TFTLoot
+- 36: /Script/TFTTarget
+- 37: /Script/TFTTooltip
+- 38: Null
+- 39: Null
+- 40: Null
+- 41: CurveTableRowHandle <- /Script/Engine
+- 42: GameplayTag <- /Script/GameplayTags
+- 43: PkgImport(pkg=2 -> /Item_Shared/Augment/ExtraBuckles/GE_ExtraBuckles)
+- 44: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 46: Default__TFTAugmentData <- /Script/TFTAugment
+- 47: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 52: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 53: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 54: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 55: PkgImport(pkg=3 -> /Item_Shared/Item/Component_GiantsBelt/DA_Component_GiantsBelt)
+- 56: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 57: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 58: PkgImport(pkg=2 -> /Item_Shared/Augment/ExtraBuckles/GE_ExtraBuckles)
+- 59: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 60: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 61: PkgImport(pkg=5 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_IfNotGameplayChampion)
+- 62: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

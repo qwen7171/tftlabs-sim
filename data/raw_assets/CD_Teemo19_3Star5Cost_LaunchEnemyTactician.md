@@ -1,0 +1,38 @@
+# CD_Teemo19_3Star5Cost_LaunchEnemyTactician
+
+## Exports
+- 0: CD_Teemo19_3Star5Cost_LaunchEnemyTactician (107 bytes)
+  - hex: `0004040303000000040000000000000002000000000000000500000000000000020000000005000000000200000004000000000000000000004002000000000000009a99993f01000000800501020000008005020400000000000000800502020000000000000000000000`
+- 1: root (38 bytes)
+  - hex: `0205030000000600000008000000090000000300000004000000030000000500000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: TFTChronoModuleMovement (41 bytes)
+  - hex: `010201021f040103010308000000000000000700000080050201000501010000000400000000000000`
+- 6: TFTFixedTimeWithHeightMovement (11 bytes)
+  - hex: `80050200007a4400000000`
+- 7: TFTNiagaraChronoModule (75 bytes)
+  - hex: `080203020702070401030002070701000000000000000700000000000000000000000101010003010205030300000000000000010100000080050201000501010000000300000000000000`
+- 8: TFTNiagaraChronoModule (103 bytes)
+  - hex: `080203020702070401030002070700000000000000000600000000000000000000000101010003000203020203000302000000000000f83f000000000000f83f000000000000f83f010200000000050101000000000701010000000000803f0500000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: TFTChronoModuleMovement <- /Script/TFTChrono
+- 7: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 8: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 9: /Script/RGIChronoRuntime
+- 10: /Script/TFTChrono
+- 11: /Script/TFTMovement
+- 12: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 13: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 14: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

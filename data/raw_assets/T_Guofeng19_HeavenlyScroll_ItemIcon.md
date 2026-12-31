@@ -1,0 +1,11 @@
+# T_Guofeng19_HeavenlyScroll_ItemIcon
+
+## Exports
+- 0: T_Guofeng19_HeavenlyScroll_ItemIcon (16523 bytes)
+  - hex(head): `0404020206038000000080000000d7810c193c9fbd48b5cbfe20a9d4699b0b320000000005000500010000000100000001000000000000004b40000000000000000000000000000000000000000000008000000080000000010000000700000050465f424337000000000001000000000000004024b3d6f388feff25b432e744db44fbc026f4671c9dfeff93ca92bb919c819b60fffff06842857a4e23a12806295fd648409dd2a751582c9e48a5930300a11d2267daa222a9921385513e65ca86747102676cb7a30a9394b545915b2cebc9172a2edee765dddfd26782a671b47be1013235eff7f1eef71ca99b33ffbf7fef27e9ff7dffff9b5edd030c886e0d`
+  - ascii: `PF_BC7`, `7j*:v`, `*"El`, `4^76{`, `g5lE@`, `qHYv`, `8 ^Z`, `2IZ?X)`, `Zv{w`, `HRTrD`, `rfHh`, `0xW.G`, `L&{m2`, `QfjpF]J`, `(hSg`, ``F $2`, `EDyf`, `73DTff`, ` $Vww`, `!#ef`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

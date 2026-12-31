@@ -1,0 +1,113 @@
+# CD_Rakan19_CastAnim
+
+## Exports
+- 0: CD_Rakan19_CastAnim (56 bytes)
+  - hex: `01020403020000000005000000000100000008000000000000004b55943f0100000080050101000000800502080000000000000000000000`
+- 1: root (131 bytes)
+  - hex: `010703000000800701030000000b000000800701040000000c0000008007010500000007000000090000001c0000001b000000170000001500000014000000160000001a00000018000000190000000b0000000600000009000000080000000f0000000a0000000b0000000c000000100000000e0000000d0000000700000000000000`
+- 2: IsMainRakan (37 bytes)
+  - hex: `0002010500030100000000051f000000010100000021000000010000001100000000000000`
+- 3: IsNotMainRakan (37 bytes)
+  - hex: `00020105000301000000000520000000010100000022000000010000001200000000000000`
+- 4: VO (22 bytes)
+  - hex: `0205010000001d000000010000001300000000000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 16: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 17: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 18: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 19: EventChronoModule (44 bytes)
+  - hex: `0702020204040103030000000b00000000000000800702017560013f800702014b75173f0f00000000000000`
+- 20: EventChronoModule (44 bytes)
+  - hex: `0702020204040103020000000d00000000000000800702013c9c7a3f8007020137597f3f0800000000000000`
+- 21: EventChronoModule (44 bytes)
+  - hex: `070202020404010304000000090000000000000080070201f0d8b93e800702017107e63e0a00000000000000`
+- 22: EventChronoModule (44 bytes)
+  - hex: `0702020204040103010000000c0000000000000080070201e902c33e80070201922cef3e0900000000000000`
+- 23: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e5ffffff0000000050fde13e080000008005020180070201e902c33e0e00000000000000`
+- 24: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005e4ffffff00000000446bd33e0900000080070201eac7243f800702010000803f0d00000000000000`
+- 25: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005e3ffffff00000000e099f63e0700000080070201e902c33e800702018be74b3f1000000000000000`
+- 26: TFTChronoModuleAnimation (81 bytes)
+  - hex: `000485062404010204030298bcc63e9a99993f00020303000000000000000003000000000000000000000001038103010180070201cf6bab3e800702013d437e3f06000000010000000000000000000000`
+  - ascii: `=C~?`
+- 27: TFTChronoModuleAnimation (64 bytes)
+  - hex: `0102050226040102050398bcc63e000300000000000000000300000000000000000000008005020180070201cf6bab3e06000000010000000100000000000000`
+- 28: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030400000000000000000301000000000523000000010380050201800502011300000000000000`
+- 29: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 30: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000050000000000000000000000`
+- 31: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000060000000000000000000000`
+- 32: TFTNiagaraChronoModule (90 bytes)
+  - hex: `080203020f0401030002070702000000000000000a0000000000000000000000010101000303020303d7023dfdff3f5540776b13fdff7f564013ace30b593f5cbd0180070201e902c33e80070201e23d5c3f1100000000000000`
+  - ascii: `?U@wk`
+- 33: TFTNiagaraChronoModule (90 bytes)
+  - hex: `080203020f0401030002070702000000000000000a0000000000000000000000010101000303020303d7023dfdff3f5540776b13fdff7f564013ace30b593f5cbd0180070201e902c33e80070201e43d5c3f1200000000000000`
+  - ascii: `?U@wk`
+- 34: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 12: TFTChronoTagCondition <- /Script/TFTChrono
+- 13: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 14: TFTProbabilityCondition <- /Script/TFTChrono
+- 15: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 16: /Script/GameplayTags
+- 17: /Script/RGIChronoAudioRuntime
+- 18: /Script/RGIChronoRuntime
+- 19: /Script/TFTAudio
+- 20: /Script/TFTChrono
+- 21: Null
+- 22: Null
+- 23: Null
+- 24: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: PkgImport(pkg=2 -> /Set_19/Champions/Rakan/Chronos/Audio/A_sfx_Rakan19_Spell_Charge_Cue)
+- 27: PkgImport(pkg=0 -> /Set_19/Champions/Rakan/Chronos/Audio/A_sfx_Rakan19_Spell_Feathers_Cue)
+- 28: PkgImport(pkg=1 -> /Set_19/Champions/Rakan/Chronos/Audio/A_sfx_Rakan19_Spell_Location_Cue)
+- 29: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 30: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 31: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 32: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 33: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 34: Default__TFTProbabilityCondition <- /Script/TFTChrono

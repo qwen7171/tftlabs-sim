@@ -1,0 +1,63 @@
+# CD_Leona19_Attack
+
+## Exports
+- 0: CD_Leona19_Attack (59 bytes)
+  - hex: `0102040302000000000500000000010000000700000000000000efeeee3f010000008005010100000000050700000000000000ffffffff00000000`
+- 1: root (49 bytes)
+  - hex: `010701000000800701030000000a000000020000000b00000010000000030000000a000000090000000800000000000000`
+- 2: AttackGroup (44 bytes)
+  - hex: `0004010300030100000000050f00000001010000008007010400000005000000010000000500000000000000`
+- 3: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000051100000001020000000d0000000c00000002000000060000000700000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 10: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005edffffff00000000cdcc4c3f010000008005020180070201b76ddb3e0900000000000000`
+- 11: TFTChronoModuleAnimation (102 bytes)
+  - hex: `01020202020203021a02030203040103efeeee3f0100030100000000000000050000000000000000000000020000008007040800000000000000c37dec3e8007040b0000000000000012143f3f010000000180050201800702010000803f0700000000000000`
+- 12: TFTChronoModuleAnimation (96 bytes)
+  - hex: `01020202020203021e02030401037777f73f0100030000000000000000040000000000000000000000020000008007040800000000000000bc21cd3e8007040b000000000000006ff0453f0180050201800702010000803f0600000000000000`
+- 13: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 14: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 15: TFTNiagaraChronoModule (99 bytes)
+  - hex: `0802030207020704010300020705030000000000000009000000000000000000000001010003010404030a00000000000000a2e6b3eaeb1a16401880d79606bbcfbfe80d08d0e6b13ec0010200000080050201800702010000803f0800000000000000`
+- 16: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 11: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 12: TFTSequenceCondition <- /Script/TFTChrono
+- 13: /Script/RGIChronoAudioRuntime
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTChrono
+- 16: Null
+- 17: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 18: PkgImport(pkg=0 -> /Set_19/Champions/Leona/Audio/A_sfx_Leona19_Attack_Cast_Cue)
+- 19: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 20: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 21: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 22: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 23: Default__TFTSequenceCondition <- /Script/TFTChrono

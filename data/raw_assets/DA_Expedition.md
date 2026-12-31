@@ -1,0 +1,74 @@
+# DA_Expedition
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_Expedition (290 bytes)
+  - hex: `0108050201100102010500000000000100000000210000003043443831433743344138304641383833453535393942413731374233394636007000000043757272656e743a203c5446544174747269627574652061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6331222f3e2f3c54465443757276655461626c6520726f773d22436173686f7574436f7374222f3e0000000000000000000b00000000000000000000000003070000000000000001000000060000000000000001000000000501020000000a0000000000000008000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+  - ascii: `0CD81C7C4A80FA883E5599BA717B39F6`, `Current: <TFTAttribute attributeID="TFTCalculationAttributes.GenericCalc1"/>/<TFTCurveTable row="CashoutCost"/>`
+- 2: CalcComponent (172 bytes)
+  - hex: `00030100000080090200070d00000047656e6572696343616c633100010000000e00000000000000fdfffffffdffffff000b01800701800503800301801360000007000080bf8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `GenericCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (264 bytes)
+  - hex: `00030000000000010000000021000000333839344142384534354330414141343639373839424139314346344139453400cf000000417420746865207374617274206f6620657665727920726f756e642c206c6f736520746865206368616d70696f6e20696e207468652072696768746d6f73742062656e636820736c6f742e204166746572206c6f73696e67203c54465443757276655461626c6520726f773d22436173686f7574436f7374222f3e20676f6c64206f66206368616d70696f6e7320696e2074686973207761792c206761696e206120706f77657266756c207265776172642e204761696e206120332d636f7374206368616d70696f6e206e6f772e0000000000`
+  - ascii: `3894AB8E45C0AAA469789BA91CF4A9E4`, `At the start of every round, lose the champion in the rightmost bench slot. After losing <TFTCurveTable row="CashoutCost"/> gold of champions in this way, gain a powerful reward. Gain a 3-cost champion now.`
+- 6: TFTGameplayAbilityRef (94 bytes)
+  - hex: `000501000000000000000d00000000000000000000000100000001000000f2ffffff44c88c64206aad4cbc61825af01661f810000000000000000d000000000016000000000303000000000000000c000000000000000000000000000000`
+- 7: TagsComponent (34 bytes)
+  - hex: `00030300000009000000000000000400000000000000050000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000011000000000000000000000000000000`
+- 9: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f45787065646974696f6e0000030f0000000000000000000000`
+  - ascii: `DA_Expedition`
+- 10: NameComponent (68 bytes)
+  - hex: `000300000000000100000000210000003934374438413344344133304531334431394438424242454136393031344141000b00000045787065646974696f6e0000000000`
+  - ascii: `947D8A3D4A30E13D19D8BBBEA69014AA`, `Expedition`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTCalculationAttributes <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTLootData <- /Script/TFTLoot
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: /Script/GameplayAbilities
+- 16: /Script/GameplayTags
+- 17: /Script/TFTAbility
+- 18: /Script/TFTAugment
+- 19: /Script/TFTDamage
+- 20: /Script/TFTData
+- 21: /Script/TFTLoot
+- 22: /Script/TFTTooltip
+- 23: GameplayAttribute <- /Script/GameplayAbilities
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 26: Default__TFTAugmentData <- /Script/TFTAugment
+- 27: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 32: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

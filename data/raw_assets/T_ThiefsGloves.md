@@ -1,0 +1,11 @@
+# T_ThiefsGloves
+
+## Exports
+- 0: T_ThiefsGloves (8329 bytes)
+  - hex(head): `040409038000000080000000ad52e98a0541b6429f3e33462a6ede76320000000005000500010000000100000001000000000000004c20000000000000000000000000000000000000000000008000000080000000010000000800000050465f4458543100000000000100000000000000422021182bababad0228a218aaaaaaaa0228a218aaaaaaaa42202218fff3f0c0211822182802020921180018aaaaaaaa21180018aaaaaaaa21180018aaaaaaaa211822186868a068a5200020ffffffff42282218aaaaaaaa42202118fafae8a021182218000082a941202118ffffff3fa5200020ffffffff0228a218aaaaaaaa42282218aaaaaaaa41202220fffffd`
+  - ascii: `>3F*n`, `PF_DXT1`, `A " `, `A " `, `__B("`, `" ZZVU"0B`, `" UVZZ"0B`, `! " ZZZV`, `! " `, `*b("`, `PB "`, `B B(`, `jB B(`, `#(B `, `B B(`, `VUUc(" `, `#(B __`, `#(B `, `jB !`, `" VVVZB("`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

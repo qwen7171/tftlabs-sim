@@ -1,0 +1,89 @@
+# CD_Heavenscale19_GotoSide
+
+## Exports
+- 0: CD_Heavenscale19_GotoSide (56 bytes)
+  - hex: `0102040302000000000500000000010000000a00000000000000e9d1a74001000000800501010000008005020a0000000000000000000000`
+- 1: root (78 bytes)
+  - hex: `0205080000000f0000000b00000010000000110000000d0000000e000000120000000c00000008000000040000000700000003000000060000000a00000005000000080000000900000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 10: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803c0cccc3d010000000b0000000000000003800702016c616d3f800702016c616d3f0700000000000000`
+  - ascii: `lam?`, `lam?`
+- 11: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e6ffffff0000000000008040070000008005020180070201c241433f0900000000000000`
+- 12: TFTChronoModuleAnimation (60 bytes)
+  - hex: `010205021e02070401038988883f000301000000000000000700000000000000000000000400000080050201800702012446503e0a00000000000000`
+  - ascii: `$FP>`
+- 13: TFTChronoModuleAnimation (64 bytes)
+  - hex: `010205021e02070401039a9979400003020000000000000008000000000000000000000005000000800702017e5e7c3e800702010000803f0500000000000000`
+  - ascii: `~^|>`
+- 14: TFTChronoModuleCameraShake (38 bytes)
+  - hex: `00041604010316000000b81e053e8007020142e2bc3e80070201c2a1d93e0400000000000000`
+- 15: TFTChronoModuleMovement (52 bytes)
+  - hex: `01020102820202041002070401030106030114000000010102000000800702012446503e800702017e5e7c3e0300000000000000`
+  - ascii: `$FP>`, `~^|>`
+- 16: TFTChronoModuleMovement (52 bytes)
+  - hex: `01020102810203041002070401030106030115000000010103000000800702012246503e800702017e5e7c3e0600000000000000`
+  - ascii: `"FP>`, `~^|>`
+- 17: TFTChronoModulePlayAudio (76 bytes)
+  - hex: `00040802860b08030000000000000005000000000000000000000000000000000000000600000000000000000000000600000003800702017e5e7c3e800702017e5e7c3e0800000000000000`
+  - ascii: `~^|>`, `~^|>`
+- 18: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003040000000000000009000000000000000000000000000000`
+- 19: TFTFixedTimeMovement (6 bytes)
+  - hex: `010100000000`
+- 20: TFTFixedTimeOffsetRotationMovement (30 bytes)
+  - hex: `0003000000000000000000000000008056c0000000000000000000000000`
+- 21: ShakePattern (6 bytes)
+  - hex: `110100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModulePlayAudio <- /Script/TFTAudio
+- 9: TFTWiggleCameraShakePattern <- /Script/TFTCamera
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoModuleCameraShake <- /Script/TFTChrono
+- 12: TFTChronoModuleMovement <- /Script/TFTChrono
+- 13: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 14: TFTFixedTimeMovement <- /Script/TFTMovement
+- 15: TFTFixedTimeOffsetRotationMovement <- /Script/TFTMovement
+- 16: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 17: /Script/RGIChronoAudioRuntime
+- 18: /Script/RGIChronoRuntime
+- 19: /Script/TFTAudio
+- 20: /Script/TFTCamera
+- 21: /Script/TFTChrono
+- 22: /Script/TFTMovement
+- 23: Null
+- 24: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 25: PkgImport(pkg=0 -> /Set_19/Traits/Heavenscale/Trait/Chronos/Audio/A_sfx_Gufeng19_ChoGath_MoveToSide_Cue)
+- 26: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 27: Default__TFTChronoModuleCameraShake <- /Script/TFTChrono
+- 28: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 29: Default__TFTChronoModulePlayAudio <- /Script/TFTAudio
+- 30: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 31: Default__TFTFixedTimeMovement <- /Script/TFTMovement
+- 32: Default__TFTFixedTimeOffsetRotationMovement <- /Script/TFTMovement
+- 33: ShakePattern <- Default__TFTChronoModuleCameraShake <- /Script/TFTChrono

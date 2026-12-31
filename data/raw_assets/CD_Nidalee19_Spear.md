@@ -1,0 +1,88 @@
+# CD_Nidalee19_Spear
+
+## Exports
+- 0: CD_Nidalee19_Spear (56 bytes)
+  - hex: `0102040302000000000500000000010000000d00000000000000cbb4be3f01000000800501010000008005020d0000000000000000000000`
+- 1: root (90 bytes)
+  - hex: `02050a0000000e0000000c0000000d00000011000000120000001300000018000000170000000f0000001000000009000000070000000b00000008000000090000000a0000000300000004000000060000000500000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 11: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d01000000150000000000000003800702012007023f800702012007023f0b00000000000000`
+- 12: EventChronoModule (45 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d020000000e000000000000000380050201800502010800000000000000`
+- 13: EventChronoModule (41 bytes)
+  - hex: `00020902830b0803160000000000000003800702010fce7e3f800702010fce7e3f0700000000000000`
+- 14: RGIChronoAudioModule (57 bytes)
+  - hex: `0202010209020602070401030003010000000005e4ffffff00000000016666663f0700000080050201800702015da41a3f0600000000000000`
+  - ascii: `fff?`
+- 15: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005e5ffffff000000005aaf3b3f08000000800702012007023f800702010000803f0500000000000000`
+- 16: TFTChronoModuleAnimation (70 bytes)
+  - hex: `010205021e020704010205039a99593f00030000000000000000070000000000000000000000030000008005020180070201192aed3e09000000010000000400000000000000`
+- 17: TFTChronoModuleAnimation (87 bytes)
+  - hex: `000485061c02070401020403026b37053e6666a63f0002030301000000000000000800000000000000000000000103810301010300000080070201192aed3e800702010fce7e3f09000000010000000300000000000000`
+- 18: TFTChronoModuleProjectile (120 bytes)
+  - hex: `020402020d02070401030105120000000000000000000000000024400000000000000000000000000000000001030a00000000000000010210020603140000000000000004000000000000001000000000000000000000001600000004000000800702012007023f800702018a5f543f0a00000000000000`
+- 19: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `000303000000000000000c000000000000000000000000000000`
+- 20: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `000302000000000000000b000000000000000000000000000000`
+- 21: TFTFixedSpeedMovement (10 bytes)
+  - hex: `000300803b4500000000`
+- 22: TFTNiagaraChronoModule (106 bytes)
+  - hex: `08020302070207040103000207070500000000000000110000000000000000000000010101000301020102030309000000020000000000000000805640000000000000000000000000000000000106000000800702015cd2ef3d80070201192aed3e0400000000000000`
+- 23: TFTNiagaraDataChannelChronoModule (122 bytes)
+  - hex: `000209020704010300060a0306000000000000000f0000000000000000000000f0ffffff0101000000000513000000000000008013ec01000701018003010a00000000000000000000000000f03f000000000000f03f000000000000f03f05000000800702012007023f800702018a5f543f0300000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 12: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 13: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 14: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 15: PkgImport(pkg=0 -> /Set_19/Champions/Nidalee/VFX/NS/NS_NDC_Nidalee_Set19_Spear_Cas1)
+- 16: /Script/RGIChronoAudioRuntime
+- 17: /Script/RGIChronoRuntime
+- 18: /Script/TFTChrono
+- 19: /Script/TFTMovement
+- 20: /Script/TFTNiagara
+- 21: /Script/TFTProjectile
+- 22: Null
+- 23: Null
+- 24: Null
+- 25: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 26: PkgImport(pkg=2 -> /Set_19/Champions/Nidalee/Chronos/Audio/A_sfx_Nidalee19_Attack_Cast_Cue)
+- 27: PkgImport(pkg=1 -> /Set_19/Champions/Nidalee/Chronos/Audio/A_sfx_Nidalee19_Javelin_Cast_Cue)
+- 28: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 29: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 30: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 31: Default__TFTFixedSpeedMovement <- /Script/TFTMovement
+- 32: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 33: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara

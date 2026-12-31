@@ -1,0 +1,77 @@
+# DA_Dummify
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_Dummify (127 bytes)
+  - hex: `02060502011001020105000000000000000015000000000000000000000000030f00000000000000010000000e000000000000000100000000050102000000110000000000000012000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (342 bytes)
+  - hex: `000300000000000100000000210000003638414244344442343339334139373532423339433238313346364435343445001d0100004c6f736520616c6c206368616d70696f6e73206f6e20796f757220626f61726420616e642062656e63682e204761696e206120547261696e696e672044756d6d792077697468203c54465443757276655461626c6520726f773d22436f6d62696e65644865616c746850657263656e746167652220666f726d61743d2270657263656e74222f3e206f6620746865697220636f6d62696e6564206865616c74682e205468652064756d6d79206761696e73203c54465443757276655461626c6520726f773d224865616c74684761696e5065725374616765222f3e204865616c7468207065722073746167652e204761696e20612072616e646f6d206e6f6e2d74616e6b20322d73746172203220636f7374206368616d70696f6e2e0000000000`
+  - ascii: `68ABD4DB4393A9752B39C2813F6D544E`, `Lose all champions on your board and bench. Gain a Training Dummy with <TFTCurveTable row="CombinedHealthPercentage" format="percent"/> of their combined health. The dummy gains <TFTCurveTable row="HealthGainPerStage"/> Health per stage. Gain a random non-tank 2-star 2 cost champion.`
+- 6: TFTGameplayAbilityRef (674 bytes)
+  - hex: `000401030600000000000000180000000000000000000000010000000a000000e3ffffff86f4a101071454468fad5d1b9615de741f000000000000000b0000000000e3ffffff38f70fc538965846b6a3f12a65d46b0d17000000000000000b0000000000e3ffffffd55879d576ed4640aaefc7432e14dc0709000000000000000b0000000000ffffffffea5d1f6b729c474ab51add1c20541ac21e000000000000000f0000000000e3ffffff49a7811d4bd04c4bb1146ba8d38b825d25000000000000000b0000000000ffffffffcbab198c48c6cd488b5924970f08aca420000000000000000f0000000000ffffffff93f8eae58b141d4a8a447bfd8df30ca908000000000000000f0000000000f8ffffff24ab52240492c746a936bbe474869a331d000000000000000d0000000000ffffffff0bc5f3a6bf0aaf4c97897ffd31dd665723000000000000000f0000000000ffffffffbf265ee0b54b2a459911ba190297eee90a000000000000000f0000000000b200000000150005f0ffffff14000000000000000005f0ffffff0b000000000000000005efffffff130000000000000001000000000000001900000000000000000000000005efffffff240000000000000002000000000000001a00000000000000000000002200000000000000220000000000000000000000070000000000000016000000000000000000000003000000000000001b000000000000000000000004000000000000001c000000000000000000000007000000ea5d1f6b729c474ab51add1c20541ac293f8eae58b141d4a8a447bfd8df30ca938f70fc538965846b6a3f12a65d46b0d86f4a101071454468fad5d1b9615de74cbab198c48c6cd488b5924970f08aca40bc5f3a6bf0aaf4c97897ffd31dd6657bf265ee0b54b2a459911ba190297eee900000000`
+- 7: TagsComponent (34 bytes)
+  - hex: `00030300000010000000000000000c000000000000000d0000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003050000000000000026000000000000000000000000000000`
+- 9: IdentifierComponent (31 bytes)
+  - hex: `00050b00000044415f44756d6d696679000003210000000000000000000000`
+  - ascii: `DA_Dummify`
+- 10: NameComponent (65 bytes)
+  - hex: `000300000000000100000000210000004230443133324635343032334430413039313746314538383545453532333633000800000044756d6d6966790000000000`
+  - ascii: `B0D132F54023D0A0917F1E885EE52363`, `Dummify`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: GameplayEffect <- /Script/GameplayAbilities
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTChampionData <- /Script/TFTChampion
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: PkgImport(pkg=1 -> /Item_Shared/Augment/Dummify/Dummify/CT_Dummify)
+- 16: PkgImport(pkg=0 -> /Item_Shared/Augment/Dummify/Golemify/CT_Golemify)
+- 17: Null
+- 18: Null
+- 19: /Script/Engine
+- 20: /Script/GameplayAbilities
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTAugment
+- 24: /Script/TFTChampion
+- 25: /Script/TFTDamage
+- 26: /Script/TFTData
+- 27: /Script/TFTTooltip
+- 28: CurveTableRowHandle <- /Script/Engine
+- 29: GameplayTag <- /Script/GameplayTags
+- 30: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: Default__TFTAugmentData <- /Script/TFTAugment
+- 32: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 37: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

@@ -1,0 +1,11 @@
+# T_Senna19_AbilityIcon2
+
+## Exports
+- 0: T_Senna19_AbilityIcon2 (2977 bytes)
+  - hex(head): `0404090340000000400000008b4b512ce0145e499f2941c9e15896fb2b000000000500050001000000010000000100000000000000640b000000000000000000000000000000000000000000004000000040000000010000000800000050465f4458543100000000000700000000000000ff1ffe07d7270d0bfe1ffd0faa000078fe1fde07aa00a855ff17dd07fa80a8f5fe0fff07ff565655ff0fff07afa9e555ff47ff0755b535adff87ff0f555e5c5ff706ff0755555515de0749020000805edd0787010000aa55ff072a03000002b5ff17ff07ffaebbadff37ff07d53f3fbfff8fff2ffd2b2f2dffbfff1f5f7a78e0ff1fff0703824262bf07ef0100705e`
+  - ascii: `PF_DXT1`, `U^\_`, `WWW&`, `UUUT`, `grbbb`, `@``~`, `WWVT`, `\\\PG`, `\VWG`, `>=-/`, `_Bbbz`, ``````, `TTTWe`, `=5==`, `Px_U`, `WW^I`, ``ppp`, `xXXX`, `/-%%`, `SUUU`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

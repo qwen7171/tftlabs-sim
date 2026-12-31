@@ -1,0 +1,59 @@
+# GE_Swain19_Transform
+
+## Exports
+- 0: GE_Swain19_Transform_C (104 bytes)
+  - hex: `140100000000f5ffffff000000000000000000000000000000000000000000008400fbffffff0400000000000000000000000000000000000000070000000000000001000000030000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: GA_Swain19_TransformedPassive_C (6 bytes)
+  - hex: `2b0100000000`
+- 2: Default__GE_Swain19_Transform_C (328 bytes)
+  - hex: `0004040203020a020f030101030003cdcc4c3e01000000800d0200070a0000004865616c74684d617800010000000600000000000000f4fffffff4ffffff000b018007018005038003018013600000070000803f80050380030180070180050380030180070180050380030180070200070c0000004865616c746843616c633100010000000500000000000000f7fffffff7ffffff018005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b0100000000000000000000000000000000010000000005fcffffff000000000005010000000100000000000000010000000100000000000000040000000400000007000000060000000500000000000000`
+  - ascii: `HealthMax`, `HealthCalc1`
+- 3: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000010000000000000001000000010000000000000000000000`
+- 4: TFTAbilitiesEffectComponent (34 bytes)
+  - hex: `000301000000800b100200000000070000803f80050380030101ffffffff00000000`
+- 5: TFTDataModifierEffectComponent (30 bytes)
+  - hex: `0005ddffffff020000000200000000000000030000000000000000000000`
+- 6: TFTRestrictToPhaseGameplayEffectComponent (13 bytes)
+  - hex: `00020103001e00000c00000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=3 -> /Set_19/Champions/Swain/Abilities/GA_Swain19_TransformedPassive)
+- 2: PkgImport(pkg=0 -> /Set_Shared/Shapeshifting/GA_Shapeshift_InCombat)
+- 3: PkgImport(pkg=1 -> /Set_Shared/Shapeshifting/GE_Shapeshift_InCombat_OnlyReference)
+- 4: Object <- /Script/CoreUObject
+- 5: BlueprintGeneratedClass <- /Script/Engine
+- 6: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 7: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 8: TFTCalculationAttributes <- /Script/TFTAbility
+- 9: TFTDataModifierEffectComponent <- /Script/TFTAbility
+- 10: TFTGameplayEffect <- /Script/TFTAbility
+- 11: TFTDamageAttributes <- /Script/TFTDamage
+- 12: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 13: PkgImport(pkg=1 -> /Set_Shared/Shapeshifting/GE_Shapeshift_InCombat_OnlyReference)
+- 14: PkgImport(pkg=3 -> /Set_19/Champions/Swain/Abilities/GA_Swain19_TransformedPassive)
+- 15: PkgImport(pkg=1 -> /Set_Shared/Shapeshifting/GE_Shapeshift_InCombat_OnlyReference)
+- 16: /Script/CoreUObject
+- 17: /Script/Engine
+- 18: /Script/GameplayAbilities
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTDamage
+- 22: /Script/TFTRound
+- 23: Null
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: GameplayAttribute <- /Script/GameplayAbilities
+- 28: GameplayTag <- /Script/GameplayTags
+- 29: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 30: PkgImport(pkg=1 -> /Set_Shared/Shapeshifting/GE_Shapeshift_InCombat_OnlyReference)
+- 31: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 32: PkgImport(pkg=1 -> /Set_Shared/Shapeshifting/GE_Shapeshift_InCombat_OnlyReference)
+- 33: Default__TFTDataModifierEffectComponent <- /Script/TFTAbility
+- 34: PkgImport(pkg=2 -> /Set_19/Champions/Swain/DA_Swain19_TransformedOverride)
+- 35: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 36: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 37: PkgImport(pkg=1 -> /Set_Shared/Shapeshifting/GE_Shapeshift_InCombat_OnlyReference)

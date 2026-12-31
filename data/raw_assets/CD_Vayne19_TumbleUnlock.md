@@ -1,0 +1,70 @@
+# CD_Vayne19_TumbleUnlock
+
+## Exports
+- 0: CD_Vayne19_TumbleUnlock (56 bytes)
+  - hex: `0102040302000000000500000000010000000600000000000000c904033f0100000080050101000000800502060000000000000000000000`
+- 1: root (49 bytes)
+  - hex: `010701000000800701030000000e00000002000000150000000f000000030000000e0000000c0000000d00000000000000`
+- 2: ChooseTumble (59 bytes)
+  - hex: `0004010300030100000000051600000001020000008007010500000007000000800701040000000600000002000000070000000600000000000000`
+- 3: NormalTumble (22 bytes)
+  - hex: `02050100000011000000010000000800000000000000`
+- 4: UltTumble (53 bytes)
+  - hex: `000201050003010000000005100000000103000000120000001300000014000000030000000b0000000a0000000900000000000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 14: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b08035081013e020000001300000000000000038007020101337d3f8007020101337d3f0d00000000000000`
+- 15: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103000301000000110000000000000000000000`
+- 16: TFTChronoModuleAnimation (67 bytes)
+  - hex: `000485062404010302e82f643ebcbb3b3f0002030300000000000000000200000000000000000000000103810301018005020180070201d9597f3f0800000000000000`
+- 17: TFTChronoModuleAnimation (67 bytes)
+  - hex: `000485062404010302e62f643ebcbb3b3f0002030301000000000000000300000000000000000000000103810301018005020180070201df597f3f0b00000000000000`
+- 18: TFTChronoModuleSubmeshVisibility (116 bytes)
+  - hex: `02020c02070401030a00000005000000000000000700000000000000080000000000000009000000000000000a000000000000000b000000000000000c000000000000000d000000000000000e000000000000001000000000000000010000008005020180070201df597f3f0a00000000000000`
+- 19: TFTChronoModuleSubmeshVisibility (53 bytes)
+  - hex: `82040b0207040103020200000004000000000000000f00000000000000020000008005020180070201df597f3f0900000000000000`
+- 20: TFTChronoModuleSubmeshVisibility (44 bytes)
+  - hex: `02020c0207040103010000001200000000000000010000008005020180070201d3597f3f0c00000000000000`
+- 21: TFTFirstActiveGroupCondition (6 bytes)
+  - hex: `010100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 11: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: /Script/GameplayTags
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTChrono
+- 16: GameplayTag <- /Script/GameplayTags
+- 17: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 18: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 19: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 20: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono

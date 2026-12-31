@@ -1,0 +1,54 @@
+# DA_Tristana19_UnlockQuest
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (147 bytes)
+  - hex: `000300000000000100000000210000003035353334323145344442353039363136393638384639443946393635383237005a000000476574203c54465443757276655461626c6520726f773d224b696c6c73222f3e206b696c6c732077697468203c696d672069643d2249636f6e2e476c6974746572626f6d62222f3e204879706572706f70206163746976652e0000000000`
+  - ascii: `0553421E4DB5096169688F9D9F965827`, `Get <TFTCurveTable row="Kills"/> kills with <img id="Icon.Glitterbomb"/> Hyperpop active.`
+- 2: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000003000000000000000000000000000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Tristana19_UnlockQuest (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (154 bytes)
+  - hex: `0005010300050000803f0005f5ffffff040000000000000000050100000005000000080000000001000000002f00000044415f5472697374616e6131395f556e6c6f636b51756573745f4d696c6573746f6e654465736372697074696f6e00330000007b56616c75657d2f7b526571756972656456616c75657d206b696c6c732077697468204879706572706f70206163746976650000000000`
+  - ascii: `DA_Tristana19_UnlockQuest_MilestoneDescription`, `{Value}/{RequiredValue} kills with Hyperpop active`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 10: PkgImport(pkg=0 -> /Set_19/Champions/Tristana/CT_Tristana19_Unlock)
+- 11: /Script/TFTAbility
+- 12: /Script/TFTData
+- 13: /Script/TFTQuest
+- 14: /Script/TFTTooltip
+- 15: /Script/TFTView
+- 16: Null
+- 17: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 18: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 19: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 20: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTQuestData <- /Script/TFTQuest
+- 24: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

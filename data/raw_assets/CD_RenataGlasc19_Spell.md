@@ -1,0 +1,81 @@
+# CD_RenataGlasc19_Spell
+
+## Exports
+- 0: CD_RenataGlasc19_Spell (110 bytes)
+  - hex: `000404030300000006000000000000000a0000000000000007000000000000000200000000050000000002000000060000000000000083c96e3f0a00000000000000fae0893e0100000080050102000000800502060000000000000000050a00000000000000ffffffff00000000`
+- 1: root (81 bytes)
+  - hex: `01070100000080070103000000090000000600000012000000110000000e0000000c0000000f0000000d0000000700000008000000070000000400000005000000060000000a0000000900000000000000`
+- 2: VO (22 bytes)
+  - hex: `02050100000010000000010000000b00000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 11: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d030000000800000000000000038007020168b8583e8007020168b8583e0500000000000000`
+- 12: RGIChronoAudioModule (57 bytes)
+  - hex: `0202020208020602070401030003010000000005e5ffffff0000000001a5e2323f050000008005020180070201bac73f3f0a00000000000000`
+- 13: TFTChronoModuleAnimation (63 bytes)
+  - hex: `010205021e0207040103efee6e3f00030000000000000000030000000000000000000000020000008005020100070101000000b54ac83b0400000000000000`
+- 14: TFTChronoModuleFacing (42 bytes)
+  - hex: `0102040206020704010314000000010400000080050201000701010000000000803f0600000000000000`
+- 15: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030400000000000000000301000000000515000000010380050201800502010b00000000000000`
+- 16: TFTChronoModuleSubmeshVisibility (52 bytes)
+  - hex: `82040b0207040103020100000002000000000000000100000080070201d8290e3e000701010000000000803f0700000000000000`
+- 17: TFTChronoModuleSubmeshVisibility (45 bytes)
+  - hex: `02021404010301000000090000000000000080070201d8290e3e000701010000000000803f0800000000000000`
+- 18: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000005000000000000000000000000000000`
+- 19: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 20: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoModuleFacing <- /Script/TFTChrono
+- 12: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 13: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 14: TFTProbabilityCondition <- /Script/TFTChrono
+- 15: TFTFaceTargetMovement <- /Script/TFTMovement
+- 16: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 17: /Script/GameplayTags
+- 18: /Script/RGIChronoAudioRuntime
+- 19: /Script/RGIChronoRuntime
+- 20: /Script/TFTAudio
+- 21: /Script/TFTChrono
+- 22: /Script/TFTMovement
+- 23: Null
+- 24: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: PkgImport(pkg=0 -> /Set_19/Champions/RenataGlasc/Chronos/Audio/A_sfx_Renata19_Spell_Cast_Cue)
+- 27: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 28: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 29: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 30: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 31: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 32: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 33: Default__TFTProbabilityCondition <- /Script/TFTChrono

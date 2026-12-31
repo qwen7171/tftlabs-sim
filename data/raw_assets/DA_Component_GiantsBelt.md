@@ -1,0 +1,95 @@
+# DA_Component_GiantsBelt
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (119 bytes)
+  - hex: `000300000000000100000000210000003241413331354431343834424246343844344131414241364535313732323034003e0000003c696d672069643d2269636f6e2e4865616c7468222f3e202b3c54465443757276655461626c6520726f773d224865616c7468222f3e204865616c74680000000000`
+  - ascii: `2AA315D1484BBF48D4A1ABA6E5172204`, `<img id="icon.Health"/> +<TFTCurveTable row="Health"/> Health`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003010000000000000005000000000000000000000000000000`
+- 8: IdentifierComponent (44 bytes)
+  - hex: `00051800000044415f436f6d706f6e656e745f4769616e747342656c74000003030000000000000000000000`
+  - ascii: `DA_Component_GiantsBelt`
+- 9: DA_Component_GiantsBelt (88 bytes)
+  - hex: `0202071a01020105010000000400000000000000060000000f000000090000000e000000080000001000000007000000120000000d00000003000000050000000b0000000c00000011000000010000000400000000000000`
+- 10: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 11: StatLineComponent (118 bytes)
+  - hex: `000300000000000100000000210000003134423033434535343534433039383142463141323339413536313136393337003d0000003c54465443757276655461626c6520726f773d224865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e0000000000`
+  - ascii: `14B03CE5454C0981BF1A239A56116937`, `<TFTCurveTable row="Health" icon="icon.Health" type="stat"/>`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (70 bytes)
+  - hex: `000300000000000100000000210000003044383245413130343836414244354541383937323838394241314534364346000d0000004769616e7427732042656c740000000000`
+  - ascii: `0D82EA10486ABD5EA8972889BA1E46CF`, `Giant's Belt`
+- 14: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 15: ShopComponent (26 bytes)
+  - hex: `0103010000000000000005000000000000000000000000000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Component_GiantsBelt/GE_Component_GiantsBelt_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 5: TFTCommentDataComponent <- /Script/TFTData
+- 6: TFTDescriptionDataComponent <- /Script/TFTData
+- 7: TFTIconDataComponent <- /Script/TFTData
+- 8: TFTIdentifierDataComponent <- /Script/TFTData
+- 9: TFTNameDataComponent <- /Script/TFTData
+- 10: TFTDragDataComponent <- /Script/TFTDrag
+- 11: TFTItemData <- /Script/TFTItem
+- 12: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 13: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 14: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 15: TFTShopDataComponent <- /Script/TFTShop
+- 16: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 19: PkgImport(pkg=0 -> /Item_Shared/Item/Component_GiantsBelt/GE_Component_GiantsBelt_Stats)
+- 20: Null
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTDamage
+- 24: /Script/TFTData
+- 25: /Script/TFTDrag
+- 26: /Script/TFTItem
+- 27: /Script/TFTShop
+- 28: /Script/TFTTarget
+- 29: /Script/TFTTooltip
+- 30: /Script/TFTView
+- 31: GameplayTag <- /Script/GameplayTags
+- 32: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 33: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 34: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTItemData <- /Script/TFTItem
+- 42: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

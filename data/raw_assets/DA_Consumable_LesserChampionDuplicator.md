@@ -1,0 +1,100 @@
+# DA_Consumable_LesserChampionDuplicator
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (186 bytes)
+  - hex: `0003000000000001000000002100000043434243393933433436454644373833303036314141424431433138353645440081000000557365206f6e206120332d636f7374206368616d70696f6e206f72206c65737320746f20637265617465206120312d7374617220636f7079206f6e20796f75722062656e63682e0d0a0d0a3c72756c65733e436f6e73756d61626c653a2054686973206974656d2064697361707065617273207768656e20757365642e3c2f3e0000000000`
+  - ascii: `CCBC993C46EFD7830061AABD1C1856ED`, `Use on a 3-cost champion or less to create a 1-star copy on your bench.`, `<rules>Consumable: This item disappears when used.</>`
+- 5: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 6: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003000000000000000008000000000000000000000000000000`
+- 7: IconComponent (26 bytes)
+  - hex: `000301000000000000000d000000000000000000000000000000`
+- 8: IdentifierComponent (59 bytes)
+  - hex: `00052700000044415f436f6e73756d61626c655f4c65737365724368616d70696f6e4475706c696361746f72000003090000000000000000000000`
+  - ascii: `DA_Consumable_LesserChampionDuplicator`
+- 9: DA_Consumable_LesserChampionDuplicator (185 bytes)
+  - hex: `02048402011a0102010501020000000a000000000000000b0000000000000002000000000901000000100000000200030e0000000000000002000000000000000400000000000000000000000009010000000f0000000100030e000000000000000c000000000000000c00000000000000000000000500000011000000090000000e000000080000001200000006000000140000000d00000002000000040000000b0000000c00000013000000010000000300000000000000`
+- 10: ItemEffectsComponent (6 bytes)
+  - hex: `030100000000`
+- 11: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (84 bytes)
+  - hex: `000300000000000100000000210000003644304641444134343441323138434437354646393742374434314334383236001b0000004c6573736572204368616d70696f6e204475706c696361746f720000000000`
+  - ascii: `6D0FADA444A218CD75FF97B7D41C4826`, `Lesser Champion Duplicator`
+- 14: TFTRemoveIfHasTagTargetRule (16 bytes)
+  - hex: `00030003030000000000000000000000`
+- 15: TFTRemoveIfNotInShopTiers (34 bytes)
+  - hex: `00030300000005000000000000000700000000000000060000000000000000000000`
+- 16: RichTextCurveTableComponent (6 bytes)
+  - hex: `030100000000`
+- 17: ShopComponent (129 bytes)
+  - hex: `0003000000000001000000002100000041304538374137413442324642383031413033373234413536343944434430360048000000557365206f6e206120332d636f7374206368616d70696f6e206f72206c65737320746f20637265617465206120312d7374617220636f7079206f6e20796f75722062656e63682e0000000000`
+  - ascii: `A0E87A7A4B2FB801A03724A5649DCD06`, `Use on a 3-cost champion or less to create a 1-star copy on your bench.`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 5: TFTCommentDataComponent <- /Script/TFTData
+- 6: TFTDescriptionDataComponent <- /Script/TFTData
+- 7: TFTIconDataComponent <- /Script/TFTData
+- 8: TFTIdentifierDataComponent <- /Script/TFTData
+- 9: TFTNameDataComponent <- /Script/TFTData
+- 10: TFTDragDataComponent <- /Script/TFTDrag
+- 11: TFTItemData <- /Script/TFTItem
+- 12: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 13: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 14: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 15: TFTShopDataComponent <- /Script/TFTShop
+- 16: TFTRemoveIfHasTagTargetRule <- /Script/TFTTarget
+- 17: TFTRemoveIfNotInShopTiers <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: /Script/GameplayTags
+- 21: /Script/TFTAbility
+- 22: /Script/TFTDamage
+- 23: /Script/TFTData
+- 24: /Script/TFTDrag
+- 25: /Script/TFTItem
+- 26: /Script/TFTShop
+- 27: /Script/TFTTarget
+- 28: /Script/TFTTooltip
+- 29: /Script/TFTView
+- 30: GameplayTag <- /Script/GameplayTags
+- 31: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 32: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 33: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 38: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: Default__TFTItemData <- /Script/TFTItem
+- 41: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: Default__TFTRemoveIfHasTagTargetRule <- /Script/TFTTarget
+- 46: Default__TFTRemoveIfNotInShopTiers <- /Script/TFTTarget
+- 47: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

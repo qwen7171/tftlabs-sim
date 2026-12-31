@@ -1,0 +1,10 @@
+# CT_TheGoldenDragon
+
+## Exports
+- 0: CT_TheGoldenDragon (98 bytes)
+  - hex: `00010000000003000000010100000000000000000b01010000000000803f00001644ffff7f7f04040000000000000000000b01010000000000803f9a99193effff7f7f04040200000000000000000b01010000000000803f0000803fffff7f7f0404`
+
+## Imports
+- 0: CurveTable <- /Script/Engine
+- 1: Default__CurveTable <- /Script/Engine
+- 2: /Script/Engine

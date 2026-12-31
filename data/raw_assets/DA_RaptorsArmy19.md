@@ -1,0 +1,51 @@
+# DA_RaptorsArmy19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000400000000000000`
+- 1: DA_RaptorsArmy19 (1610 bytes)
+  - hex(head): `00048106010201050401000000050000000000000005000000000d03000000000000000a000000000000000000000002000000000d0007060000004c6576656c00010000000e00000000000000fbfffffffbffffff03800b0100070000803f0005f5ffffff07000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000`
+  - ascii: `Level`, `HealthMax`, `Level`, `Level`, `Level`, `Level`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: TFTGameplayAbilityRef (186 bytes)
+  - hex: `000502000000000000000c000000000000000000000001000000030000000000000031ea123bb4c96a489db8b5969dc6c4db1200000000000000050000000000ffffffff457c411cc4e0664ea186d109a64c4f1210000000000000000d0000000000ffffffff51c122d78b9227438f4b93d6fc0ace530f000000000000000d00000000002e00000000079a99993e0000000000000000080000000000000000000000010000000000000009000000000000000000000000000000`
+- 4: ItemHolderDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 6: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: ChronoDef <- /Script/RGIChronoRuntime
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTLevelAttributes <- /Script/TFTActor
+- 5: TFTArmyData <- /Script/TFTArmy
+- 6: TFTDamageAttributes <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTItemHolderDataComponent <- /Script/TFTItem
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: PkgImport(pkg=0 -> /Set_19/Minions/CT_Minion19_Adjustments)
+- 11: /Script/GameplayAbilities
+- 12: /Script/GameplayTags
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTAbility
+- 15: /Script/TFTActor
+- 16: /Script/TFTArmy
+- 17: /Script/TFTDamage
+- 18: /Script/TFTData
+- 19: /Script/TFTItem
+- 20: /Script/TFTTooltip
+- 21: Null
+- 22: GameplayAttribute <- /Script/GameplayAbilities
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: AbilityComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 25: Default__TFTArmyData <- /Script/TFTArmy
+- 26: CommentComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 27: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 28: ItemHolderDataComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 29: TelemetryComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 30: TooltipComponent <- Default__TFTArmyData <- /Script/TFTArmy

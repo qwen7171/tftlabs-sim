@@ -1,0 +1,89 @@
+# DA_PandorasItemsIIPlusPlus
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: DA_PandorasItemsIIPlusPlus (135 bytes)
+  - hex: `0206050201100102010500000000000000000c00000000000000000000000003080000000000000001000000070000000000000001000000000501030000000a000000000000000b0000000000000009000000000000000b0000000d0000000a0000000f000000030000000900000005000000060000000e000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (230 bytes)
+  - hex: `00030000000000010000000021000000354534343631423134453443393738433745413138314132413531394442323900ad000000526f756e642073746172743a206974656d73206f6e20796f75722062656e6368206172652072616e646f6d697a65642e0d0a0d0a4761696e203c54465443757276655461626c6520726f773d224e756d6265724f66436f6d706f6e656e74734949222f3e2072616e646f6d20636f6d706f6e656e747320616e64203c54465443757276655461626c6520726f773d22476f6c64416d6f756e744949506c7573506c7573222f3e20676f6c642e0000000000`
+  - ascii: `5E4461B14E4C978C7EA181A2A519DB29`, `Round start: items on your bench are randomized.`, `Gain <TFTCurveTable row="NumberOfComponentsII"/> random components and <TFTCurveTable row="GoldAmountIIPlusPlus"/> gold.`
+- 6: TFTGameplayAbilityRef (110 bytes)
+  - hex: `0004010301000000000000001400000000000000000000000100000001000000deffffff6b93f5a757996848a9e86c1bdb64ed2e16000000000000000b00000000001000000000030005eeffffff1500000000000000010000006b93f5a757996848a9e86c1bdb64ed2e00000000`
+- 7: TFTGameplayAbilityRef (611 bytes)
+  - hex: `000401030500000000000000130000000000000000000000010000000c000000f7ffffff8ab62a77cde6d941979f6409a9651caf0f000000000000000d0000000000f0ffffff7651d075ed8ce7448a71de975926cfe319000000000000000d0000000000deffffff55ac53cb84210d4091b5b9532c0e5b941b000000000000000b000000000000000000faa49d6397a42449b72b7a51d98e78e72100000000000000010000000000ebffffffaa7d713f55704f40a0a6acc5aa76b32c1e000000000000000a00000000000000000094100eafbadef24ca84357184b667e7b2000000000000000010000000000ecffffff341e7796dbc0a246a07f0ed9f574d0f810000000000000000a0000000000f6ffffff5b0799ab2ec1a5419cb0d89a6b4bb1ed1d000000000000000c010100000000000000009a05d016e4c8f843bfade32cc5dc2c8d1200000000000000010000000000edffffffcfb61ca618ab084a978d7c4b429b08ca11000000000000000a0000000000ddffffffe30458e99158ba46b10a21ca5e771d5a1c000000000000000b00000000000000000075601257c1aad849a442e96706c10d571f000000000000000100000000004e0000008019300903000000000000000e000000000000000000000004000000000000000d00000000000000000000000005eeffffff1a000000000000000101010000000c00000003800701800503800301050000007651d075ed8ce7448a71de975926cfe38ab62a77cde6d941979f6409a9651caf55ac53cb84210d4091b5b9532c0e5b94faa49d6397a42449b72b7a51d98e78e75b0799ab2ec1a5419cb0d89a6b4bb1ed00000000`
+  - ascii: `}q?UpO@`, `Kf~{ `
+- 8: TagsComponent (26 bytes)
+  - hex: `0003020000000a00000000000000060000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003020000000000000022000000000000000000000000000000`
+- 10: IdentifierComponent (47 bytes)
+  - hex: `00051b00000044415f50616e646f7261734974656d734949506c7573506c7573000003170000000000000000000000`
+  - ascii: `DA_PandorasItemsIIPlusPlus`
+- 11: TFTItemTagDataTableFilter (18 bytes)
+  - hex: `010301000000180000000000000000000000`
+- 12: NameComponent (78 bytes)
+  - hex: `000300000000000100000000210000004644364546463537344435384531383345433930374641313042393233353132001500000050616e646f72612773204974656d732049492b2b0000000000`
+  - ascii: `FD6EFF574D58E183EC907FA10B923512`, `Pandora's Items II++`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDataTable <- /Script/TFTData
+- 9: TFTDataTableFilter <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTItemTagDataTableFilter <- /Script/TFTItem
+- 15: TFTLootData <- /Script/TFTLoot
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: PkgImport(pkg=0 -> /Item_Shared/Augment/PandorasItems/CT_PandorasItems)
+- 18: ETFTGrantContentDeliveryDestination <- /Script/TFTArmy
+- 19: ETFTGrantContentFallbackDeliveryPolicy <- /Script/TFTArmy
+- 20: ETFTDataTablePickStrategy <- /Script/TFTData
+- 21: Null
+- 22: /Script/Engine
+- 23: /Script/GameplayAbilities
+- 24: /Script/GameplayTags
+- 25: /Script/TFTAbility
+- 26: /Script/TFTArmy
+- 27: /Script/TFTAugment
+- 28: /Script/TFTDamage
+- 29: /Script/TFTData
+- 30: /Script/TFTItem
+- 31: /Script/TFTLoot
+- 32: /Script/TFTTooltip
+- 33: CurveTableRowHandle <- /Script/Engine
+- 34: ScalableFloat <- /Script/GameplayAbilities
+- 35: GameplayTag <- /Script/GameplayTags
+- 36: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: Default__TFTAugmentData <- /Script/TFTAugment
+- 38: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 43: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: Default__TFTItemTagDataTableFilter <- /Script/TFTItem
+- 47: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

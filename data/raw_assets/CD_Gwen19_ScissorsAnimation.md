@@ -1,0 +1,114 @@
+# CD_Gwen19_ScissorsAnimation
+
+## Exports
+- 0: CD_Gwen19_ScissorsAnimation (56 bytes)
+  - hex: `01020403020000000005000000000100000008000000000000003e3f29400100000080050101000000800502080000000000000000000000`
+  - ascii: `>?)@`
+- 1: root (120 bytes)
+  - hex: `010702000000800701030000000b00000080070104000000090000000a0000001800000012000000130000002700000011000000190000001a0000001400000015000000260000000a0000000b0000000c0000000e0000000a000000050000000700000009000000080000000d0000000600000000000000`
+- 2: This is only for chrono preview so we can align with gwen animations, but her animations are actually controlled elsewhere (26 bytes)
+  - hex: `0205020000001600000017000000010000000f00000000000000`
+- 3: You may be wondering what these actor movements are doing, well you see, *adjusts glasses*, we are using cursed technology here to tell the scissors to move to the new location in case fizzle protection has kicked in, but we have to put a slight Z offset otherwise it will immediate register itself as completed the movement, we start with a slow movement, and the closer we get to the time to deal damage the faster we'll move to the new position (38 bytes)
+  - hex: `0205050000001c0000001b0000001e0000001f0000001d000000010000001000000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 16: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b080376f5073f050000000700000000000000038007020186b7743f8007020186b7743f0700000000000000`
+- 17: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803884f513f020000000b000000000000000380070201c6b60f3f80070201c6b60f3f0e00000000000000`
+- 18: EventChronoModule (45 bytes)
+  - hex: `0002010204020202830b0803884f513f0300000006000000000000000380050201800502010a00000000000000`
+- 19: TFTChronoModuleAnimation (88 bytes)
+  - hex: `010205021e020704010205030f14d63e0002030203030100000000000000050000000000000000000000010381030101038103010800000080070201449cc132800702011ea4e93e0d000000010000000800000000000000`
+- 20: TFTChronoModuleAnimation (92 bytes)
+  - hex: `000405021e020704010204031614d63ea8aaaa3f00020302030301000000000000000500000000000000000000000103810301010381030108000000800702011ea4e93e80070201f76a4d3f0d000000010000000700000000000000`
+- 21: TFTChronoModuleAnimation (64 bytes)
+  - hex: `010404021d0208040103cdcc4c3f000302000300000000000000000400000000000000000000000180070201449cc13280070201eb42643e0f00000000000000`
+- 22: TFTChronoModuleAnimation (70 bytes)
+  - hex: `000684061b020804010302666626409a99894000030200030000000000000000040000000000000000000000010180070201eb42643e8007020108933b3f0f00000000000000`
+  - ascii: `ff&@`
+- 23: TFTChronoModuleHidden (34 bytes)
+  - hex: `0702070401030100000080070201449cc132800702014de2993c0c00000000000000`
+- 24: TFTChronoModuleMovement (46 bytes)
+  - hex: `0302820202021102070401030128000000010700000080070201454c213c800702016388ea3c0800000000000000`
+  - ascii: `EL!<`
+- 25: TFTChronoModuleMovement (74 bytes)
+  - hex: `0102010282020202110207040103010203000000000000000000000000000000000000000000409f4020000000010700000080070201651c343f8007020186b7743f0800000000000000`
+- 26: TFTChronoModuleMovement (68 bytes)
+  - hex: `01020102820202021904010301020300000000000000000000000000000000000000000000f03f210000000180070201b483d63e800702011ea4e93e1000000000000000`
+- 27: TFTChronoModuleMovement (68 bytes)
+  - hex: `0102010282020202190401030102030000000000000000000000000000000000000000000004402200000001800702017af2073f80070201c6b60f3f1000000000000000`
+- 28: TFTChronoModuleMovement (68 bytes)
+  - hex: `01020102820202021904010301020300000000000000000000000000000000000000000000e03f23000000018007020110d9823e80070201b483d63e1000000000000000`
+- 29: TFTChronoModuleMovement (68 bytes)
+  - hex: `01020102820202021904010301020300000000000000000000000000000000000000000000f83f2400000001800702011ea4e93e8007020189c4fc3e1000000000000000`
+- 30: TFTChronoModuleMovement (68 bytes)
+  - hex: `01020102820202021904010301020300000000000000000000000000000000000000000000004025000000018007020189c4fc3e800702017af2073f1000000000000000`
+- 31: TFTFixedSpeedMovement (10 bytes)
+  - hex: `000300803b4500000000`
+- 32: TFTFixedTimeMovement (7 bytes)
+  - hex: `80030100000000`
+- 33: TFTFixedTimeMovement (7 bytes)
+  - hex: `80030100000000`
+- 34: TFTFixedTimeMovement (7 bytes)
+  - hex: `80030100000000`
+- 35: TFTFixedTimeMovement (7 bytes)
+  - hex: `80030100000000`
+- 36: TFTFixedTimeMovement (7 bytes)
+  - hex: `80030100000000`
+- 37: TFTNiagaraChronoModule (95 bytes)
+  - hex: `05020202030207020704010301000303000000000000000a0000000000000000000000800502020204030000000000000000245383d0e4a840c0000000007e6382be010900000080070201c6b60f3f8007020159ee7d3f0600000000000000`
+- 38: TFTNiagaraChronoModule (68 bytes)
+  - hex: `050202020302070207040103010003020000000000000009000000000000000000000000030703010400000080070201449cc13280070201c51a433f0500000000000000`
+- 39: TFTTeleportMovement (7 bytes)
+  - hex: `81030100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoModuleHidden <- /Script/TFTChrono
+- 10: TFTChronoModuleMovement <- /Script/TFTChrono
+- 11: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 12: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 13: TFTFixedTimeMovement <- /Script/TFTMovement
+- 14: TFTTeleportMovement <- /Script/TFTMovement
+- 15: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 16: /Script/RGIChronoRuntime
+- 17: /Script/TFTChrono
+- 18: /Script/TFTMovement
+- 19: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 20: Default__TFTChronoModuleHidden <- /Script/TFTChrono
+- 21: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 22: Default__TFTFixedSpeedMovement <- /Script/TFTMovement
+- 23: Default__TFTFixedTimeMovement <- /Script/TFTMovement
+- 24: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 25: Default__TFTTeleportMovement <- /Script/TFTMovement

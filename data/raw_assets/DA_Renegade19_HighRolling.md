@@ -1,0 +1,96 @@
+# DA_Renegade19_HighRolling
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `0403020000000b0000000a00000000000000`
+- 1: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `010501cbffffff00000000`
+- 2: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007cbffffff050100000000`
+- 3: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007cbffffff050100000000`
+- 4: DA_Renegade19_HighRolling (399 bytes)
+  - hex: `010c01020310010201050000000000010000000021000000454334354545424334413537303030373631454230393836453638354542454200740000003c72756c65733e546f74616c2056616c7565204561726e65643a203c2f3e3c5446544174747269627574652061747472696275746549443d225446544175676d656e74417474726962757465732e537461636b22207374796c653d2272756c6573222f3e203c72756c65733e676f6c643c2f3e00010000000000000015000000000000000000000000031100000000000000020000000e000000000000001000000000000000010000008011c80100000002000000feffffff0000000080070180050380030103000000cbffffff0200000000070000000000000000030000000005010000001000000000000000010000000d0000000000000000070000000000000000040000000005010000000f00000000000000010000000d000000000000000e0000000f0000000d00000011000000060000000c000000080000000900000010000000010000000700000000000000`
+  - ascii: `EC45EEBC4A57000761EB0986E685EBEB`, `<rules>Total Value Earned: </><TFTAttribute attributeID="TFTAugmentAttributes.Stack" style="rules"/> <rules>gold</>`
+- 5: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 6: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 7: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 8: DescriptionComponent (233 bytes)
+  - hex: `00030000000000010000000021000000434332384642304234443633463642314341374442423941423131324531334400b000000052656e6567616465206b696c6c7320686176652061206368616e636520746f2064726f70206c6f6f742c207363616c696e67207769746820437269746963616c20537472696b65204368616e63652e205468652076616c7565206f6620746865206c6f6f7420676976656e2063616e20616c736f20637269746963616c6c7920737472696b652c206772616e74696e67206576656e206d6f7265206c6f6f742e204761696e206120516979616e612e0000000000`
+  - ascii: `CC28FB0B4D63F6B1CA7DBB9AB112E13D`, `Renegade kills have a chance to drop loot, scaling with Critical Strike Chance. The value of the loot given can also critically strike, granting even more loot. Gain a Qiyana.`
+- 9: TFTGameplayAbilityRef (121 bytes)
+  - hex: `000401030b000000000000001f00000000000000000000000100000001000000f3ffffff22928f9f48e19b46b7fb1d4ec39928171e000000000000000d0101000000001a00000000030100000000000000000000001700000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 10: TFTGameplayAbilityRef_BenchGrant (341 bytes)
+  - hex: `000509000000000000002000000000000000000000000100000004000000fdffffffc1933f3d8f54d94cacf29e67ef282b8714000000000000000d0000000000fdffffff69d745dc890d8948b06b9006a3ce388222000000000000000d0000000000eeffffff111dbd8a11e14a4c891db1ea185d379013000000000000000d0000000000eeffffff7997d90e37571441a61ee04e13e07ae412000000000000000d010100000000a600000000090100000000000000150000000000000000000000020000000000000016000000000000000000000008000000000000001d0000000000000000000000050000000300000000000000180000000000000000000000040000000000000019000000000000000000000005000000000000001a000000000000000000000006000000000000001b000000000000000000000007000000000000001c000000000000000000000000000000`
+- 11: TagsComponent (18 bytes)
+  - hex: `0003010000000c0000000000000000000000`
+- 12: IconComponent (26 bytes)
+  - hex: `00030a0000000000000023000000000000000000000000000000`
+- 13: IdentifierComponent (46 bytes)
+  - hex: `00051a00000044415f52656e656761646531395f48696768526f6c6c696e67000003210000000000000000000000`
+  - ascii: `DA_Renegade19_HighRolling`
+- 14: NameComponent (70 bytes)
+  - hex: `000300000000000100000000210000003633374535353134343935384338363932333245313641423438363338414543000d0000004869676820526f6c6c696e670000000000`
+  - ascii: `637E55144958C869232E16AB48638AEC`, `High Rolling`
+- 15: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 16: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Traits/Renegade/Augment/HighRolling/GA_Renegade19_HighRolling_Unit)
+- 1: PkgImport(pkg=2 -> /Set_19/Traits/Renegade/Augment/HighRolling/GE_Renegade19_HighRolling_Unit)
+- 2: CurveTable <- /Script/Engine
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 9: TFTAugmentData <- /Script/TFTAugment
+- 10: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 11: TFTCommentDataComponent <- /Script/TFTData
+- 12: TFTData <- /Script/TFTData
+- 13: TFTDescriptionDataComponent <- /Script/TFTData
+- 14: TFTIconDataComponent <- /Script/TFTData
+- 15: TFTIdentifierDataComponent <- /Script/TFTData
+- 16: TFTNameDataComponent <- /Script/TFTData
+- 17: TFTLootData <- /Script/TFTLoot
+- 18: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: PkgImport(pkg=2 -> /Set_19/Traits/Renegade/Augment/HighRolling/GE_Renegade19_HighRolling_Unit)
+- 21: PkgImport(pkg=2 -> /Set_19/Traits/Renegade/Augment/HighRolling/GE_Renegade19_HighRolling_Unit)
+- 22: /Script/Engine
+- 23: /Script/GameplayTags
+- 24: /Script/TFTAbility
+- 25: /Script/TFTArmy
+- 26: /Script/TFTAugment
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTLoot
+- 30: /Script/TFTTarget
+- 31: /Script/TFTTooltip
+- 32: Null
+- 33: Null
+- 34: Null
+- 35: GameplayTag <- /Script/GameplayTags
+- 36: PkgImport(pkg=2 -> /Set_19/Traits/Renegade/Augment/HighRolling/GE_Renegade19_HighRolling_Unit)
+- 37: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 39: Default__TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 40: Default__TFTAugmentData <- /Script/TFTAugment
+- 41: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 46: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 52: PkgImport(pkg=0 -> /Set_19/Traits/Renegade/Trait/DA_Renegade19)

@@ -1,0 +1,124 @@
+# DA_Renegade19_Emblem
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddCarouselUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: EmblemSelf_Ability (6 bytes)
+  - hex: `030100000000`
+- 3: CalcComponent (726 bytes)
+  - hex: `0005040000008009020007100000004475726162696c69747943616c633100010000000a00000000000000f9fffffff9ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000a00000000000000f9fffffff9ffffff800b010007000080bf0005e6ffffff0c000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000f9fffffff9ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000f9fffffff9ffffff800b0100070000803f0005e6ffffff0b000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301030000000000000006000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`, `AttackSpeedCalc1`, `AttackSpeedCalc1`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (302 bytes)
+  - hex: `00030000000000010000000021000000333836323039324534464245443145354435323936413834384545363632443900f500000054686520686f6c646572206761696e73207468652052656e65676164652074726169742e0d0a0d0a437269746963616c20537472696b657320686176652061203c54465443757276655461626c6520726f773d22456d706f77657265644372697444616d6167654368616e63652220666f726d61743d2270657263656e74222f3e206368616e636520746f206465616c203c54465443757276655461626c6520726f773d22456d706f77657265644164646974696f6e616c4372697444616d6167652220666f726d61743d2270657263656e74222f3e20626f6e757320437269746963616c20537472696b652044616d6167652e0000000000`
+  - ascii: `3862092E4FBED1E5D5296A848EE662D9`, `The holder gains the Renegade trait.`, `Critical Strikes have a <TFTCurveTable row="EmpoweredCritDamageChance" format="percent"/> chance to deal <TFTCurveTable row="EmpoweredAdditionalCritDamage" format="percent"/> bonus Critical Strike Damage.`
+- 7: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000010000000000000000000000000000000`
+- 9: IdentifierComponent (41 bytes)
+  - hex: `00051500000044415f52656e656761646531395f456d626c656d0000030d0000000000000000000000`
+  - ascii: `DA_Renegade19_Emblem`
+- 10: DA_Renegade19_Emblem (191 bytes)
+  - hex: `0206051a01020105020000000e000000000000000f00000000000000010000000009020000001000000002000000020003110000000000000004000000000000000700000000000000000000000100000000050000000000000000080000000000000000000000010000000000000009000000000000000000000007000000110000000a0000000f000000090000001200000008000000140000000e00000004000000060000000c0000000d00000013000000010000000500000000000000`
+- 11: ItemEffectsComponent (40 bytes)
+  - hex: `000302000000800704fdffffff0100000015000000800704feffffff010000000300000000000000`
+- 12: StatLineComponent (149 bytes)
+  - hex: `000300000000000100000000210000004139444533324631343842414343394538343839303541414531413632353531005c0000003c54465443757276655461626c6520726f773d22456d626c656d437269744368616e6365222069636f6e3d2269636f6e2e437269744368616e63652220666f726d61743d2270657263656e742220747970653d2273746174222f3e0000000000`
+  - ascii: `A9DE32F148BACC9E848905AAE1A62551`, `<TFTCurveTable row="EmblemCritChance" icon="icon.CritChance" format="percent" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (73 bytes)
+  - hex: `000300000000000100000000210000003938443146354146343537304630413646433942314642303636334232373132001000000052656e656761646520456d626c656d0000000000`
+  - ascii: `98D1F5AF4570F0A6FC9B1FB0663B2712`, `Renegade Emblem`
+- 15: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `0003baffffff00000000`
+- 16: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000006000000000000000000000000000000`
+- 17: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 20: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=4 -> /Set_19/Traits/Renegade/Emblem/GA_Renegade19_Emblem)
+- 1: PkgImport(pkg=1 -> /Set_19/Traits/Renegade/Emblem/GE_Renegade19_Emblem_Ability)
+- 2: PkgImport(pkg=3 -> /Set_19/Traits/Renegade/Emblem/GE_Renegade_Emblem)
+- 3: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTCalculationAttributes <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTDragDataComponent <- /Script/TFTDrag
+- 15: TFTItemData <- /Script/TFTItem
+- 16: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 17: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 18: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 19: TFTShopDataComponent <- /Script/TFTShop
+- 20: TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 21: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 22: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 23: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 24: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 25: PkgImport(pkg=5 -> /Set_19/Traits/Renegade/Emblem/CT_Renegade19_Emblem)
+- 26: PkgImport(pkg=1 -> /Set_19/Traits/Renegade/Emblem/GE_Renegade19_Emblem_Ability)
+- 27: PkgImport(pkg=1 -> /Set_19/Traits/Renegade/Emblem/GE_Renegade19_Emblem_Ability)
+- 28: PkgImport(pkg=3 -> /Set_19/Traits/Renegade/Emblem/GE_Renegade_Emblem)
+- 29: /Script/GameplayAbilities
+- 30: /Script/GameplayTags
+- 31: /Script/TFTAbility
+- 32: /Script/TFTDamage
+- 33: /Script/TFTData
+- 34: /Script/TFTDrag
+- 35: /Script/TFTItem
+- 36: /Script/TFTShop
+- 37: /Script/TFTTarget
+- 38: /Script/TFTTooltip
+- 39: /Script/TFTView
+- 40: Null
+- 41: Null
+- 42: Null
+- 43: Null
+- 44: Null
+- 45: Null
+- 46: GameplayAttribute <- /Script/GameplayAbilities
+- 47: GameplayTag <- /Script/GameplayTags
+- 48: PkgImport(pkg=1 -> /Set_19/Traits/Renegade/Emblem/GE_Renegade19_Emblem_Ability)
+- 49: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 51: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 52: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: Default__TFTItemData <- /Script/TFTItem
+- 60: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 63: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 64: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 65: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 66: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 67: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 68: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 69: PkgImport(pkg=0 -> /Set_19/Traits/Renegade/Trait/DA_Renegade19)
+- 70: PkgImport(pkg=3 -> /Set_19/Traits/Renegade/Emblem/GE_Renegade_Emblem)
+- 71: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)

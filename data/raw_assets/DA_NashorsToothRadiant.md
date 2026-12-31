@@ -1,0 +1,107 @@
+# DA_NashorsToothRadiant
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (382 bytes)
+  - hex: `00050200000080090200070d00000047656e6572696343616c633100010000000700000000000000fbfffffffbffffff800b0100070000803f0005e9ffffff0b000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070d00000047656e6572696343616c633100010000000700000000000000fbfffffffbffffff800b0100070000803f0005e9ffffff0c000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301010000000000000004000000000000000000000000000000`
+  - ascii: `GenericCalc1`, `GenericCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (316 bytes)
+  - hex: `000300000000000100000000210000004434423345314330444631353745373144453930394433304446313537453731000301000041747461636b73206772616e74203c54465443757276655461626c6520726f773d224d616e6150657241747461636b22207374796c653d22636f6c6f7252616469616e74222f3e20626f6e7573204d616e612c20696e6372656173656420746f203c5446544174747269627574652061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6331222066616c6c6261636b526f773d2244656661756c745f43726974426f6e75732220707265636973696f6e3d223022207374796c653d22636f6c6f7252616469616e74222f3e206966207468657920637269746963616c6c7920737472696b652e0000000000`
+  - ascii: `D4B3E1C0DF157E71DE909D30DF157E71`, `Attacks grant <TFTCurveTable row="ManaPerAttack" style="colorRadiant"/> bonus Mana, increased to <TFTAttribute attributeID="TFTCalculationAttributes.GenericCalc1" fallbackRow="Default_CritBonus" precision="0" style="colorRadiant"/> if they critically strike.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010300000000000000000500000000000000000000000100000001000000feffffffd1fe2bd11312944ba7a1ce436cae7ebb0e000000000000000f0000000000160000000003020000000000000006000000000000000000000001000000d1fe2bd11312944ba7a1ce436cae7ebb00000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000303000000000000000d000000000000000000000000000000`
+- 9: IdentifierComponent (43 bytes)
+  - hex: `00051700000044415f4e6173686f7273546f6f746852616469616e74000003080000000000000000000000`
+  - ascii: `DA_NashorsToothRadiant`
+- 10: DA_NashorsToothRadiant (96 bytes)
+  - hex: `0202071a01020105020000000a00000000000000090000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (384 bytes)
+  - hex: `00030000000000010000000021000000323038343142384534383731314339374145453936374142313637453142373200470100003c54465443757276655461626c6520726f773d224865616c746842617365222069636f6e3d2249636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224162696c697479506f77657242617365222069636f6e3d2249636f6e2e41502220666f726d61743d2270657263656e742220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d2241747461636b537065656442617365222069636f6e3d2249636f6e2e41532220666f726d61743d2270657263656e744d696e75734f6e652220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22437269744368616e6365222069636f6e3d2269636f6e2e437269746368616e63652220666f726d61743d2270657263656e742220747970653d2273746174222f3e200000000000`
+  - ascii: `20841B8E48711C97AEE967AB167E1B72`, `<TFTCurveTable row="HealthBase" icon="Icon.Health" type="stat"/> <TFTCurveTable row="AbilityPowerBase" icon="Icon.AP" format="percent" type="stat"/> <TFTCurveTable row="AttackSpeedBase" icon="Icon.AS" format="percentMinusOne" type="stat"/> <TFTCurveTable row="CritChance" icon="icon.Critchance" format="percent" type="stat"/> `
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (80 bytes)
+  - hex: `000300000000000100000000210000004432374345373343344231374630384538464641333842443630333932414234001700000052616469616e74204e6173686f72277320546f6f74680000000000`
+  - ascii: `D27CE73C4B17F08E8FFA38BD60392AB4`, `Radiant Nashor's Tooth`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 16: ShopComponent (72 bytes)
+  - hex: `000300000000000100000000210000003943333535413738344538373545384335443435363639333545364434353737000f00000072616469616e74206e6173686f720000000000`
+  - ascii: `9C355A784E875E8C5D4566935E6D4577`, `radiant nashor`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Item_Shared/Item/NashorsTooth/Radiant/GE_NashorsToothRadiant_Stats)
+- 1: GameplayEffect <- /Script/GameplayAbilities
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTCalculationAttributes <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTDragDataComponent <- /Script/TFTDrag
+- 14: TFTItemData <- /Script/TFTItem
+- 15: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 16: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 17: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 18: TFTShopDataComponent <- /Script/TFTShop
+- 19: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/NashorsTooth/Radiant/CT_NashorsToothRadiant)
+- 23: PkgImport(pkg=1 -> /Item_Shared/Item/NashorsTooth/Radiant/GE_NashorsToothRadiant_Stats)
+- 24: Null
+- 25: Null
+- 26: /Script/GameplayAbilities
+- 27: /Script/GameplayTags
+- 28: /Script/TFTAbility
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTDrag
+- 32: /Script/TFTItem
+- 33: /Script/TFTShop
+- 34: /Script/TFTTarget
+- 35: /Script/TFTTooltip
+- 36: /Script/TFTView
+- 37: GameplayAttribute <- /Script/GameplayAbilities
+- 38: GameplayTag <- /Script/GameplayTags
+- 39: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 41: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 47: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: Default__TFTItemData <- /Script/TFTItem
+- 50: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

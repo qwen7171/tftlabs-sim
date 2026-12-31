@@ -1,0 +1,61 @@
+# CD_Heartsteel19_PrismaticJumpIn
+
+## Exports
+- 0: CD_Heartsteel19_PrismaticJumpIn (110 bytes)
+  - hex: `000404030300000004000000000000000600000000000000050000000000000002000000000500000000020000000400000000000000cdcccc3e0600000000000000cccccc3e0100000080050102000000800502040000000000000000050600000000000000ffffffff00000000`
+- 1: root (54 bytes)
+  - hex: `0205050000000b0000000e0000000c0000000a0000000900000005000000040000000500000006000000070000000800000000000000`
+- 2: ChronoPreviewActorProviderDefault (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 8: RGIChronoAudioModule (53 bytes)
+  - hex: `02020b020602070401030003010000000005ebffffff00000000cccc4c3f0400000080050201000501010000000800000000000000`
+- 9: TFTChronoModuleHidden (37 bytes)
+  - hex: `070406040103030000000100050101000000000701010000000000803f0700000000000000`
+- 10: TFTChronoModuleMovement (41 bytes)
+  - hex: `010201021f040103010308000000000000000d00000080050201000501010000000400000000000000`
+- 11: TFTChronoModuleMovement (82 bytes)
+  - hex: `01020102050288020804060401030100020103000301000000000000000000000000000000000000000000407fc00f00000001020000000100050101000000000701010000000000803f0600000000000000`
+- 12: TFTFixedTimeWithHeightMovement (11 bytes)
+  - hex: `8005020000964300000000`
+- 13: TFTNiagaraChronoModule (70 bytes)
+  - hex: `08020302070207040103000301000000000000000700000000000000000000000003010205030300000000000000010100000080050201000501010000000500000000000000`
+- 14: TFTTeleportMovement (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoPreviewActorProviderDefault <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoPreviewActorProviderDefault <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: TFTChronoModuleHidden <- /Script/TFTChrono
+- 10: TFTChronoModuleMovement <- /Script/TFTChrono
+- 11: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 12: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 13: TFTTeleportMovement <- /Script/TFTMovement
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: /Script/TFTMovement
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: PkgImport(pkg=0 -> /Set_19/Traits/Heartsteel/Trait/PrismaticEffect/Audio/A_sfx_Heartsteel19_Prismatic_JumpIn_Cue)
+- 21: Default__TFTChronoModuleHidden <- /Script/TFTChrono
+- 22: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 23: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 24: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 25: Default__TFTTeleportMovement <- /Script/TFTMovement

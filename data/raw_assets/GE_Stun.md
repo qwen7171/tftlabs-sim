@@ -1,0 +1,53 @@
+# GE_Stun
+
+## Exports
+- 0: AssetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000080000000000000001000000080000000000000000000000`
+- 1: BlockAbilityTagsGameplayEffectComponent (80 bytes)
+  - hex: `0003000504000000020000000000000003000000000000000500000000000000060000000000000004000000020000000000000003000000000000000500000000000000060000000000000000000000`
+- 2: GE_Stun_C (104 bytes)
+  - hex: `140100000000f4ffffff000000000000000000000000000000000000000000008400fbffffff09000000000000000000000000000000000000000a0000000000000001000000040000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 3: Default__GE_Stun_C (234 bytes)
+  - hex: `0004120c0502050302000203030301030003070000000000000000050100000008000000000000000100000008000000000000000005010000000800000000000000010000000800000000000000000504000000020000000000000003000000000000000500000000000000060000000000000004000000020000000000000003000000000000000500000000000000060000000000000000030100000004000000000000000103010000000100000000000000000301000000010000000000000001000000070000000800000002000000050000000700000009000000060000000100000000000000`
+- 4: TargetTagRequirementsGameplayEffectComponent (48 bytes)
+  - hex: `000701030100000001000000000000000003010000000400000000000000000301000000010000000000000000000000`
+- 5: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000080000000000000001000000080000000000000000000000`
+- 6: TFTCancelAbilitiesWithTagEffectComponent (18 bytes)
+  - hex: `000301000000020000000000000000000000`
+- 7: TFTChronoEffectComponent (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 8: TFTRestrictToPhaseGameplayEffectComponent (13 bytes)
+  - hex: `00020103000200000900000000`
+
+## Imports
+- 0: Default__AssetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 1: Default__BlockAbilityTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 2: Default__BlueprintGeneratedClass <- /Script/Engine
+- 3: PkgImport(pkg=0 -> /Set_Shared/Debuff/CD_Stun)
+- 4: Object <- /Script/CoreUObject
+- 5: BlueprintGeneratedClass <- /Script/Engine
+- 6: AssetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 7: BlockAbilityTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 8: TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 9: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 10: TFTCancelAbilitiesWithTagEffectComponent <- /Script/TFTAbility
+- 11: TFTGameplayEffect <- /Script/TFTAbility
+- 12: TFTChronoEffectComponent <- /Script/TFTChrono
+- 13: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 14: /Script/CoreUObject
+- 15: /Script/Engine
+- 16: /Script/GameplayAbilities
+- 17: /Script/GameplayTags
+- 18: /Script/TFTAbility
+- 19: /Script/TFTChrono
+- 20: /Script/TFTRound
+- 21: Null
+- 22: GameplayTag <- /Script/GameplayTags
+- 23: Default__TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 24: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 25: Default__TFTCancelAbilitiesWithTagEffectComponent <- /Script/TFTAbility
+- 26: Default__TFTChronoEffectComponent <- /Script/TFTChrono
+- 27: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 28: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound

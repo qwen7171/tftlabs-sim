@@ -1,0 +1,77 @@
+# CD_Jhin19_ViolinAttack
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e6ffffff00000000`
+- 1: CD_Jhin19_ViolinAttack (64 bytes)
+  - hex: `01020405030000000005000000000100000008000000000000006c1c003f01000000800501010000008005020800000000000000010000000400000000000000`
+- 2: root (62 bytes)
+  - hex: `0205060000000d0000000b0000000f0000000c0000000e0000001300000006000000050000000800000006000000090000000a0000000700000000000000`
+- 3: ChronoParameterDefComponent (65 bytes)
+  - hex: `00030100000080112a0a0000000000000000803b450000803f0000803f0000803f0000803f0c000000000000000c00000000000000000000000000000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003eeffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 10: EventChronoModule (45 bytes)
+  - hex: `0002010204020202830b0803cccccc3d0100000010000000000000000380050201800502010800000000000000`
+- 11: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d0300000009000000000000000380070201cdb17c3f80070201cdb17c3f0900000000000000`
+- 12: TFTChronoModuleAnimation (84 bytes)
+  - hex: `00048506020221040103027d610b3ecdcc4c3f0002030300000000000000000500000000000000000000000103810301010100000080090a010000000ad7233c80050201800702010000803f0500000000000000`
+- 13: TFTChronoModuleFacing (39 bytes)
+  - hex: `0102040206020704010311000000010400000080050201800702010000803f0a00000000000000`
+- 14: TFTChronoModuleProjectile (268 bytes)
+  - hex: `020402020b020102070401030105120000000300000000000000000069c0000000000000000000000000000000000103060000000000000001020e068102010202030111000000000000000003000000000000000000000000000000800000000000000000000000000000f03f0102000000000000000d00000000000000000000000006050304000000000000000b000000000000000000000002000000000000000d0000000000000000000000010f00000000000000120000000100000080090c2600000050726f6a656374696c65446174612e4d6f76656d656e744d6f64652e4d6f76655370656564000a000000000000000200000080050201800702010000803f0600000000000000`
+  - ascii: `ProjectileData.MovementMode.MoveSpeed`
+- 15: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 16: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 17: TFTFixedSpeedMovement (10 bytes)
+  - hex: `000300803b4500000000`
+- 18: TFTNiagaraChronoModule (119 bytes)
+  - hex: `08020302070207040103000303000000000000000e0000000000000000000000000301060303120000000300000000000000000042408061484a0abf9a3e161d64aeda7390bdf8c1631adca5dcb50000000000806640fdc1631adca56c3c010500000080050201800702010000803f0700000000000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: ChronoGroup <- /Script/RGIChronoRuntime
+- 8: ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 9: ChronoTrack <- /Script/RGIChronoRuntime
+- 10: EventChronoModule <- /Script/RGIChronoRuntime
+- 11: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 12: TFTChronoModuleFacing <- /Script/TFTChrono
+- 13: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 14: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 15: TFTFaceTargetMovement <- /Script/TFTMovement
+- 16: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 17: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 18: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 19: /Script/Engine
+- 20: /Script/RGIChronoRuntime
+- 21: /Script/TFTChrono
+- 22: /Script/TFTMovement
+- 23: /Script/TFTProjectile
+- 24: Null
+- 25: PkgImport(pkg=0 -> /Set_19/Champions/Jhin/Chronos/Audio/A_sfx_Jhin19_ViolinAttack_Cast_Cue)
+- 26: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 27: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 28: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 29: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 30: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 31: Default__TFTFixedSpeedMovement <- /Script/TFTMovement
+- 32: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

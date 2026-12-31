@@ -1,0 +1,23 @@
+# CD_MeleeRangeExtender
+
+## Exports
+- 0: CD_MeleeRangeExtender (56 bytes)
+  - hex: `0102040302000000000500000000010000000400000000000000cdcc4c3e0100000080050101000000800502040000000000000000000000`
+- 1: root (22 bytes)
+  - hex: `02050100000004000000010000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 3: TFTNiagaraChronoModule (167 bytes)
+  - hex: `0002070203020f04010302000000000501000000000000008013ec01000702018003010300000000000000000000000000f03f000000000000f03f000000000000f03f000502000000000000008013ec01000701018003010300000000000000000000000000f03f000000000000f03f000000000000f03f00030000000000000000050000000000000000000000000307030180050201800702010000803f0300000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 7: /Script/RGIChronoRuntime
+- 8: /Script/TFTChrono
+- 9: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

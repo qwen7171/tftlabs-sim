@@ -1,0 +1,11 @@
+# T_Gnar19_SpellIcon
+
+## Exports
+- 0: T_Gnar19_SpellIcon (2977 bytes)
+  - hex(head): `0404090340000000400000002ee6457a7a6fa648b9ad1a4897dadcf52b000000000500050001000000010000000100000000000000640b000000000000000000000000000000000000000000004000000040000000010000000800000050465f445854310000000000070000000000000025924130aaa28309e2a94271fdafab0a85cbe2a1a5253535e4dba3b25f7ae880a0dbc3ba55ffab0a80d3c2bad5bf0a0001e4e2c255ffaa0a03ece3c255ffaa00e8f4e4cad5ad2a0046ec04d35f5ef8a884db22ba7e7a787862ca8199577feaa044db6099d5250b02e3ca21c26a78785e00c22081a8e87a5aa1a100795755fd3f64a2c22805273f9e46e402b2555ffb`
+  - ascii: `Ezzo`, `PF_DXT1`, `~zxxb`, `jxx^`, `~~zx`, `TWUk`, `UUUT`, `8UW\X`, `b7%}`, ``@pUUU`, `bpxx`, `@8WX``, `pccb`, `qu]}`, ` `@XU`, `issrb`, `|H9fT\r`, `---%`, `PXUU`, `@XU^xx`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

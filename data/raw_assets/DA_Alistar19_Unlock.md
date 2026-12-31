@@ -1,0 +1,62 @@
+# DA_Alistar19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (103 bytes)
+  - hex: `0003080000000001000000002000000044415f416c697374617231395f556e6c6f636b5f4465736372697074696f6e002f0000004120436861696e205665737420657175697070656420746f206120436173746572206f72204d61726b736d616e2e0000000000`
+  - ascii: `DA_Alistar19_Unlock_Description`, `A Chain Vest equipped to a Caster or Marksman.`
+- 2: TFTGameplayAbilityRef (348 bytes)
+  - hex: `0004010303000000000000000900000000000000000000000100000005000000f8ffffff7f19fc0cb39c6842b68cedec03d1314a10000000000000000d0000000000f9ffffff305dc30f9d401441ac576e140fdecb5104000000000000000d0000000000e8ffffff2a7196e09fb0a44fb37d19a1877bf4a108000000000000000b0000000000f5ffffff6078531915307d4caa5eb95115cd94290d000000000000000d0000000000e8ffffff03b1ee38207ac445b81de95971f334530c000000000000000b000000000056000000000b02000000000000000600000000000000000000000000000000000000070000000000000000000000000000000a000000000000000a0000000000000000000000020000000e000000000000000f00000000000000030000007f19fc0cb39c6842b68cedec03d1314a305dc30f9d401441ac576e140fdecb5103b1ee38207ac445b81de95971f3345300000000`
+  - ascii: `1J0]`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Alistar19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (165 bytes)
+  - hex: `0005010300050000803f0005f3ffffff0b0000000000000000050100000001000000080000000001000000002900000044415f416c697374617231395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e00440000007b56616c75657d2f7b526571756972656456616c75657d20436861696e205665737420657175697070656420746f206120436173746572206f72204d61726b736d616e0000000000`
+  - ascii: `DA_Alistar19_Unlock_MilestoneDescription`, `{Value}/{RequiredValue} Chain Vest equipped to a Caster or Marksman`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000005000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTItemData <- /Script/TFTItem
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTTraitData <- /Script/TFTTrait
+- 11: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 12: PkgImport(pkg=0 -> /Set_19/Champions/Alistar/CT_Alistar19_UnlockCurve)
+- 13: /Script/GameplayTags
+- 14: /Script/TFTAbility
+- 15: /Script/TFTData
+- 16: /Script/TFTItem
+- 17: /Script/TFTQuest
+- 18: /Script/TFTTooltip
+- 19: /Script/TFTTrait
+- 20: /Script/TFTView
+- 21: Null
+- 22: GameplayTag <- /Script/GameplayTags
+- 23: GameplayTagContainer <- /Script/GameplayTags
+- 24: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 27: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: Default__TFTQuestData <- /Script/TFTQuest
+- 31: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 32: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 33: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

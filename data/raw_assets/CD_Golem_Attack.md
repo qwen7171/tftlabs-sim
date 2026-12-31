@@ -1,0 +1,69 @@
+# CD_Golem_Attack
+
+## Exports
+- 0: CD_Golem_Attack (59 bytes)
+  - hex: `010204030200000000050000000001000000070000000000000021220240010000008005010100000000050700000000000000ffffffff00000000`
+- 1: root (49 bytes)
+  - hex: `010701000000800701030000000c000000020000000e0000000f000000030000000c0000000b0000000d00000000000000`
+- 2: AttackGroup (59 bytes)
+  - hex: `0004010300030100000000051400000001020000008007010400000006000000800701050000000700000002000000060000000700000000000000`
+- 3: CritAttack (37 bytes)
+  - hex: `00020105000301000000000513000000010100000010000000010000000800000000000000`
+- 4: SequentialAttack (45 bytes)
+  - hex: `000201050003010000000005150000000102000000120000001100000002000000090000000a00000000000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 13: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d044a03f0100000008000000000000000380070201dc118e3e80070201dc118e3e0b00000000000000`
+- 14: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d0200000009000000000000000380070201654a4a3f80070201654a4a3f0d00000000000000`
+  - ascii: `eJJ?`, `eJJ?`
+- 15: TFTChronoModuleAnimation (54 bytes)
+  - hex: `0102050226040103222202400003020000000000000005000000000000000000000080050201800702010000803f0800000000000000`
+- 16: TFTChronoModuleAnimation (60 bytes)
+  - hex: `010205021e020704010322220240000301000000000000000400000000000000000000000100000080050201800702010000803f0a00000000000000`
+- 17: TFTChronoModuleAnimation (54 bytes)
+  - hex: `0102050226040103222202400003000000000000000003000000000000000000000080050201800702010000803f0900000000000000`
+- 18: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000060000000000000000000000`
+- 19: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 20: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoTagCondition <- /Script/TFTChrono
+- 10: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 11: TFTSequenceCondition <- /Script/TFTChrono
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: /Script/GameplayTags
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTChrono
+- 16: GameplayTag <- /Script/GameplayTags
+- 17: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 18: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 19: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 20: Default__TFTSequenceCondition <- /Script/TFTChrono

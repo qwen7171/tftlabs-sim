@@ -1,0 +1,57 @@
+# CD_LeeSin19_Dash
+
+## Exports
+- 0: CD_LeeSin19_Dash (56 bytes)
+  - hex: `0102040302000000000500000000010000000800000000000000a81a0d3f0100000080050101000000800502080000000000000000000000`
+- 1: root (46 bytes)
+  - hex: `02050400000009000000080000000a00000007000000040000000400000006000000030000000500000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ebffffff00000000a81a0d3f0300000080050201800702010000803f0500000000000000`
+- 7: TFTChronoModuleAnimation (60 bytes)
+  - hex: `010205021e02070401038988083f000300000000000000000400000000000000000000000100000080050201800702010000803f0600000000000000`
+- 8: TFTChronoModuleGameplayTag (38 bytes)
+  - hex: `00021204010301000000050000000000000080050201800702010000803f0400000000000000`
+- 9: TFTChronoModuleMovement (61 bytes)
+  - hex: `03020502020401040a02070401030d000000010108000000000000000103000000000000000200000080050201800702010000803f0300000000000000`
+- 10: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 11: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 12: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030080bb4400000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 9: TFTChronoModuleMovement <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 12: /Script/GameplayTags
+- 13: /Script/RGIChronoAudioRuntime
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTChrono
+- 16: /Script/TFTMovement
+- 17: Null
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: GameplayTag <- /Script/GameplayTags
+- 20: PkgImport(pkg=0 -> /Set_19/Champions/LeeSin/Audio/A_sfx_LeeSin19_Spell_Dash_Cast_Cue)
+- 21: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 22: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 23: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 24: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 25: Default__TFTFixedSpeedMovement <- /Script/TFTMovement

@@ -1,0 +1,51 @@
+# DA_Round_Carousel
+
+## Exports
+- 0: BP_RoundIcon_Carousel_C (10 bytes)
+  - hex: `0803ffffffff00000000`
+- 1: ArmyDataComponent (6 bytes)
+  - hex: `030100000000`
+- 2: TFTDisableShopRoundModifier (6 bytes)
+  - hex: `000100000000`
+- 3: TFTItemTagDataTableFilter (30 bytes)
+  - hex: `000501000000060000000000000001000000070000000000000000000000`
+- 4: TFTLootItemPoolRoundModifier (20 bytes)
+  - hex: `0003010000000005040000000100000000000000`
+- 5: PhasesDataComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 6: TFTPhaseViewStateRoundModifier (68 bytes)
+  - hex: `0003000000000300000004000000000000000003090000000000000003000000000000000003090000000000000005000000000000000003090000000000000000000000`
+- 7: DA_Round_Carousel (125 bytes)
+  - hex: `00060102010201070103000000050000000300000007000000010000000000000000010000000021000000364633334445374634443246444333414341333835334137313344433031464500090000004361726f7573656c00010000000000000008000000000000000000000006000000020000000900000000000000`
+  - ascii: `6F33DE7F4D2FDC3ACA3853A713DC01FE`, `Carousel`
+- 8: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_Shared/Rounds/Icons/Carousel/BP_RoundIcon_Carousel)
+- 1: PkgImport(pkg=0 -> /Set_Shared/Rounds/Icons/Carousel/BP_RoundIcon_Carousel)
+- 2: TFTArmyDataComponent <- /Script/TFTArmy
+- 3: TFTItemTagDataTableFilter <- /Script/TFTItem
+- 4: TFTLootItemPoolRoundModifier <- /Script/TFTLoot
+- 5: TFTPhaseDataComponent <- /Script/TFTRound
+- 6: TFTPhaseViewStateRoundModifier <- /Script/TFTRound
+- 7: TFTRoundData <- /Script/TFTRound
+- 8: TFTDisableShopRoundModifier <- /Script/TFTShop
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: /Script/GameplayTags
+- 11: /Script/TFTArmy
+- 12: /Script/TFTItem
+- 13: /Script/TFTLoot
+- 14: /Script/TFTRound
+- 15: /Script/TFTShop
+- 16: /Script/TFTTooltip
+- 17: Null
+- 18: GameplayTag <- /Script/GameplayTags
+- 19: ArmyDataComponent <- Default__TFTRoundData <- /Script/TFTRound
+- 20: Default__TFTDisableShopRoundModifier <- /Script/TFTShop
+- 21: Default__TFTItemTagDataTableFilter <- /Script/TFTItem
+- 22: Default__TFTLootItemPoolRoundModifier <- /Script/TFTLoot
+- 23: PhasesDataComponent <- Default__TFTRoundData <- /Script/TFTRound
+- 24: Default__TFTPhaseViewStateRoundModifier <- /Script/TFTRound
+- 25: Default__TFTRoundData <- /Script/TFTRound
+- 26: TooltipComponent <- Default__TFTRoundData <- /Script/TFTRound

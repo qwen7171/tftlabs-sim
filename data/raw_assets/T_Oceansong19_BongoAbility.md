@@ -1,0 +1,11 @@
+# T_Oceansong19_BongoAbility
+
+## Exports
+- 0: T_Oceansong19_BongoAbility (36331 bytes)
+  - hex(head): `040402020603a0000000a8000000456d67308974424998464b00c3723bfa0b2b000000000500050001000000010000000100000000000000ab8d00000000000000000000000000000000000000000000a0000000a8000000010000000700000050465f42433700000000000800000000000000e0b85beef6ffcfc9ad5257ff575555fd769bc7799bd779dce77dd9566d6d8b30f2ddb67dded6791fa7898591dbcaeddca8d876b59c6e47d3f176335dffd5fd3e28ec6ab29b8e36b3ed66b29b59adaeaec09816768791ffff129001d801d911243eeb5960b78c6cef6a644b72dbeafb16513309a4990d66550b044313c64abe5336e90738b80844ed084036526c`
+  - ascii: `Emg0`, `PF_BC7`, `jdKr`, `@6Rl`, `0' )&`, `T#D#`, `gN!U`, `T>'I`, ` ERbb:`, `U:(I`, `,*,^``, `@>&i`, `-wvR`, `NgYJ*%`, `FdU[`, `m;)H:`, ` I6|`, `F_RF`, `E"mZ`, `Jeprtt U`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

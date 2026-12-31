@@ -1,0 +1,29 @@
+# CD_TrainingDummy_Death
+
+## Exports
+- 0: CD_TrainingDummy_Death (110 bytes)
+  - hex: `0004040303000000000000000000000003000000000000000200000000000000020000000005000000000200000000000000000000006766e63e0300000000000000cccc4c3f0100000080050102000000800502000000000000000000050300000000000000ffffffff00000000`
+- 1: root (30 bytes)
+  - hex: `020502000000050000000600000002000000030000000400000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: TFTChronoModuleHidden (30 bytes)
+  - hex: `0f04010300050101000000000701010000000000803f0300000000000000`
+- 5: TFTChronoModuleMaterialParam (187 bytes)
+  - hex: `0202030202020f02070401030100000000000000010003000305000000000000000000000000803f00000000000000000000000000000000020100e04d9d3eeebe6e3f2ff61cbf0000000029f61cbf00000000020100be9f1e3f47c7393faa2695bf000000008b2695bf0000000002010063e3603f3cf6ae3e1ef627c00000000014f627c0000000000201000000803f00000000fb5824c000000000035924c0000000000100000080050201000501010000000400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: TFTChronoModuleHidden <- /Script/TFTChrono
+- 7: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 8: /Script/RGIChronoRuntime
+- 9: /Script/TFTChrono
+- 10: Default__TFTChronoModuleHidden <- /Script/TFTChrono
+- 11: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono

@@ -1,0 +1,58 @@
+# DA_Galio19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (221 bytes)
+  - hex: `00030000000000010000000021000000414244303331344634354644423044433246344236323846373938424346463900a400000048617665203c54465443757276655461626c6520726f773d224e756d547261697473222f3e206f66203c696d672069643d2249636f6e2e426f64796775617264222f3e20426f647967756172642c203c696d672069643d2249636f6e2e4a75676765726e617574222f3e204a75676765726e6175742c206f72203c696d672069643d2249636f6e2e46726f6e746d616e222f3e2046726f6e746d616e206163746976650000000000`
+  - ascii: `ABD0314F45FDB0DC2F4B628F798BCFF9`, `Have <TFTCurveTable row="NumTraits"/> of <img id="Icon.Bodyguard"/> Bodyguard, <img id="Icon.Juggernaut"/> Juggernaut, or <img id="Icon.Frontman"/> Frontman active`
+- 2: TFTGameplayAbilityRef (295 bytes)
+  - hex: `0004010305000000000000000b00000000000000000000000100000003000000ebffffffaab86b6d2a4e3947a874bb6f618943ff0c000000000000000b0000000000f6ffffff5ca79449a3310b4a9819ad760d3fbbbc0e000000000000000d010100000000f9ffffffcc388a09ede8a64fb76f66a01f8623130d000000000000000d00000000006400000000070005f4ffffff0c0000000000000003000000020000000000000007000000000000000000000004000000000000000a00000000000000000000000300000000000000080000000000000000000000010000000000000009000000000000000000000003000000aab86b6d2a4e3947a874bb6f618943ffcc388a09ede8a64fb76f66a01f8623135ca79449a3310b4a9819ad760d3fbbbc00000000`
+  - ascii: `km*N9G`, `km*N9G`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Galio19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (28 bytes)
+  - hex: `0003010300050000803f0005f4ffffff0c0000000000000000000000`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000006000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTTraitData <- /Script/TFTTrait
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/Galio/CT_Galio19_UnlockCurve)
+- 12: /Script/Engine
+- 13: /Script/TFTAbility
+- 14: /Script/TFTData
+- 15: /Script/TFTQuest
+- 16: /Script/TFTTooltip
+- 17: /Script/TFTTrait
+- 18: /Script/TFTView
+- 19: Null
+- 20: CurveTableRowHandle <- /Script/Engine
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

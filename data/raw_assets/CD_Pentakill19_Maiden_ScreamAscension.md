@@ -1,0 +1,86 @@
+# CD_Pentakill19_Maiden_ScreamAscension
+
+## Exports
+- 0: CD_Pentakill19_Maiden_ScreamAscension (110 bytes)
+  - hex: `000404030300000008000000000000000a000000000000000900000000000000020000000005000000000200000008000000000000000000003f0a000000000000000000003f0100000080050102000000800502080000000000000000050a00000000000000ffffffff00000000`
+- 1: root (94 bytes)
+  - hex: `02050a00000010000000110000001200000013000000140000001600000018000000170000000d0000000e0000000a0000000b0000000a00000009000000050000000400000003000000080000000c000000060000000700000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 12: RGIChronoAudioModule (63 bytes)
+  - hex: `0202030207020602070401030003010000000005e5ffffff0000000000000040cdcccc3e0800000080070201cdcc4c3e000501010000000600000000000000`
+- 13: RGIChronoAudioModule (61 bytes)
+  - hex: `02020b020604060401030003010000000005e6ffffff000000000000003f090000000100050101000000000701010000000000803f0700000000000000`
+- 14: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103010301000000070000000000000000000000`
+- 15: TFTChronoModuleMaterialParam (49 bytes)
+  - hex: `000201020502180401030200000000000000000000803f00050101000000000701010000000000803f0b00000000000000`
+- 16: TFTChronoModuleMaterialParam (55 bytes)
+  - hex: `0002010205021002070401030201000000000000000000803f0100000000050101000000000701010000000000803f0a00000000000000`
+- 17: TFTChronoModuleMaterialParam (66 bytes)
+  - hex: `000608020d020704010302010f000000000000002637aa3ef585903c16dd7a3d0000803f0200000000050101000000000701010000000000803f0900000000000000`
+- 18: TFTChronoModuleMaterialParam (66 bytes)
+  - hex: `000608020d0207040103020110000000000000000000803f1bbdea3efc54153d0000803f0300000000050101000000000701010000000000803f0500000000000000`
+- 19: TFTChronoModuleMaterialParam (55 bytes)
+  - hex: `000201020502100207040103020e000000000000000000803f0400000000050101000000000701010000000000803f0400000000000000`
+- 20: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003030000000000000006000000000000000000000000000000`
+- 21: TFTNiagaraChronoModule (112 bytes)
+  - hex: `0802030203040202070401030002090302000000000000000c000000000000000000000001000303020303000000000000000000000000008056400000000000000000010100030100000000050f000000010500000000050101000000000701010000000000803f0300000000000000`
+- 22: TFTNiagaraDataChannelChronoModule (118 bytes)
+  - hex: `000209020704010300060a0304000000000000000b0000000000000000000000f3ffffff010100000000050d000000000000008013ec01000702018003010500000000000000000000000000f03f000000000000f03f000000000000f03f070000008005020180070201dfc17f3f0c00000000000000`
+- 23: TFTNiagaraDataChannelChronoModule (121 bytes)
+  - hex: `000209020704010300060a0304000000000000000b0000000000000000000000f2ffffff010100000000050d000000000000008013ec01000702018003010500000000000000000000000000f03f000000000000f03f000000000000f03f06000000800702016666663f000501010000000800000000000000`
+  - ascii: `fff?`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 8: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 12: PkgImport(pkg=3 -> /Set_19/Traits/Pentakill/Trait/VFX/Maiden/NS_TFT_Buff_Pentakill)
+- 13: PkgImport(pkg=0 -> /Set_19/Traits/Pentakill/Trait/VFX/Maiden/NS_TFT_Pentakill_ActiveBuff)
+- 14: Null
+- 15: Null
+- 16: /Script/GameplayTags
+- 17: /Script/RGIChronoAudioRuntime
+- 18: /Script/RGIChronoRuntime
+- 19: /Script/TFTChrono
+- 20: /Script/TFTNiagara
+- 21: Null
+- 22: Null
+- 23: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: PkgImport(pkg=1 -> /Augment_Shared/Ascension/Audio/A_sfx_tft_aug_ascension_active_01_Cue)
+- 26: PkgImport(pkg=2 -> /Augment_Shared/Ascension/Audio/A_sfx_tft_aug_ascension_cast_01_Cue)
+- 27: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 28: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 29: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 30: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 31: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara

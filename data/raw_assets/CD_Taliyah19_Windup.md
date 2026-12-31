@@ -1,0 +1,83 @@
+# CD_Taliyah19_Windup
+
+## Exports
+- 0: CD_Taliyah19_Windup (107 bytes)
+  - hex: `00040403030000000b0000000000000011000000000000000c0000000000000002000000000500000000020000000b0000000000000042d7a83f1100000000000000a070fc3c01000000800501020000008005020b00000000000000800502110000000000000000000000`
+- 1: root (90 bytes)
+  - hex: `02050a000000110000000c000000100000000e0000000f000000130000001200000016000000170000000d000000090000000600000004000000030000000a00000009000000050000000b000000080000000700000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 11: EventChronoModule (59 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d0100000007000000000000000300070101000000c5aa763f00070101000000c5aa763f0400000000000000`
+- 12: RGIChronoAudioModule (57 bytes)
+  - hex: `02020b020602070401030003010000000005e7ffffff0000000004c9ac3f0800000080050201000701010000000000803f0700000000000000`
+- 13: TFTChronoModuleAnimation (77 bytes)
+  - hex: `010205021e020704010205036666e63e00020303010000000000000006000000000000000000000001038103010300000080050201800702012aabae3e0a000000010000000400000000000000`
+- 14: TFTChronoModuleAnimation (91 bytes)
+  - hex: `000405021e020704010204039a99d940abaa0a4100020303000000000000000005000000000000000000000001030103cdcccc3d03000000800702012aabae3e000701010000003769803b0a000000010000000300000000000000`
+- 15: TFTChronoModuleFacing (42 bytes)
+  - hex: `0102040206020704010315000000010200000080050201000701010000000000803f0300000000000000`
+- 16: TFTChronoModuleGameplayTag (41 bytes)
+  - hex: `00021204010301000000090000000000000080050201000701010000000000803f0600000000000000`
+- 17: TFTChronoModuleSubmeshVisibility (51 bytes)
+  - hex: `02020c0207040103010000000f000000000000000500000080070201a7d7433e000701010000003769803b0500000000000000`
+- 18: TFTChronoModuleSubmeshVisibility (55 bytes)
+  - hex: `82040b02070401030201000000100000000000000004000000000701010000003769803b000701010000000000803f0900000000000000`
+- 19: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `000302000000000000000a000000000000000000000000000000`
+- 20: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 21: TFTNiagaraChronoModule (123 bytes)
+  - hex: `08020302070207040103000304000000000000000e00000000000000000000000003010603030800000000000000000000000000000000000000000039c0000000000000000000000000008056c0000000000000000000000000008056c00106000000800702012aabae3e80070201dd4d763f0b00000000000000`
+- 22: TFTNiagaraChronoModule (65 bytes)
+  - hex: `08020302070207040103000303000000000000000d00000000000000000000008005020703010700000080050201000701010000003769803b0800000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoModuleFacing <- /Script/TFTChrono
+- 10: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 11: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 12: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 13: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 14: TFTFaceTargetMovement <- /Script/TFTMovement
+- 15: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 16: /Script/GameplayTags
+- 17: /Script/RGIChronoAudioRuntime
+- 18: /Script/RGIChronoRuntime
+- 19: /Script/TFTChrono
+- 20: /Script/TFTMovement
+- 21: Null
+- 22: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: PkgImport(pkg=0 -> /Set_19/Champions/Taliyah/Chronos/Audio/A_sfx_Taliyah_Spell_Windup_Cue)
+- 25: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 26: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 27: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 28: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 29: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 30: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 31: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

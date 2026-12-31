@@ -1,0 +1,63 @@
+# DA_BaronNashor19_3Star5Cost_GrantAccordion
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000600000000000000`
+- 1: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 2: DA_BaronNashor19_3Star5Cost_GrantAccordion (47 bytes)
+  - hex: `830e0102010501090000000a000000080000000200000007000000050000000b000000010000000400000000000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010303000000000000000500000000000000000000000100000001000000faffffffc7ad28e579c5fc44a42694a7292e3e5b06000000000000000d0000000000160000000003000000000000000004000000000000000000000001000000c7ad28e579c5fc44a42694a7292e3e5b00000000`
+  - ascii: `).>[`, `).>[`
+- 6: TagsComponent (6 bytes)
+  - hex: `030100000000`
+- 7: IconComponent (6 bytes)
+  - hex: `030100000000`
+- 8: NameComponent (93 bytes)
+  - hex: `00030000000000010000000021000000303731433535303434464142414633394439383538453946363032343135333100240000003c696d672069643d2249636f6e2e436f6d706f736572222f3e204163636f7264696f6e0000000000`
+  - ascii: `071C55044FABAF39D9858E9F60241531`, `<img id="Icon.Composer"/> Accordion`
+- 9: ShopComponent (149 bytes)
+  - hex: `0008010202030000000000010000000021000000393931303834314134364332373836394436443132393845334638364535344300130000004761696e20746865204163636f7264696f6e00020000000000000008000000000000000000000001000000000000000700000000000000000000000201030005f3ffffff0900000000000000010000000a0000000000000000000000`
+  - ascii: `9910841A46C27869D6D1298E3F86E54C`, `Gain the Accordion`
+- 10: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTChampionData <- /Script/TFTChampion
+- 6: TFTCharmData <- /Script/TFTCharm
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTShopDataComponent <- /Script/TFTShop
+- 12: PkgImport(pkg=0 -> /Set_Shared/UnitLevelUp/CT_UnitCost)
+- 13: /Script/GameplayTags
+- 14: /Script/TFTAbility
+- 15: /Script/TFTChampion
+- 16: /Script/TFTCharm
+- 17: /Script/TFTDamage
+- 18: /Script/TFTData
+- 19: /Script/TFTShop
+- 20: Null
+- 21: GameplayTag <- /Script/GameplayTags
+- 22: AbilityComponent <- Default__TFTCharmData <- /Script/TFTCharm
+- 23: CalcComponent <- Default__TFTCharmData <- /Script/TFTCharm
+- 24: Default__TFTCharmData <- /Script/TFTCharm
+- 25: CommentComponent <- Default__TFTCharmData <- /Script/TFTCharm
+- 26: DamageTrackingDataComponent <- Default__TFTCharmData <- /Script/TFTCharm
+- 27: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 28: TagsComponent <- Default__TFTCharmData <- /Script/TFTCharm
+- 29: IconComponent <- Default__TFTCharmData <- /Script/TFTCharm
+- 30: NameComponent <- Default__TFTCharmData <- /Script/TFTCharm
+- 31: ShopComponent <- Default__TFTCharmData <- /Script/TFTCharm
+- 32: TelemetryComponent <- Default__TFTCharmData <- /Script/TFTCharm

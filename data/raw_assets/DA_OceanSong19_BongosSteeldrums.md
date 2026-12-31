@@ -1,0 +1,55 @@
+# DA_OceanSong19_BongosSteeldrums
+
+## Exports
+- 0: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: DA_OceanSong19_BongosSteeldrums (40 bytes)
+  - hex: `00030100000000050000000000000000010000000000000000000000010000000500000000000000`
+- 4: TFTTraitTierDataComponent (1067 bytes)
+  - hex(head): `0003030000008017e00001020000000000000002000000000000000000000000000000000100000000210000004135373446414237344646394242304345324133424141354344304635393333009d0000003329203120496e737472756d656e743b203c54465443757276655461626c6520726f773d2241747461636b53706565642220636f6c756d6e3d22312220666f726d61743d2270657263656e74222069636f6e3d2269636f6e2e6173222f3e2c203c54465443757276655461626c6520726f773d224d616e61526567656e2220636f6c756d6e3d2231222069636f6e3d2269636f6e2e4d616e61222f3e0000000000ff000000000000000000000000`
+  - ascii: `A574FAB74FF9BB0CE2A3BAA5CD0F5933`, `3) 1 Instrument; <TFTCurveTable row="AttackSpeed" column="1" format="percent" icon="icon.as"/>, <TFTCurveTable row="ManaRegen" column="1" icon="icon.Mana"/>`, `F83A8AF5432AFA7D6F3284AA71A9F432`, `5) 2 Instruments; <TFTCurveTable row="AttackSpeed" column="2" format="percent" icon="icon.as"/>, <TFTCurveTable row="ManaRegen" column="2" icon="icon.Mana"/>`, `2EC91BE14E1261DDFF2F2C8302D88A44`, `7) AND every <TFTCurveTable row="OceanBreezeAfterXSeconds" column="3"/> seconds, an ocean breeze heals Beach Pop champions for <TFTCurveTable row="OceanBreezeHealing" icon="icon.health" format="percent" column="3"/> and grants them <TFTCurveTable row="OceanBreezeMana" column="3" icon="icon.Mana"/>`
+- 5: TR_Add_TraitActorForTraits_C (14 bytes)
+  - hex: `000301000000ddffffff00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/OceanSong/Trait/Bongos/GE_OceanSong19_SummonBongos)
+- 1: PkgImport(pkg=7 -> /Set_19/Traits/OceanSong/Trait/GA_Oceansong19_7Piece_ManaAndHeal)
+- 2: PkgImport(pkg=5 -> /Set_19/Traits/OceanSong/Trait/GE_Oceansong19_Apply7PieceGA)
+- 3: PkgImport(pkg=4 -> /Set_19/Traits/OceanSong/Trait/HandleInstruments/GA_OceanSong19_SummonInstrument)
+- 4: PkgImport(pkg=1 -> /Set_19/Traits/OceanSong/Trait/Steeldrum/GE_OceanSong19_SummonSteeldrum)
+- 5: PkgImport(pkg=6 -> /Set_19/Traits/OceanSong/Trait/Variation/BongosSteeldrums/GE_OceanSong19_MusicVariation8)
+- 6: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_TraitActorForTraits)
+- 7: TFTDataComponentOverrideListData <- /Script/TFTData
+- 8: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 9: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 10: PkgImport(pkg=5 -> /Set_19/Traits/OceanSong/Trait/GE_Oceansong19_Apply7PieceGA)
+- 11: PkgImport(pkg=0 -> /Set_19/Traits/OceanSong/Trait/Bongos/GE_OceanSong19_SummonBongos)
+- 12: PkgImport(pkg=1 -> /Set_19/Traits/OceanSong/Trait/Steeldrum/GE_OceanSong19_SummonSteeldrum)
+- 13: PkgImport(pkg=5 -> /Set_19/Traits/OceanSong/Trait/GE_Oceansong19_Apply7PieceGA)
+- 14: PkgImport(pkg=6 -> /Set_19/Traits/OceanSong/Trait/Variation/BongosSteeldrums/GE_OceanSong19_MusicVariation8)
+- 15: PkgImport(pkg=0 -> /Set_19/Traits/OceanSong/Trait/Bongos/GE_OceanSong19_SummonBongos)
+- 16: PkgImport(pkg=1 -> /Set_19/Traits/OceanSong/Trait/Steeldrum/GE_OceanSong19_SummonSteeldrum)
+- 17: /Script/TFTData
+- 18: /Script/TFTTarget
+- 19: /Script/TFTTrait
+- 20: Null
+- 21: Null
+- 22: Null
+- 23: Null
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: Null
+- 28: PkgImport(pkg=0 -> /Set_19/Traits/OceanSong/Trait/Bongos/GE_OceanSong19_SummonBongos)
+- 29: PkgImport(pkg=5 -> /Set_19/Traits/OceanSong/Trait/GE_Oceansong19_Apply7PieceGA)
+- 30: PkgImport(pkg=1 -> /Set_19/Traits/OceanSong/Trait/Steeldrum/GE_OceanSong19_SummonSteeldrum)
+- 31: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 32: Default__TFTDataComponentOverrideListData <- /Script/TFTData
+- 33: PkgImport(pkg=5 -> /Set_19/Traits/OceanSong/Trait/GE_Oceansong19_Apply7PieceGA)
+- 34: PkgImport(pkg=3 -> /Set_19/Traits/OceanSong/Trait/DA_OceanSong19)
+- 35: Default__TFTTraitTierDataComponent <- /Script/TFTTrait
+- 36: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_TraitActorForTraits)

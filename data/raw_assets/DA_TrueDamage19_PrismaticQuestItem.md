@@ -1,0 +1,90 @@
+# DA_TrueDamage19_PrismaticQuestItem
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (84 bytes)
+  - hex: `000300000000000100000000210000003538443545333131343142453446433831323536393138333937413532333536001b0000005772697465206120547275652044616d6167652072656d6978210000000000`
+  - ascii: `58D5E31141BE4FC81256918397A52356`, `Write a True Damage remix!`
+- 5: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 6: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000002000000000000000000000000000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003000000000000000006000000000000000000000000000000`
+- 8: IdentifierComponent (55 bytes)
+  - hex: `00052300000044415f5472756544616d61676531395f507269736d6174696351756573744974656d000003030000000000000000000000`
+  - ascii: `DA_TrueDamage19_PrismaticQuestItem`
+- 9: DA_TrueDamage19_PrismaticQuestItem (96 bytes)
+  - hex: `0202071a010201050200000004000000000000000500000000000000050000000f000000090000000e000000080000001000000006000000120000000d00000002000000040000000b0000000c00000011000000010000000300000000000000`
+- 10: ItemEffectsComponent (6 bytes)
+  - hex: `030100000000`
+- 11: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (85 bytes)
+  - hex: `000300000000000100000000210000003539414134353836344445363044413938453242454641343144424339314342001c000000547275652044616d61676520507269736d617469632051756573740000000000`
+  - ascii: `59AA45864DE60DA98E2BEFA41DBC91CB`, `True Damage Prismatic Quest`
+- 14: RichTextCurveTableComponent (6 bytes)
+  - hex: `030100000000`
+- 15: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 5: TFTCommentDataComponent <- /Script/TFTData
+- 6: TFTDescriptionDataComponent <- /Script/TFTData
+- 7: TFTIconDataComponent <- /Script/TFTData
+- 8: TFTIdentifierDataComponent <- /Script/TFTData
+- 9: TFTNameDataComponent <- /Script/TFTData
+- 10: TFTDragDataComponent <- /Script/TFTDrag
+- 11: TFTItemData <- /Script/TFTItem
+- 12: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 13: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 14: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 15: TFTShopDataComponent <- /Script/TFTShop
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTDamage
+- 21: /Script/TFTData
+- 22: /Script/TFTDrag
+- 23: /Script/TFTItem
+- 24: /Script/TFTShop
+- 25: /Script/TFTTooltip
+- 26: /Script/TFTView
+- 27: GameplayTag <- /Script/GameplayTags
+- 28: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 29: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 30: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 31: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 32: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 33: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 35: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: Default__TFTItemData <- /Script/TFTItem
+- 38: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

@@ -1,0 +1,38 @@
+# CD_TwistedFate19_3Star5CostSolitaire
+
+## Exports
+- 0: CD_TwistedFate19_3Star5CostSolitaire (64 bytes)
+  - hex: `0102040502000000000500000000010000000100000000000000c665574101000000800501010000008005020100000000000000010000000300000000000000`
+- 1: root (30 bytes)
+  - hex: `020502000000070000000600000002000000040000000500000000000000`
+- 2: ChronoParameterDefComponent (117 bytes)
+  - hex: `00030200000080112a03000000000000000000a0400000803f0000803f0000803f0000803f04000000000000000400000000000000000000000000000080112c0600000000000000040000803f0000803f0000803f0000803f04000000000000000400000000000000000000000000000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 5: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005f0ffffff000000001a18b23f0100000080070201533ea93d8007020145743e3e0500000000000000`
+  - ascii: `Et>>`
+- 6: TFTNiagaraChronoModule (229 bytes)
+  - hex: `8204040203020502090401030201000000800502070000000000000000050000000000000000050000000000000000000000000301000000800b1202000000000000000000a040800502000900000000ffff7f7f04048005020703010200000080090c3400000044656661756c74446174612e537461746963506172616d5365742e466c6f6174506172616d65746572735b305d2e56616c756500030000000000000080090c1b00000054657874757265506172616d65746572735b305d2e56616c756500060000000000000080070201533ea93d800702010000803f0400000000000000`
+  - ascii: `DefaultData.StaticParamSet.FloatParameters[0].Value`, `TextureParameters[0].Value`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 10: /Script/RGIChronoAudioRuntime
+- 11: /Script/RGIChronoRuntime
+- 12: /Script/TFTChrono
+- 13: Null
+- 14: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 15: PkgImport(pkg=0 -> /Set_19/Champions/Twisted_Fate/Chronos/Audio/A_sfx_TwistedFate19_Spell_3Star_Cards_Cue)
+- 16: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

@@ -1,0 +1,54 @@
+# CD_Heavenscale19_BeastTauntAndLeave
+
+## Exports
+- 0: CD_Heavenscale19_BeastTauntAndLeave (56 bytes)
+  - hex: `0102040302000000000500000000010000000500000000000000310a0e400100000080050101000000800502050000000000000000000000`
+- 1: root (46 bytes)
+  - hex: `0205040000000b000000070000000a00000009000000040000000400000006000000050000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b080355be144001000000030000000000000003800702015cb1613f800702015cb1613f0600000000000000`
+- 7: FloatMaterialDriverSequenceAttribute (6 bytes)
+  - hex: `010100000000`
+- 8: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ecffffff00000000310a0e400300000080050201800702010000803f0300000000000000`
+- 9: TFTChronoModuleAnimation (71 bytes)
+  - hex: `010285041d020704010302cdcc0c4000020503000000000000000002000000000000000000000001030103cdcccc3d0200000080050201800702017356793f0500000000000000`
+  - ascii: `sVy?`
+- 10: TFTChronoModuleMaterialParam (108 bytes)
+  - hex: `0202030202040502100401030600000000000000010003000302000000000000cdcc0c3f0000803f000000000000000000000000000000000000006666663f00000000000000000000000000000000000000000800000001800502018007020126b2663f0400000000000000`
+  - ascii: `fff?`
+- 11: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: FloatMaterialDriverSequenceAttribute <- /Script/TFTChrono
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 11: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: Default__FloatMaterialDriverSequenceAttribute <- /Script/TFTChrono
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: Null
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: PkgImport(pkg=0 -> /Set_19/Traits/Heavenscale/Trait/Chronos/Audio/A_sfx_Gufeng19_ChoGath_BeastGone_Cue)
+- 20: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 21: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 22: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono

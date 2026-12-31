@@ -1,0 +1,54 @@
+# CD_Pentakill19_PrismaticGhoulSpawn
+
+## Exports
+- 0: CD_Pentakill19_PrismaticGhoulSpawn (56 bytes)
+  - hex: `01020403020000000005000000000100000006000000000000000000803f0100000080050101000000800502060000000000000000000000`
+- 1: root (49 bytes)
+  - hex: `0107010000008007010300000005000000020000000c000000090000000300000004000000050000000600000000000000`
+- 2: SpawnAnim (45 bytes)
+  - hex: `0002010500030100000000050d00000001020000000a0000000b00000002000000070000000800000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ecffffff0000000006ac573f02000000800502018007020106ac573f0600000000000000`
+- 9: TFTChronoModuleAnimation (54 bytes)
+  - hex: `01020502260401030000803f0003000000000000000003000000000000000000000080050201800702010000803f0700000000000000`
+- 10: TFTChronoModuleAnimation (60 bytes)
+  - hex: `010205021e02070401030000803f000301000000000000000400000000000000000000000100000080050201800702010000803f0800000000000000`
+- 11: TFTNiagaraDataChannelChronoModule (112 bytes)
+  - hex: `00021104010300060a030200000000000000070000000000000000000000f4ffffff0101000000000508000000000000008013ec01000702018003010500000000000000000000000000f03f000000000000f03f000000000000f03f8005020180070201dfc17f3f0400000000000000`
+- 12: TFTRandomGroupCondition (18 bytes)
+  - hex: `0003020000000000803f0000803f00000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTRandomGroupCondition <- /Script/TFTChrono
+- 10: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 11: PkgImport(pkg=0 -> /Set_19/Traits/Pentakill/Trait/PrismaticQuest/MoshPit/VFX/NS_Pentakill_Set19_Ghoul_SpawnCeremony)
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: /Script/TFTNiagara
+- 16: Null
+- 17: Null
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: PkgImport(pkg=1 -> /Set_19/Traits/Pentakill/Trait/PrismaticQuest/MoshPit/Audio/A_sfx_Pentakill19_Prismatic_Ghoul_Spawn_Cue)
+- 20: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 21: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 22: Default__TFTRandomGroupCondition <- /Script/TFTChrono

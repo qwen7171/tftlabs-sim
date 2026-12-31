@@ -1,0 +1,111 @@
+# DA_Akali_TrueDamage19_UniqueTrait
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000600000000000000`
+- 1: CalculationDataComponent (6 bytes)
+  - hex: `040100000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (180 bytes)
+  - hex: `000300000000000100000000210000003535343030444441343530383932453932384341353141464644443436373745007b000000416b616c69206761696e73206120646966666572656e742070617373697665206f6e20656163682073696465206f662074686520547275652044616d616765207265636f72642e20412d53696465207072696e747320676f6c642e20422d5369646520726573746f72657320706c61796572206865616c74682e0000000000`
+  - ascii: `55400DDA450892E928CA51AFFDD4677E`, `Akali gains a different passive on each side of the True Damage record. A-Side prints gold. B-Side restores player health.`
+- 5: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010302000000000000000500000000000000000000000100000001000000ffffffff04f1568b1f0e034ab32124f6c48572cd03000000000000000d000000000016000000000300000000000000000400000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 6: IconComponent (26 bytes)
+  - hex: `0003010000000000000008000000000000000000000000000000`
+- 7: IdentifierComponent (54 bytes)
+  - hex: `00052200000044415f416b616c695f5472756544616d61676531395f556e697175655472616974000003060000000000000000000000`
+  - ascii: `DA_Akali_TrueDamage19_UniqueTrait`
+- 8: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 9: NameComponent (67 bytes)
+  - hex: `000300000000000100000000210000004434343830433133343742393734434133343737413941463630394134324634000a000000467265657374796c650000000000`
+  - ascii: `D4480C1347B974CA3477A9AF609A42F4`, `Freestyle`
+- 10: RichTextCurveTableComponent (6 bytes)
+  - hex: `030100000000`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 13: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 14: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 15: DA_Akali_TrueDamage19_UniqueTrait (106 bytes)
+  - hex: `002603020105010000000900000000000000080000000a00000007000000050000001100000015000000140000000b000000020000001700000016000000120000000d0000000e000000130000000f00000004000000090000000c000000010000000300000000000000`
+- 16: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 17: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 18: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 19: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 20: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 21: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 22: TiersComponent (73 bytes)
+  - hex: `0003010000008017e00003070000000000000007000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c0100000000000000000000`
+
+## Imports
+- 0: ChronoDef <- /Script/RGIChronoRuntime
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 12: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 13: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 14: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 15: TFTTraitData <- /Script/TFTTrait
+- 16: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 17: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 18: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 19: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 20: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 21: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 22: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 23: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 24: /Script/GameplayTags
+- 25: /Script/RGIChronoRuntime
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTMusic
+- 30: /Script/TFTTooltip
+- 31: /Script/TFTTrait
+- 32: /Script/TFTView
+- 33: GameplayTag <- /Script/GameplayTags
+- 34: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 35: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 36: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 37: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 38: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 39: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 40: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 41: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 42: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 43: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 44: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 45: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 46: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 47: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 48: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: Default__TFTTraitData <- /Script/TFTTrait
+- 50: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

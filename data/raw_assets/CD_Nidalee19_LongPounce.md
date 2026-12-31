@@ -1,0 +1,52 @@
+# CD_Nidalee19_LongPounce
+
+## Exports
+- 0: CD_Nidalee19_LongPounce (56 bytes)
+  - hex: `0102040302000000000500000000010000000800000000000000e18b193f0100000080050101000000800502080000000000000000000000`
+- 1: root (46 bytes)
+  - hex: `02050400000009000000070000000a00000008000000040000000500000003000000040000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 6: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d010000000300000000000000038007020172667a3f8007020172667a3f0300000000000000`
+  - ascii: `rfz?`, `rfz?`
+- 7: EventChronoModule (47 bytes)
+  - hex: `000206020202830b080303000000070000000000000003800702010d14733f800702010d14733f0600000000000000`
+- 8: TFTChronoModuleAnimation (61 bytes)
+  - hex: `0102050226040103efeeee3e0002030300000000000000000400000000000000000000000103810301800502018007020172667a3f0500000000000000`
+  - ascii: `rfz?`
+- 9: TFTChronoModuleMovement (46 bytes)
+  - hex: `030282020202110207040103010d000000010200000080070201bbc19b3e800702010d14733f0400000000000000`
+- 10: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 11: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000005000000000000000000000000000000`
+- 12: TFTFixedTimeMovement (7 bytes)
+  - hex: `80030100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: EventChronoModule <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoModuleMovement <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTFixedTimeMovement <- /Script/TFTMovement
+- 11: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 12: /Script/RGIChronoRuntime
+- 13: /Script/TFTChrono
+- 14: /Script/TFTMovement
+- 15: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 16: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 17: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 18: Default__TFTFixedTimeMovement <- /Script/TFTMovement

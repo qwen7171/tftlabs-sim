@@ -1,0 +1,99 @@
+# DA_Artifact_LightshieldCrest
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (667 bytes)
+  - hex: `00030000000000010000000021000000374131423537373534393932393246343235413330304246414536423135453100cffeffff4500760065007200790020003c00540046005400430075007200760065005400610062006c006500200072006f0077003d00220053006800690065006c0064004600720065007100750065006e006300790022002f003e0020007300650063006f006e00640073002c00200053006800690065006c006400200074006800650020006c006f0077006500730074002000700065007200630065006e00740020004800650061006c0074006800200061006c006c007900200066006f00720020003c00540046005400430075007200760065005400610062006c006500200072006f0077003d002200500065007200630065006e0074004800650061006c007400680053006800690065006c0064002200200066006f0072006d00610074003d002200700065007200630065006e00740022002f003e0020006f0066002000740068006500200068006f006c0064006500720019207300200063006f006d00620069006e00650064002000410072006d006f007200200061006e00640020004d0061006700690063002000520065007300690073007400200066006f00720020003c00540046005400430075007200760065005400610062006c006500200072006f0077003d00220041006c006c00790053006800690065006c0064004400750072006100740069006f006e0022002f003e0020007300650063006f006e00640073002e000d000a000d000a004f006e002000640065006100740068002c0020006700720061006e00740020007400680069007300200053006800690065006c006400200074006f00200061006c006c00200061006c006c006900650073002e00000000000000`
+  - ascii: `7A1B5775499292F425A300BFAE6B15E1`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 9: IdentifierComponent (49 bytes)
+  - hex: `00051d00000044415f41727469666163745f4c69676874736869656c644372657374000003050000000000000000000000`
+  - ascii: `DA_Artifact_LightshieldCrest`
+- 10: DA_Artifact_LightshieldCrest (88 bytes)
+  - hex: `0202071a0102010501000000060000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (178 bytes)
+  - hex: `00030000000000010000000021000000334535313433393834463144304346393434433430434130303144354343454400790000003c54465443757276655461626c6520726f773d2241726d6f72222069636f6e3d2269636f6e2e41726d6f722220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224d616769635265736973742220747970653d2273746174222069636f6e3d2269636f6e2e4d52222f3e0000000000`
+  - ascii: `3E5143984F1D0CF944C40CA001D5CCED`, `<TFTCurveTable row="Armor" icon="icon.Armor" type="stat"/> <TFTCurveTable row="MagicResist" type="stat" icon="icon.MR"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (75 bytes)
+  - hex: `00030000000000010000000021000000464630393831383234463730413532413043333642393938443141353032334600120000004c69676874736869656c642043726573740000000000`
+  - ascii: `FF0981824F70A52A0C36B998D1A5023F`, `Lightshield Crest`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_LightshieldCrest/GE_Artifact_LightshieldCrest_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_LightshieldCrest/GE_Artifact_LightshieldCrest_Stats)
+- 21: Null
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTDrag
+- 27: /Script/TFTItem
+- 28: /Script/TFTShop
+- 29: /Script/TFTTarget
+- 30: /Script/TFTTooltip
+- 31: /Script/TFTView
+- 32: GameplayTag <- /Script/GameplayTags
+- 33: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 35: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 41: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: Default__TFTItemData <- /Script/TFTItem
+- 44: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

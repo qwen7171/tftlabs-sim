@@ -1,0 +1,163 @@
+# DA_RnB19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: CalculationDataComponent (718 bytes)
+  - hex: `0005040000008009020007100000004475726162696c69747943616c633100010000000b00000000000000f5fffffff5ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000b00000000000000f5fffffff5ffffff800b010007000080bf0005ddffffff05000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070d00000047656e6572696343616c633100010000000d00000000000000f5fffffff5ffffff800b010007000080bf0005ddffffff0a000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070d00000047656e6572696343616c633100010000000d00000000000000f5fffffff5ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301030000000000000008000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`, `GenericCalc1`, `GenericCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 6: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000c00000000000000000000000100000001000000f8ffffff04f1568b1f0e034ab32124f6c48572cd06000000000000000d000000000016000000000302000000000000000700000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003010000000000000010000000000000000000000000000000`
+- 8: IdentifierComponent (29 bytes)
+  - hex: `00050900000044415f526e4231390000030e0000000000000000000000`
+  - ascii: `DA_RnB19`
+- 9: MusicGenreComponent (26 bytes)
+  - hex: `0003000000000000000009000000000000000000000000000000`
+- 10: NameComponent (61 bytes)
+  - hex: `00030000000000010000000021000000443043453838393634373035333631333141343130313935323836423744373500040000005226420000000000`
+  - ascii: `D0CE8896470536131A410195286B7D75`
+- 11: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 12: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000008000000000000000000000000000000`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 15: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 16: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 17: DA_RnB19 (106 bytes)
+  - hex: `002603020105010000001100000000000000090000000b00000008000000060000001300000017000000160000000d000000030000001900000018000000140000000f000000100000001500000011000000050000000a0000000e000000010000000400000000000000`
+- 18: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 19: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 20: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 21: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 22: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 23: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 24: TiersComponent (688 bytes)
+  - hex: `0003020000008017e000010f000000000000000f000000000000000000000000000000000100000000210000003638454636363345344337394646454143393730413741433546333131394345007200000028312920596f7572207465616d2074616b6573203c54465443757276655461626c6520726f773d224162696c69747944616d616765426c6f636b65642220666f726d61743d22702220636f6c756d6e3d2231222f3e206c6573732064616d6167652066726f6d204162696c69746965732e0000000000ff00000000000000000000000001000000e8030000010000008011c002000000020000000c000000fdffffff0000000001800701800503800301030000008017e000040f000000000000000f00000000000000000000000000000000010000000021000000383543314345413234373738313443464331464139394139343146443342323300fb00000028322920596f7572207374726f6e67657374204d656c20616e642052656c6c2061726520736f756c2d6c696e6b65642e203c54465443757276655461626c6520726f773d2244616d6167655265646972656374696f6e2220666f726d61743d22702220636f6c756d6e3d2231222f3e206f662064616d616765204d656c2074616b6573206973207265646972656374656420746f2052656c6c2e2052656c6c206865616c7320666f72203c54465443757276655461626c6520726f773d224d656c47756e626c6164652220666f726d61743d22702220636f6c756d6e3d2231222f3e206f662064616d616765206465616c74206279204d656c2e0000000000ff000000000000000000000000020000002c010000020000008011c0010000001a000000ffffffff0000000001800701800503800301130000008011c0010000001b000000feffffff00000000018007018005038003010300000000000000`
+  - ascii: `68EF663E4C79FFEAC970A7AC5F3119CE`, `(1) Your team takes <TFTCurveTable row="AbilityDamageBlocked" format="p" column="1"/> less damage from Abilities.`, `85C1CEA2477814CFC1FA99A941FD3B23`, `(2) Your strongest Mel and Rell are soul-linked. <TFTCurveTable row="DamageRedirection" format="p" column="1"/> of damage Mel takes is redirected to Rell. Rell heals for <TFTCurveTable row="MelGunblade" format="p" column="1"/> of damage dealt by Mel.`
+- 25: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103b5ffffff0100000000`
+- 26: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103b4ffffff0100000000`
+
+## Imports
+- 0: PkgImport(pkg=9 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Mel)
+- 1: PkgImport(pkg=1 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Rell)
+- 2: PkgImport(pkg=3 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Teamwide)
+- 3: PkgImport(pkg=4 -> /Set_19/Traits/RnB/Trait/GA_RnB19_StrongestMel)
+- 4: PkgImport(pkg=2 -> /Set_19/Traits/RnB/Trait/GA_RnB19_StrongestRell)
+- 5: PkgImport(pkg=5 -> /Set_19/Traits/RnB/Trait/GA_RnB19_Teamwide)
+- 6: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: TFTAbilityDataComponent <- /Script/TFTAbility
+- 9: TFTCalcDataComponent <- /Script/TFTAbility
+- 10: TFTCalculationAttributes <- /Script/TFTAbility
+- 11: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 12: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 13: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 14: TFTCommentDataComponent <- /Script/TFTData
+- 15: TFTDescriptionDataComponent <- /Script/TFTData
+- 16: TFTIconDataComponent <- /Script/TFTData
+- 17: TFTIdentifierDataComponent <- /Script/TFTData
+- 18: TFTNameDataComponent <- /Script/TFTData
+- 19: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 20: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 21: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 22: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 23: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 24: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 25: TFTTraitData <- /Script/TFTTrait
+- 26: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 27: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 28: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 29: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 30: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 31: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 32: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 33: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 34: PkgImport(pkg=6 -> /Set_19/Traits/RnB/Trait/CT_RnB19)
+- 35: PkgImport(pkg=9 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Mel)
+- 36: PkgImport(pkg=1 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Rell)
+- 37: PkgImport(pkg=3 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Teamwide)
+- 38: PkgImport(pkg=9 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Mel)
+- 39: PkgImport(pkg=1 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Rell)
+- 40: PkgImport(pkg=3 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Teamwide)
+- 41: /Script/GameplayAbilities
+- 42: /Script/GameplayTags
+- 43: /Script/RGIChronoRuntime
+- 44: /Script/TFTAbility
+- 45: /Script/TFTDamage
+- 46: /Script/TFTData
+- 47: /Script/TFTMusic
+- 48: /Script/TFTTarget
+- 49: /Script/TFTTooltip
+- 50: /Script/TFTTrait
+- 51: /Script/TFTView
+- 52: Null
+- 53: Null
+- 54: Null
+- 55: Null
+- 56: Null
+- 57: Null
+- 58: Null
+- 59: Null
+- 60: Null
+- 61: Null
+- 62: GameplayAttribute <- /Script/GameplayAbilities
+- 63: GameplayTag <- /Script/GameplayTags
+- 64: PkgImport(pkg=9 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Mel)
+- 65: PkgImport(pkg=1 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Rell)
+- 66: PkgImport(pkg=9 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Mel)
+- 67: PkgImport(pkg=1 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Rell)
+- 68: PkgImport(pkg=3 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Teamwide)
+- 69: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 71: PkgImport(pkg=9 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Mel)
+- 72: PkgImport(pkg=9 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Mel)
+- 73: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: PkgImport(pkg=8 -> /Set_19/Champions/Mel/DA_Mel19)
+- 75: PkgImport(pkg=7 -> /Set_19/Champions/Rell/DA_Rell19)
+- 76: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 77: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 78: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 79: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 80: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 81: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 82: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 83: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 84: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 85: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 86: PkgImport(pkg=9 -> /Set_19/Traits/RnB/Trait/Effects/GE_RnB19_Mel)
+- 87: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 88: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 89: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 90: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 91: Default__TFTTraitData <- /Script/TFTTrait
+- 92: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 93: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 94: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 95: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 96: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 97: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 98: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 99: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)

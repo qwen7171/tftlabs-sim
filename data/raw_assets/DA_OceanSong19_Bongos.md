@@ -1,0 +1,185 @@
+# DA_OceanSong19_Bongos
+
+## Exports
+- 0: AbilityComponent (143 bytes)
+  - hex: `0002010201030003000000000200000000070e0000004d6f76656d656e74537065656400010000001600000000000000ecffffffecffffff000000000007150000005465616d53697a65436f6e747269627574696f6e00010000001b00000000000000e8ffffffe8ffffff0000000004000000fcfffffffefffffffdffffffffffffff010000001100000000000000`
+  - ascii: `MovementSpeed`, `TeamSizeContribution`
+- 1: RoleDataComponent (6 bytes)
+  - hex: `040100000000`
+- 2: ArmyActorComponent (6 bytes)
+  - hex: `040100000000`
+- 3: AudioEventDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: CalcComponent (26 bytes)
+  - hex: `0103050000000000000010000000000000000000000000000000`
+- 5: DA_OceanSong19_Bongos (158 bytes)
+  - hex: `012e010c01091500000019000000020000001b000000160000001c0000001d00000005000000210000001e000000140000000800000009000000030000000f000000120000000c0000000a00000022000000040000001800000007000000170000000e00000013000000100000000b000000200000001a0000001f0000000200000000000000080000000000000000000000010000000d00000000000000`
+- 6: HistoryDataComponent (7 bytes)
+  - hex: `80030100000000`
+- 7: ChampionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 8: ChampionPlacementComponent (6 bytes)
+  - hex: `030100000000`
+- 9: TeamPlannerComponent (7 bytes)
+  - hex: `82030100000000`
+- 10: MeshComponent (136 bytes)
+  - hex: `00020104010300000000000000000700000000000000000000000000003f010000000000000018000000000000000000000000075799b0d0f56cc73f5a99b0d0f56cc7bf57262c743ddbe5bf56262c743ddbe53f0000000000003e4000000000000000000000000000000000333333333333fb3f333333333333fb3f333333333333fb3f00000000`
+  - ascii: `W&,t=`, `V&,t=`, `333333`, `?333333`, `?333333`
+- 11: CombatScoreDataComponent (6 bytes)
+  - hex: `020100000000`
+- 12: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 13: CustomSpatialWidgetComponent (6 bytes)
+  - hex: `030100000000`
+- 14: DamageTrackingDataComponent (7 bytes)
+  - hex: `80030100000000`
+- 15: DragComponent (18 bytes)
+  - hex: `010301000000110000000000000000000000`
+- 16: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003060000000000000012000000000000000000000000000000`
+- 17: GameplayTagsComponent (74 bytes)
+  - hex: `000308000000170000000000000009000000000000000a000000000000000f000000000000000e000000000000000d000000000000000c000000000000000b0000000000000000000000`
+- 18: TFTHealthBarDataComponent (7 bytes)
+  - hex: `82030100000000`
+- 19: IconComponent (6 bytes)
+  - hex: `030100000000`
+- 20: IdentifierComponent (33 bytes)
+  - hex: `00050d00000054465431395f426f6e676f73000003130000000000000000000000`
+  - ascii: `TFT19_Bongos`
+- 21: ItemHolderDataComponent (26 bytes)
+  - hex: `0303020000001500000000000000140000000000000000000000`
+- 22: MergeAttributeRulesComponent (6 bytes)
+  - hex: `030100000000`
+- 23: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 24: NameComponent (64 bytes)
+  - hex: `0003000000000001000000002100000038463642373034323435433933394634334334313331424636354432463932310007000000426f6e676f730000000000`
+  - ascii: `8F6B704245C939F43C4131BF65D2F921`, `Bongos`
+- 25: NiagaraDataComponent (6 bytes)
+  - hex: `030100000000`
+- 26: RecommendedItemsComponent (6 bytes)
+  - hex: `050100000000`
+- 27: ShopComponent (29 bytes)
+  - hex: `010281030104000000000000001a000000000000000000000000000000`
+- 28: ChampionSpellDataComponent (106 bytes)
+  - hex: `000401030300000000000000190000000000000000000000000000000001000000002100000043393338393939313432323830354639463734434644384239363132394237430007000000426f6e676f7300050000000000000010000000000000000000000000000000`
+  - ascii: `C9389991422805F9F74CFD8B96129B7C`, `Bongos`
+- 29: SpellDescriptionComponent (6 bytes)
+  - hex: `030100000000`
+- 30: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 31: TooltipDataComponent (6 bytes)
+  - hex: `080100000000`
+- 32: TraitDataComponent (6 bytes)
+  - hex: `060100000000`
+- 33: UnlockDataComponent (6 bytes)
+  - hex: `040100000000`
+
+## Imports
+- 0: PkgImport(pkg=3 -> /Set_19/Traits/OceanSong/Trait/HandleInstruments/GE_Oceansong19_LockInstrumentFacing)
+- 1: PkgImport(pkg=2 -> /Set_Shared/UnitInitialization/GE_CannotBeSold)
+- 2: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_DisableInspect)
+- 3: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTCustomSpatialWidgetDataComponent <- /Script/TFTAbility
+- 7: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 8: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 9: TFTMergeAttributeRulesDataComponent <- /Script/TFTAbility
+- 10: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 11: TFTArmyActorDataComponent <- /Script/TFTArmy
+- 12: TFTAudioEventDataComponent <- /Script/TFTAudio
+- 13: TFTChampionData <- /Script/TFTChampion
+- 14: TFTChampionHistoryDataComponent <- /Script/TFTChampion
+- 15: TFTChampionIconDataComponent <- /Script/TFTChampion
+- 16: TFTChampionTeamPlannerDataComponent <- /Script/TFTChampion
+- 17: TFTSpellDataComponent <- /Script/TFTChampion
+- 18: TFTSpellDescriptionDataComponent <- /Script/TFTChampion
+- 19: TFTCharacterAttributes <- /Script/TFTCharacter
+- 20: TFTCharacterDataComponent <- /Script/TFTCharacter
+- 21: TFTHealthBarDataComponent <- /Script/TFTCharacter
+- 22: TFTCombatScoreDataComponent <- /Script/TFTCombat
+- 23: TFTDamageAttributes <- /Script/TFTDamage
+- 24: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 25: TFTChampionPlacementDataComponent <- /Script/TFTData
+- 26: TFTCommentDataComponent <- /Script/TFTData
+- 27: TFTIconDataComponent <- /Script/TFTData
+- 28: TFTIdentifierDataComponent <- /Script/TFTData
+- 29: TFTNameDataComponent <- /Script/TFTData
+- 30: TFTDragDataComponent <- /Script/TFTDrag
+- 31: TFTItemHolderDataComponent <- /Script/TFTItem
+- 32: TFTRecommendedItemsDataComponent <- /Script/TFTItem
+- 33: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 34: TFTNiagaraDataComponent <- /Script/TFTNiagara
+- 35: TFTActorRoleDataComponent <- /Script/TFTRole
+- 36: TFTShopDataComponent <- /Script/TFTShop
+- 37: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 38: TFTTraitDataComponent <- /Script/TFTTrait
+- 39: TFTUnlockDataComponent <- /Script/TFTUnlock
+- 40: PkgImport(pkg=2 -> /Set_Shared/UnitInitialization/GE_CannotBeSold)
+- 41: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_DisableInspect)
+- 42: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 43: PkgImport(pkg=3 -> /Set_19/Traits/OceanSong/Trait/HandleInstruments/GE_Oceansong19_LockInstrumentFacing)
+- 44: /Script/GameplayAbilities
+- 45: /Script/GameplayTags
+- 46: /Script/TFTAbility
+- 47: /Script/TFTArmy
+- 48: /Script/TFTAudio
+- 49: /Script/TFTChampion
+- 50: /Script/TFTCharacter
+- 51: /Script/TFTCombat
+- 52: /Script/TFTDamage
+- 53: /Script/TFTData
+- 54: /Script/TFTDrag
+- 55: /Script/TFTItem
+- 56: /Script/TFTMusic
+- 57: /Script/TFTNiagara
+- 58: /Script/TFTRole
+- 59: /Script/TFTShop
+- 60: /Script/TFTTooltip
+- 61: /Script/TFTTrait
+- 62: /Script/TFTUnlock
+- 63: Null
+- 64: Null
+- 65: Null
+- 66: Null
+- 67: GameplayAttribute <- /Script/GameplayAbilities
+- 68: GameplayTag <- /Script/GameplayTags
+- 69: PkgImport(pkg=2 -> /Set_Shared/UnitInitialization/GE_CannotBeSold)
+- 70: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_DisableInspect)
+- 71: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 72: AbilityComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 73: RoleDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 74: ArmyActorComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 75: AudioEventDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 76: CalcComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 77: Default__TFTChampionData <- /Script/TFTChampion
+- 78: HistoryDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 79: ChampionIconComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 80: ChampionPlacementComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 81: TeamPlannerComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 82: MeshComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 83: PkgImport(pkg=3 -> /Set_19/Traits/OceanSong/Trait/HandleInstruments/GE_Oceansong19_LockInstrumentFacing)
+- 84: CombatScoreDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 85: CommentComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 86: CustomSpatialWidgetComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 87: DamageTrackingDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 88: DragComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 89: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 90: GameplayTagsComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 91: TFTHealthBarDataComponent_0 <- Default__TFTChampionData <- /Script/TFTChampion
+- 92: IconComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 93: IdentifierComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 94: ItemHolderDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 95: MergeAttributeRulesComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 96: MusicGenreComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 97: NameComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 98: NiagaraDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 99: RecommendedItemsComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 100: ShopComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 101: ChampionSpellDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 102: SpellDescriptionComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 103: TelemetryComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 104: TooltipDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 105: TraitDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 106: UnlockDataComponent <- Default__TFTChampionData <- /Script/TFTChampion

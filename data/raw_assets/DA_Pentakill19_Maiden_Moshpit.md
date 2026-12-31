@@ -1,0 +1,176 @@
+# DA_Pentakill19_Maiden_Moshpit
+
+## Exports
+- 0: AbilityComponent (610 bytes)
+  - hex: `000203030005000000000900000000070600000041726d6f7200010000000d00000000000000eaffffffeaffffff0000a04200070c00000041747461636b537065656400010000000f00000000000000eaffffffeaffffffcdcc4c3f00070a0000004865616c74684d617800010000002400000000000000eaffffffeaffffff0000803f00070c0000004d6167696352657369737400010000002600000000000000eaffffffeaffffff0000a04200070b000000437269744368616e636500010000001e00000000000000eaffffffeaffffff000000000007150000005465616d53697a65436f6e747269627574696f6e00010000003200000000000000eaffffffeaffffff0000000000071000000054616374696369616e44616d61676500010000003100000000000000ecffffffecffffff0000000000070d00000041747461636b44616d61676500010000000e00000000000000eaffffffeaffffff0000803f0007050000004d616e6100010000002800000000000000edffffffedffffff000000000000000001000000000712000000426173696341747461636b44616d61676500010000001000000000000000eaffffffeaffffff000b018007018005038003018013600000070000803f0005d9ffffff270000000000000080030180070180050380030180070180050380030180070600070d00000041747461636b44616d61676500010000000e00000000000000eaffffffeaffffff8005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030102000000110000001200000000000000`
+  - ascii: `Armor`, `AttackSpeed`, `HealthMax`, `MagicResist`, `CritChance`, `TeamSizeContribution`, `TacticianDamage`, `AttackDamage`, `Mana`, `BasicAttackDamage`, `AttackDamage`
+- 1: RoleDataComponent (62 bytes)
+  - hex: `00050200000000000000200000000000000000000000040000002a0000000000000029000000000000002c000000000000002b0000000000000000000000`
+- 2: ArmyActorComponent (6 bytes)
+  - hex: `040100000000`
+- 3: AudioEventDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: CalcComponent (26 bytes)
+  - hex: `010305000000000000001f000000000000000000000000000000`
+- 5: DA_Pentakill19_Maiden_Moshpit (164 bytes)
+  - hex: `013c01020105160000001a000000020000001c000000170000001d0000001e00000005000000220000001f000000150000000800000009000000030000000f000000130000000c0000000a00000023000000040000001900000007000000180000000203cdccccccccccec3fcdccccccccccec3fcdccccccccccec3f0e00000014000000100000000b000000210000001b00000020000000010000000d00000000000000`
+- 6: HistoryDataComponent (7 bytes)
+  - hex: `80030100000000`
+- 7: ChampionIconComponent (26 bytes)
+  - hex: `0003080000000000000030000000000000000000000000000000`
+- 8: ChampionPlacementComponent (6 bytes)
+  - hex: `030100000000`
+- 9: TeamPlannerComponent (7 bytes)
+  - hex: `82030100000000`
+- 10: MeshComponent (48 bytes)
+  - hex: `0002020300000000000000000c000000000000000000000001000000000000002d000000000000000000000000000000`
+- 11: CombatScoreDataComponent (6 bytes)
+  - hex: `020100000000`
+- 12: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 13: CustomSpatialWidgetComponent (6 bytes)
+  - hex: `030100000000`
+- 14: DamageTrackingDataComponent (9 bytes)
+  - hex: `800282030300000000`
+- 15: DragComponent (10 bytes)
+  - hex: `01030000000000000000`
+- 16: TFTGameplayAbilityRef (116 bytes)
+  - hex: `000401030a000000000000002200000000000000000000000100000001000000ffffffff3dfd9f848b5e4b428077073ff6ac1aff19000000000000000d00000000001600000000030300000000000000130000000000000000000000010000003dfd9f848b5e4b428077073ff6ac1aff00000000`
+- 17: TFTGameplayAbilityRef (170 bytes)
+  - hex: `000401030b000000000000002300000000000000000000000100000002000000ffffffff66e043a43d1e434e8fa313d91309f75719000000000000000d0000000000ffffffff312506059e8f3a4d96400104a4ee876d21000000000000000d00000000002a0000000005040000000000000014000000000000000000000009000000000000001200000000000000000000000100000066e043a43d1e434e8fa313d91309f75700000000`
+- 18: GameplayTagsComponent (74 bytes)
+  - hex: `00030800000015000000000000001600000000000000170000000000000018000000000000001a000000000000001c000000000000001d000000000000001b0000000000000000000000`
+- 19: TFTHealthBarDataComponent (41 bytes)
+  - hex: `820201050111000000000000000000000000000000000000000000000000000000000034c000000000`
+- 20: IconComponent (26 bytes)
+  - hex: `0003080000000000000030000000000000000000000000000000`
+- 21: IdentifierComponent (43 bytes)
+  - hex: `00051700000044415f31395f50656e74616b696c6c5f4d616964656e000003250000000000000000000000`
+  - ascii: `DA_19_Pentakill_Maiden`
+- 22: ItemHolderDataComponent (6 bytes)
+  - hex: `070100000000`
+- 23: MergeAttributeRulesComponent (6 bytes)
+  - hex: `030100000000`
+- 24: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 25: NameComponent (73 bytes)
+  - hex: `00030000000000010000000021000000384139443838373934343132343438333531453936454245423632333736303400100000005468652049726f6e204d616964656e0000000000`
+  - ascii: `8A9D88794412448351E96EBEB6237604`, `The Iron Maiden`
+- 26: NiagaraDataComponent (6 bytes)
+  - hex: `030100000000`
+- 27: RecommendedItemsComponent (6 bytes)
+  - hex: `050100000000`
+- 28: ShopComponent (29 bytes)
+  - hex: `010281030106000000000000002e000000000000000000000000000000`
+- 29: ChampionSpellDataComponent (114 bytes)
+  - hex: `0004010307000000000000002f000000000000000000000000000000000100000000210000003430363330353535343544334341304533443136344242414336364642413746000f00000053435245414d2057495448204d450005000000000000001f000000000000000000000000000000`
+  - ascii: `4063055545D3CA0E3D164BBAC66FBA7F`, `SCREAM WITH ME`
+- 30: SpellDescriptionComponent (404 bytes)
+  - hex: `000300000000000100000000210000003539443837394631343130443031374433343231333841383141423344433530005b0100003c4272696768743e4f6e2053756d6d6f6e3a3c2f3e204772616e742050656e74616b696c6c20616c6c696573203c54465443757276655461626c65207374796c653d22636f6c6f72537461742220726f773d224d616964656e5f53756d6d6f6e41532220666f726d61743d2270657263656e744d696e75734f6e65222f3e2041747461636b20537065656420666f72207468652072657374206f6620636f6d6261742e0d0a0d0a496620796f7572207465616d206765747320612050656e74616b696c6c2c206c6574206f757420612073687269656b696e672073637265616d2074686174206772616e747320414c4c20616c6c696573203c54465443757276655461626c65207374796c653d22636f6c6f72537461742220726f773d224d616964656e5f417363656e73696f6e41532220666f726d61743d2270657263656e744d696e75734f6e65222f3e2041747461636b2053706565642e0000000000`
+  - ascii: `59D879F1410D017D342138A81AB3DC50`, `<Bright>On Summon:</> Grant Pentakill allies <TFTCurveTable style="colorStat" row="Maiden_SummonAS" format="percentMinusOne"/> Attack Speed for the rest of combat.`, `If your team gets a Pentakill, let out a shrieking scream that grants ALL allies <TFTCurveTable style="colorStat" row="Maiden_AscensionAS" format="percentMinusOne"/> Attack Speed.`
+- 31: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 32: TooltipDataComponent (6 bytes)
+  - hex: `080100000000`
+- 33: TraitDataComponent (6 bytes)
+  - hex: `060100000000`
+- 34: UnlockDataComponent (6 bytes)
+  - hex: `040100000000`
+
+## Imports
+- 0: ChronoDef <- /Script/RGIChronoRuntime
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTCustomSpatialWidgetDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTMergeAttributeRulesDataComponent <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTArmyActorDataComponent <- /Script/TFTArmy
+- 9: TFTAudioEventDataComponent <- /Script/TFTAudio
+- 10: TFTChampionData <- /Script/TFTChampion
+- 11: TFTChampionHistoryDataComponent <- /Script/TFTChampion
+- 12: TFTChampionIconDataComponent <- /Script/TFTChampion
+- 13: TFTChampionTeamPlannerDataComponent <- /Script/TFTChampion
+- 14: TFTSpellDataComponent <- /Script/TFTChampion
+- 15: TFTSpellDescriptionDataComponent <- /Script/TFTChampion
+- 16: TFTCharacterDataComponent <- /Script/TFTCharacter
+- 17: TFTHealthBarDataComponent <- /Script/TFTCharacter
+- 18: TFTSpellAttributes <- /Script/TFTCharacter
+- 19: TFTCombatAttributes <- /Script/TFTCombat
+- 20: TFTCombatScoreDataComponent <- /Script/TFTCombat
+- 21: TFTDamageAttributes <- /Script/TFTDamage
+- 22: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 23: TFTChampionPlacementDataComponent <- /Script/TFTData
+- 24: TFTCommentDataComponent <- /Script/TFTData
+- 25: TFTIconDataComponent <- /Script/TFTData
+- 26: TFTIdentifierDataComponent <- /Script/TFTData
+- 27: TFTNameDataComponent <- /Script/TFTData
+- 28: TFTDragDataComponent <- /Script/TFTDrag
+- 29: TFTItemHolderDataComponent <- /Script/TFTItem
+- 30: TFTRecommendedItemsDataComponent <- /Script/TFTItem
+- 31: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 32: TFTNiagaraDataComponent <- /Script/TFTNiagara
+- 33: TFTActorRoleDataComponent <- /Script/TFTRole
+- 34: TFTShopDataComponent <- /Script/TFTShop
+- 35: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 36: TFTTraitDataComponent <- /Script/TFTTrait
+- 37: TFTUnlockDataComponent <- /Script/TFTUnlock
+- 38: PkgImport(pkg=0 -> /Set_19/Traits/Pentakill/Trait/Maiden/CT_Pentakill19_Maiden)
+- 39: /Script/GameplayAbilities
+- 40: /Script/GameplayTags
+- 41: /Script/RGIChronoRuntime
+- 42: /Script/TFTAbility
+- 43: /Script/TFTArmy
+- 44: /Script/TFTAudio
+- 45: /Script/TFTChampion
+- 46: /Script/TFTCharacter
+- 47: /Script/TFTCombat
+- 48: /Script/TFTDamage
+- 49: /Script/TFTData
+- 50: /Script/TFTDrag
+- 51: /Script/TFTItem
+- 52: /Script/TFTMusic
+- 53: /Script/TFTNiagara
+- 54: /Script/TFTRole
+- 55: /Script/TFTShop
+- 56: /Script/TFTTooltip
+- 57: /Script/TFTTrait
+- 58: /Script/TFTUnlock
+- 59: Null
+- 60: GameplayAttribute <- /Script/GameplayAbilities
+- 61: GameplayTag <- /Script/GameplayTags
+- 62: AbilityComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 63: RoleDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 64: ArmyActorComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 65: AudioEventDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 66: CalcComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 67: Default__TFTChampionData <- /Script/TFTChampion
+- 68: HistoryDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 69: ChampionIconComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 70: ChampionPlacementComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 71: TeamPlannerComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 72: MeshComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 73: CombatScoreDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 74: CommentComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 75: CustomSpatialWidgetComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 76: DamageTrackingDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 77: DragComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 78: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 79: GameplayTagsComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 80: TFTHealthBarDataComponent_0 <- Default__TFTChampionData <- /Script/TFTChampion
+- 81: IconComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 82: IdentifierComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 83: ItemHolderDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 84: MergeAttributeRulesComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 85: MusicGenreComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 86: NameComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 87: NiagaraDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 88: RecommendedItemsComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 89: ShopComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 90: ChampionSpellDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 91: SpellDescriptionComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 92: TelemetryComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 93: TooltipDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 94: TraitDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 95: UnlockDataComponent <- Default__TFTChampionData <- /Script/TFTChampion

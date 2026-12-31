@@ -1,0 +1,59 @@
+# DA_Tibbers19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (147 bytes)
+  - hex: `000300000000000100000000210000003634453639394232343632423143414243423633423542423133304233354434005a0000003c54465443757276655461626c6520726f773d22537461724c6576656c222f3e2d7374617220416e6e696520686f6c64696e67203c54465443757276655461626c6520726f773d224e756d4974656d73222f3e206974656d2e0000000000`
+  - ascii: `64E699B2462B1CABCB63B5BB130B35D4`, `<TFTCurveTable row="StarLevel"/>-star Annie holding <TFTCurveTable row="NumItems"/> item.`
+- 2: TFTGameplayAbilityRef (314 bytes)
+  - hex: `0004010303000000000000000700000000000000000000000100000004000000ebffffff05797d6b523e91418050d6f1267ef5780b000000000000000b0000000000ebffffffa480b4c459d99146a3980afa30c3fac908000000000000000b0000000000fcffffff1ab7d2fabddf024481713bf6bd10630509000000000000000d0000000000f8ffffff613ad9ae18fecf4ba0073d5ee43d06150c000000000000000d00000000004600000000090005f4ffffff0a000000000000000005f4ffffff08000000000000000000000000000000050000000000000000000000020000000000000006000000000000000000000004000000a480b4c459d99146a3980afa30c3fac9613ad9ae18fecf4ba0073d5ee43d06151ab7d2fabddf024481713bf6bd10630505797d6b523e91418050d6f1267ef57800000000`
+  - ascii: `y}kR>`, `y}kR>`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Tibbers19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (134 bytes)
+  - hex: `0005010300050000803f0005f4ffffff08000000000000000005010000000100000000000000000100000000210000003236303138424135343945433345393038413038463442413537363838343841002d0000007b56616c75657d2f7b526571756972656456616c75657d206974656d206f6e20322d7374617220416e6e69650000000000`
+  - ascii: `26018BA549EC3E908A08F4BA5768848A`, `{Value}/{RequiredValue} item on 2-star Annie`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTCharacterData <- /Script/TFTCharacter
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/Tibbers/CT_Tibbers19_UnlockCurve)
+- 12: /Script/Engine
+- 13: /Script/TFTAbility
+- 14: /Script/TFTCharacter
+- 15: /Script/TFTData
+- 16: /Script/TFTQuest
+- 17: /Script/TFTTooltip
+- 18: /Script/TFTView
+- 19: Null
+- 20: CurveTableRowHandle <- /Script/Engine
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

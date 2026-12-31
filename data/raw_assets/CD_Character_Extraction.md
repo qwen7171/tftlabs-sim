@@ -1,0 +1,83 @@
+# CD_Character_Extraction
+
+## Exports
+- 0: CD_Character_Extraction (56 bytes)
+  - hex: `010204030200000000050000000001000000070000000000000072ef9f400100000080050101000000800502070000000000000000000000`
+- 1: root (57 bytes)
+  - hex: `010701000000800701030000000700000003000000120000001100000010000000040000000400000005000000060000000700000000000000`
+- 2: StopIfDead (69 bytes)
+  - hex: `0002010500030100000000050f00000001050000001500000013000000160000000d0000000e0000000500000008000000090000000a0000000b0000000c00000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 12: RGIChronoAudioModule (67 bytes)
+  - hex: `020205020102030202020302070401030003010000000005e5ffffff00000000000300030200d567363f01030000008005020180070201c5fb113e0b00000000000000`
+- 13: RGIChronoAudioModule (80 bytes)
+  - hex: `02020102010201020102030202020302070401030003010000000005e6ffffff0000000001cdcc4c3f00030003020090cccc3d0104000000800702012636103e8007020120b3243e0c00000000000000`
+- 14: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103010301000000060000000000000000000000`
+- 15: TFTChronoModuleGameplayTag (45 bytes)
+  - hex: `00020a0406040103010000000500000000000000020000000180050201800702010000803f0600000000000000`
+- 16: TFTChronoModuleHidden (34 bytes)
+  - hex: `07020704010301000000800702012636103e800702010000803f0500000000000000`
+- 17: TFTChronoModuleMaterialParam (104 bytes)
+  - hex: `0202030202020602100401030800000000000000010003000302000000020100000000000000803fcbce2cbc00000000b4cd2cbc000000000201000000803f000000001b14d2bb00000000411ad2bb00000000018005020180070201c5fb113e0400000000000000`
+- 18: TFTChronoModuleProjectile (103 bytes)
+  - hex: `020482040802030207040103020103040000000000000001030400000000000000010210028102040301090000000000000001000000000000000b000000000000000000000014000000010100000080070201d91bae3c80070201c5fb113e0900000000000000`
+- 19: TFTFixedTimeWithHeightMovement (6 bytes)
+  - hex: `040100000000`
+- 20: TFTNiagaraChronoModule (70 bytes)
+  - hex: `0802030203020b040103000300000000000000000a0000000000000000000000800502010204050300000000000000010101800502018007020170308b3e0800000000000000`
+- 21: TFTNiagaraChronoModule (73 bytes)
+  - hex: `080203020302030207040103000302000000000000000c000000000000000000000000030002060300030201010200000080070201c5fb113e80070201c5fb113e0a00000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 9: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 10: TFTChronoModuleHidden <- /Script/TFTChrono
+- 11: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 12: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 13: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 14: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 15: /Script/GameplayTags
+- 16: /Script/RGIChronoAudioRuntime
+- 17: /Script/RGIChronoRuntime
+- 18: /Script/TFTChrono
+- 19: /Script/TFTMovement
+- 20: /Script/TFTProjectile
+- 21: Null
+- 22: Null
+- 23: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: PkgImport(pkg=1 -> /Set_Shared/UnitCeremony/Audio/A_sfx_tft_unit_transition_arrive_Cue)
+- 26: PkgImport(pkg=0 -> /Set_Shared/UnitCeremony/Audio/A_sfx_tft_unit_transition_mis_Cue)
+- 27: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 28: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 29: Default__TFTChronoModuleHidden <- /Script/TFTChrono
+- 30: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 31: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 32: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 33: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

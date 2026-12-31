@@ -1,0 +1,76 @@
+# DA_WeStickTogether
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000080000000700000000000000`
+- 1: DA_WeStickTogether (98 bytes)
+  - hex: `020607100102010500000000000000000a0000000000000000000000000308000000000000000100000007000000000000000b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+- 2: CalcComponent (26 bytes)
+  - hex: `010300000000000000000a000000000000000000000000000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (356 bytes)
+  - hex: `000300000000000100000000210000004331334644334630343438364343433436313032384138343645453633453831002b0100004761696e20616e20456d626c656d206f6620612072616e646f6d20747261697420616e64206120636f6d706c65746564206974656d20616e76696c2e20416c6c69657320776974682074686174207472616974206761696e203c54465443757276655461626c6520666f726d61743d2270657263656e744d696e75734f6e652220726f773d2241747461636b5370656564222f3e2041747461636b2053706565642e0d0a7b4175676d656e742e56617269616e742e5765537469636b546f6765746865722e546f6f6c7469707d207b4175676d656e742e56617269616e742e5765537469636b546f6765746865722e54726169747d0d0a0d0a3c52756c65733e496e746f2054686520417263616e652054616374696369616e27732043726f776e2c20323032353c2f3e0000000000`
+  - ascii: `C13FD3F04486CCC461028A846EE63E81`, `Gain an Emblem of a random trait and a completed item anvil. Allies with that trait gain <TFTCurveTable format="percentMinusOne" row="AttackSpeed"/> Attack Speed.`, `{Augment.Variant.WeStickTogether.Tooltip} {Augment.Variant.WeStickTogether.Trait}`, `<Rules>Into The Arcane Tactician's Crown, 2025</>`
+- 6: TFTGameplayAbilityRef (282 bytes)
+  - hex: `0004010305000000000000000e00000000000000000000000100000005000000f7ffffff6b59d0aeda9d2d46bccf5eda722be37e0d000000000000000d010100000000f2ffffffeb518e1659cd25418cb19899d599229711000000000000000d0000000000e7ffffff436325fd3c0f4147991f0dd9365f8ac212000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41300000000000000010000000000d8ffffff3624ad98a7ac8d449573279b84e34cef15000000000000000a000000000033000000800b080100000003000000000000000b000000000000000000000004000000000000000c000000000000000000000080050301010000006b59d0aeda9d2d46bccf5eda722be37e00000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000301000000000000000f000000000000000000000000000000`
+- 8: TagsComponent (26 bytes)
+  - hex: `0003020000000900000000000000060000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003020000000000000014000000000000000000000000000000`
+- 10: IdentifierComponent (39 bytes)
+  - hex: `00051300000044415f5765537469636b546f676574686572000003100000000000000000000000`
+  - ascii: `DA_WeStickTogether`
+- 11: NameComponent (75 bytes)
+  - hex: `0003000000000001000000002100000036454136463336393434324534313844453642353133383042373345313431460012000000576520537469636b20546f6765746865720000000000`
+  - ascii: `6EA6F369442E418DE6B51380B73E141F`, `We Stick Together`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTLootData <- /Script/TFTLoot
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: /Script/Engine
+- 16: /Script/GameplayTags
+- 17: /Script/TFTAbility
+- 18: /Script/TFTAugment
+- 19: /Script/TFTDamage
+- 20: /Script/TFTData
+- 21: /Script/TFTLoot
+- 22: /Script/TFTTooltip
+- 23: Null
+- 24: CurveTableRowHandle <- /Script/Engine
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: Default__TFTAugmentData <- /Script/TFTAugment
+- 28: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 33: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: PkgImport(pkg=0 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

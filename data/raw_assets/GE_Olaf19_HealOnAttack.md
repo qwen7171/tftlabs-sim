@@ -1,0 +1,36 @@
+# GE_Olaf19_HealOnAttack
+
+## Exports
+- 0: GE_Olaf19_HealOnAttack_C (104 bytes)
+  - hex: `140100000000faffffff000000000000000000000000000000000000000000008400fdffffff0100000000000000000000000000000000000000040000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__GE_Olaf19_HealOnAttack_C (18 bytes)
+  - hex: `250302000000040000000300000000000000`
+- 2: TFTChronoEffectComponent (13 bytes)
+  - hex: `0002810503feffffff00000000`
+- 3: TFTHealEffectComponent (176 bytes)
+  - hex: `000301000000000701000000800702000b018007018005038003018013600000070000803f80050380030180070180050380030180070180050380030180070600070c0000004865616c746843616c633100010000000300000000000000fbfffffffbffffff8005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301000000000003020000000000000000000000`
+  - ascii: `HealthCalc1`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=0 -> /Set_19/Champions/Olaf/Chrono/CD_Olaf19_HealOnAttack)
+- 2: Object <- /Script/CoreUObject
+- 3: BlueprintGeneratedClass <- /Script/Engine
+- 4: TFTCalculationAttributes <- /Script/TFTAbility
+- 5: TFTGameplayEffect <- /Script/TFTAbility
+- 6: TFTChronoEffectComponent <- /Script/TFTChrono
+- 7: TFTHealEffectComponent <- /Script/TFTDamage
+- 8: /Script/CoreUObject
+- 9: /Script/Engine
+- 10: /Script/GameplayAbilities
+- 11: /Script/GameplayTags
+- 12: /Script/TFTAbility
+- 13: /Script/TFTChrono
+- 14: /Script/TFTDamage
+- 15: Null
+- 16: GameplayAttribute <- /Script/GameplayAbilities
+- 17: GameplayTag <- /Script/GameplayTags
+- 18: Default__TFTChronoEffectComponent <- /Script/TFTChrono
+- 19: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 20: Default__TFTHealEffectComponent <- /Script/TFTDamage

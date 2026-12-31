@@ -1,0 +1,89 @@
+# DA_SwordOverflow
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: DA_SwordOverflow (150 bytes)
+  - hex: `02080610010201050000000000000000090000000000000000000000000308000000000000000200000007000000000000000600000000000000010000008011c002000000020000000d000000ffffffff000000000100070000803f800503800301030000000b0000000c0000000a0000000f000000040000000900000006000000070000000e000000010000000500000000000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (204 bytes)
+  - hex: `00030000000000010000000021000000363644413331443334463737303443314434383344344245354339433545433300930000004761696e203c54465443757276655461626c6520726f773d224e756d424653776f726473222f3e2042462053776f7264732e20596f75722042462053776f726473206772616e74202b3c54465443757276655461626c6520726f773d2241747461636b537065656450657253776f72642220666f726d61743d2270657263656e74222f3e2041747461636b2053706565642e0000000000`
+  - ascii: `66DA31D34F7704C1D483D4BE5C9C5EC3`, `Gain <TFTCurveTable row="NumBFSwords"/> BF Swords. Your BF Swords grant +<TFTCurveTable row="AttackSpeedPerSword" format="percent"/> Attack Speed.`
+- 7: TFTGameplayAbilityRef (325 bytes)
+  - hex: `0004010304000000000000000d00000000000000000000000100000005000000f6ffffff6b59d0aeda9d2d46bccf5eda722be37e0c000000000000000d010100000000f1ffffffeb518e1659cd25418cb19899d59922970f000000000000000d0000000000dfffffff436325fd3c0f4147991f0dd9365f8ac211000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41200000000000000010000000000ceffffff3624ad98a7ac8d449573279b84e34cef14000000000000000a00000000003e000000000b0100000002000000000000000b000000000000000000000003000000000000000a00000000000000000000000005edffffff10000000000000000101030000006b59d0aeda9d2d46bccf5eda722be37e436325fd3c0f4147991f0dd9365f8ac2061a20d81192754881d2536a4cf534a400000000`
+  - ascii: `~Cc%`
+- 8: TagsComponent (18 bytes)
+  - hex: `000301000000050000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003010000000000000013000000000000000000000000000000`
+- 10: IdentifierComponent (37 bytes)
+  - hex: `00051100000044415f53776f72644f766572666c6f770000030e0000000000000000000000`
+  - ascii: `DA_SwordOverflow`
+- 11: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000004131433946433039343331454332324534413041413441373434373139384336000f00000053776f7264204f766572666c6f770000000000`
+  - ascii: `A1C9FC09431EC22E4A0AA4A7447198C6`, `Sword Overflow`
+- 12: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Augment/SwordOverflow/GE_SwordOverflow)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTData <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTLootData <- /Script/TFTLoot
+- 15: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 16: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: PkgImport(pkg=2 -> /Item_Shared/Augment/SwordOverflow/CT_SwordOverflow)
+- 19: PkgImport(pkg=0 -> /Item_Shared/Augment/SwordOverflow/GE_SwordOverflow)
+- 20: Null
+- 21: Null
+- 22: /Script/Engine
+- 23: /Script/GameplayTags
+- 24: /Script/TFTAbility
+- 25: /Script/TFTAugment
+- 26: /Script/TFTDamage
+- 27: /Script/TFTData
+- 28: /Script/TFTLoot
+- 29: /Script/TFTTarget
+- 30: /Script/TFTTooltip
+- 31: Null
+- 32: CurveTableRowHandle <- /Script/Engine
+- 33: GameplayTag <- /Script/GameplayTags
+- 34: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 36: Default__TFTAugmentData <- /Script/TFTAugment
+- 37: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 42: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 47: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

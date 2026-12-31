@@ -1,0 +1,55 @@
+# CD_AkaliKDA19_3StarSkateboard_Trail
+
+## Exports
+- 0: CD_AkaliKDA19_3StarSkateboard_Trail (59 bytes)
+  - hex: `01020403020000000005000000000100000003000000000000002a263942010000008005010100000000050300000000000000ffffffff00000000`
+  - ascii: `*&9B`
+- 1: root (41 bytes)
+  - hex: `0107010000008007010300000004000000010000000a00000002000000040000000500000000000000`
+- 2: Group (45 bytes)
+  - hex: `0002010500030100000000050900000001020000000d0000000c00000002000000060000000700000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 7: TFTAttachedMovement (6 bytes)
+  - hex: `010100000000`
+- 8: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103010301000000060000000000000000000000`
+- 9: TFTChronoModuleProjectile (81 bytes)
+  - hex: `030202020d020704010300030003010102160504000000000000000103000000000000594000000000000059400000000000408f40080000000100000080050201800702010000803f0500000000000000`
+- 10: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 11: TFTNiagaraChronoModule (103 bytes)
+  - hex: `050202020302030203020704010301000301000000000000000500000000000000000000000003010201020303080000000000000031b3cf6394bf4140fda19927d79247c002f2255470b04d4001010100000080050201800702010000803f0700000000000000`
+- 12: TFTNiagaraChronoModule (97 bytes)
+  - hex: `05020202030203020b0401030100030100000000000000050000000000000000000000000301020102030307000000000000005471e316f325474086e8103812f24fc0535e2ba1bbb44fc0010180050201800702010000803f0600000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 8: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 9: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 10: TFTAttachedMovement <- /Script/TFTMovement
+- 11: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 12: /Script/GameplayTags
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: /Script/TFTMovement
+- 16: /Script/TFTProjectile
+- 17: GameplayTag <- /Script/GameplayTags
+- 18: Default__TFTAttachedMovement <- /Script/TFTMovement
+- 19: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 20: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 21: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 22: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

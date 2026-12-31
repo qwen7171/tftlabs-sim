@@ -1,0 +1,85 @@
+# DA_KDA19_RunningWild
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `0403020000000a0000000900000000000000`
+- 1: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007d3ffffff050100000000`
+- 2: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007d3ffffff050100000000`
+- 3: DA_KDA19_RunningWild (198 bytes)
+  - hex: `02060102010203100102010502000000000000000d000000000000000000000000030b00000000000000020000000a000000000000000900000000000000d3ffffff0200000000070000000000000000020000000005010000000a00000000000000010000000800000000000000000700000000000000000300000000050100000009000000000000000100000008000000000000000d0000000e0000000c00000010000000050000000b00000007000000080000000f000000010000000600000000000000`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (340 bytes)
+  - hex: `000300000000000100000000210000003943454639313136344434433841354533304439454641374133394236304232001b010000417420436f6d6261742053746172742c20796f7572203c54465443757276655461626c6520726f773d224e756d4368616d70696f6e732220707265636973696f6e3d2230222f3e207374726f6e67657374204b2f4441206368616d70696f6e7320776974686f7574203c54465443757276655461626c6520726f773d224974656d5468726573686f6c642220707265636973696f6e3d2230222f3e206974656d732067657420612074656d706f72617279207265636f6d6d656e646564206974656d20616e64203c54465443757276655461626c6520726f773d22426f6e75734865616c74682220707265636973696f6e3d2230222f3e204865616c74682e204761696e2061204e65656b6f20616e642061204c696c6c69612e0000000000`
+  - ascii: `9CEF91164D4C8A5E30D9EFA7A39B60B2`, `At Combat Start, your <TFTCurveTable row="NumChampions" precision="0"/> strongest K/DA champions without <TFTCurveTable row="ItemThreshold" precision="0"/> items get a temporary recommended item and <TFTCurveTable row="BonusHealth" precision="0"/> Health. Gain a Neeko and a Lillia.`
+- 8: TFTGameplayAbilityRef (141 bytes)
+  - hex: `0004010306000000000000001100000000000000000000000100000001000000f5ffffff22928f9f48e19b46b7fb1d4ec399281710000000000000000d0101000000002e00000000030200000001000000000000000f000000000000000000000000000000000000000e00000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 9: TFTGameplayAbilityRef_BenchGrant (190 bytes)
+  - hex: `000503000000000000001200000000000000000000000100000003000000ffffffff60bc97844d9c2843ab471456d4c3939d0c000000000000000f0000000000e3fffffff04228b350de124ba2fdb9787100c93f18000000000000000b0000000000e3ffffffb0b8ff2b7b7c9b43b74c39e0040be79b16000000000000000b000000000032000000000704000000000000001300000000000000000000000005efffffff17000000000000000005efffffff150000000000000000000000`
+- 10: TagsComponent (18 bytes)
+  - hex: `000301000000070000000000000000000000`
+- 11: IconComponent (26 bytes)
+  - hex: `0003050000000000000019000000000000000000000000000000`
+- 12: IdentifierComponent (41 bytes)
+  - hex: `00051500000044415f4b444131395f52756e6e696e6757696c64000003140000000000000000000000`
+  - ascii: `DA_KDA19_RunningWild`
+- 13: NameComponent (70 bytes)
+  - hex: `000300000000000100000000210000003135414541373334343146374630453831413139373638454636433730304536000d00000052756e6e696e672057696c640000000000`
+  - ascii: `15AEA73441F7F0E81A19768EF6C700E6`, `Running Wild`
+- 14: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 15: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: GameplayEffect <- /Script/GameplayAbilities
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTData <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 16: PkgImport(pkg=1 -> /Set_19/Traits/KDA/Augment/RunningWild/CT_KDA19_RunningWild)
+- 17: /Script/Engine
+- 18: /Script/GameplayAbilities
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTArmy
+- 22: /Script/TFTAugment
+- 23: /Script/TFTDamage
+- 24: /Script/TFTData
+- 25: /Script/TFTTooltip
+- 26: Null
+- 27: Null
+- 28: CurveTableRowHandle <- /Script/Engine
+- 29: GameplayTag <- /Script/GameplayTags
+- 30: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: Default__TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 32: Default__TFTAugmentData <- /Script/TFTAugment
+- 33: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 38: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: PkgImport(pkg=0 -> /Set_19/Traits/KDA/Trait/DA_KDA19)

@@ -1,0 +1,54 @@
+# DA_Augment19_Manager_StakeholderMeeting_Hex
+
+## Exports
+- 0: GA_GenericTraitEmpoweredHex_C (50 bytes)
+  - hex: `010601040603d3ffffff02000000feffffffffffffff02000000fafffffffbfffffff7fffffff8ffffffcdcccc3d00000000`
+- 1: DA_Augment19_Manager_StakeholderMeeting_Hex (14 bytes)
+  - hex: `0003010000000100000000000000`
+
+## Imports
+- 0: PkgImport(pkg=6 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ApplyStatGainGA)
+- 1: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_StakeholderMeeting_GoldGain)
+- 2: PkgImport(pkg=5 -> /Set_19/Traits/Manager/Trait/GA_Manager19_CombatGainGold)
+- 3: PkgImport(pkg=1 -> /Set_19/Traits/Manager/Trait/GA_Manager19_StatGain)
+- 4: PkgImport(pkg=9 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ApplyStatGainGA)
+- 5: PkgImport(pkg=8 -> /Set_19/Traits/Manager/Trait/GE_Manager19_GainGold)
+- 6: PkgImport(pkg=4 -> /Set_Shared/Utility/GenericEmpoweredHex/GA_GenericTraitEmpoweredHex)
+- 7: PkgImport(pkg=0 -> /Set_19/Traits/Manager/Trait/CD_Manager19_CombatStartBuff)
+- 8: PkgImport(pkg=2 -> /Set_19/Traits/Manager/Trait/CD_Manager19_Hex)
+- 9: TFTGridSlotModifierData <- /Script/TFTGrid
+- 10: PkgImport(pkg=4 -> /Set_Shared/Utility/GenericEmpoweredHex/GA_GenericTraitEmpoweredHex)
+- 11: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_StakeholderMeeting_GoldGain)
+- 12: PkgImport(pkg=8 -> /Set_19/Traits/Manager/Trait/GE_Manager19_GainGold)
+- 13: PkgImport(pkg=6 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ApplyStatGainGA)
+- 14: PkgImport(pkg=9 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ApplyStatGainGA)
+- 15: PkgImport(pkg=6 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ApplyStatGainGA)
+- 16: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_StakeholderMeeting_GoldGain)
+- 17: PkgImport(pkg=9 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ApplyStatGainGA)
+- 18: PkgImport(pkg=8 -> /Set_19/Traits/Manager/Trait/GE_Manager19_GainGold)
+- 19: /Script/TFTGrid
+- 20: Null
+- 21: Null
+- 22: Null
+- 23: Null
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: Null
+- 28: Null
+- 29: Null
+- 30: PkgImport(pkg=6 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ApplyStatGainGA)
+- 31: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_StakeholderMeeting_GoldGain)
+- 32: PkgImport(pkg=9 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ApplyStatGainGA)
+- 33: PkgImport(pkg=8 -> /Set_19/Traits/Manager/Trait/GE_Manager19_GainGold)
+- 34: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_StakeholderMeeting_GoldGain)
+- 35: PkgImport(pkg=6 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ApplyStatGainGA)
+- 36: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_StakeholderMeeting_GoldGain)
+- 37: PkgImport(pkg=9 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ApplyStatGainGA)
+- 38: PkgImport(pkg=8 -> /Set_19/Traits/Manager/Trait/GE_Manager19_GainGold)
+- 39: Default__TFTGridSlotModifierData <- /Script/TFTGrid
+- 40: PkgImport(pkg=6 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ApplyStatGainGA)
+- 41: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_StakeholderMeeting_GoldGain)
+- 42: PkgImport(pkg=9 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ApplyStatGainGA)
+- 43: PkgImport(pkg=8 -> /Set_19/Traits/Manager/Trait/GE_Manager19_GainGold)
+- 44: PkgImport(pkg=7 -> /Set_19/Traits/Manager/Trait/DA_Manager19)

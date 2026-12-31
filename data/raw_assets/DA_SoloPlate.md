@@ -1,0 +1,99 @@
+# DA_SoloPlate
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003f001000000000000`
+- 2: DA_SoloPlate (219 bytes)
+  - hex: `0208040201100102010500000000000000001000000000000000000000000003080000000000000002000000060000000000000007000000000000000100000080114802000000100000000d000000ffffffff00000000800701800503800301030000000200000001000000000501070000000d000000000000000e0000000000000009000000000000000a000000000000000b000000000000000c000000000000000f000000000000000b0000000c0000000a0000000f000000040000000900000006000000070000000e000000010000000500000000000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (242 bytes)
+  - hex: `00030000000000010000000021000000393946413042433834343543303137343832303233324231303033464536413300b90000004761696e206120476172676f796c652053746f6e65706c6174652e20416c6c69657320686f6c64696e6720476172676f796c652053746f6e65706c617465206761696e203c54465443757276655461626c6520726f773d224d61784865616c746850657263656e742220666f726d61743d2270657263656e744d696e75734f6e65222f3e206d6178204865616c7468206966207468657920737461727420636f6d62617420616c6f6e6520696e20746865697220726f772e0000000000`
+  - ascii: `99FA0BC8445C0174820232B1003FE6A3`, `Gain a Gargoyle Stoneplate. Allies holding Gargoyle Stoneplate gain <TFTCurveTable row="MaxHealthPercent" format="percentMinusOne"/> max Health if they start combat alone in their row.`
+- 7: TFTGameplayAbilityRef (309 bytes)
+  - hex: `0004010304000000000000001400000000000000000000000100000005000000f5ffffff6b59d0aeda9d2d46bccf5eda722be37e13000000000000000d010100000000f0ffffffeb518e1659cd25418cb19899d599229716000000000000000d0000000000dbffffff436325fd3c0f4147991f0dd9365f8ac218000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41900000000000000010000000000c6ffffff3624ad98a7ac8d449573279b84e34cef1b000000000000000a00000000003e000000800b0801000000020000000000000012000000000000000000000003000000000000001100000000000000000000000005ecffffff170000000000000001020000006b59d0aeda9d2d46bccf5eda722be37e436325fd3c0f4147991f0dd9365f8ac200000000`
+  - ascii: `~Cc%`
+- 8: TagsComponent (26 bytes)
+  - hex: `0003020000000d00000000000000050000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000301000000000000001a000000000000000000000000000000`
+- 10: IdentifierComponent (33 bytes)
+  - hex: `00050d00000044415f536f6c6f506c617465000003150000000000000000000000`
+  - ascii: `DA_SoloPlate`
+- 11: NameComponent (68 bytes)
+  - hex: `000300000000000100000000210000003931464336443731344441383933434332314337394338323942443338384233000b000000536f6c6f20506c6174650000000000`
+  - ascii: `91FC6D714DA893CC21C79C829BD388B3`, `Solo Plate`
+- 12: TFTRemoveIfNotHasSpecificItemsTargetRule (19 bytes)
+  - hex: `000502000000cdffffffccffffff0100000000`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 15: TR_Add_UnitsAloneInRow_C (43 bytes)
+  - hex: `00050800000000000000010000000200000003000000040000000500000006000000070000000100000000`
+
+## Imports
+- 0: PkgImport(pkg=4 -> /Item_Shared/Augment/SoloPlate/GE_SoloPlateMaxHealth)
+- 1: PkgImport(pkg=3 -> /Set_Shared/TargetRule/TR_Add/TR_Add_UnitsAloneInRow)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTData <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTLootData <- /Script/TFTLoot
+- 16: TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 17: TFTRemoveIfNotHasSpecificItemsTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: PkgImport(pkg=2 -> /Item_Shared/Augment/SoloPlate/CT_SoloPlate)
+- 20: PkgImport(pkg=4 -> /Item_Shared/Augment/SoloPlate/GE_SoloPlateMaxHealth)
+- 21: Null
+- 22: Null
+- 23: Null
+- 24: Null
+- 25: /Script/Engine
+- 26: /Script/GameplayTags
+- 27: /Script/TFTAbility
+- 28: /Script/TFTAugment
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTLoot
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: Null
+- 35: Null
+- 36: CurveTableRowHandle <- /Script/Engine
+- 37: GameplayTag <- /Script/GameplayTags
+- 38: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: Default__TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 40: Default__TFTAugmentData <- /Script/TFTAugment
+- 41: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: PkgImport(pkg=4 -> /Item_Shared/Augment/SoloPlate/GE_SoloPlateMaxHealth)
+- 43: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 47: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: PkgImport(pkg=0 -> /Item_Shared/Item/GargoyleStoneplate/Base/DA_GargoyleStoneplate)
+- 51: PkgImport(pkg=5 -> /Item_Shared/Item/GargoyleStoneplate/Radiant/DA_GargoyleStoneplate_Radiant)
+- 52: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 53: Default__TFTRemoveIfNotHasSpecificItemsTargetRule <- /Script/TFTTarget
+- 54: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 55: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 56: PkgImport(pkg=3 -> /Set_Shared/TargetRule/TR_Add/TR_Add_UnitsAloneInRow)
+- 57: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

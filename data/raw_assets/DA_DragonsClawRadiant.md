@@ -1,0 +1,109 @@
+# DA_DragonsClawRadiant
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (279 bytes)
+  - hex: `00030000000000010000000021000000364438434641314334433537463646393939453232344246324631454542323600de0000004761696e203c54465443757276655461626c6520726f773d224d61784865616c74684d756c7469706c6965722220666f726d61743d2270657263656e744d696e75734f6e6522207374796c653d22636f6c6f7252616469616e74222f3e206d6178204865616c74682e0d0a0d0a45766572792032207365636f6e64732c206865616c203c54465443757276655461626c6520726f773d2250657263656e744865616c74684865616c2220666f726d61743d2270657263656e7422207374796c653d22636f6c6f7252616469616e74222f3e206d6178204865616c74682e0000000000`
+  - ascii: `6D8CFA1C4C57F6F999E224BF2F1EEB26`, `Gain <TFTCurveTable row="MaxHealthMultiplier" format="percentMinusOne" style="colorRadiant"/> max Health.`, `Every 2 seconds, heal <TFTCurveTable row="PercentHealthHeal" format="percent" style="colorRadiant"/> max Health.`
+- 8: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003010000000000000006000000000000000000000000000000`
+- 10: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f447261676f6e73436c617752616469616e74000003030000000000000000000000`
+  - ascii: `DA_DragonsClawRadiant`
+- 11: DA_DragonsClawRadiant (96 bytes)
+  - hex: `0202071a01020105020000000500000000000000040000000000000008000000110000000b000000100000000a0000001200000009000000140000000f00000005000000070000000d0000000e00000013000000010000000600000000000000`
+- 12: ItemEffectsComponent (55 bytes)
+  - hex: `000303000000800704feffffff0100000003000000800704fdffffff0100000004000000800704ffffffff010000000200000000000000`
+- 13: StatLineComponent (119 bytes)
+  - hex: `000300000000000100000000210000003533393944324630344441393146324438413041413841353334394633344331003e0000003c54465443757276655461626c6520726f773d224d61676963526573697374222069636f6e3d2269636f6e2e4d522220747970653d2273746174222f3e0000000000`
+  - ascii: `5399D2F04DA91F2D8A0AA8A5349F34C1`, `<TFTCurveTable row="MagicResist" icon="icon.MR" type="stat"/>`
+- 14: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 15: NameComponent (79 bytes)
+  - hex: `000300000000000100000000210000003032463544323333343032334542343046334230453942454446334139454532001600000052616469616e7420447261676f6e277320436c61770000000000`
+  - ascii: `02F5D2334023EB40F3B0E9BEDF3A9EE2`, `Radiant Dragon's Claw`
+- 16: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 17: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Item_Shared/Item/DragonsClaw/Base/GE_DragonsClaw_VFX)
+- 1: PkgImport(pkg=0 -> /Item_Shared/Item/DragonsClaw/Radiant/GE_DragonsClawRadiant_HPRegen)
+- 2: PkgImport(pkg=1 -> /Item_Shared/Item/DragonsClaw/Radiant/GE_DragonsClawRadiant_Stats)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=2 -> /Item_Shared/Item/DragonsClaw/Base/GE_DragonsClaw_VFX)
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/DragonsClaw/Radiant/GE_DragonsClawRadiant_HPRegen)
+- 23: PkgImport(pkg=1 -> /Item_Shared/Item/DragonsClaw/Radiant/GE_DragonsClawRadiant_Stats)
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: /Script/GameplayTags
+- 28: /Script/TFTAbility
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTDrag
+- 32: /Script/TFTItem
+- 33: /Script/TFTShop
+- 34: /Script/TFTTarget
+- 35: /Script/TFTTooltip
+- 36: /Script/TFTView
+- 37: GameplayTag <- /Script/GameplayTags
+- 38: PkgImport(pkg=2 -> /Item_Shared/Item/DragonsClaw/Base/GE_DragonsClaw_VFX)
+- 39: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 41: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: PkgImport(pkg=2 -> /Item_Shared/Item/DragonsClaw/Base/GE_DragonsClaw_VFX)
+- 43: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: PkgImport(pkg=0 -> /Item_Shared/Item/DragonsClaw/Radiant/GE_DragonsClawRadiant_HPRegen)
+- 48: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTItemData <- /Script/TFTItem
+- 51: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: PkgImport(pkg=0 -> /Item_Shared/Item/DragonsClaw/Radiant/GE_DragonsClawRadiant_HPRegen)
+- 56: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

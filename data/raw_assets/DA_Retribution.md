@@ -1,0 +1,98 @@
+# DA_Retribution
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddAllAlliesTargetRule (6 bytes)
+  - hex: `050100000000`
+- 2: DA_Retribution (215 bytes)
+  - hex: `020804020110010201050000000000000000100000000000000000000000000308000000000000000200000006000000000000000700000000000000010000008011c003000000020000000d0000000e000000ffffffff000000000100070000803f8005038003010300000001000000000501060000000a000000000000000e000000000000000f000000000000000d0000000000000009000000000000000b000000000000000b0000000c0000000a00000010000000040000000900000006000000070000000f000000010000000500000000000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (390 bytes)
+  - hex: `000300000000000100000000210000003536443733374435344237454134313835433444443439464143304446314530004d0100004761696e203c54465443757276655461626c6520726f773d224e756d4974656d73546f4772616e74222f3e2048616e6473206f66204a7573746963652e20416c6c69657320657175697070656420776974682048616e64206f66204a757374696365206761696e203c4b6579776f72643e507265636973696f6e3c2f3e20616e64203c54465443757276655461626c6520726f773d22437269746963616c537472696b654368616e63652220666f726d61743d2270657263656e74222f3e20437269746963616c20537472696b65204368616e63652e0d0a0d0a3c52756c65733e507265636973696f6e3a204162696c6974792064616d6167652063616e20637269746963616c6c7920737472696b652e204164646974696f6e616c20507265636973696f6e206772616e74732031302520437269746963616c20537472696b652044616d6167652e3c2f3e0000000000`
+  - ascii: `56D737D54B7EA4185C4DD49FAC0DF1E0`, `Gain <TFTCurveTable row="NumItemsToGrant"/> Hands of Justice. Allies equipped with Hand of Justice gain <Keyword>Precision</> and <TFTCurveTable row="CriticalStrikeChance" format="percent"/> Critical Strike Chance.`, `<Rules>Precision: Ability damage can critically strike. Additional Precision grants 10% Critical Strike Damage.</>`
+- 7: TFTGameplayAbilityRef (325 bytes)
+  - hex: `0004010304000000000000001400000000000000000000000100000005000000f6ffffff6b59d0aeda9d2d46bccf5eda722be37e13000000000000000d010100000000f1ffffffeb518e1659cd25418cb19899d599229716000000000000000d0000000000dcffffff436325fd3c0f4147991f0dd9365f8ac218000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41900000000000000010000000000c7ffffff3624ad98a7ac8d449573279b84e34cef1b000000000000000a00000000003e000000000b01000000020000000000000012000000000000000000000003000000000000001100000000000000000000000005ecffffff17000000000000000101030000006b59d0aeda9d2d46bccf5eda722be37e436325fd3c0f4147991f0dd9365f8ac2061a20d81192754881d2536a4cf534a400000000`
+  - ascii: `~Cc%`
+- 8: TagsComponent (26 bytes)
+  - hex: `0003020000000c00000000000000050000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000301000000000000001a000000000000000000000000000000`
+- 10: IdentifierComponent (35 bytes)
+  - hex: `00050f00000044415f5265747269627574696f6e000003150000000000000000000000`
+  - ascii: `DA_Retribution`
+- 11: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000003033304232433634343838454232413942324438304542464230303538393342000c0000005265747269627574696f6e0000000000`
+  - ascii: `030B2C64488EB2A9B2D80EBFB005893B`, `Retribution`
+- 12: TFTRemoveIfNotHasSpecificItemsTargetRule (19 bytes)
+  - hex: `000502000000ceffffffcdffffff0100000000`
+- 13: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 14: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 15: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Augment/Retribution/GE_Retribution)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTData <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTLootData <- /Script/TFTLoot
+- 15: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 16: TFTRemoveIfNotHasSpecificItemsTargetRule <- /Script/TFTTarget
+- 17: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: PkgImport(pkg=3 -> /Item_Shared/Augment/Retribution/CT_Retribution)
+- 20: PkgImport(pkg=0 -> /Item_Shared/Augment/Retribution/GE_Retribution)
+- 21: Null
+- 22: Null
+- 23: Null
+- 24: Null
+- 25: /Script/Engine
+- 26: /Script/GameplayTags
+- 27: /Script/TFTAbility
+- 28: /Script/TFTAugment
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTLoot
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: Null
+- 35: CurveTableRowHandle <- /Script/Engine
+- 36: GameplayTag <- /Script/GameplayTags
+- 37: PkgImport(pkg=0 -> /Item_Shared/Augment/Retribution/GE_Retribution)
+- 38: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 40: Default__TFTAugmentData <- /Script/TFTAugment
+- 41: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 46: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: PkgImport(pkg=1 -> /Item_Shared/Item/HandOfJustice/Base/DA_HandOfJustice)
+- 50: PkgImport(pkg=4 -> /Item_Shared/Item/HandOfJustice/Radiant/DA_HandOfJusticeRadiant)
+- 51: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 52: Default__TFTRemoveIfNotHasSpecificItemsTargetRule <- /Script/TFTTarget
+- 53: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 54: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 55: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 56: PkgImport(pkg=2 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

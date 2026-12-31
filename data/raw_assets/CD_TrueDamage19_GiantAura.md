@@ -1,0 +1,52 @@
+# CD_TrueDamage19_GiantAura
+
+## Exports
+- 0: CD_TrueDamage19_GiantAura (59 bytes)
+  - hex: `01020403020000000005000000000100000002000000000000008295b842010000008005010100000000050200000000000000ffffffff00000000`
+- 1: root (62 bytes)
+  - hex: `0205060000000a0000000e0000000c0000000b0000000d000000090000000600000003000000040000000500000007000000080000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 8: RGIChronoAudioModule (73 bytes)
+  - hex: `02020202080203020204060401030003010000000005f1ffffff00000000018295b84200030100000000050f00000001050000000180050201800702010000803f0600000000000000`
+- 9: TFTChronoModuleMaterialParam (40 bytes)
+  - hex: `020205021804010300000000000000000000803f80050201800702010000803f0300000000000000`
+- 10: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d02070401030104000000000000001e35a63cacc6223e58ad543fcdcc4c3f0300000080050201800702010000803f0700000000000000`
+- 11: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `0202050210020704010303000000000000000000803f0200000080050201800702010000803f0500000000000000`
+- 12: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d020704010301050000000000000085d2a73ea7ca2f3f0000803f0000803f0400000080050201800702010000803f0800000000000000`
+- 13: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `0202050210020704010301000000000000000000803f0100000080050201800702010000803f0400000000000000`
+- 14: TFTCooldownCondition (6 bytes)
+  - hex: `040100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 8: TFTCooldownCondition <- /Script/TFTChrono
+- 9: /Script/RGIChronoAudioRuntime
+- 10: /Script/RGIChronoRuntime
+- 11: /Script/TFTChrono
+- 12: Null
+- 13: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 14: PkgImport(pkg=0 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/Audio/A_sfx_TrueDamage19_Prismatic_Giants_Cue)
+- 15: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 16: Default__TFTCooldownCondition <- /Script/TFTChrono

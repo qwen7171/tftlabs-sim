@@ -1,0 +1,95 @@
+# DA_WarmogsArmorRadiant
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (163 bytes)
+  - hex: `000300000000000100000000210000003131413432323246344643454145323645324637364441423046423233353231006a0000004761696e203c54465443757276655461626c6520726f773d224865616c74684d61784d756c7469706c6965722220666f726d61743d2270657263656e744d696e75734f6e6522207374796c653d22636f6c6f7252616469616e74222f3e206d6178204865616c74682e0000000000`
+  - ascii: `11A4222F4FCEAE26E2F76DAB0FB23521`, `Gain <TFTCurveTable row="HealthMaxMultiplier" format="percentMinusOne" style="colorRadiant"/> max Health.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003010000000000000006000000000000000000000000000000`
+- 8: IdentifierComponent (43 bytes)
+  - hex: `00051700000044415f5761726d6f677341726d6f7252616469616e74000003030000000000000000000000`
+  - ascii: `DA_WarmogsArmorRadiant`
+- 9: DA_WarmogsArmorRadiant (96 bytes)
+  - hex: `0202071a010201050200000005000000000000000400000000000000060000000f000000090000000e000000080000001000000007000000120000000d00000003000000050000000b0000000c00000011000000010000000400000000000000`
+- 10: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 11: StatLineComponent (123 bytes)
+  - hex: `00030000000000010000000021000000433233453946303334303932344331463839383844453836323434453741464500420000003c54465443757276655461626c6520726f773d22426173655f4865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e0000000000`
+  - ascii: `C23E9F0340924C1F8988DE86244E7AFE`, `<TFTCurveTable row="Base_Health" icon="icon.Health" type="stat"/>`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (80 bytes)
+  - hex: `000300000000000100000000210000003138303333443337343837314539453042363634333442393234303938343334001700000052616469616e74205761726d6f6727732041726d6f720000000000`
+  - ascii: `18033D374871E9E0B66434B924098434`, `Radiant Warmog's Armor`
+- 14: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 15: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/WarmogsArmor/Radiant/GE_WarmogsArmorRadiant_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 5: TFTCommentDataComponent <- /Script/TFTData
+- 6: TFTDescriptionDataComponent <- /Script/TFTData
+- 7: TFTIconDataComponent <- /Script/TFTData
+- 8: TFTIdentifierDataComponent <- /Script/TFTData
+- 9: TFTNameDataComponent <- /Script/TFTData
+- 10: TFTDragDataComponent <- /Script/TFTDrag
+- 11: TFTItemData <- /Script/TFTItem
+- 12: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 13: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 14: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 15: TFTShopDataComponent <- /Script/TFTShop
+- 16: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 19: PkgImport(pkg=0 -> /Item_Shared/Item/WarmogsArmor/Radiant/GE_WarmogsArmorRadiant_Stats)
+- 20: Null
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTDamage
+- 24: /Script/TFTData
+- 25: /Script/TFTDrag
+- 26: /Script/TFTItem
+- 27: /Script/TFTShop
+- 28: /Script/TFTTarget
+- 29: /Script/TFTTooltip
+- 30: /Script/TFTView
+- 31: GameplayTag <- /Script/GameplayTags
+- 32: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 33: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 34: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTItemData <- /Script/TFTItem
+- 42: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

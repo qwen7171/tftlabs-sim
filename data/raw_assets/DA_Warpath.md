@@ -1,0 +1,85 @@
+# DA_Warpath
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: DA_Warpath (250 bytes)
+  - hex: `01080710010201050000000000010000000021000000413836434539393434433534463530363932383538453935393933433030364300650000003c52756c65733e43757272656e743a3c2f3e203c544654417474726962757465207374796c653d2272756c6573222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6331222f3e0000000000000000000d000000000000000000000000030b00000000000000010000000a000000000000000b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+  - ascii: `A86CE9944C54F50692858E95993C006C`, `<Rules>Current:</> <TFTAttribute style="rules" attributeID="TFTCalculationAttributes.GenericCalc1"/>`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (200 bytes)
+  - hex: `000300000000000100000000210000003545374143313038343645353837353539313935383541374235303546414333008f0000004761696e206120322d7374617220322d636f7374206368616d70696f6e2e204166746572206465616c696e67203c54465443757276655461626c6520726f773d22506c6179657244616d616765222f3e20706c617965722064616d6167652c206761696e2061206368657374206f66206869676820636f7374206368616d70696f6e7320616e64206974656d732e0000000000`
+  - ascii: `5E7AC10846E58755919585A7B505FAC3`, `Gain a 2-star 2-cost champion. After dealing <TFTCurveTable row="PlayerDamage"/> player damage, gain a chest of high cost champions and items.`
+- 6: TFTGameplayAbilityRef (513 bytes)
+  - hex: `000401030700000000000000170000000000000000000000010000000a000000f6ffffff8ab62a77cde6d941979f6409a9651caf10000000000000000d0000000000f0ffffff7651d075ed8ce7448a71de975926cfe31c000000000000000d0000000000dfffffff55ac53cb84210d4091b5b9532c0e5b941d000000000000000b000000000000000000faa49d6397a42449b72b7a51d98e78e72300000000000000010000000000ebffffffaa7d713f55704f40a0a6acc5aa76b32c1f000000000000000a00000000000000000094100eafbadef24ca84357184b667e7b2200000000000000010000000000ecffffff341e7796dbc0a246a07f0ed9f574d0f811000000000000000a0000000000f5ffffff5b0799ab2ec1a5419cb0d89a6b4bb1ed1e000000000000000c010100000000000000009a05d016e4c8f843bfade32cc5dc2c8d1500000000000000010000000000edffffffcfb61ca618ab084a978d7c4b429b08ca12000000000000000a00000000004000000080153801020000000000000014000000000000000000000006000000000000000e00000000000000000000000005eeffffff1b00000000000000020000000001040000008ab62a77cde6d941979f6409a9651cafcfb61ca618ab084a978d7c4b429b08ca341e7796dbc0a246a07f0ed9f574d0f855ac53cb84210d4091b5b9532c0e5b9400000000`
+  - ascii: `}q?UpO@`, `Kf~{"`
+- 7: TFTGameplayAbilityRef (218 bytes)
+  - hex: `0004010303000000000000001800000000000000000000000100000003000000dfffffffa271fa9793851d41b66c4d7d9df2283321000000000000000b0000000000f6ffffff657c4cab8ab73843815b7c05a30fc60416000000000000000d0000000000ffffffffeae15a5cbadf1147977dd3b56c9c75720f000000000000000f00000000003800000000070005eeffffff20000000000000000100000000000000130000000000000000000000040000000000000019000000000000000000000001000000a271fa9793851d41b66c4d7d9df2283300000000`
+- 8: TagsComponent (34 bytes)
+  - hex: `0003030000000c000000000000000800000000000000090000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003050000000000000024000000000000000000000000000000`
+- 10: IdentifierComponent (31 bytes)
+  - hex: `00050b00000044415f576172706174680000031a0000000000000000000000`
+  - ascii: `DA_Warpath`
+- 11: NameComponent (65 bytes)
+  - hex: `0003000000000001000000002100000038343030443831323442354133454239363232443939393043424236314541300008000000576172706174680000000000`
+  - ascii: `8400D8124B5A3EB9622D9990CBB61EA0`, `Warpath`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: GameplayEffect <- /Script/GameplayAbilities
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDataTable <- /Script/TFTData
+- 10: TFTDataTableFilter <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTLootData <- /Script/TFTLoot
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: PkgImport(pkg=0 -> /Item_Shared/Augment/Warpath/CT_Warpath)
+- 18: ETFTGrantContentDeliveryDestination <- /Script/TFTArmy
+- 19: ETFTGrantContentFallbackDeliveryPolicy <- /Script/TFTArmy
+- 20: ETFTDataTablePickStrategy <- /Script/TFTData
+- 21: Null
+- 22: /Script/Engine
+- 23: /Script/GameplayAbilities
+- 24: /Script/GameplayTags
+- 25: /Script/TFTAbility
+- 26: /Script/TFTArmy
+- 27: /Script/TFTAugment
+- 28: /Script/TFTDamage
+- 29: /Script/TFTData
+- 30: /Script/TFTLoot
+- 31: /Script/TFTTooltip
+- 32: CurveTableRowHandle <- /Script/Engine
+- 33: GameplayTag <- /Script/GameplayTags
+- 34: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: Default__TFTAugmentData <- /Script/TFTAugment
+- 36: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 41: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

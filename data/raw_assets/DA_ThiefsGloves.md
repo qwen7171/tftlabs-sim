@@ -1,0 +1,101 @@
+# DA_ThiefsGloves
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (128 bytes)
+  - hex: `00030000000000010000000021000000343535413142413534454239383838393046384242364241373731393344374400470000004561636820726f756e643a20457175697020322072616e646f6d206974656d730d0a0d0a3c52756c65733e5b436f6e73756d65732033206974656d20736c6f74732e5d3c2f3e0000000000`
+  - ascii: `455A1BA54EB988890F8BB6BA77193D7D`, `Each round: Equip 2 random items`, `<Rules>[Consumes 3 item slots.]</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (219 bytes)
+  - hex: `000508000000000000001400000000000000000000000100000001000000f8ffffff229eed4a867ce5468578ff5b6b4b6df118000000000000000d0101000000009200000000030700000002000000000000000d000000000000000000000002000000000000000d000000000000000000000003000000000000000e000000000000000000000004000000000000000f000000000000000000000005000000000000001000000000000000000000000600000000000000110000000000000000000000070000000000000012000000000000000000000000000000`
+  - ascii: `[kKm`
+- 8: IconComponent (26 bytes)
+  - hex: `00030a0000000000000019000000000000000000000000000000`
+- 9: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f546869656673476c6f766573000003150000000000000000000000`
+  - ascii: `DA_ThiefsGloves`
+- 10: DA_ThiefsGloves (172 bytes)
+  - hex: `0202010201020102011a01020105020000001600000000000000170000000000000001000000000500000000000000000c000000000000000000000000000000000000000c000000000000000000000009000000000000001300000000000000000000000300000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (214 bytes)
+  - hex: `000300000000000100000000210000004546463743353443343031453537414145323346463438344639424231323246009d0000003c54465443757276655461626c6520726f773d22426173655f4865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22426173655f437269744368616e6365222069636f6e3d2249636f6e2e437269746368616e63652220666f726d61743d2270657263656e742220747970653d2273746174222f3e0000000000`
+  - ascii: `EFF7C54C401E57AAE23FF484F9BB122F`, `<TFTCurveTable row="Base_Health" icon="icon.Health" type="stat"/> <TFTCurveTable row="Base_CritChance" icon="Icon.Critchance" format="percent" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000003644413041313637343732333730363131324139464238464135344645414642000f0000005468696566277320476c6f7665730000000000`
+  - ascii: `6DA0A1674723706112A9FB8FA54FEAFB`, `Thief's Gloves`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `000301000000000000000b000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/ThiefsGloves/Base/GE_ThiefsGloves_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDataTable <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/ThiefsGloves/Base/GE_ThiefsGloves_Stats)
+- 22: Null
+- 23: /Script/GameplayTags
+- 24: /Script/TFTAbility
+- 25: /Script/TFTDamage
+- 26: /Script/TFTData
+- 27: /Script/TFTDrag
+- 28: /Script/TFTItem
+- 29: /Script/TFTShop
+- 30: /Script/TFTTarget
+- 31: /Script/TFTTooltip
+- 32: /Script/TFTView
+- 33: GameplayTag <- /Script/GameplayTags
+- 34: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 36: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 42: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTItemData <- /Script/TFTItem
+- 45: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

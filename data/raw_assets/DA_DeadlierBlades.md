@@ -1,0 +1,97 @@
+# DA_DeadlierBlades
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_DeadlierBlades (208 bytes)
+  - hex: `02080402011001020105000000000000000010000000000000000000000000030700000000000000010000000600000000000000010000008011c0020000000e0000000f000000feffffff00000000018007018005038003010300000001000000000501070000000f0000000000000009000000000000000b000000000000000e000000000000000c000000000000000d000000000000000a000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (220 bytes)
+  - hex: `00030000000000010000000021000000464638453433464434384144413246423435424241373839344132334538444300a30000004761696e2061204465617468626c6164652e204465617468626c61646573207065726d616e656e746c79206761696e203c54465443757276655461626c6520726f773d2241747461636b44616d61676550657263656e742220666f726d61743d2270657263656e74222f3e2041747461636b2044616d616765207768656e6576657220746865697220686f6c646572732073636f726520612074616b65646f776e2e0000000000`
+  - ascii: `FF8E43FD48ADA2FB45BBA7894A23E8DC`, `Gain a Deathblade. Deathblades permanently gain <TFTCurveTable row="AttackDamagePercent" format="percent"/> Attack Damage whenever their holders score a takedown.`
+- 6: TFTGameplayAbilityRef (325 bytes)
+  - hex: `0004010304000000000000001400000000000000000000000100000005000000f3ffffff6b59d0aeda9d2d46bccf5eda722be37e13000000000000000d010100000000eeffffffeb518e1659cd25418cb19899d599229716000000000000000d0000000000d9ffffff436325fd3c0f4147991f0dd9365f8ac218000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41900000000000000010000000000c5ffffff3624ad98a7ac8d449573279b84e34cef1b000000000000000a00000000003e000000800b0801000000020000000000000012000000000000000000000003000000000000001100000000000000000000000005ecffffff170000000000000001030000006b59d0aeda9d2d46bccf5eda722be37eeb518e1659cd25418cb19899d5992297436325fd3c0f4147991f0dd9365f8ac200000000`
+- 7: TagsComponent (26 bytes)
+  - hex: `0003020000000800000000000000050000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000301000000000000001a000000000000000000000000000000`
+- 9: IdentifierComponent (38 bytes)
+  - hex: `00051200000044415f446561646c696572426c61646573000003150000000000000000000000`
+  - ascii: `DA_DeadlierBlades`
+- 10: NameComponent (73 bytes)
+  - hex: `0003000000000001000000002100000032314644443241433442394133304343394234333236424236374544303630370010000000446561646c69657220426c616465730000000000`
+  - ascii: `21FDD2AC4B9A30CC9B4326BB67ED0607`, `Deadlier Blades`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 13: TR_Add_AllItemsInArmy_C (6 bytes)
+  - hex: `060100000000`
+- 14: TR_Remove_IfNotSpecificItems_C (18 bytes)
+  - hex: `000302000000ccffffffcbffffff00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Item_Shared/Augment/DeadlierBlades/GA_BuffItemOnHolderTakedown)
+- 1: PkgImport(pkg=3 -> /Item_Shared/Augment/DeadlierBlades/GE_DeadlierBlades_ApplyTrackerToUnit)
+- 2: PkgImport(pkg=5 -> /Set_Shared/TargetRule/TR_Add/TR_Add_AllItemsInArmy)
+- 3: PkgImport(pkg=6 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_IfNotSpecificItems)
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 7: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 8: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 9: TFTAugmentData <- /Script/TFTAugment
+- 10: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 11: TFTCommentDataComponent <- /Script/TFTData
+- 12: TFTData <- /Script/TFTData
+- 13: TFTDescriptionDataComponent <- /Script/TFTData
+- 14: TFTIconDataComponent <- /Script/TFTData
+- 15: TFTIdentifierDataComponent <- /Script/TFTData
+- 16: TFTNameDataComponent <- /Script/TFTData
+- 17: TFTLootData <- /Script/TFTLoot
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: PkgImport(pkg=7 -> /Item_Shared/Augment/DeadlierBlades/CT_DeadlierBlades)
+- 20: PkgImport(pkg=3 -> /Item_Shared/Augment/DeadlierBlades/GE_DeadlierBlades_ApplyTrackerToUnit)
+- 21: PkgImport(pkg=3 -> /Item_Shared/Augment/DeadlierBlades/GE_DeadlierBlades_ApplyTrackerToUnit)
+- 22: Null
+- 23: Null
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: /Script/Engine
+- 28: /Script/GameplayTags
+- 29: /Script/TFTAbility
+- 30: /Script/TFTAugment
+- 31: /Script/TFTDamage
+- 32: /Script/TFTData
+- 33: /Script/TFTLoot
+- 34: /Script/TFTTooltip
+- 35: Null
+- 36: Null
+- 37: Null
+- 38: CurveTableRowHandle <- /Script/Engine
+- 39: GameplayTag <- /Script/GameplayTags
+- 40: PkgImport(pkg=3 -> /Item_Shared/Augment/DeadlierBlades/GE_DeadlierBlades_ApplyTrackerToUnit)
+- 41: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: Default__TFTAugmentData <- /Script/TFTAugment
+- 43: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 48: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: PkgImport(pkg=0 -> /Item_Shared/Item/Deathblade/Base/DA_Deathblade)
+- 52: PkgImport(pkg=2 -> /Item_Shared/Item/Deathblade/Radiant/DA_DeathbladeRadiant)
+- 53: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 54: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 55: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 56: PkgImport(pkg=5 -> /Set_Shared/TargetRule/TR_Add/TR_Add_AllItemsInArmy)
+- 57: PkgImport(pkg=6 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_IfNotSpecificItems)
+- 58: PkgImport(pkg=4 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

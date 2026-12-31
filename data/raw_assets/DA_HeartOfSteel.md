@@ -1,0 +1,79 @@
+# DA_HeartOfSteel
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: DA_HeartOfSteel (167 bytes)
+  - hex: `02060502011001020105000000000000000011000000000000000000000000030800000000000000010000000700000000000000010000000005010700000010000000000000000d000000000000000e000000000000000a0000000000000009000000000000000c000000000000000f000000000000000b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (264 bytes)
+  - hex: `00030000000000010000000021000000424243433837393734354535333539354233304243464242354634463543304100cf0000004761696e2061205374656164666173742048656172742e204576657279203c54465443757276655461626c6520726f773d2253757276697665506572696f64496e5365636f6e6473222f3e207365636f6e6473206f6620636f6d6261742069747320686f6c6465722073757276697665732c20537465616466617374204865617274206761696e73206164646974696f6e616c203c54465443757276655461626c6520726f773d224d61784865616c74684761696e222f3e207065726d616e656e74206d6178204865616c74682e0000000000`
+  - ascii: `BBCC879745E53595B30BCFBB5F4F5C0A`, `Gain a Steadfast Heart. Every <TFTCurveTable row="SurvivePeriodInSeconds"/> seconds of combat its holder survives, Steadfast Heart gains additional <TFTCurveTable row="MaxHealthGain"/> permanent max Health.`
+- 6: TFTGameplayAbilityRef (282 bytes)
+  - hex: `0004010305000000000000001500000000000000000000000100000005000000f7ffffff6b59d0aeda9d2d46bccf5eda722be37e14000000000000000d010100000000f1ffffffeb518e1659cd25418cb19899d599229719000000000000000d0000000000e5ffffff436325fd3c0f4147991f0dd9365f8ac21a000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41b00000000000000010000000000d6ffffff3624ad98a7ac8d449573279b84e34cef1d000000000000000a000000000033000000800b08010000000300000000000000130000000000000000000000040000000000000012000000000000000000000080050301010000006b59d0aeda9d2d46bccf5eda722be37e00000000`
+- 7: TFTGameplayAbilityRef (94 bytes)
+  - hex: `000501000000000000001600000000000000000000000100000001000000f2ffffffc0dd429c5da97c4f887b7315584a423e18000000000000000d0000000000160000000003030000000000000013000000000000000000000000000000`
+  - ascii: `XJB>`
+- 8: TagsComponent (26 bytes)
+  - hex: `0003020000000b00000000000000060000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000302000000000000001c000000000000000000000000000000`
+- 10: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f48656172744f66537465656c000003170000000000000000000000`
+  - ascii: `DA_HeartOfSteel`
+- 11: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000004644323946443242344241453832333443303839303742363635394534443134000f0000004865617274206f6620537465656c0000000000`
+  - ascii: `FD29FD2B4BAE8234C08907B6659E4D14`, `Heart of Steel`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTLootData <- /Script/TFTLoot
+- 15: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 16: /Script/Engine
+- 17: /Script/GameplayTags
+- 18: /Script/TFTAbility
+- 19: /Script/TFTAugment
+- 20: /Script/TFTDamage
+- 21: /Script/TFTData
+- 22: /Script/TFTItem
+- 23: /Script/TFTLoot
+- 24: /Script/TFTTooltip
+- 25: Null
+- 26: CurveTableRowHandle <- /Script/Engine
+- 27: GameplayTag <- /Script/GameplayTags
+- 28: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: Default__TFTAugmentData <- /Script/TFTAugment
+- 30: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 35: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: PkgImport(pkg=0 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

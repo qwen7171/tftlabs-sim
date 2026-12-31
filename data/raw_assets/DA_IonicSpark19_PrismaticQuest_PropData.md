@@ -1,0 +1,112 @@
+# DA_IonicSpark19_PrismaticQuest_PropData
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `020302000000feffffffffffffff00000000`
+- 1: ArmyActorDataComponent (6 bytes)
+  - hex: `040100000000`
+- 2: MeshComponent (6 bytes)
+  - hex: `0d0100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: CustomSpatialWidgetComponent (6 bytes)
+  - hex: `030100000000`
+- 5: DescriptionComponent (559 bytes)
+  - hex: `00030000000000010000000021000000394136444139394434433831384636304543343444354130433945383845454400f60100003c52756c65733e5369676e65642062793a3c2f3e0d0a3c52756c65733e7b53657431392e507269736d6174696351756573742e546f6f6c7469702e536c6f74317d3c2f3e0d0a3c52756c65733e7b53657431392e507269736d6174696351756573742e546f6f6c7469702e536c6f74327d3c2f3e0d0a3c52756c65733e7b53657431392e507269736d6174696351756573742e546f6f6c7469702e536c6f74337d3c2f3e0d0a3c52756c65733e7b53657431392e507269736d6174696351756573742e546f6f6c7469702e536c6f74347d3c2f3e0d0a3c52756c65733e7b53657431392e507269736d6174696351756573742e546f6f6c7469702e536c6f74357d3c2f3e0d0a3c52756c65733e7b53657431392e507269736d6174696351756573742e546f6f6c7469702e536c6f74367d3c2f3e0d0a3c52756c65733e7b53657431392e507269736d6174696351756573742e546f6f6c7469702e536c6f74377d3c2f3e0d0a3c52756c65733e7b53657431392e507269736d6174696351756573742e546f6f6c7469702e536c6f74387d3c2f3e0d0a3c52756c65733e7b53657431392e507269736d6174696351756573742e546f6f6c7469702e536c6f74397d3c2f3e0d0a3c52756c65733e7b53657431392e507269736d6174696351756573742e546f6f6c7469702e536c6f7431307d3c2f3e0000000000`
+  - ascii: `9A6DA99D4C818F60EC44D5A0C9E88EED`, `<Rules>Signed by:</>`, `<Rules>{Set19.PrismaticQuest.Tooltip.Slot1}</>`, `<Rules>{Set19.PrismaticQuest.Tooltip.Slot2}</>`, `<Rules>{Set19.PrismaticQuest.Tooltip.Slot3}</>`, `<Rules>{Set19.PrismaticQuest.Tooltip.Slot4}</>`, `<Rules>{Set19.PrismaticQuest.Tooltip.Slot5}</>`, `<Rules>{Set19.PrismaticQuest.Tooltip.Slot6}</>`, `<Rules>{Set19.PrismaticQuest.Tooltip.Slot7}</>`, `<Rules>{Set19.PrismaticQuest.Tooltip.Slot8}</>`, `<Rules>{Set19.PrismaticQuest.Tooltip.Slot9}</>`, `<Rules>{Set19.PrismaticQuest.Tooltip.Slot10}</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: FloatingLabelsComponent (6 bytes)
+  - hex: `030100000000`
+- 8: GameplayTagsDataComponent (18 bytes)
+  - hex: `000301000000020000000000000000000000`
+- 9: TFTHealthBarDataComponent (7 bytes)
+  - hex: `82030100000000`
+- 10: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 11: ItemConverterComponent (6 bytes)
+  - hex: `050100000000`
+- 12: ItemHolderComponent (6 bytes)
+  - hex: `070100000000`
+- 13: NameDataComponent (75 bytes)
+  - hex: `0003000000000001000000002100000033314133414230383441443243443638333143354241423841354134354532340012000000496f6e696320537061726b20416c62756d0000000000`
+  - ascii: `31A3AB084AD2CD6831C5BAB8A5A45E24`, `Ionic Spark Album`
+- 14: NiagaraDataComponent (6 bytes)
+  - hex: `030100000000`
+- 15: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 16: TooltipDataComponent (31 bytes)
+  - hex: `000701000000eaffffff0301000000800f7007000000050380090f00000000`
+- 17: DA_IonicSpark19_PrismaticQuest_PropData (164 bytes)
+  - hex: `0022010913000000140000000e000000060000000b0000000800000009000000020000000d0000000c0000000002010300000000000000800000000000000000ce3b7f669ea0e6bfcc3b7f669ea0e63f000000000000004000000000000000400000000000000040050000000a0000000700000003000000110000000f000000100000000000000000000000030000000000000000000000010000000400000000000000`
+- 18: TraitPropComponent (10 bytes)
+  - hex: `0003c2ffffff00000000`
+- 19: OverrideWidgetComponent (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_DoesNotBlockCombatResolution)
+- 1: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCustomSpatialWidgetDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTArmyActorDataComponent <- /Script/TFTArmy
+- 7: TFTCharacterDataComponent <- /Script/TFTCharacter
+- 8: TFTHealthBarDataComponent <- /Script/TFTCharacter
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTDragDataComponent <- /Script/TFTDrag
+- 14: TFTFloatingLabelsDataComponent <- /Script/TFTFloatingLabel
+- 15: TFTItemConverterDataComponent <- /Script/TFTItem
+- 16: TFTItemHolderDataComponent <- /Script/TFTItem
+- 17: TFTNiagaraDataComponent <- /Script/TFTNiagara
+- 18: TFTTraitPropData <- /Script/TFTProp
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTTraitPropDataComponent <- /Script/TFTTrait
+- 21: TFTTraitPropTooltipViewModel <- /Script/TFTTrait
+- 22: TFTWidgetDataComponent <- /Script/TFTView
+- 23: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_DoesNotBlockCombatResolution)
+- 24: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTArmy
+- 28: /Script/TFTCharacter
+- 29: /Script/TFTData
+- 30: /Script/TFTDrag
+- 31: /Script/TFTFloatingLabel
+- 32: /Script/TFTItem
+- 33: /Script/TFTNiagara
+- 34: /Script/TFTProp
+- 35: /Script/TFTTooltip
+- 36: /Script/TFTTrait
+- 37: /Script/TFTView
+- 38: Null
+- 39: Null
+- 40: Null
+- 41: GameplayTag <- /Script/GameplayTags
+- 42: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_DoesNotBlockCombatResolution)
+- 43: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 44: AbilityComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 45: ArmyActorDataComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 46: MeshComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 47: CommentComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 48: CustomSpatialWidgetComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 49: DescriptionComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 50: DragComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 51: FloatingLabelsComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 52: GameplayTagsDataComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 53: TFTHealthBarDataComponent_0 <- Default__TFTTraitPropData <- /Script/TFTProp
+- 54: IconDataComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 55: ItemConverterComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 56: ItemHolderComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 57: NameDataComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 58: NiagaraDataComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 59: TelemetryComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 60: TooltipDataComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 61: PkgImport(pkg=2 -> /Set_19/Traits/IonicSpark/Trait/DA_IonicSpark19)
+- 62: Default__TFTTraitPropData <- /Script/TFTProp
+- 63: TraitPropComponent <- Default__TFTTraitPropData <- /Script/TFTProp
+- 64: OverrideWidgetComponent <- Default__TFTTraitPropData <- /Script/TFTProp

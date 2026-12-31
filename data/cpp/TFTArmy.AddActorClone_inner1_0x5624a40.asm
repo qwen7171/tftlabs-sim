@@ -1,0 +1,71 @@
+# AddActorClone inner 1
+## FUNC 0x5624a40 size=0xf3
+  0x5624a40 mov    qword ptr [rsp + 8], rbx
+  0x5624a45 mov    qword ptr [rsp + 0x10], rsi
+  0x5624a4a push   rdi
+  0x5624a4b sub    rsp, 0x80
+  0x5624a52 mov    rbx, rcx
+  0x5624a55 mov    rdi, rdx
+  0x5624a58 lea    rcx, [rsp + 0x40]
+  0x5624a5d call   0x561ebf0  ; FN 0x561ebf0 size=0xbd
+  0x5624a62 mov    r8, rax
+  0x5624a65 lea    rdx, [rsp + 0x2c]
+  0x5624a6a mov    rcx, rbx
+  0x5624a6d call   0x5624b40  ; FN 0x5624b40 size=0x136
+  0x5624a72 mov    rcx, rbx
+  0x5624a75 mov    rsi, rax
+  0x5624a78 call   0x34e6260  ; FN 0x34e6260 size=0x86
+  0x5624a7d mov    rbx, rax
+  0x5624a80 test   rax, rax
+  0x5624a83 je     0x5624aa2
+  0x5624a85 mov    rcx, rax
+  0x5624a88 call   0x400aa30
+  0x5624a8d test   al, al
+  0x5624a8f je     0x5624aa2
+  0x5624a91 mov    rcx, rbx
+  0x5624a94 call   0x400aa50
+  0x5624a99 test   al, al
+  0x5624a9b jne    0x5624aa2
+  0x5624a9d mov    r8b, 1
+  0x5624aa0 jmp    0x5624aa5
+  0x5624aa2 xor    r8b, r8b
+  0x5624aa5 lea    rdx, [rsp + 0x20]
+  0x5624aaa mov    rcx, rsi
+  0x5624aad call   0x5637740  ; FN 0x5637740 size=0x27a
+  0x5624ab2 mov    rcx, rax
+  0x5624ab5 call   0x1425fa0
+  0x5624aba mov    rbx, rax
+  0x5624abd test   rax, rax
+  0x5624ac0 je     0x5624ae5
+  0x5624ac2 call   0x55f9fb0
+  0x5624ac7 mov    rdx, qword ptr [rbx + 0x10]
+  0x5624acb lea    r8, [rax + 0x30]
+  0x5624acf movsxd rax, dword ptr [rax + 0x38]
+  0x5624ad3 cmp    eax, dword ptr [rdx + 0x38]
+  0x5624ad6 jg     0x5624ae5
+  0x5624ad8 mov    rcx, rax
+  0x5624adb mov    rax, qword ptr [rdx + 0x30]
+  0x5624adf cmp    qword ptr [rax + rcx*8], r8
+  0x5624ae3 je     0x5624ae7
+  0x5624ae5 xor    ebx, ebx
+  0x5624ae7 mov    edx, dword ptr [rdi + 0x38]
+  0x5624aea mov    rcx, qword ptr [rdi + 0x30]
+  0x5624aee call   0x12d78d0  ; FN 0x12d78d0 size=0x2f
+  0x5624af3 mov    rcx, qword ptr [rdi + 0x30]
+  0x5624af7 test   rcx, rcx
+  0x5624afa je     0x5624b01
+  0x5624afc call   0x10abbb0  ; FN 0x10abbb0 size=0x34
+  0x5624b01 mov    edx, dword ptr [rdi + 0x28]
+  0x5624b04 mov    rcx, qword ptr [rdi + 0x20]
+  0x5624b08 call   0x12d78d0  ; FN 0x12d78d0 size=0x2f
+  0x5624b0d mov    rcx, qword ptr [rdi + 0x20]
+  0x5624b11 test   rcx, rcx
+  0x5624b14 je     0x5624b1b
+  0x5624b16 call   0x10abbb0  ; FN 0x10abbb0 size=0x34
+  0x5624b1b lea    r11, [rsp + 0x80]
+  0x5624b23 mov    rax, rbx
+  0x5624b26 mov    rbx, qword ptr [r11 + 0x10]
+  0x5624b2a mov    rsi, qword ptr [r11 + 0x18]
+  0x5624b2e mov    rsp, r11
+  0x5624b31 pop    rdi
+  0x5624b32 ret    

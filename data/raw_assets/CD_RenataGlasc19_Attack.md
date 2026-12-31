@@ -1,0 +1,60 @@
+# CD_RenataGlasc19_Attack
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e9ffffff00000000`
+- 1: CD_RenataGlasc19_Attack (59 bytes)
+  - hex: `010204030300000000050000000001000000040000000000000055551540010000008005010100000000050400000000000000f401000000000000`
+- 2: root (41 bytes)
+  - hex: `0107010000008007010400000009000000010000000a00000002000000090000000800000000000000`
+- 3: AttackGroup (44 bytes)
+  - hex: `0004010300030100000000050d00000001010000008007010500000006000000010000000600000000000000`
+- 4: SequentialAttack (37 bytes)
+  - hex: `0002010500030100000000050e00000001010000000b000000010000000700000000000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005eaffffff00000000ebdf443f010000008005020180070201eebfa83e0800000000000000`
+- 10: TFTChronoModuleAnimation (112 bytes)
+  - hex: `01020202020202061d0203040103555515400100030000000000000000020000000000000000000000010200000080070405000000000000008654a93e8007040600000000000000d9ee6e3f0100000080090a01000000713d8a3e0180050201800702010000803f0700000000000000`
+- 11: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000003000000000000000000000000000000`
+- 12: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 13: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: ChronoGroup <- /Script/RGIChronoRuntime
+- 9: ChronoTrack <- /Script/RGIChronoRuntime
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 12: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 13: TFTSequenceCondition <- /Script/TFTChrono
+- 14: /Script/Engine
+- 15: /Script/RGIChronoAudioRuntime
+- 16: /Script/RGIChronoRuntime
+- 17: /Script/TFTChrono
+- 18: Null
+- 19: Null
+- 20: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 21: PkgImport(pkg=0 -> /Set_19/Champions/RenataGlasc/Chronos/Audio/A_sfx_Renata19_Attack_Cast_Cue)
+- 22: PkgImport(pkg=1 -> /Set_19/Champions/RenataGlasc/Chronos/Audio/A_sfx_Renata19_Attack_Missile_Cue)
+- 23: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 24: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 25: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 26: Default__TFTSequenceCondition <- /Script/TFTChrono

@@ -1,0 +1,102 @@
+# DA_CarveAPath
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000080000000900000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: DA_CarveAPath (349 bytes)
+  - hex: `010a04020110010201050000000000010000000021000000363345393930443134303730363141364239364536384235423135423430423400680000003c52756c65733e506879736963616c2044616d616765204465616c743a3c2f3e203c544654417474726962757465207374796c653d2272756c6573222061747472696275746549643d225446544175676d656e74417474726962757465732e537461636b222f3e00000000000000000011000000000000000000000000030800000000000000010000000700000000000000010000008011c8020000000200000010000000feffffff0000000000070000803f80050380030103000000010000000005010500000009000000000000000e000000000000000b000000000000000c000000000000000d000000000000000c0000000d0000000b0000000f000000040000000a00000006000000070000000e000000010000000500000000000000`
+  - ascii: `63E990D1407061A6B96E68B5B15B40B4`, `<Rules>Physical Damage Dealt:</> <TFTAttribute style="rules" attributeId="TFTAugmentAttributes.Stack"/>`
+- 3: CalcComponent (216 bytes)
+  - hex: `0005010000000009000714000000506879736963616c44616d61676543616c633300010000001c00000000000000fafffffffaffffff03000b018007018005038003018013600000070000803f800503800301800701800503800301800701800503800301800706000706000000537461636b00010000001f00000000000000f6fffffff6ffffff8005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301000000000000000011000000000000000000000000000000`
+  - ascii: `PhysicalDamageCalc3`, `Stack`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (227 bytes)
+  - hex: `00030000000000010000000021000000443334353834463534344235444138423142324438374237344239393938383700aa0000004761696e206120422e462e2053776f72642e20416674657220796f7572206368616d70696f6e73206465616c203c54465443757276655461626c6520726f773d22506879736963616c44616d616765556e74696c436f6d706c6574696f6e222f3e20706879736963616c2064616d6167652c206761696e203c54465443757276655461626c6520726f773d224e756d436f6d706c6574696f6e52657761726473222f3e206d6f72652e0000000000`
+  - ascii: `D34584F544B5DA8B1B2D87B74B999887`, `Gain a B.F. Sword. After your champions deal <TFTCurveTable row="PhysicalDamageUntilCompletion"/> physical damage, gain <TFTCurveTable row="NumCompletionRewards"/> more.`
+- 7: TFTGameplayAbilityRef (174 bytes)
+  - hex: `0004010301000000000000001500000000000000000000000100000002000000d8ffffff63c4b3532f9e2846ac350cd96af5119110000000000000000b0000000000d8fffffff028411135dc154ea8bc974921319aa50f000000000000000b00000000001e00000000050005eaffffff19000000000000000005eaffffff1d000000000000000200000063c4b3532f9e2846ac350cd96af51191f028411135dc154ea8bc974921319aa500000000`
+- 8: TFTGameplayAbilityRef (309 bytes)
+  - hex: `0004010305000000000000001600000000000000000000000100000005000000f2ffffff6b59d0aeda9d2d46bccf5eda722be37e14000000000000000d010100000000edffffffeb518e1659cd25418cb19899d599229718000000000000000d0000000000d8ffffff436325fd3c0f4147991f0dd9365f8ac21b000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41e00000000000000010000000000c5ffffff3624ad98a7ac8d449573279b84e34cef21000000000000000a00000000003e000000800b0801000000030000000000000013000000000000000000000004000000000000001200000000000000000000000005eaffffff1a0000000000000001020000006b59d0aeda9d2d46bccf5eda722be37e436325fd3c0f4147991f0dd9365f8ac200000000`
+  - ascii: `~Cc%`
+- 9: TagsComponent (26 bytes)
+  - hex: `0003020000000a00000000000000060000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003020000000000000020000000000000000000000000000000`
+- 11: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f43617276654150617468000003170000000000000000000000`
+  - ascii: `DA_CarveAPath`
+- 12: NameComponent (70 bytes)
+  - hex: `000300000000000100000000210000004230383544363831344338453437453143443132324138464539313936383430000d0000004361727665206120506174680000000000`
+  - ascii: `B085D6814C8E47E1CD122A8FE9196840`, `Carve a Path`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 15: TR_Remove_IfNotGameplayChampion_C (6 bytes)
+  - hex: `010100000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Item_Shared/Augment/CarveAPath/GA_CarveAPath_Unit)
+- 1: PkgImport(pkg=1 -> /Item_Shared/Augment/CarveAPath/GE_CarveAPath)
+- 2: PkgImport(pkg=4 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_IfNotGameplayChampion)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTCalculationAttributes <- /Script/TFTAbility
+- 6: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 7: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 8: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 9: TFTAugmentAttributes <- /Script/TFTAugment
+- 10: TFTAugmentData <- /Script/TFTAugment
+- 11: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 12: TFTCommentDataComponent <- /Script/TFTData
+- 13: TFTData <- /Script/TFTData
+- 14: TFTDescriptionDataComponent <- /Script/TFTData
+- 15: TFTIconDataComponent <- /Script/TFTData
+- 16: TFTIdentifierDataComponent <- /Script/TFTData
+- 17: TFTNameDataComponent <- /Script/TFTData
+- 18: TFTLootData <- /Script/TFTLoot
+- 19: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: PkgImport(pkg=0 -> /Item_Shared/Augment/CarveAPath/CT_CarveAPath)
+- 22: PkgImport(pkg=1 -> /Item_Shared/Augment/CarveAPath/GE_CarveAPath)
+- 23: PkgImport(pkg=1 -> /Item_Shared/Augment/CarveAPath/GE_CarveAPath)
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: /Script/Engine
+- 28: /Script/GameplayAbilities
+- 29: /Script/GameplayTags
+- 30: /Script/TFTAbility
+- 31: /Script/TFTAugment
+- 32: /Script/TFTDamage
+- 33: /Script/TFTData
+- 34: /Script/TFTLoot
+- 35: /Script/TFTTarget
+- 36: /Script/TFTTooltip
+- 37: Null
+- 38: Null
+- 39: CurveTableRowHandle <- /Script/Engine
+- 40: GameplayAttribute <- /Script/GameplayAbilities
+- 41: GameplayTag <- /Script/GameplayTags
+- 42: PkgImport(pkg=1 -> /Item_Shared/Augment/CarveAPath/GE_CarveAPath)
+- 43: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 45: Default__TFTAugmentData <- /Script/TFTAugment
+- 46: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 51: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 52: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 53: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 54: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 55: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 56: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 57: PkgImport(pkg=4 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_IfNotGameplayChampion)
+- 58: PkgImport(pkg=3 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

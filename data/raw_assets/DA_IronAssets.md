@@ -1,0 +1,79 @@
+# DA_IronAssets
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: DA_IronAssets (98 bytes)
+  - hex: `02060710010201050000000000000000090000000000000000000000000308000000000000000100000007000000000000000b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (122 bytes)
+  - hex: `00030000000000010000000021000000363835453732383334374542454236334230344538464138324532393237353500410000004761696e206120636f6d706f6e656e7420616e76696c20616e64203c54465443757276655461626c6520726f773d224e756d436f696e73222f3e20676f6c642e0000000000`
+  - ascii: `685E728347EBEB63B04E8FA82E292755`, `Gain a component anvil and <TFTCurveTable row="NumCoins"/> gold.`
+- 6: TFTGameplayAbilityRef (282 bytes)
+  - hex: `0004010304000000000000000d00000000000000000000000100000005000000f7ffffff6b59d0aeda9d2d46bccf5eda722be37e0c000000000000000d010100000000f2ffffffeb518e1659cd25418cb19899d599229710000000000000000d0000000000e4ffffff436325fd3c0f4147991f0dd9365f8ac213000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41400000000000000010000000000d5ffffff3624ad98a7ac8d449573279b84e34cef18000000000000000a000000000033000000800b080100000002000000000000000a000000000000000000000003000000000000000b000000000000000000000080050301010000006b59d0aeda9d2d46bccf5eda722be37e00000000`
+- 7: TFTGameplayAbilityRef (180 bytes)
+  - hex: `0004010305000000000000000e00000000000000000000000100000003000000e4ffffff0ca4d261515da744b180dd07af08df8112000000000000000b0000000000efffffff555a48909e7f584ca67d9eedca12443517000000000000000a0000000000d5ffffffc24e09dae636514996c1699c785191d715000000000000000a00000000001200000000070005f0ffffff11000000000000000101010000000ca4d261515da744b180dd07af08df8100000000`
+- 8: TagsComponent (18 bytes)
+  - hex: `000301000000060000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003010000000000000016000000000000000000000000000000`
+- 10: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f49726f6e4173736574730000030f0000000000000000000000`
+  - ascii: `DA_IronAssets`
+- 11: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000004334353335303038344442324432383436313032423738323045344443304637000c00000049726f6e204173736574730000000000`
+  - ascii: `C45350084DB2D2846102B7820E4DC0F7`, `Iron Assets`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTLootData <- /Script/TFTLoot
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: PkgImport(pkg=0 -> /Item_Shared/Augment/IronAssets/CT_IronAssets)
+- 16: ETFTLootCollectionTiming <- /Script/TFTLoot
+- 17: Null
+- 18: /Script/Engine
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTAugment
+- 22: /Script/TFTDamage
+- 23: /Script/TFTData
+- 24: /Script/TFTLoot
+- 25: /Script/TFTTooltip
+- 26: Null
+- 27: CurveTableRowHandle <- /Script/Engine
+- 28: GameplayTag <- /Script/GameplayTags
+- 29: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: Default__TFTAugmentData <- /Script/TFTAugment
+- 31: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 36: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

@@ -1,0 +1,157 @@
+# DA_Bodyguard19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000c00000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 3: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 4: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 5: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 6: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 7: CalculationDataComponent (26 bytes)
+  - hex: `0103020000000000000006000000000000000000000000000000`
+- 8: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 9: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 10: DescriptionComponent (213 bytes)
+  - hex: `000300000000000100000000210000004145343433363432343036314243414631363630334342383536384137374330009c0000005768696c65206174206c65617374206f6e6520426f6479677561726420697320616c6976652c20796f7572207465616d206761696e73203c54465443757276655461626c6520726f773d224e6f6e426f64796775617264446566656e7365732220636f6c756d6e3d2231222f3e2041726d6f7220616e64204d61676963205265736973742e20426f6479677561726473206761696e206d6f72652e0000000000`
+  - ascii: `AE4436424061BCAF16603CB8568A77C0`, `While at least one Bodyguard is alive, your team gains <TFTCurveTable row="NonBodyguardDefenses" column="1"/> Armor and Magic Resist. Bodyguards gain more.`
+- 11: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010303000000000000000700000000000000000000000100000001000000fdffffff04f1568b1f0e034ab32124f6c48572cd04000000000000000d000000000016000000000301000000000000000500000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 12: IconComponent (26 bytes)
+  - hex: `000300000000000000000a000000000000000000000000000000`
+- 13: IdentifierComponent (35 bytes)
+  - hex: `00050f00000044415f426f647967756172643139000003080000000000000000000000`
+  - ascii: `DA_Bodyguard19`
+- 14: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 15: NameComponent (67 bytes)
+  - hex: `000300000000000100000000210000004245414143383444343346454343363144344534394342444339353634314543000a000000426f647967756172640000000000`
+  - ascii: `BEAAC84D43FECC61D4E49CBDC95641EC`, `Bodyguard`
+- 16: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `00031f00000000000000`
+- 17: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `00031f00000000000000`
+- 18: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `00031f00000000000000`
+- 19: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 20: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 21: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 22: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 23: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 24: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 25: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 26: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 27: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 28: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 29: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 30: DA_Bodyguard19 (106 bytes)
+  - hex: `002603020105010000000b000000000000000e000000100000000d0000000b0000002000000024000000230000001a000000080000002600000025000000210000001c0000001d000000220000001e0000000a0000000f0000001b000000010000000900000000000000`
+- 31: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 32: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 33: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 34: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 35: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 36: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 37: TiersComponent (856 bytes)
+  - hex: `0003030000008017e00001090000000000000009000000000000000000000000000000000100000000210000003331364334444139344236373244443445323737363641444334343235354131005f000000283229203c54465443757276655461626c6520726f773d22546f6f6c746970426f647967756172644578747261446566656e7365732220636f6c756d6e3d2231222069636f6e3d2269636f6e2e41726d6f722c2069636f6e2e4d52222f3e0000000000ff0000000000000000000000000200000003000000020000008011c8020000000600000014000000ffffffff0000000000070000803f800503800301030000008011c803000000030000001200000015000000feffffff0000000000070000803f800503800301030000008017e00002090000000000000009000000000000000000000000000000000100000000210000003537454544333835343331393043304346463744433638343842383738313830005f000000283429203c54465443757276655461626c6520726f773d22546f6f6c746970426f647967756172644578747261446566656e7365732220636f6c756d6e3d2232222069636f6e3d2269636f6e2e41726d6f722c2069636f6e2e4d52222f3e0000000000ff0000000000000000000000000400000005000000020000008011c8020000000700000016000000ffffffff0000000000070000803f800503800301030000008011c803000000040000001300000017000000feffffff0000000000070000803f800503800301030000008017e00004090000000000000009000000000000000000000000000000000100000000210000003246303837384533343730313937304646463945433842304244384630443336005f000000283629203c54465443757276655461626c6520726f773d22546f6f6c746970426f647967756172644578747261446566656e7365732220636f6c756d6e3d2233222069636f6e3d2269636f6e2e41726d6f722c2069636f6e2e4d52222f3e0000000000ff00000000000000000000000006000000e8030000020000008011c8020000000500000018000000ffffffff0000000000070000803f800503800301030000008011c803000000020000001100000019000000feffffff0000000000070000803f8005038003010300000000000000`
+  - ascii: `316C4DA94B672DD4E27766ADC44255A1`, `(2) <TFTCurveTable row="TooltipBodyguardExtraDefenses" column="1" icon="icon.Armor, icon.MR"/>`, `57EED38543190C0CFF7DC6848B878180`, `(4) <TFTCurveTable row="TooltipBodyguardExtraDefenses" column="2" icon="icon.Armor, icon.MR"/>`, `2F0878E34701970FFF9EC8B0BD8F0D36`, `(6) <TFTCurveTable row="TooltipBodyguardExtraDefenses" column="3" icon="icon.Armor, icon.MR"/>`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/Bodyguard/Trait/GE_Bodyguard19_BodyguardDefenses)
+- 1: PkgImport(pkg=1 -> /Set_19/Traits/Bodyguard/Trait/GE_Bodyguard19_NonBodyguardDefenses)
+- 2: ChronoDef <- /Script/RGIChronoRuntime
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 14: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 15: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 16: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 17: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 20: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 21: TFTTraitData <- /Script/TFTTrait
+- 22: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 23: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 24: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 25: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 26: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 27: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 28: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 29: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 30: PkgImport(pkg=0 -> /Set_19/Traits/Bodyguard/Trait/GE_Bodyguard19_BodyguardDefenses)
+- 31: PkgImport(pkg=1 -> /Set_19/Traits/Bodyguard/Trait/GE_Bodyguard19_NonBodyguardDefenses)
+- 32: /Script/GameplayTags
+- 33: /Script/RGIChronoRuntime
+- 34: /Script/TFTAbility
+- 35: /Script/TFTDamage
+- 36: /Script/TFTData
+- 37: /Script/TFTMusic
+- 38: /Script/TFTTarget
+- 39: /Script/TFTTooltip
+- 40: /Script/TFTTrait
+- 41: /Script/TFTView
+- 42: Null
+- 43: Null
+- 44: GameplayTag <- /Script/GameplayTags
+- 45: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 46: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 47: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 48: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 50: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 53: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 58: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 59: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: Default__TFTTraitData <- /Script/TFTTrait
+- 65: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

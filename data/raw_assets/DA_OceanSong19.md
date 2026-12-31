@@ -1,0 +1,225 @@
+# DA_OceanSong19
+
+## Exports
+- 0: AbilityComponent (73 bytes)
+  - hex: `00020303000300000000010000000007090000004c6576656c4d617800010000000f00000000000000f6fffffff6ffffff000020410300000012000000130000001400000000000000`
+  - ascii: `LevelMax`
+- 1: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003f011000000000000`
+- 2: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003f011000000000000`
+- 3: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003f011000000000000`
+- 4: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003f011000000000000`
+- 5: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003f011000000000000`
+- 6: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003f011000000000000`
+- 7: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003f011000000000000`
+- 8: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003f011000000000000`
+- 9: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003f011000000000000`
+- 10: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003f011000000000000`
+- 11: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003f011000000000000`
+- 12: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003f011000000000000`
+- 13: CalculationDataComponent (26 bytes)
+  - hex: `0103020000000000000009000000000000000000000000000000`
+- 14: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 15: DamageTrackingDataComponent (8 bytes)
+  - hex: `0005020100000000`
+- 16: DescriptionComponent (420 bytes)
+  - hex: `000300000000000100000000210000003446333844464146343831443344463244414238443239344235433433443443006b0100004761696e20706c61636561626c6520696e737472756d656e7473207468617420656d706f7765722061646a6163656e7420616c6c6965732e20456d706f776572656420616c6c69657320726567656e6572617465203c54465443757276655461626c6520726f773d224850526567656e2220666f726d61743d2270657263656e742220636f6c756d6e3d2231222f3e204865616c7468206576657279203c54465443757276655461626c6520726f773d22526567656e4576657279585365636f6e64732220636f6c756d6e3d2231222f3e207365636f6e64732e0d0a0d0a456d706f776572656420426561636820506f70206368616d70696f6e73206761696e2041747461636b20537065656420616e6420616c736f20726567656e6572617465204d616e61206576657279203c54465443757276655461626c6520726f773d22526567656e4576657279585365636f6e64732220636f6c756d6e3d2231222f3e207365636f6e64732e0000000000`
+  - ascii: `4F38DFAF481D3DF2DAB8D294B5C43D4C`, `Gain placeable instruments that empower adjacent allies. Empowered allies regenerate <TFTCurveTable row="HPRegen" format="percent" column="1"/> Health every <TFTCurveTable row="RegenEveryXSeconds" column="1"/> seconds.`, `Empowered Beach Pop champions gain Attack Speed and also regenerate Mana every <TFTCurveTable row="RegenEveryXSeconds" column="1"/> seconds.`
+- 17: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000303000000000000000c000000000000000000000000000000`
+- 18: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010305000000000000000d00000000000000000000000100000001000000fbffffff04f1568b1f0e034ab32124f6c48572cd07000000000000000d000000000016000000000301000000000000000800000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 19: TFTGameplayAbilityRef (197 bytes)
+  - hex: `0004010304000000000000000b00000000000000000000000100000003000000c7ffffffd8a311cd9d2c49409261e57641d9bdf613000000000000000b0000000000000000000f2bdb84624d7d4fb74578f72f67b302140000000000000003000000000000000000c847edfd4289dd428aee33c39f3621c71100000000000000010000000000130000008007040100000015000000000000000300000002000000d8a311cd9d2c49409261e57641d9bdf60f2bdb84624d7d4fb74578f72f67b30200000000`
+  - ascii: `bM}O`, `bM}O`
+- 20: IconComponent (26 bytes)
+  - hex: `0003060000000000000012000000000000000000000000000000`
+- 21: IdentifierComponent (35 bytes)
+  - hex: `00050f00000044415f4f6365616e536f6e6731390000030e0000000000000000000000`
+  - ascii: `DA_OceanSong19`
+- 22: MusicGenreComponent (26 bytes)
+  - hex: `000300000000000000000a000000000000000000000000000000`
+- 23: NameComponent (67 bytes)
+  - hex: `000300000000000100000000210000003839423633363632343132463446384636334531413541323945364542353035000a000000426561636820506f700000000000`
+  - ascii: `89B63662412F4F8F63E1A5A29E6EB505`, `Beach Pop`
+- 24: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000009000000000000000000000000000000`
+- 25: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 26: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 27: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 28: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 29: DA_OceanSong19 (106 bytes)
+  - hex: `002603020105010000001600000000000000160000001800000015000000110000001f0000002300000022000000190000000e0000002500000024000000200000001b0000001c000000210000001d00000010000000170000001a000000010000000f00000000000000`
+- 30: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 31: EffectDataComponent (526 bytes)
+  - hex: `00030c0000000003801140020000002900000036000000ffffffff000000000180070180050380030103000000030000000003801140020000002700000034000000ffffffff000000000180070180050380030103000000090000000003801140020000003100000033000000ffffffff0000000001800701800503800301030000000a0000000003801140020000002600000032000000ffffffff0000000001800701800503800301030000000d0000000003801140020000002a00000037000000ffffffff0000000001800701800503800301030000000c0000000003801140020000002800000035000000ffffffff000000000180070180050380030103000000020000000003801140020000002b00000038000000feffffff000000000180070180050380030103000000040000000003801140020000002c00000039000000feffffff000000000180070180050380030103000000050000000003801140020000002d0000003a000000feffffff000000000180070180050380030103000000060000000003801140020000002e0000003b000000feffffff000000000180070180050380030103000000070000000003801140020000002f0000003c000000feffffff00000000018007018005038003010300000008000000000380114002000000300000003d000000feffffff0000000001800701800503800301030000000b00000000000000`
+- 32: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 33: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 34: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 35: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 36: TiersComponent (157 bytes)
+  - hex: `0003010000008017e00101100000000000000010000000000000000000000000000000000100000000210000004444433542434645343538304246384332374145383841333436343846363631002e000000506c616365686f6c64657220736f2076616c69646174696f6e206c657473206d6520636875636b20697420696e0000000000ff0000000000000000000000002c0100000000000000000000`
+  - ascii: `DDC5BCFE4580BF8C27AE88A34648F661`, `Placeholder so validation lets me chuck it in`
+- 37: TR_Oceansong19_AddInstrumentHexes_C (66 bytes)
+  - hex: `000501000000c0ffffff06000000800501ffffffff000501000000ffffffff800502ffffffff800502010000000005ffffffff010000008005010100000000000000`
+- 38: TR_Oceansong19_AddInstrumentHexes_C (66 bytes)
+  - hex: `000501000000bfffffff06000000800501ffffffff000501000000ffffffff800502ffffffff800502010000000005ffffffff010000008005010100000000000000`
+- 39: TR_Oceansong19_AddInstrumentHexes_C (66 bytes)
+  - hex: `000501000000bdffffff06000000800501ffffffff000501000000ffffffff800502ffffffff800502010000000005ffffffff010000008005010100000000000000`
+- 40: TR_Oceansong19_AddInstrumentHexes_C (66 bytes)
+  - hex: `000501000000c1ffffff06000000800501ffffffff000501000000ffffffff800502ffffffff800502010000000005ffffffff010000008005010100000000000000`
+- 41: TR_Oceansong19_AddInstrumentHexes_C (66 bytes)
+  - hex: `000501000000beffffff06000000800501ffffffff000501000000ffffffff800502ffffffff800502010000000005ffffffff010000008005010100000000000000`
+- 42: TR_Oceansong19_AddInstrumentHexes_IdleVFX_Bongos (21 bytes)
+  - hex: `000501000000c2ffffff0100000080050300000000`
+- 43: TR_Oceansong19_AddInstrumentHexes_IdleVFX_Maracas (21 bytes)
+  - hex: `000501000000c1ffffff0100000080050300000000`
+- 44: TR_Oceansong19_AddInstrumentHexes_IdleVFX_Panflute (21 bytes)
+  - hex: `000501000000c0ffffff0100000080050300000000`
+- 45: TR_Oceansong19_AddInstrumentHexes_IdleVFX_Rainstick (21 bytes)
+  - hex: `000501000000bfffffff0100000080050300000000`
+- 46: TR_Oceansong19_AddInstrumentHexes_IdleVFX_Steeldrum (21 bytes)
+  - hex: `000501000000beffffff0100000080050300000000`
+- 47: TR_Oceansong19_AddInstrumentHexes_IdleVFX_Ukelele (21 bytes)
+  - hex: `000501000000bdffffff0100000080050300000000`
+- 48: TR_Oceansong19_AddMaracaHexes_C (66 bytes)
+  - hex: `000501000000c2ffffff06000000800501ffffffff000501000000ffffffff800502ffffffff800502010000000005ffffffff010000008005010100000000000000`
+- 49: TR_Remove_AllIfSourceLevelZero_C (6 bytes)
+  - hex: `010100000000`
+- 50: TR_Remove_AllIfSourceLevelZero_C (6 bytes)
+  - hex: `010100000000`
+- 51: TR_Remove_AllIfSourceLevelZero_C (6 bytes)
+  - hex: `010100000000`
+- 52: TR_Remove_AllIfSourceLevelZero_C (6 bytes)
+  - hex: `010100000000`
+- 53: TR_Remove_AllIfSourceLevelZero_C (6 bytes)
+  - hex: `010100000000`
+- 54: TR_Remove_AllIfSourceLevelZero_C (6 bytes)
+  - hex: `010100000000`
+- 55: TR_Remove_AllIfSourceLevelZero_IdleVFX_Bongos (6 bytes)
+  - hex: `010100000000`
+- 56: TR_Remove_AllIfSourceLevelZero_IdleVFX_Maracas (6 bytes)
+  - hex: `010100000000`
+- 57: TR_Remove_AllIfSourceLevelZero_IdleVFX_Panflute (6 bytes)
+  - hex: `010100000000`
+- 58: TR_Remove_AllIfSourceLevelZero_IdleVFX_Rainstick (6 bytes)
+  - hex: `010100000000`
+- 59: TR_Remove_AllIfSourceLevelZero_IdleVFX_Steeldrum (6 bytes)
+  - hex: `010100000000`
+- 60: TR_Remove_AllIfSourceLevelZero_IdleVFX_Ukelele (6 bytes)
+  - hex: `010100000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/OceanSong/Trait/HandleInstruments/GE_OceanSong19_GrantEmpoweredHex)
+- 1: PkgImport(pkg=8 -> /Set_19/Traits/OceanSong/Trait/HandleInstruments/GE_Oceansong19_InstrumentIdleVFX)
+- 2: PkgImport(pkg=7 -> /Set_19/Traits/OceanSong/Trait/HandleInstruments/TR_Oceansong19_AddInstrumentHexes)
+- 3: PkgImport(pkg=6 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_AllIfSourceLevelZero)
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: TFTAbilityDataComponent <- /Script/TFTAbility
+- 6: TFTCalcDataComponent <- /Script/TFTAbility
+- 7: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 8: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 9: TFTLevelAttributes <- /Script/TFTActor
+- 10: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 11: TFTCommentDataComponent <- /Script/TFTData
+- 12: TFTDescriptionDataComponent <- /Script/TFTData
+- 13: TFTIconDataComponent <- /Script/TFTData
+- 14: TFTIdentifierDataComponent <- /Script/TFTData
+- 15: TFTNameDataComponent <- /Script/TFTData
+- 16: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 17: TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 20: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 21: TFTTraitData <- /Script/TFTTrait
+- 22: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 23: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 24: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 25: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 26: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 27: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 28: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 29: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 30: PkgImport(pkg=0 -> /Set_19/Traits/OceanSong/Trait/HandleInstruments/GE_OceanSong19_GrantEmpoweredHex)
+- 31: PkgImport(pkg=8 -> /Set_19/Traits/OceanSong/Trait/HandleInstruments/GE_Oceansong19_InstrumentIdleVFX)
+- 32: /Script/GameplayAbilities
+- 33: /Script/GameplayTags
+- 34: /Script/RGIChronoRuntime
+- 35: /Script/TFTAbility
+- 36: /Script/TFTActor
+- 37: /Script/TFTDamage
+- 38: /Script/TFTData
+- 39: /Script/TFTMusic
+- 40: /Script/TFTTarget
+- 41: /Script/TFTTooltip
+- 42: /Script/TFTTrait
+- 43: /Script/TFTView
+- 44: Null
+- 45: Null
+- 46: Null
+- 47: Null
+- 48: Null
+- 49: Null
+- 50: Null
+- 51: Null
+- 52: Null
+- 53: Null
+- 54: GameplayAttribute <- /Script/GameplayAbilities
+- 55: GameplayTag <- /Script/GameplayTags
+- 56: GameplayTagContainer <- /Script/GameplayTags
+- 57: PkgImport(pkg=8 -> /Set_19/Traits/OceanSong/Trait/HandleInstruments/GE_Oceansong19_InstrumentIdleVFX)
+- 58: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 59: Default__TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 60: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: PkgImport(pkg=2 -> /Set_19/Traits/OceanSong/Trait/Bongos/DA_OceanSong19_Bongos)
+- 62: PkgImport(pkg=5 -> /Set_19/Traits/OceanSong/Trait/Maracas/DA_OceanSong19_Maracas)
+- 63: PkgImport(pkg=9 -> /Set_19/Traits/OceanSong/Trait/Panflute/DA_OceanSong19_Panflute)
+- 64: PkgImport(pkg=4 -> /Set_19/Traits/OceanSong/Trait/Rainstick/DA_OceanSong19_Rainstick)
+- 65: PkgImport(pkg=1 -> /Set_19/Traits/OceanSong/Trait/Steeldrum/DA_OceanSong19_Steeldrum)
+- 66: PkgImport(pkg=3 -> /Set_19/Traits/OceanSong/Trait/Ukelele/DA_OceanSong19_Ukelele)
+- 67: PkgImport(pkg=8 -> /Set_19/Traits/OceanSong/Trait/HandleInstruments/GE_Oceansong19_InstrumentIdleVFX)
+- 68: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 72: PkgImport(pkg=0 -> /Set_19/Traits/OceanSong/Trait/HandleInstruments/GE_OceanSong19_GrantEmpoweredHex)
+- 73: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 75: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 76: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 77: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 78: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 79: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 80: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 81: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 82: Default__TFTTraitData <- /Script/TFTTrait
+- 83: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 84: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 85: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 86: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 87: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 88: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 89: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 90: PkgImport(pkg=7 -> /Set_19/Traits/OceanSong/Trait/HandleInstruments/TR_Oceansong19_AddInstrumentHexes)
+- 91: PkgImport(pkg=6 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_AllIfSourceLevelZero)

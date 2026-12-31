@@ -1,0 +1,56 @@
+# CD_Heavenscale19_Finale_JannaChannel
+
+## Exports
+- 0: CD_Heavenscale19_Finale_JannaChannel (56 bytes)
+  - hex: `0102040302000000000500000000010000000400000000000000160261400100000080050101000000800502040000000000000000000000`
+- 1: root (70 bytes)
+  - hex: `020507000000100000000f0000000a0000000b0000000c0000000d0000000e000000070000000500000003000000060000000800000009000000040000000700000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 9: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d0200000006000000000000000380070201359ae93d80070201359ae93d0600000000000000`
+- 10: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d030000000800000000000000038007020110d6ae3e8007020110d6ae3e0800000000000000`
+- 11: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d04000000050000000000000003800702015eda7e3f800702015eda7e3f0900000000000000`
+- 12: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d05000000090000000000000003800702010883543f800702010883543f0400000000000000`
+- 13: RGIChronoAudioModule (60 bytes)
+  - hex: `0202030207020602070401030003010000000005efffffff000000000000c03f160261400600000080050201800702010000803f0700000000000000`
+- 14: TFTChronoModuleAnimation (60 bytes)
+  - hex: `010205021e020704010300006040000300000000000000000200000000000000000000000100000080050201800702015eda7e3f0300000000000000`
+- 15: TFTNiagaraChronoModule (96 bytes)
+  - hex: `080203020f040103000207070100000000000000070000000000000000000000010101000301020102030303000000000000000000000000000000000000000000000000000000008056c00180050201800702010883543f0500000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 10: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 11: /Script/RGIChronoAudioRuntime
+- 12: /Script/RGIChronoRuntime
+- 13: /Script/TFTChrono
+- 14: Null
+- 15: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 16: PkgImport(pkg=0 -> /Set_19/Traits/Heavenscale/Trait/Chronos/Finale/Audio/A_sfx_Gufeng19_Finale_Janna_Channel_Cue)
+- 17: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 18: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

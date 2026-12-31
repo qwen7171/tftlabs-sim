@@ -1,0 +1,72 @@
+# CD_LootDropGuidedMovement
+
+## Exports
+- 0: CD_LootDropGuidedMovement (141 bytes)
+  - hex: `000404030400000003000000000000000a00000000000000050000000000000004000000000000000200000000050000000003000000030000000000000048ba7f3f0a00000000000000b917d83e05000000000000008df08c3f010000008005010300000080050203000000000000008005020a0000000000000000050500000000000000ffffffff00000000`
+- 1: root (72 bytes)
+  - hex: `0107020000008007010300000009000000800701040000000500000003000000100000000d0000000e00000005000000090000000500000006000000070000000800000000000000`
+- 2: Everything Excluding Gold (37 bytes)
+  - hex: `0002010500030100000000050f000000010100000011000000010000000a00000000000000`
+- 3: General Loot (34 bytes)
+  - hex: `000201050101020000001300000012000000020000000c0000000b00000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 12: RGIChronoAudioModule (69 bytes)
+  - hex: `020201020102010205020602070401030003010000000005e9ffffff00000000010000803e000300030248ba7f3f0300000080050201000501010000000700000000000000`
+- 13: RGIChronoAudioModule (66 bytes)
+  - hex: `02020502010203020602070401030003010000000005eaffffff00000000000300030200b817d83e0400000000050101000000000501020000000800000000000000`
+- 14: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103010301000000060000000000000000000000`
+- 15: TFTChronoModuleMovement (64 bytes)
+  - hex: `030282020202020402020a0284040104010307140000000101030000000000000003000000000000000200000080050201000501010000000600000000000000`
+- 16: TFTNiagaraChronoModule (80 bytes)
+  - hex: `080203020f040103000300000000000000000700000000000000000000000003020204030000000000000000000000000000a43c00000000000049400180050201000501010000000a00000000000000`
+- 17: TFTNiagaraChronoModule (94 bytes)
+  - hex: `08020302070207040103000302000000000000000900000000000000000000000003000201020403000302000000000000000000000000000000000000000000804140010100000000050101000000000501020000000b00000000000000`
+- 18: TFTNiagaraChronoModule (89 bytes)
+  - hex: `080203020f040103000301000000000000000800000000000000000000008005020002010204030003020000000000000000000000000000000000000000008041400100050101000000000501020000000c00000000000000`
+- 19: TFTOrbGuidedArcMovement (6 bytes)
+  - hex: `070100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 9: TFTChronoModuleMovement <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: TFTOrbGuidedArcMovement <- /Script/TFTMovement
+- 12: /Script/GameplayTags
+- 13: /Script/RGIChronoAudioRuntime
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTChrono
+- 16: /Script/TFTMovement
+- 17: Null
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: GameplayTag <- /Script/GameplayTags
+- 21: PkgImport(pkg=1 -> /Set_Shared/Loot/Audio/A_sfx_tft_item_drop_Cue)
+- 22: PkgImport(pkg=0 -> /Set_Shared/Loot/Audio/A_sfx_tft_item_travel_missile_Cue)
+- 23: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 24: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 25: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 26: Default__TFTOrbGuidedArcMovement <- /Script/TFTMovement

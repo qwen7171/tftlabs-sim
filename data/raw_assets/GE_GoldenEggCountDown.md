@@ -1,0 +1,30 @@
+# GE_GoldenEggCountDown
+
+## Exports
+- 0: GE_GoldenEggCountDown_C (104 bytes)
+  - hex: `140100000000fbffffff000000000000000000000000000000000000000000008400fdffffff0100000000000000000000000000000000000000030000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__GE_GoldenEggCountDown_C (237 bytes)
+  - hex: `06021e0301000000800d020007070000004865616c746800010000000200000000000000f9fffffff9ffffff800b010007000080bf8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b0100000000000000000000000000000000010000000300000000000000`
+  - ascii: `Health`
+- 2: TFTChronoEffectComponent (10 bytes)
+  - hex: `0003feffffff00000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=0 -> /Item_Shared/Augment/GoldenEgg/Chronos/CD_GoldenEgg_IdleFast)
+- 2: Object <- /Script/CoreUObject
+- 3: BlueprintGeneratedClass <- /Script/Engine
+- 4: TFTGameplayEffect <- /Script/TFTAbility
+- 5: TFTChronoEffectComponent <- /Script/TFTChrono
+- 6: TFTDamageAttributes <- /Script/TFTDamage
+- 7: Null
+- 8: /Script/CoreUObject
+- 9: /Script/Engine
+- 10: /Script/GameplayAbilities
+- 11: /Script/TFTAbility
+- 12: /Script/TFTChrono
+- 13: /Script/TFTDamage
+- 14: GameplayAttribute <- /Script/GameplayAbilities
+- 15: Default__TFTChronoEffectComponent <- /Script/TFTChrono
+- 16: Default__TFTGameplayEffect <- /Script/TFTAbility

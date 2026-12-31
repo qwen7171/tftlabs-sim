@@ -1,0 +1,11 @@
+# T_Hitmaker19_Emblem
+
+## Exports
+- 0: T_Hitmaker19_Emblem (16521 bytes)
+  - hex(head): `040409038000000080000000802e9c7824901842938b3892c47d230f320000000005000500010000000100000001000000000000004c40000000000000000000000000000000000000000000008000000080000000010000000800000050465f4458543500000000000100000000000000e5f248f2fff99fff811820088a0f2faaf1f249f2ffffffffa120611072fed7f5f1f249f2ffffffffa1206110a5ffad2ff1f249f2ffffffffc1208118a95b5fdff1f249f2ffffffffc1208118373f8280f1f249f2ffffffff2239a118d5d7af03f1f249f2ffffffff0231c12057ffada0f1f249f2ffffffff42398118fffeba0af1f249f2ffffffffa349c120d5d5af`
+  - ascii: `PF_DXT5`, `I"1U}`, `IB9_}k`, `Q"1UU`, `Yb9}`, `rB9U`, `djB9U\X~`, `I"1y`, `1XryU`, `QB9.~z`, `Cb"1]_{`, `Cj"1`, `bA"1`, `Z"1k`, `Qa[VV`, `rB9``, `J{B9UUWA`, `Q"1U]`, ` UW^W`, `DbbAU`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

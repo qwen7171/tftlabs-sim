@@ -1,0 +1,65 @@
+# GE_Knockup_Large
+
+## Exports
+- 0: AdditionalEffectsGameplayEffectComponent (21 bytes)
+  - hex: `000501010000000005fbffffff0000000000000000`
+- 1: GE_Knockup_Large_C (104 bytes)
+  - hex: `140100000000f0ffffff000000000000000000000000000000000000000000008400f7ffffff0600000000000000000000000000000000000000070000000000000001000000040000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 2: GA_Knockup_C (14 bytes)
+  - hex: `0105f9fffffff8ffffff00000000`
+- 3: Default__GE_Knockup_Large_C (142 bytes)
+  - hex: `000408020a0201060b03020002030303010300030500000000000000010000000005fbffffff0000000000050100000004000000000000000100000004000000000000000003010000000300000000000000010301000000010000000000000000030100000001000000000000000600000005000000080000000900000007000000010000000600000000000000`
+- 4: TargetTagRequirementsGameplayEffectComponent (48 bytes)
+  - hex: `000701030100000001000000000000000003010000000300000000000000000301000000010000000000000000000000`
+- 5: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000040000000000000001000000040000000000000000000000`
+- 6: TFTAbilitiesEffectComponent (33 bytes)
+  - hex: `000301000000800b140300000000070000803f800503800301ffffffff00000000`
+- 7: TFTCancelAbilitiesWithTagEffectComponent (18 bytes)
+  - hex: `000301000000020000000000000000000000`
+- 8: TFTRestrictToPhaseGameplayEffectComponent (13 bytes)
+  - hex: `00020103000200000900000000`
+
+## Imports
+- 0: Default__AdditionalEffectsGameplayEffectComponent <- /Script/GameplayAbilities
+- 1: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 2: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 3: Default__BlueprintGeneratedClass <- /Script/Engine
+- 4: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 5: PkgImport(pkg=3 -> /Set_Shared/Debuff/Knockup/GA_Knockup)
+- 6: PkgImport(pkg=2 -> /Set_Shared/Debuff/Knockup/CD_GenericKnockup_2Second)
+- 7: PkgImport(pkg=0 -> /Set_Shared/Debuff/Knockup/CD_GenericKnockup_VFX)
+- 8: Object <- /Script/CoreUObject
+- 9: BlueprintGeneratedClass <- /Script/Engine
+- 10: AdditionalEffectsGameplayEffectComponent <- /Script/GameplayAbilities
+- 11: TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 12: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 13: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 14: TFTCancelAbilitiesWithTagEffectComponent <- /Script/TFTAbility
+- 15: TFTGameplayEffect <- /Script/TFTAbility
+- 16: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 17: PkgImport(pkg=3 -> /Set_Shared/Debuff/Knockup/GA_Knockup)
+- 18: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 19: /Script/CoreUObject
+- 20: /Script/Engine
+- 21: /Script/GameplayAbilities
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTRound
+- 25: Null
+- 26: Null
+- 27: Null
+- 28: Null
+- 29: GameplayTag <- /Script/GameplayTags
+- 30: Default__TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 31: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 32: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 33: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 34: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 35: Default__TFTCancelAbilitiesWithTagEffectComponent <- /Script/TFTAbility
+- 36: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 37: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 38: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 39: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 40: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)

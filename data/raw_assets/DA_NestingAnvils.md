@@ -1,0 +1,71 @@
+# DA_NestingAnvils
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_NestingAnvils (127 bytes)
+  - hex: `020605020110010201050100000000000000080000000000000000000000000305000000000000000100000004000000000000000100000000050102000000060000000000000003000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (184 bytes)
+  - hex: `000300000000000100000000210000004434423343354139343246353934374338424630313842464331423735353535007f0000004761696e20616e20417274696661637420416e76696c2e20416674657220796f75206f70656e2069742c206761696e206120436f6d706f6e656e7420416e76696c2e20416674657220796f75206f70656e20746861742c206761696e203c54465443757276655461626c6520726f773d22476f6c64222f3e20676f6c642e0000000000`
+  - ascii: `D4B3C5A942F5947C8BF018BFC1B75555`, `Gain an Artifact Anvil. After you open it, gain a Component Anvil. After you open that, gain <TFTCurveTable row="Gold"/> gold.`
+- 6: TFTGameplayAbilityRef (174 bytes)
+  - hex: `0004010300000000000000000900000000000000000000000100000002000000e9ffffffb84bf02c80efe5458853c10865c9e40407000000000000000b0000000000e9ffffff233291501548ec46aa87c3b87d9cf2cd0b000000000000000b00000000001e00000000050005f2ffffff0d000000000000000005f2ffffff0a0000000000000002000000b84bf02c80efe5458853c10865c9e404233291501548ec46aa87c3b87d9cf2cd00000000`
+- 7: TagsComponent (26 bytes)
+  - hex: `0003020000000600000000000000030000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000302000000000000000e000000000000000000000000000000`
+- 9: IdentifierComponent (37 bytes)
+  - hex: `00051100000044415f4e657374696e67416e76696c730000030c0000000000000000000000`
+  - ascii: `DA_NestingAnvils`
+- 10: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000003637444338393837343236364341313031303742324139313633424345423142000f0000004e657374696e6720416e76696c730000000000`
+  - ascii: `67DC89874266CA10107B2A9163BCEB1B`, `Nesting Anvils`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 13: PkgImport(pkg=0 -> /Item_Shared/Augment/NestingAnvils/NestingAnvils/CT_NestingAnvils)
+- 14: Null
+- 15: /Script/Engine
+- 16: /Script/GameplayTags
+- 17: /Script/TFTAbility
+- 18: /Script/TFTAugment
+- 19: /Script/TFTDamage
+- 20: /Script/TFTData
+- 21: /Script/TFTTooltip
+- 22: CurveTableRowHandle <- /Script/Engine
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 25: Default__TFTAugmentData <- /Script/TFTAugment
+- 26: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 31: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

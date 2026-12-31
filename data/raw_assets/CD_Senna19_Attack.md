@@ -1,0 +1,75 @@
+# CD_Senna19_Attack
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003ebffffff00000000`
+- 1: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003ebffffff00000000`
+- 2: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003ebffffff00000000`
+- 3: CD_Senna19_Attack (59 bytes)
+  - hex: `010204030500000000050000000001000000090000000000000033335340010000008005010100000000050900000000000000f401000000000000`
+  - ascii: `33S@`
+- 4: root (31 bytes)
+  - hex: `0102010301000000800701060000000e000000010000000e00000000000000`
+- 5: AttackGroup (59 bytes)
+  - hex: `0004010300030100000000051400000001020000008007010700000009000000800701080000000a00000002000000090000000a00000000000000`
+- 6: CritAttack (37 bytes)
+  - hex: `0002010500030100000000051300000001010000000f000000010000000b00000000000000`
+- 7: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000051500000001020000001000000011000000020000000c0000000d00000000000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 14: TFTChronoModuleAnimation (122 bytes)
+  - hex: `01020202020202061d02030401030000404001000207030200000000000000060000000000000000000000010301030000003f01020000008007040a00000000000000c0e8223f8007040b000000000000009a99993f0100000080090a01000000cdcc4c3d0180050201800702010000803f0b00000000000000`
+- 15: TFTChronoModuleAnimation (121 bytes)
+  - hex: `01020202020203041d02030401033333534001000207030000000000000000040000000000000000000000010301030000003f020000008007040a000000000000004aef073f8007040b00000000000000c3f5a83f0100000080090a02000000cdcc4c3d0180050201800702010000803f0c00000000000000`
+  - ascii: `33S@`
+- 16: TFTChronoModuleAnimation (127 bytes)
+  - hex: `010202020202030419020302030401031111514001000207030100000000000000050000000000000000000000010301030000003f020000008007040a000000000000004aef073f8007040b00000000000000c3f5a83f0100000080090a03000000cdcc4c3d010000000180050201800702010000803f0d00000000000000`
+- 17: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003030000000000000008000000000000000000000000000000`
+- 18: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000070000000000000000000000`
+- 19: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 20: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: ChronoGroup <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTChronoTagCondition <- /Script/TFTChrono
+- 12: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 13: TFTSequenceCondition <- /Script/TFTChrono
+- 14: /Script/Engine
+- 15: /Script/GameplayTags
+- 16: /Script/RGIChronoRuntime
+- 17: /Script/TFTChrono
+- 18: Null
+- 19: GameplayTag <- /Script/GameplayTags
+- 20: PkgImport(pkg=0 -> /Set_19/Champions/Senna/Chronos/Audio/A_sfx_Senna19_Attack_Cast_Cue)
+- 21: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 22: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 23: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 24: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 25: Default__TFTSequenceCondition <- /Script/TFTChrono

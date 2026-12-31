@@ -1,0 +1,86 @@
+# DA_AnvilArtifact
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `020301000000ffffffff00000000`
+- 1: DA_AnvilArtifact (72 bytes)
+  - hex: `000c010c01020105d9ffffff0b000000070000000a000000030000000d000000060000000900000008000000040000000f0000000c0000000e000000010000000500000000000000`
+- 2: ArmyActorComponent (10 bytes)
+  - hex: `00030100000000000000`
+- 3: MeshComponent (48 bytes)
+  - hex: `000202030000000000000000030000000000000000000000010000000000000005000000000000000000000000000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: CustomSpatialWidgetComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DescriptionComponent (121 bytes)
+  - hex: `000300000000000100000000210000003145383132454645344639433435373933453344423342304337353343384633004000000044726167207468697320746f207468652053686f7020746f206f70656e20616e2041726d6f72792066756c6c206f66204172746966616374206974656d73210000000000`
+  - ascii: `1E812EFE4F9C45793E3DB3B0C753C8F3`, `Drag this to the Shop to open an Armory full of Artifact items!`
+- 7: DragComponent (18 bytes)
+  - hex: `010301000000040000000000000000000000`
+- 8: TFTHealthBarDataComponent (6 bytes)
+  - hex: `090100000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 10: NameComponent (77 bytes)
+  - hex: `00030000000000010000000021000000383141383533383334413545444431324234394430314235383639324232393300140000004172746966616374204974656d20416e76696c0000000000`
+  - ascii: `81A853834A5EDD12B49D01B58692B293`, `Artifact Item Anvil`
+- 11: NiagaraDataComponent (6 bytes)
+  - hex: `030100000000`
+- 12: ShopComponent (93 bytes)
+  - hex: `83020303010000000000010000000021000000383142343339363034424535443439443738343339424134353041344532334200210000004f70656e20616e2041726d6f7279206f66206172746966616374206974656d730000000000`
+  - ascii: `81B439604BE5D49D78439BA450A4E23B`, `Open an Armory of artifact items`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipDataComponent (14 bytes)
+  - hex: `000301000000f0ffffff00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCustomSpatialWidgetDataComponent <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTArmoryKeyData <- /Script/TFTArmory
+- 5: TFTArmyActorDataComponent <- /Script/TFTArmy
+- 6: TFTCharacterDataComponent <- /Script/TFTCharacter
+- 7: TFTHealthBarDataComponent <- /Script/TFTCharacter
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTNiagaraDataComponent <- /Script/TFTNiagara
+- 14: TFTShopDataComponent <- /Script/TFTShop
+- 15: TFTGenericTooltipViewModel <- /Script/TFTTooltip
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 18: Null
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTArmory
+- 22: /Script/TFTArmy
+- 23: /Script/TFTCharacter
+- 24: /Script/TFTData
+- 25: /Script/TFTDrag
+- 26: /Script/TFTNiagara
+- 27: /Script/TFTShop
+- 28: /Script/TFTTooltip
+- 29: Null
+- 30: GameplayTag <- /Script/GameplayTags
+- 31: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 32: AbilityComponent <- Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 33: Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 34: ArmyActorComponent <- Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 35: MeshComponent <- Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 36: CommentComponent <- Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 37: CustomSpatialWidgetComponent <- Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 38: PkgImport(pkg=0 -> /Item_Shared/Armory/DA_ArmoryArtifacts)
+- 39: DescriptionComponent <- Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 40: DragComponent <- Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 41: TFTHealthBarDataComponent_0 <- Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 42: IconComponent <- Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 43: NameComponent <- Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 44: NiagaraDataComponent <- Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 45: ShopComponent <- Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 46: TelemetryComponent <- Default__TFTArmoryKeyData <- /Script/TFTArmory
+- 47: TooltipDataComponent <- Default__TFTArmoryKeyData <- /Script/TFTArmory

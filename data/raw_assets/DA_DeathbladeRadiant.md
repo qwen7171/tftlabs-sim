@@ -1,0 +1,97 @@
+# DA_DeathbladeRadiant
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: DA_DeathbladeRadiant:TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: CalcComponent (26 bytes)
+  - hex: `0103010000000000000003000000000000000000000000000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (228 bytes)
+  - hex: `00030000000000010000000021000000453734413444323834414335464531344436313034363938443337464530303800ab0000004761696e203c54465443757276655461626c6520726f773d2241444d756c7469706c6965722220666f726d61743d2270657263656e744d696e75734f6e6522207374796c653d22636f6c6f7252616469616e74222f3e206164646974696f6e616c2041747461636b2044616d6167652066726f6d20616c6c20736f75726365732e7b4974656d546167732e4465617468626c6164652e446561646c696572426c616465537461636b737d0000000000`
+  - ascii: `E74A4D284AC5FE14D6104698D37FE008`, `Gain <TFTCurveTable row="ADMultiplier" format="percentMinusOne" style="colorRadiant"/> additional Attack Damage from all sources.{ItemTags.Deathblade.DeadlierBladeStacks}`
+- 7: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 9: IdentifierComponent (41 bytes)
+  - hex: `00051500000044415f4465617468626c61646552616469616e74000003040000000000000000000000`
+  - ascii: `DA_DeathbladeRadiant`
+- 10: DA_DeathbladeRadiant (96 bytes)
+  - hex: `0202071a01020105020000000600000000000000050000000000000007000000100000000a0000000f000000090000001100000008000000130000000e00000004000000060000000c0000000d00000012000000010000000500000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (164 bytes)
+  - hex: `000300000000000100000000210000004633364133353930343732393144454645373334373542324232334246463030006b0000003c54465443757276655461626c6520726f773d2241747461636b44616d616765222069636f6e3d2269636f6e2e41442220666f726d61743d2270657263656e742220747970653d2273746174222066616c6c6261636b526f773d2241747461636b44616d616765222f3e0000000000`
+  - ascii: `F36A359047291DEFE73475B2B23BFF00`, `<TFTCurveTable row="AttackDamage" icon="icon.AD" format="percent" type="stat" fallbackRow="AttackDamage"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (76 bytes)
+  - hex: `000300000000000100000000210000003246334433373343343838383839354545343730443638373839353743423134001300000052616469616e74204465617468626c6164650000000000`
+  - ascii: `2F3D373C4888895EE470D6878957CB14`, `Radiant Deathblade`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Deathblade/Radiant/AppliedOverrideAssets/GE_DeathbladeRadiant)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 5: TFTCommentDataComponent <- /Script/TFTData
+- 6: TFTDescriptionDataComponent <- /Script/TFTData
+- 7: TFTIconDataComponent <- /Script/TFTData
+- 8: TFTIdentifierDataComponent <- /Script/TFTData
+- 9: TFTNameDataComponent <- /Script/TFTData
+- 10: TFTDragDataComponent <- /Script/TFTDrag
+- 11: TFTItemData <- /Script/TFTItem
+- 12: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 13: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 14: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 15: TFTShopDataComponent <- /Script/TFTShop
+- 16: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 19: PkgImport(pkg=0 -> /Item_Shared/Item/Deathblade/Radiant/AppliedOverrideAssets/GE_DeathbladeRadiant)
+- 20: Null
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTDamage
+- 24: /Script/TFTData
+- 25: /Script/TFTDrag
+- 26: /Script/TFTItem
+- 27: /Script/TFTShop
+- 28: /Script/TFTTarget
+- 29: /Script/TFTTooltip
+- 30: /Script/TFTView
+- 31: GameplayTag <- /Script/GameplayTags
+- 32: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 33: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 34: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTItemData <- /Script/TFTItem
+- 42: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

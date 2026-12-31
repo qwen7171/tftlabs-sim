@@ -1,0 +1,11 @@
+# T_Oceansong19_MaracasAbility
+
+## Exports
+- 0: T_Oceansong19_MaracasAbility (64859 bytes)
+  - hex(head): `040402020603f4000000c40000004bd6124da159e847814a33eb8cb4a3a10b2b0000000005000500010000000100000001000000000000001bfd00000000000000000000000000000000000000000000f4000000c4000000010000000700000050465f42433700000000000800000000000000a0fffdffffdfffe383818181c1c0c0c0a80d7f401e52991c1e9147a1fecccccc28fc7e416072a94c1e93c8252ffcfcf460ff7fb27954121a2e2b2b2b41c0c040c02051d94c2affff5b528898889888a818088d4521f309752a954c25a3cb53f5f0304efa7f69cef1fbffd5a8b123499218108bc662543a95329dce66ae2b2b722e63153c2a1648e71544000040`
+  - ascii: `PF_BC7`, `~A`r`, `.+++A`, `++r.c`, `MTFTlTlT``, `QZ%K~&`, `?z#+a`, `%c"3"3O3`, `rIT"`, `s? 2`, `%/*+`, `1BXB`, `J@tF`, `NeHr+`, `v:^o`, `OII)`, `[@2 `, `y#`P4`, `Aiid0`, ` C!s`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

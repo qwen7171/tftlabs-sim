@@ -1,0 +1,15 @@
+# DT_TwistedFate19_5OfAKindLoot
+
+## Exports
+- 0: DT_TwistedFate19_5OfAKindLoot (121 bytes)
+  - hex: `030303000000800d10000000000000000003000000000000000000000001010000000100000000000000000d01000000000000000400000000000000000000000101000000010000000200000000000000800d1002000000000000000500000000000000000000000101000000010000000000000000000000`
+- 1: WC_TwistedFate19_CopyCount_C (6 bytes)
+  - hex: `040100000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Champions/Twisted_Fate/WC_TwistedFate19_CopyCount)
+- 1: TFTDataTable <- /Script/TFTData
+- 2: /Script/TFTData
+- 3: Null
+- 4: Default__TFTDataTable <- /Script/TFTData
+- 5: PkgImport(pkg=0 -> /Set_19/Champions/Twisted_Fate/WC_TwistedFate19_CopyCount)

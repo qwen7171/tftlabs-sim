@@ -1,0 +1,88 @@
+# CD_Braum19_SpellLeap
+
+## Exports
+- 0: CD_Braum19_SpellLeap (56 bytes)
+  - hex: `0102040302000000000500000000010000000700000000000000b1db783f0100000080050101000000800502070000000000000000000000`
+- 1: root (72 bytes)
+  - hex: `0107020000008007010300000008000000800701040000000500000003000000160000000e0000000f00000005000000080000000700000009000000060000000500000000000000`
+- 2: LeapSlam (38 bytes)
+  - hex: `020503000000110000001200000010000000030000000a0000000b0000000c00000000000000`
+- 3: VO (22 bytes)
+  - hex: `02050100000013000000010000000d00000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 13: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803c003603c020000000a00000000000000038007020196917e3f8007020196917e3f0900000000000000`
+- 14: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e4ffffff00000000b1db783f0300000080050201800702010000803f0600000000000000`
+- 15: TFTChronoModuleAnimation (62 bytes)
+  - hex: `010285061c0207040103027777773f000300000000000000000300000000000000000000000102000000800502018007020196917e3f0c00000000000000`
+  - ascii: `www?`
+- 16: TFTChronoModuleGameplayTag (38 bytes)
+  - hex: `00021204010301000000050000000000000080050201800702011fee153f0a00000000000000`
+- 17: TFTChronoModuleMovement (50 bytes)
+  - hex: `0302050205040a020704010315000000010109000000000000000100000080050201800702011fee153f0b00000000000000`
+- 18: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030400000000000000000301000000000517000000010380050201800502010d00000000000000`
+- 19: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000006000000000000000000000000000000`
+- 20: TFTFixedTimeMovement (6 bytes)
+  - hex: `010100000000`
+- 21: TFTNiagaraChronoModule (67 bytes)
+  - hex: `08020302060407040103000302000000000000000800000000000000000000008005020703010101000000800702011fee153f800702010000803f0700000000000000`
+- 22: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 12: TFTChronoModuleMovement <- /Script/TFTChrono
+- 13: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 14: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 15: TFTProbabilityCondition <- /Script/TFTChrono
+- 16: TFTFixedTimeMovement <- /Script/TFTMovement
+- 17: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 18: /Script/GameplayTags
+- 19: /Script/RGIChronoAudioRuntime
+- 20: /Script/RGIChronoRuntime
+- 21: /Script/TFTAudio
+- 22: /Script/TFTChrono
+- 23: /Script/TFTMovement
+- 24: Null
+- 25: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 26: GameplayTag <- /Script/GameplayTags
+- 27: PkgImport(pkg=0 -> /Set_19/Champions/Braum/Audio/A_sfx_Braum19_Spell_Cast_Cue)
+- 28: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 29: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 30: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 31: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 32: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 33: Default__TFTFixedTimeMovement <- /Script/TFTMovement
+- 34: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 35: Default__TFTProbabilityCondition <- /Script/TFTChrono

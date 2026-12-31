@@ -1,0 +1,25 @@
+# BP_TF19_Heart
+
+## Exports
+- 0: BP_TF19_Heart_C (104 bytes)
+  - hex: `140100000000feffffff000000000000000000000000000000000000000000000400fcffffff0200000000000000000000000000000000000000030000000000000001000000020000000100000001000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__BP_TF19_Heart_C (187 bytes)
+  - hex: `0002010c01030400000001000000f3ffffff000000000001000000002100000044313935333144363343454634374636393838453538423732323431373744320011000000506172746e657220696e204372696d6500000000000001000000002100000032374546364539443839443034423541423032443532454233464444393842350015000000466f7572206f72206d6f7265204772617665732e00f2ffffff00030500000000000000010003040000000000000000000000`
+  - ascii: `D19531D63CEF47F6988E58B7224177D2`, `Partner in Crime`, `27EF6E9D89D04B5AB02D52EB3FDD98B5`, `Four or more Graves.`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=1 -> /Set_19/Champions/Twisted_Fate/Hands/BP_TwistedFate19_CopyCountHand)
+- 2: PkgImport(pkg=1 -> /Set_19/Champions/Twisted_Fate/Hands/BP_TwistedFate19_CopyCountHand)
+- 3: Object <- /Script/CoreUObject
+- 4: BlueprintGeneratedClass <- /Script/Engine
+- 5: /Script/CoreUObject
+- 6: /Script/Engine
+- 7: /Script/GameplayTags
+- 8: Null
+- 9: Null
+- 10: Null
+- 11: GameplayTag <- /Script/GameplayTags
+- 12: PkgImport(pkg=0 -> /Set_19/Champions/Graves/DA_Graves19)
+- 13: PkgImport(pkg=2 -> /Set_19/Champions/Twisted_Fate/Hands/Loot/DA_TwistedFate19_HandLoot_Heart)

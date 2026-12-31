@@ -1,0 +1,113 @@
+# DA_Jazz19_Emblem
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddCarouselUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (726 bytes)
+  - hex: `0005040000008009020007100000004475726162696c69747943616c633100010000000600000000000000fbfffffffbffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000600000000000000fbfffffffbffffff800b010007000080bf0005e9ffffff08000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000300000000000000fbfffffffbffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000300000000000000fbfffffffbffffff800b0100070000803f0005e9ffffff07000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301010000000000000004000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`, `AttackSpeedCalc1`, `AttackSpeedCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (132 bytes)
+  - hex: `000300000000000100000000210000003337324645324244344437393644363144333831363642444341464142333935004b00000054686520686f6c646572206761696e7320746865204a617a7a2074726169742e0d0a0d0a3c52756c65733e456c7573697665202d2043616e6e6f7420626520637261667465642e3c2f3e0000000000`
+  - ascii: `372FE2BD4D796D61D38166BDCAFAB395`, `The holder gains the Jazz trait.`, `<Rules>Elusive - Cannot be crafted.</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `000300000000000000000b000000000000000000000000000000`
+- 8: IdentifierComponent (37 bytes)
+  - hex: `00051100000044415f4a617a7a31395f456d626c656d000003090000000000000000000000`
+  - ascii: `DA_Jazz19_Emblem`
+- 9: DA_Jazz19_Emblem (137 bytes)
+  - hex: `0204061a01020105010000000a00000000000000010000000009020000000f000000020000000200030c0000000000000002000000000000000500000000000000000000000600000010000000090000000e000000080000001100000007000000130000000d00000003000000050000000b0000000c00000012000000010000000400000000000000`
+- 10: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000001400000000000000`
+- 11: StatLineComponent (201 bytes)
+  - hex: `00030000000000010000000021000000413533413339414334453843454241314145433334353845334339344243434500900000003c54465443757276655461626c6520726f773d22456d626c656d4865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22456d626c656d4153222069636f6e3d2269636f6e2e41532220747970653d22737461742220666f726d61743d2270657263656e74222f3e200000000000`
+  - ascii: `A53A39AC4E8CEBA1AEC3458E3C94BCCE`, `<TFTCurveTable row="EmblemHealth" icon="icon.Health" type="stat"/> <TFTCurveTable row="EmblemAS" icon="icon.AS" type="stat" format="percent"/> `
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000003842333131424238343145323738434434363135343539413135393137303330000c0000004a617a7a20456d626c656d0000000000`
+  - ascii: `8B311BB841E278CD4615459A15917030`, `Jazz Emblem`
+- 14: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `0003c3ffffff00000000`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 19: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Set_19/Traits/Jazz/Emblem/GE_Jazz19_Emblem)
+- 1: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTCalculationAttributes <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 19: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=3 -> /Set_19/Traits/Jazz/Emblem/CT_Jazz19_Emblem)
+- 23: PkgImport(pkg=2 -> /Set_19/Traits/Jazz/Emblem/GE_Jazz19_Emblem)
+- 24: /Script/GameplayAbilities
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTDrag
+- 30: /Script/TFTItem
+- 31: /Script/TFTShop
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: /Script/TFTView
+- 35: Null
+- 36: Null
+- 37: Null
+- 38: Null
+- 39: GameplayAttribute <- /Script/GameplayAbilities
+- 40: GameplayTag <- /Script/GameplayTags
+- 41: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: Default__TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 43: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTItemData <- /Script/TFTItem
+- 51: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 56: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 60: PkgImport(pkg=1 -> /Set_19/Traits/Jazz/DA_Jazz19)
+- 61: PkgImport(pkg=2 -> /Set_19/Traits/Jazz/Emblem/GE_Jazz19_Emblem)
+- 62: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)

@@ -1,0 +1,32 @@
+# GE_Kobuko19_Grow
+
+## Exports
+- 0: GE_Kobuko19_Grow_C (104 bytes)
+  - hex: `140100000000faffffff000000000000000000000000000000000000000000008400feffffff0200000000000000000000000000000000000000040000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__GE_Kobuko19_Grow_C (305 bytes)
+  - hex: `0004040210020604050301010300050000803f0005f8ffffff010000000000000001000000800d020007060000005363616c6500010000000500000000000000f9fffffff9ffffff000b018007018005038003018013600000070000803f80050380030180070180050380030180070180050380030180070600070d00000047656e6572696343616c633200010000000300000000000000fbfffffffbffffff8005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b010000000000000000000000000000000000030100000006000000000000000201000000010000000300000000000000`
+  - ascii: `Scale`, `GenericCalc2`
+- 2: TargetTagRequirementsGameplayEffectComponent (20 bytes)
+  - hex: `0103000301000000060000000000000000000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: Object <- /Script/CoreUObject
+- 2: BlueprintGeneratedClass <- /Script/Engine
+- 3: TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 4: TFTCalculationAttributes <- /Script/TFTAbility
+- 5: TFTGameplayEffect <- /Script/TFTAbility
+- 6: TFTCharacterAttributes <- /Script/TFTCharacter
+- 7: PkgImport(pkg=0 -> /Set_19/Champions/Kobuko/CT_Kobuko19)
+- 8: /Script/CoreUObject
+- 9: /Script/Engine
+- 10: /Script/GameplayAbilities
+- 11: /Script/GameplayTags
+- 12: /Script/TFTAbility
+- 13: /Script/TFTCharacter
+- 14: Null
+- 15: GameplayAttribute <- /Script/GameplayAbilities
+- 16: GameplayTag <- /Script/GameplayTags
+- 17: Default__TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 18: Default__TFTGameplayEffect <- /Script/TFTAbility

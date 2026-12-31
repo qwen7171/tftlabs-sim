@@ -1,0 +1,89 @@
+# DA_Heartsteel19_PrismaticCarProp
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: ArmyActorDataComponent (6 bytes)
+  - hex: `040100000000`
+- 2: MeshComponent (6 bytes)
+  - hex: `0d0100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: CustomSpatialWidgetComponent (6 bytes)
+  - hex: `030100000000`
+- 5: DescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: FloatingLabelsComponent (6 bytes)
+  - hex: `030100000000`
+- 8: GameplayTagsDataComponent (34 bytes)
+  - hex: `00030300000001000000000000000400000000000000030000000000000000000000`
+- 9: TFTHealthBarDataComponent (7 bytes)
+  - hex: `82030100000000`
+- 10: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 11: ItemConverterComponent (6 bytes)
+  - hex: `050100000000`
+- 12: ItemHolderComponent (6 bytes)
+  - hex: `070100000000`
+- 13: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NiagaraDataComponent (6 bytes)
+  - hex: `030100000000`
+- 15: DA_Heartsteel19_PrismaticCarProp (98 bytes)
+  - hex: `0010010c01090e000000060000000b0000000800000009000000020000000d0000000c000000050000000a0000000700000003000000120000000f000000110000000000000000000000020000000000000000000000010000000400000000000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipDataComponent (16 bytes)
+  - hex: `00020203000000000000000000000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCustomSpatialWidgetDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTArmyActorDataComponent <- /Script/TFTArmy
+- 5: TFTCharacterDataComponent <- /Script/TFTCharacter
+- 6: TFTHealthBarDataComponent <- /Script/TFTCharacter
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTFloatingLabelsDataComponent <- /Script/TFTFloatingLabel
+- 13: TFTItemConverterDataComponent <- /Script/TFTItem
+- 14: TFTItemHolderDataComponent <- /Script/TFTItem
+- 15: TFTNiagaraDataComponent <- /Script/TFTNiagara
+- 16: TFTPropData <- /Script/TFTProp
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTArmy
+- 21: /Script/TFTCharacter
+- 22: /Script/TFTData
+- 23: /Script/TFTDrag
+- 24: /Script/TFTFloatingLabel
+- 25: /Script/TFTItem
+- 26: /Script/TFTNiagara
+- 27: /Script/TFTProp
+- 28: /Script/TFTTooltip
+- 29: GameplayTag <- /Script/GameplayTags
+- 30: AbilityComponent <- Default__TFTPropData <- /Script/TFTProp
+- 31: ArmyActorDataComponent <- Default__TFTPropData <- /Script/TFTProp
+- 32: MeshComponent <- Default__TFTPropData <- /Script/TFTProp
+- 33: CommentComponent <- Default__TFTPropData <- /Script/TFTProp
+- 34: CustomSpatialWidgetComponent <- Default__TFTPropData <- /Script/TFTProp
+- 35: DescriptionComponent <- Default__TFTPropData <- /Script/TFTProp
+- 36: DragComponent <- Default__TFTPropData <- /Script/TFTProp
+- 37: FloatingLabelsComponent <- Default__TFTPropData <- /Script/TFTProp
+- 38: GameplayTagsDataComponent <- Default__TFTPropData <- /Script/TFTProp
+- 39: TFTHealthBarDataComponent_0 <- Default__TFTPropData <- /Script/TFTProp
+- 40: IconDataComponent <- Default__TFTPropData <- /Script/TFTProp
+- 41: ItemConverterComponent <- Default__TFTPropData <- /Script/TFTProp
+- 42: ItemHolderComponent <- Default__TFTPropData <- /Script/TFTProp
+- 43: NameDataComponent <- Default__TFTPropData <- /Script/TFTProp
+- 44: NiagaraDataComponent <- Default__TFTPropData <- /Script/TFTProp
+- 45: Default__TFTPropData <- /Script/TFTProp
+- 46: TelemetryComponent <- Default__TFTPropData <- /Script/TFTProp
+- 47: TooltipDataComponent <- Default__TFTPropData <- /Script/TFTProp

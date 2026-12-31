@@ -1,0 +1,73 @@
+# DA_Pilfer
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_Pilfer (264 bytes)
+  - hex: `010807100102010500000000000100000000210000003944343746363044344231463437374130303137313539364144394634453842007300000050696c66657265643a203c5446544174747269627574652061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6331222f3e2f3c54465443757276655461626c6520726f773d22476f6c64466f72476c6f766573222f3e000000000000000000090000000000000000000000000307000000000000000100000006000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+  - ascii: `9D47F60D4B1F477A00171596AD9F4E8B`, `Pilfered: <TFTAttribute attributeID="TFTCalculationAttributes.GenericCalc1"/>/<TFTCurveTable row="GoldForGloves"/>`
+- 2: CalcComponent (189 bytes)
+  - hex: `00030100000080090200070d00000047656e6572696343616c633100010000000b00000000000000fdfffffffdffffff000b01800701800503800301801360000007000080bf800503800301800701800503800301800701800503800301800706000706000000537461636b00010000000d00000000000000f9fffffff9ffffff8005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `GenericCalc1`, `Stack`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (255 bytes)
+  - hex: `00030000000000010000000021000000384438444236303934313038323131394138383230423841364243333443373400c60000004561636820726f756e642c206761696e206120312d7374617220636f7079206f6620746865206669727374206368616d70696f6e20796f75206b696c6c6564206c61737420636f6d6261742e205468652066697273742074696d6520796f75206761696e203c54465443757276655461626c6520726f773d22476f6c64466f72476c6f766573222f3e20676f6c6420776f727468206f66206368616d70696f6e7320696e2074686973207761792c206761696e2061205468696566277320476c6f7665732e0000000000`
+  - ascii: `8D8DB60941082119A8820B8A6BC34C74`, `Each round, gain a 1-star copy of the first champion you killed last combat. The first time you gain <TFTCurveTable row="GoldForGloves"/> gold worth of champions in this way, gain a Thief's Gloves.`
+- 6: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000301000000000000000a000000000000000000000000000000`
+- 7: TagsComponent (42 bytes)
+  - hex: `000304000000080000000000000005000000000000000300000000000000040000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000302000000000000000e000000000000000000000000000000`
+- 9: IdentifierComponent (30 bytes)
+  - hex: `00050a00000044415f50696c6665720000030c0000000000000000000000`
+  - ascii: `DA_Pilfer`
+- 10: NameComponent (64 bytes)
+  - hex: `000300000000000100000000210000004233424442413243343435463634303841313045333038323845413042373232000700000050696c6665720000000000`
+  - ascii: `B3BDBA2C445F6408A10E30828EA0B722`, `Pilfer`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTCalculationAttributes <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentAttributes <- /Script/TFTAugment
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: /Script/GameplayAbilities
+- 16: /Script/GameplayTags
+- 17: /Script/TFTAbility
+- 18: /Script/TFTAugment
+- 19: /Script/TFTDamage
+- 20: /Script/TFTData
+- 21: /Script/TFTTooltip
+- 22: GameplayAttribute <- /Script/GameplayAbilities
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 25: Default__TFTAugmentData <- /Script/TFTAugment
+- 26: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 31: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

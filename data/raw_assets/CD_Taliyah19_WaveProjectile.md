@@ -1,0 +1,44 @@
+# CD_Taliyah19_WaveProjectile
+
+## Exports
+- 0: CD_Taliyah19_WaveProjectile (56 bytes)
+  - hex: `010204030200000000050000000001000000040000000000000070344f400100000080050101000000800502040000000000000000000000`
+  - ascii: `p4O@`
+- 1: root (30 bytes)
+  - hex: `020502000000050000000600000002000000030000000400000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 4: RGIChronoAudioModule (51 bytes)
+  - hex: `0202020208020e0401030003010000000005eeffffff000000000170344f4080050201800702010000803f0300000000000000`
+  - ascii: `p4O@`
+- 5: TFTChronoModuleProjectile (154 bytes)
+  - hex: `0202030202020a02070401030103020000000000000001020e02010205050600000000000000000300000000000000000000000000000080ffffffffffffef3f075c143326a6913c010000000000000005000000000000000000000001030000000000005940000000000000794000000000000059400800000004000000000000000100000080050201800702010000803f0400000000000000`
+- 6: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 7: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000c84400000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 8: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 9: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 10: /Script/RGIChronoAudioRuntime
+- 11: /Script/RGIChronoRuntime
+- 12: /Script/TFTChrono
+- 13: /Script/TFTMovement
+- 14: /Script/TFTProjectile
+- 15: Null
+- 16: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 17: PkgImport(pkg=0 -> /Set_19/Champions/Taliyah/Chronos/Audio/A_sfx_Taliyah_Spell_Wave_Cue)
+- 18: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 19: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 20: Default__TFTFixedSpeedMovement <- /Script/TFTMovement

@@ -1,0 +1,54 @@
+# DA_SetData_Standard19
+
+## Exports
+- 0: IconComponent (6 bytes)
+  - hex: `030100000000`
+- 1: IdentifierComponent (19 bytes)
+  - hex: `00030900000054465453657431390000000000`
+  - ascii: `TFTSet19`
+- 2: DA_SetData_Standard19 (76 bytes)
+  - hex: `801d0002e4ffffffe9ffffffe7ffffffe6ffffffeaffffffe5ffffffe8ffffff01000000ebffffff03000000e2ffffffe3ffffffe1ffffff0200000001000000040000000500000000000000`
+- 3: TeamPlannerComponent (162 bytes)
+  - hex: `0007000000000001000000002100000041443030463137433433303241413044463334383533383535323031423731410007000000536574203139000000000000010000000021000000344545353232333534434430343644443543414346384130383646334136353000270000005b506c616365686f6c6465725d20536574203139204c6f6e6720446973706c6179204e616d6500020000000000000000000000`
+  - ascii: `AD00F17C4302AA0DF34853855201B71A`, `Set 19`, `4EE522354CD046DD5CACF8A086F3A650`, `[Placeholder] Set 19 Long Display Name`
+- 4: TelemetryComponent (74 bytes)
+  - hex: `000302000000000500030000000000000000100000004865617274737465656c426961733100000500030100000000000000100000004865617274737465656c42696173320000000000`
+  - ascii: `HeartsteelBias1`, `HeartsteelBias2`
+
+## Imports
+- 0: TFTIconDataComponent <- /Script/TFTData
+- 1: TFTIdentifierDataComponent <- /Script/TFTData
+- 2: TFTSetData <- /Script/TFTSet
+- 3: TFTSetTeamPlannerDataComponent <- /Script/TFTSet
+- 4: TFTSetTelemetryDataComponent <- /Script/TFTSet
+- 5: /Script/GameplayTags
+- 6: /Script/TFTData
+- 7: /Script/TFTSet
+- 8: Null
+- 9: Null
+- 10: Null
+- 11: Null
+- 12: Null
+- 13: Null
+- 14: Null
+- 15: Null
+- 16: Null
+- 17: Null
+- 18: Null
+- 19: GameplayTag <- /Script/GameplayTags
+- 20: PkgImport(pkg=1 -> /Set_19/Config/DA_SetDataAbilityModifierList19)
+- 21: PkgImport(pkg=3 -> /Set_19/Shared/DataTables/DA_19_AugmentsTable)
+- 22: PkgImport(pkg=8 -> /Set_19/Shared/DataTables/DA_19_CharactersTable)
+- 23: PkgImport(pkg=2 -> /Set_19/Shared/DataTables/DA_19_EncountersTable)
+- 24: PkgImport(pkg=4 -> /Set_19/Shared/DataTables/DA_19_ItemsTable)
+- 25: PkgImport(pkg=10 -> /Set_19/Shared/DataTables/DA_19_TraitsTable)
+- 26: PkgImport(pkg=7 -> /Set_19/Shared/DataTables/DT_19_BaronTable)
+- 27: PkgImport(pkg=0 -> /Set_19/Shared/DataTables/DT_19_ChampionsTable)
+- 28: PkgImport(pkg=6 -> /Set_19/Traits/Collab/Trait/RandomConfigurations/DT_Collab19_RandomTraitGroups)
+- 29: PkgImport(pkg=9 -> /Set_19/Traits/OceanSong/Trait/Variation/DT_OceanSong19_Variations)
+- 30: PkgImport(pkg=5 -> /Set_19/Traits/TrueDamage/Trait/PrismaticQuest/Variations/DT_TrueDamage19_PrismaticQuestVariations)
+- 31: IconComponent <- Default__TFTSetData <- /Script/TFTSet
+- 32: IdentifierComponent <- Default__TFTSetData <- /Script/TFTSet
+- 33: Default__TFTSetData <- /Script/TFTSet
+- 34: TeamPlannerComponent <- Default__TFTSetData <- /Script/TFTSet
+- 35: TelemetryComponent <- Default__TFTSetData <- /Script/TFTSet

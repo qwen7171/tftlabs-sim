@@ -1,0 +1,86 @@
+# DA_URF
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000900000000000000`
+- 1: TFTAddArmyBoardUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddBenchUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: DA_URF (183 bytes)
+  - hex: `0208040201100102010500000000000000000d00000000000000000000000003090000000000000003000000080000000000000007000000000000000600000000000000010000008011c8020000000200000003000000ffffffff000000008007018005038003010300000001000000000501020000000b000000000000000a000000000000000c0000000d0000000b0000000f000000050000000a00000007000000080000000e000000010000000600000000000000`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (212 bytes)
+  - hex: `000300000000000100000000210000004538453835343737344631424146303832314330413441303843413834384233009b0000004761696e20612053706174756c612e2053706174756c6120616e6420467279696e672050616e206974656d73206761696e203c54465443757276655461626c6520726f773d2241532220666f726d61743d2270657263656e74222f3e2041747461636b20537065656420616e64203c54465443757276655461626c6520726f773d224d616e61526567656e222f3e204d616e6120526567656e2e0000000000`
+  - ascii: `E8E854774F1BAF0821C0A4A08CA848B3`, `Gain a Spatula. Spatula and Frying Pan items gain <TFTCurveTable row="AS" format="percent"/> Attack Speed and <TFTCurveTable row="ManaRegen"/> Mana Regen.`
+- 8: TFTGameplayAbilityRef (298 bytes)
+  - hex: `0004010304000000000000001100000000000000000000000100000005000000f6ffffff6b59d0aeda9d2d46bccf5eda722be37e10000000000000000d010100000000f1ffffffeb518e1659cd25418cb19899d599229713000000000000000d0000000000e1ffffff436325fd3c0f4147991f0dd9365f8ac214000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41500000000000000010000000000d0ffffff3624ad98a7ac8d449573279b84e34cef17000000000000000a000000000033000000800b080100000002000000000000000e000000000000000000000003000000000000000f000000000000000000000080050301020000006b59d0aeda9d2d46bccf5eda722be37eeb518e1659cd25418cb19899d599229700000000`
+- 9: TagsComponent (26 bytes)
+  - hex: `00030200000005000000000000000c0000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003010000000000000016000000000000000000000000000000`
+- 11: IdentifierComponent (27 bytes)
+  - hex: `00050700000044415f555246000003120000000000000000000000`
+  - ascii: `DA_URF`
+- 12: NameComponent (63 bytes)
+  - hex: `0003000000000001000000002100000036354243434542393444334546423335333844413233413839353041433042310006000000552e522e460000000000`
+  - ascii: `65BCCEB94D3EFB3538DA23A8950AC0B1`, `U.R.F`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Item_Shared/Augment/URF/GE_URF)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTData <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTLootData <- /Script/TFTLoot
+- 15: TFTAddArmyBoardUnitsTargetRule <- /Script/TFTTarget
+- 16: TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: PkgImport(pkg=1 -> /Item_Shared/Augment/URF/GE_URF)
+- 19: Null
+- 20: /Script/Engine
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTAugment
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTLoot
+- 27: /Script/TFTTarget
+- 28: /Script/TFTTooltip
+- 29: Null
+- 30: CurveTableRowHandle <- /Script/Engine
+- 31: GameplayTag <- /Script/GameplayTags
+- 32: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: Default__TFTAddArmyBoardUnitsTargetRule <- /Script/TFTTarget
+- 34: Default__TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 35: Default__TFTAugmentData <- /Script/TFTAugment
+- 36: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 41: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: PkgImport(pkg=0 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

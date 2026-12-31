@@ -1,0 +1,65 @@
+# CD_Yasuo19_UltWhirlwind
+
+## Exports
+- 0: CD_Yasuo19_UltWhirlwind (56 bytes)
+  - hex: `010204030200000000050000000001000000040000000000000009fb7f3f0100000080050101000000800502040000000000000000000000`
+- 1: root (54 bytes)
+  - hex: `0205050000000c000000080000000a0000000b0000000900000005000000030000000500000004000000070000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 7: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d0100000005000000000000000380070201c6e59a3e80070201c6e59a3e0500000000000000`
+- 8: RGIChronoAudioModule (62 bytes)
+  - hex: `0202010607020602070401030003010000000005e9ffffff0000000001019a99193f09fb7f3f0400000080050201800702010000803f0600000000000000`
+- 9: TFTChronoModuleAnimation (71 bytes)
+  - hex: `010285041d0207040103027777773f00020503000000000000000008000000000000000000000001030103cdcc4c3d0200000080050201800702010000803f0400000000000000`
+  - ascii: `www?`
+- 10: TFTChronoModuleFacing (36 bytes)
+  - hex: `01020b02070401030e0000000300000080050201800702010000803f0700000000000000`
+- 11: TFTChronoModuleProjectile (138 bytes)
+  - hex: `06021504010301020e020102050507000000000000000005000000000000000000000000000000800000000000000000000000000000f03f00000000000000000000000000000000000000000000494002000000000000000600000000000000000000000305000016430000fa430f00000080070201c6e59a3e80070201959c193f0300000000000000`
+- 12: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000003000000000000000000000000000000`
+- 13: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 14: TFTFixedTimeMovement (7 bytes)
+  - hex: `80030100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoModuleFacing <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTFaceTargetMovement <- /Script/TFTMovement
+- 12: TFTFixedTimeMovement <- /Script/TFTMovement
+- 13: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 14: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 15: /Script/RGIChronoAudioRuntime
+- 16: /Script/RGIChronoRuntime
+- 17: /Script/TFTChrono
+- 18: /Script/TFTMovement
+- 19: /Script/TFTProjectile
+- 20: Null
+- 21: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 22: PkgImport(pkg=0 -> /Set_19/Champions/Yasuo/Chronos/Audio/A_sfx_Yasuo19_Whirlwind_Cast_Cue)
+- 23: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 24: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 25: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 26: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 27: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 28: Default__TFTFixedTimeMovement <- /Script/TFTMovement

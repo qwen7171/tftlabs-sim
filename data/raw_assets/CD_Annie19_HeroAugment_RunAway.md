@@ -1,0 +1,56 @@
+# CD_Annie19_HeroAugment_RunAway
+
+## Exports
+- 0: CD_Annie19_HeroAugment_RunAway (56 bytes)
+  - hex: `0102040302000000000500000000010000000500000000000000e6ca003f0100000080050101000000800502050000000000000000000000`
+- 1: root (46 bytes)
+  - hex: `0205040000000a000000080000000900000007000000040000000300000005000000040000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 6: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b08030ad7233c03000000010000000000000003800702015cc27e3f800702015cc27e3f0600000000000000`
+- 7: TFTChronoModuleFacing (36 bytes)
+  - hex: `01020b02070401030c0000000100000080050201800702015cc27e3f0500000000000000`
+- 8: TFTChronoModuleGameplayTag (44 bytes)
+  - hex: `00020a02070401030100000003000000000000000200000080050201800702015cc27e3f0400000000000000`
+- 9: TFTChronoModuleMovement (58 bytes)
+  - hex: `0302820202040202010412040103010d0000000101050000000000000001020000000000000080050201800702015cc27e3f0300000000000000`
+- 10: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 11: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 12: TFTFixedTimeWithHeightMovement (6 bytes)
+  - hex: `040100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: EventChronoModule <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleFacing <- /Script/TFTChrono
+- 8: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 9: TFTChronoModuleMovement <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTFaceTargetMovement <- /Script/TFTMovement
+- 12: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 13: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 14: /Script/GameplayTags
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: /Script/TFTMovement
+- 18: GameplayTag <- /Script/GameplayTags
+- 19: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 20: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 21: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 22: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 23: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 24: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement

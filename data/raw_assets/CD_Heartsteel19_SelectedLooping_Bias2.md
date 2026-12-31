@@ -1,0 +1,57 @@
+# CD_Heartsteel19_SelectedLooping_Bias2
+
+## Exports
+- 0: CD_Heartsteel19_SelectedLooping_Bias2 (110 bytes)
+  - hex: `000404030300000004000000000000000600000000000000050000000000000002000000000500000000020000000400000000000000603d803f06000000000000002b777f3f0100000080050102000000800502040000000000000000050600000000000000ffffffff00000000`
+- 1: root (41 bytes)
+  - hex: `0107010000008007010300000004000000010000000900000002000000040000000500000000000000`
+- 2: RequireSelected (57 bytes)
+  - hex: `0002010500030100000000050a00000001040000000f0000000e0000000d0000000c0000000300000006000000070000000800000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 8: RGIChronoAudioModule (53 bytes)
+  - hex: `02020b020602070401030003010000000005edffffff00000000603d803f0100000080050201000501010000000500000000000000`
+- 9: TFTChronoActorTagCondition (28 bytes)
+  - hex: `01030003020000000b000000000000000a0000000000000000000000`
+- 10: TFTChronoActorTagCondition (32 bytes)
+  - hex: `0103000501000000090000000000000001000000030000000000000000000000`
+- 11: TFTChronoModuleScale (66 bytes)
+  - hex: `01020a02070401039a9999999999f13f9a9999999999f13f9a9999999999f13f02000000000701010000001491533a000701010000000000803f0800000000000000`
+- 12: TFTChronoModuleScale (67 bytes)
+  - hex: `01040902070401039a9999999999f13f9a9999999999f13f9a9999999999f13f0000803f0200000080070201f5ba523a000701010000001491533a0800000000000000`
+- 13: TFTNiagaraChronoModule (76 bytes)
+  - hex: `08020302070207040103000207070000000000000000070000000000000000000000010101000301020503020000000000000001010000008005020180070201cebe723f0700000000000000`
+- 14: TFTNiagaraChronoModule (108 bytes)
+  - hex: `0802030203040a04010300020706010301000000000000000800000000000000000000000101010100030202040300000000000000000000000000000000000000000000f03f010100030100000000050b0000000180050201000701010000000000803f0600000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 9: TFTChronoModuleScale <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: /Script/GameplayTags
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: Null
+- 16: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 17: GameplayTag <- /Script/GameplayTags
+- 18: PkgImport(pkg=0 -> /Set_19/Traits/Heartsteel/Trait/Chronos/Audio/A_sfx_Heartsteel19_Bias_Cue)
+- 19: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 20: Default__TFTChronoModuleScale <- /Script/TFTChrono
+- 21: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

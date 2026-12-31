@@ -1,0 +1,57 @@
+# CD_Olaf19_Spell_HeroAugment
+
+## Exports
+- 0: CD_Olaf19_Spell_HeroAugment (56 bytes)
+  - hex: `01020403020000000005000000000100000004000000000000000000803f0100000080050101000000800502040000000000000000000000`
+- 1: root (54 bytes)
+  - hex: `020505000000090000000b0000000a0000000c0000000800000005000000070000000500000004000000060000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: RGIChronoAudioModule (57 bytes)
+  - hex: `0202020208020602070401030003010000000005efffffff00000000016b887d3f0400000080050201800702016b887d3f0300000000000000`
+- 8: TFTChronoModuleProjectile (95 bytes)
+  - hex: `0204020206020e0401030103050000000000000001030300000000000000010202020d0206030200000000000000ecffffff00000000000000000600000000000000000000000d0000000380050201800702010000803f0700000000000000`
+- 9: TFTChronoModuleProjectile (88 bytes)
+  - hex: `020402020d0207040103010308000000000000000103030000000000000004020d020603ecffffff00000000000000000600000000000000000000000e0000000200000080050201800702010000803f0400000000000000`
+- 10: TFTChronoModuleProjectile (129 bytes)
+  - hex: `020402020d02070401030103050000000000000001030300000000000000010202020b02010281020403010900000000000000ecffffff0203000000000000f83f000000000000f83f000000000000f83f01000000000000000700000000000000000000000f0000000100000080050201800702010000803f0500000000000000`
+- 11: TFTChronoModuleProjectile (101 bytes)
+  - hex: `020402020d02070401030103080000000000000001030300000000000000010202020d0281020403010900000000000000ecffffff0100000000000000070000000000000000000000100000000300000080050201800702010000803f0600000000000000`
+- 12: TFTFixedSpeedWithHeightMovement (14 bytes)
+  - hex: `00050080d4440000c84300000000`
+- 13: TFTFixedSpeedWithHeightMovement (14 bytes)
+  - hex: `00050080d4440000c84300000000`
+- 14: TFTFixedSpeedWithHeightMovement (14 bytes)
+  - hex: `00050080d4440000c84300000000`
+- 15: TFTFixedSpeedWithHeightMovement (14 bytes)
+  - hex: `00050080d4440000c84300000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTFixedSpeedWithHeightMovement <- /Script/TFTMovement
+- 8: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 9: /Script/RGIChronoAudioRuntime
+- 10: /Script/RGIChronoRuntime
+- 11: /Script/TFTMovement
+- 12: /Script/TFTProjectile
+- 13: Null
+- 14: Null
+- 15: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 16: PkgImport(pkg=1 -> /Set_19/Champions/Olaf/Chrono/Audio/A_sfx_Olaf19_HeroAugment_Spell_Cast_Cue)
+- 17: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 18: Default__TFTFixedSpeedWithHeightMovement <- /Script/TFTMovement
+- 19: PkgImport(pkg=0 -> /Set_19/Champions/Olaf/DA_Olaf19_EmpoweredProjectile_HeroAugment)

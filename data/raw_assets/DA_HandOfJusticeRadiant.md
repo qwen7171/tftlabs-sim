@@ -1,0 +1,100 @@
+# DA_HandOfJusticeRadiant
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (1047 bytes)
+  - hex(head): `0003000000000001000000002100000043424639303546373433463830383731433136343942423834323739343946440011feffff4700610069006e0020003200200065006600660065006300740073003a000d000a00222020003c00540046005400430075007200760065005400610062006c006500200072006f0077003d0022004100440042006100730065002200200066006f0072006d00610074003d002200700065007200630065006e007400220020007300740079006c0065003d00220063006f006c006f007200520061006400690061006e00740022002f003e002000410074007400610063006b002000440061006d00610067006500200061`
+  - ascii: `CBF905F743F80871C1649BB8427949FD`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (186 bytes)
+  - hex: `0004010300000000000000000800000000000000000000000100000002000000fbffffff23b83e560d461940ace1c61367c7aeba05000000000000000f0000000000fbffffffb2b15038e7cff04f9d0b976725da95d506000000000000000f00000000002a0000000005020000000000000009000000000000000000000003000000000000000a00000000000000000000000200000023b83e560d461940ace1c61367c7aebab2b15038e7cff04f9d0b976725da95d500000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003040000000000000010000000000000000000000000000000`
+- 9: IdentifierComponent (44 bytes)
+  - hex: `00051800000044415f48616e644f664a75737469636552616469616e740000030b0000000000000000000000`
+  - ascii: `DA_HandOfJusticeRadiant`
+- 10: DA_HandOfJusticeRadiant (112 bytes)
+  - hex: `0202071a01020105040000000e000000000000000c000000000000000d000000000000000f0000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (218 bytes)
+  - hex: `00030000000000010000000021000000303738383932344334303432313338334432384534433945383437434130323700a10000003c54465443757276655461626c6520726f773d22437269744368616e636542617365222069636f6e3d2269636f6e2e637269746368616e63652220666f726d61743d2270657263656e742220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224d616e61526567656e42617365222069636f6e3d2269636f6e2e6d616e61726567656e2220747970653d2273746174222f3e0000000000`
+  - ascii: `0788924C40421383D28E4C9E847CA027`, `<TFTCurveTable row="CritChanceBase" icon="icon.critchance" format="percent" type="stat"/> <TFTCurveTable row="ManaRegenBase" icon="icon.manaregen" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (81 bytes)
+  - hex: `000300000000000100000000210000003330323637394546343634303043434644393846413842313639363535354137001800000052616469616e742048616e64206f66204a7573746963650000000000`
+  - ascii: `302679EF46400CCFD98FA8B1696555A7`, `Radiant Hand of Justice`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/HandOfJustice/Radiant/GE_HandOfJusticeRadiant_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayEffect <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/HandOfJustice/Radiant/GE_HandOfJusticeRadiant_Stats)
+- 22: Null
+- 23: /Script/GameplayTags
+- 24: /Script/TFTAbility
+- 25: /Script/TFTDamage
+- 26: /Script/TFTData
+- 27: /Script/TFTDrag
+- 28: /Script/TFTItem
+- 29: /Script/TFTShop
+- 30: /Script/TFTTarget
+- 31: /Script/TFTTooltip
+- 32: /Script/TFTView
+- 33: GameplayTag <- /Script/GameplayTags
+- 34: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 36: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 42: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTItemData <- /Script/TFTItem
+- 45: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

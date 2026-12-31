@@ -1,0 +1,99 @@
+# DA_IonicSpark19_SonaConsumable
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (292 bytes)
+  - hex: `00030000000000010000000021000000383638463041373934314435423139303745454537454232323742414131383000eb000000557365206f6e20616e20496f6e696320537061726b20756e697420746f2067697665207468656d203c54465443757276655461626c6520726f773d22536f6e61414441502220666f726d61743d2270657263656e74222f3e2041747461636b2044616d61676520616e64204162696c69747920506f7765722e20416c736f206d616b6573207468656d2031303025206d6f72652063757465203c696d672069643d2269636f6e2e4865616c7468222f3e210d0a0d0a3c52756c65733e436f6e73756d61626c653a2054686973206974656d2064697361707065617273207768656e20757365642e3c2f3e0000000000`
+  - ascii: `868F0A7941D5B1907EEE7EB227BAA180`, `Use on an Ionic Spark unit to give them <TFTCurveTable row="SonaADAP" format="percent"/> Attack Damage and Ability Power. Also makes them 100% more cute <img id="icon.Health"/>!`, `<Rules>Consumable: This item disappears when used.</>`
+- 5: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 6: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010300000000000000000600000000000000000000000100000001000000ffffffffca347d311859fc439d9f005d2095a82c04000000000000000f0000000000160000000003010000000000000007000000000000000000000001000000ca347d311859fc439d9f005d2095a82c00000000`
+- 7: IconComponent (26 bytes)
+  - hex: `000302000000000000000b000000000000000000000000000000`
+- 8: IdentifierComponent (51 bytes)
+  - hex: `00051f00000044415f496f6e6963537061726b31395f536f6e61436f6e73756d61626c65000003080000000000000000000000`
+  - ascii: `DA_IonicSpark19_SonaConsumable`
+- 9: DA_IonicSpark19_SonaConsumable (136 bytes)
+  - hex: `02048402011a0102010501010000000900000000000000010000000009010000000f0000000100030c000000000000000a000000000000000a00000000000000000000000500000010000000090000000e000000080000001100000006000000130000000d00000002000000040000000b0000000c00000012000000010000000300000000000000`
+- 10: ItemEffectsComponent (6 bytes)
+  - hex: `030100000000`
+- 11: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (81 bytes)
+  - hex: `0003000000000001000000002100000045433438333238423444324535304632304230333143424138423342343539310018000000536f6e61277320486f6d656d61646520436f6f6b6965730000000000`
+  - ascii: `EC48328B4D2E50F20B031CBA8B3B4591`, `Sona's Homemade Cookies`
+- 14: TFTRemoveIfNotHasTraitTargetRule (10 bytes)
+  - hex: `0003cbffffff00000000`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000005000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: GameplayEffect <- /Script/GameplayAbilities
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTRemoveIfNotHasTraitTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: /Script/GameplayAbilities
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTDamage
+- 24: /Script/TFTData
+- 25: /Script/TFTDrag
+- 26: /Script/TFTItem
+- 27: /Script/TFTShop
+- 28: /Script/TFTTarget
+- 29: /Script/TFTTooltip
+- 30: /Script/TFTView
+- 31: Null
+- 32: GameplayTag <- /Script/GameplayTags
+- 33: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 40: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: Default__TFTItemData <- /Script/TFTItem
+- 43: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: Default__TFTRemoveIfNotHasTraitTargetRule <- /Script/TFTTarget
+- 48: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: PkgImport(pkg=0 -> /Set_19/Traits/IonicSpark/Trait/DA_IonicSpark19)

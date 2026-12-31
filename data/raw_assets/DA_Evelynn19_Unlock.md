@@ -1,0 +1,56 @@
+# DA_Evelynn19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (172 bytes)
+  - hex: `00030000000000010000000021000000333037343144393534324338363930383943313733464130364434433636333600730000003c54465443757276655461626c6520726f773d224e756d4368616d7073222f3e20756e69717565203c696d672069643d2249636f6e2e4b4441222f3e204b2f4441206f72203c696d672069643d2249636f6e2e52656e6567616465222f3e2052656e6567616465206368616d70696f6e732e0000000000`
+  - ascii: `30741D9542C869089C173FA06D4C6636`, `<TFTCurveTable row="NumChamps"/> unique <img id="Icon.KDA"/> K/DA or <img id="Icon.Renegade"/> Renegade champions.`
+- 2: TFTGameplayAbilityRef (211 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000002000000f6ffffff2a2cea003b6daf4db89c0fe4f3bfbe1c0c000000000000000d010100000000f9ffffff5e4088948ea701468586f155079ae8970b000000000000000d000000000042000000000502000000020000000000000007000000000000000000000003000000000000000800000000000000000000000100000000000000060000000000000000000000020000002a2cea003b6daf4db89c0fe4f3bfbe1c5e4088948ea701468586f155079ae89700000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Evelynn19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (147 bytes)
+  - hex: `0005010300050000803f0005f4ffffff0a000000000000000005010000000300000008000000000100000000210000004344314641334442343730344634373444463944373142394543444238454136003a0000007b56616c75657d2f7b526571756972656456616c75657d20756e69717565204b2f4441206f722052656e6567616465204368616d70696f6e730000000000`
+  - ascii: `CD1FA3DB4704F474DF9D71B9ECDB8EA6`, `{Value}/{RequiredValue} unique K/DA or Renegade Champions`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTTraitData <- /Script/TFTTrait
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/Evelynn/CT_Evelynn19_UnlockCurve)
+- 12: /Script/TFTAbility
+- 13: /Script/TFTData
+- 14: /Script/TFTQuest
+- 15: /Script/TFTTooltip
+- 16: /Script/TFTTrait
+- 17: /Script/TFTView
+- 18: Null
+- 19: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 20: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 22: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 24: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: Default__TFTQuestData <- /Script/TFTQuest
+- 26: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

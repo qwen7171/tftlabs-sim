@@ -1,0 +1,86 @@
+# DA_Sett19_HeroAugment
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003ff01000000000000`
+- 2: DA_Sett19_HeroAugment (118 bytes)
+  - hex: `03060610010201050003050000000000000001000000040000000000000001000000801148010000000f000000ffffffff0000000080070180050380030103000000020000000b0000000c0000000a0000000e000000040000000900000006000000070000000d000000010000000500000000000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (177 bytes)
+  - hex: `00030000000000010000000021000000343446354441413134393431323930323346354337303832423331323730303700780000004761696e206120536574742e20596f7572207374726f6e676573742053657474206265636f6d657320616e2041747461636b2046696768746572207769746820612070756e636820746861742063616e206578656375746520656e656d6965732c206d616b696e67207468656d20666c7920617761792e0000000000`
+  - ascii: `44F5DAA1494129023F5C7082B3127007`, `Gain a Sett. Your strongest Sett becomes an Attack Fighter with a punch that can execute enemies, making them fly away.`
+- 7: TFTGameplayAbilityRef (121 bytes)
+  - hex: `0004010302000000000000000900000000000000000000000100000001000000f5ffffff22928f9f48e19b46b7fb1d4ec399281708000000000000000d0101000000001a00000000030100000001000000000000000700000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 8: TagsComponent (26 bytes)
+  - hex: `0003020000000300000000000000060000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000300000000000000000b000000000000000000000000000000`
+- 10: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f5365747431395f4865726f4175676d656e740000030a0000000000000000000000`
+  - ascii: `DA_Sett19_HeroAugment`
+- 11: NameComponent (68 bytes)
+  - hex: `000300000000000100000000210000004436383434453442344645463732424537304638443139334243413935373937000b00000050756e6368204c696e650000000000`
+  - ascii: `D6844E4B4FEF72BE70F8D193BCA95797`, `Punch Line`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 14: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103ddffffff0100000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Augments/Sett19_HeroAugment/GE_Sett19_HeroAugment)
+- 1: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTData <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: PkgImport(pkg=1 -> /Set_19/Augments/Sett19_HeroAugment/GE_Sett19_HeroAugment)
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTAugment
+- 21: /Script/TFTDamage
+- 22: /Script/TFTData
+- 23: /Script/TFTTarget
+- 24: /Script/TFTTooltip
+- 25: Null
+- 26: Null
+- 27: Null
+- 28: GameplayTag <- /Script/GameplayTags
+- 29: PkgImport(pkg=1 -> /Set_19/Augments/Sett19_HeroAugment/GE_Sett19_HeroAugment)
+- 30: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: Default__TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 32: Default__TFTAugmentData <- /Script/TFTAugment
+- 33: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: PkgImport(pkg=2 -> /Set_19/Champions/Sett/DA_Sett19)
+- 35: PkgImport(pkg=1 -> /Set_19/Augments/Sett19_HeroAugment/GE_Sett19_HeroAugment)
+- 36: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: PkgImport(pkg=1 -> /Set_19/Augments/Sett19_HeroAugment/GE_Sett19_HeroAugment)
+- 39: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 41: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)

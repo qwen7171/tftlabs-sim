@@ -1,0 +1,77 @@
+# CD_Heavenscale19_Finale_XayahShoot
+
+## Exports
+- 0: CD_Heavenscale19_Finale_XayahShoot (56 bytes)
+  - hex: `01020403020000000005000000000100000002000000000000005bab32400100000080050101000000800502020000000000000000000000`
+- 1: root (114 bytes)
+  - hex: `02050d0000001a0000001b0000000f000000140000001000000013000000150000001600000017000000180000001200000011000000190000000c000000030000000400000006000000080000000a0000000b0000000c0000000d0000000e00000009000000070000000500000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 14: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d0100000003000000000000000380070201a879a43e80070201a879a43e0400000000000000`
+- 15: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d0300000003000000000000000380070201788fb23e80070201788fb23e0800000000000000`
+- 16: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d0a00000005000000000000000380070201973f143f80070201973f143f0700000000000000`
+- 17: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d090000000400000000000000038007020164cb7e3f8007020164cb7e3f0900000000000000`
+- 18: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d040000000300000000000000038007020135eab83e8007020135eab83e0a00000000000000`
+- 19: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d02000000030000000000000003800702010114ac3e800702010114ac3e0600000000000000`
+- 20: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d05000000030000000000000003800702015b9dbe3e800702015b9dbe3e0b00000000000000`
+- 21: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d06000000030000000000000003800702016702c43e800702016702c43e0c00000000000000`
+- 22: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d0700000003000000000000000380070201a04fc93e80070201a04fc93e0d00000000000000`
+- 23: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d0800000003000000000000000380070201e77fcf3e80070201e77fcf3e0e00000000000000`
+- 24: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005f0ffffff000000005bab32400b00000080050201800702010000803f0500000000000000`
+- 25: TFTChronoModuleAnimation (64 bytes)
+  - hex: `01020502260401020503fdb3053f00030000000000000000010000000000000000000000800502018007020159923f3e03000000010000000100000000000000`
+- 26: TFTChronoModuleAnimation (79 bytes)
+  - hex: `00040502260401020403a7ec463f2222424000020303000000000000000001000000000000000000000001038103018007020159923f3e8007020164cb7e3f03000000010000000000000000000000`
+  - ascii: `F?""B@`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 10: /Script/RGIChronoAudioRuntime
+- 11: /Script/RGIChronoRuntime
+- 12: /Script/TFTChrono
+- 13: Null
+- 14: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 15: PkgImport(pkg=0 -> /Set_19/Traits/Heavenscale/Trait/Chronos/Finale/Audio/A_sfx_Gufeng19_Finale_Xayah_Attack_Cue)
+- 16: Default__TFTChronoModuleAnimation <- /Script/TFTChrono

@@ -1,0 +1,99 @@
+# BP_TrueDamage19_Prop
+
+## Exports
+- 0: BP_TrueDamage19_Prop_C (108 bytes)
+  - hex: `08030900000000000000f5ffffff000000000000000000000000000000000000000004008400fdffffff0200000000000000000000000000000000000000030000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__BP_TrueDamage19_Prop_C (72 bytes)
+  - hex: `0102011810023d0312000000030000000c0000000d0000000f000000060000001400000013000000110000000b00000005000000100000000e0000000a0000000700000000000000`
+- 2: CapsuleComponent (14 bytes)
+  - hex: `7903070000000000000000000000`
+- 3: DefaultSceneRoot_GEN_VARIABLE (10 bytes)
+  - hex: `2f010000000000000000`
+- 4: DynamicScaleComponent (14 bytes)
+  - hex: `0103070000000000000000000000`
+- 5: HealthBarPlacementComponent (14 bytes)
+  - hex: `0103120000000000000000000000`
+- 6: RootComponent (10 bytes)
+  - hex: `2f010000000000000000`
+- 7: SCS_Node (40 bytes)
+  - hex: `00040705faffffff04000000c898c66d1b1d8b48b04e9fbe146fd482010000000000000000000000`
+- 8: SimpleConstructionScript (10 bytes)
+  - hex: `02030800000000000000`
+- 9: AbilitySystemComponent (10 bytes)
+  - hex: `33010000000000000000`
+- 10: ChronoComponent (16 bytes)
+  - hex: `020300030b0000000000000000000000`
+- 11: DragComponent (14 bytes)
+  - hex: `7903070000000000000000000000`
+- 12: GridComponent (10 bytes)
+  - hex: `12010000000000000000`
+- 13: HealthBarActorComponent (10 bytes)
+  - hex: `10010000000000000000`
+- 14: ItemHolderComponent (16 bytes)
+  - hex: `030301030f0000000000000000000000`
+- 15: MaterialComponent (10 bytes)
+  - hex: `1a010000000000000000`
+- 16: MovementComponent (10 bytes)
+  - hex: `19010000000000000000`
+- 17: MeshComponent (76 bytes)
+  - hex: `49047f0021020405d7ffffffd7ffffff05000000000000000000000000000000000044c000000000000000000000000000002e400000000000002e400000000000002e400000000000000000`
+- 18: TooltipTriggerComponent (30 bytes)
+  - hex: `0103000203030301000000800f74070000000180090f0000000000000000`
+- 19: TraitDataComponent (10 bytes)
+  - hex: `10010000000000000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: CapsuleComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 2: Object <- /Script/CoreUObject
+- 3: BlueprintGeneratedClass <- /Script/Engine
+- 4: CapsuleComponent <- /Script/Engine
+- 5: SceneComponent <- /Script/Engine
+- 6: SCS_Node <- /Script/Engine
+- 7: SimpleConstructionScript <- /Script/Engine
+- 8: TFTAbilitySystemComponent <- /Script/TFTAbility
+- 9: TFTSkeletalMeshComponent <- /Script/TFTAnimation
+- 10: TFTCharacter <- /Script/TFTCharacter
+- 11: TFTHealthBarActorComponent <- /Script/TFTCharacter
+- 12: TFTChronoComponent <- /Script/TFTChrono
+- 13: TFTDragComponent <- /Script/TFTDrag
+- 14: TFTGridComponent <- /Script/TFTGrid
+- 15: TFTItemHolderComponent <- /Script/TFTItem
+- 16: TFTMaterialComponent <- /Script/TFTMaterial
+- 17: TFTMovementComponent <- /Script/TFTMovement
+- 18: TFTTooltipTriggerComponent <- /Script/TFTTooltip
+- 19: TFTTraitDynamicComponent <- /Script/TFTTrait
+- 20: Null
+- 21: /Script/CoreUObject
+- 22: /Script/Engine
+- 23: /Script/TFTAbility
+- 24: /Script/TFTAnimation
+- 25: /Script/TFTCharacter
+- 26: /Script/TFTChrono
+- 27: /Script/TFTDrag
+- 28: /Script/TFTGrid
+- 29: /Script/TFTItem
+- 30: /Script/TFTMaterial
+- 31: /Script/TFTMovement
+- 32: /Script/TFTTooltip
+- 33: /Script/TFTTrait
+- 34: Default__SceneComponent <- /Script/Engine
+- 35: DynamicScaleComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 36: HealthBarPlacementComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 37: RootComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 38: Default__SCS_Node <- /Script/Engine
+- 39: Default__SimpleConstructionScript <- /Script/Engine
+- 40: PkgImport(pkg=0 -> /Character_AnimProp_TrueDamage/SK_TrueDamageProp_Base)
+- 41: AbilitySystemComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 42: Default__TFTCharacter <- /Script/TFTCharacter
+- 43: ChronoComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 44: DragComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 45: GridComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 46: HealthBarActorComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 47: ItemHolderComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 48: MaterialComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 49: MovementComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 50: MeshComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 51: TooltipTriggerComponent <- Default__TFTCharacter <- /Script/TFTCharacter
+- 52: TraitDataComponent <- Default__TFTCharacter <- /Script/TFTCharacter

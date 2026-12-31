@@ -1,0 +1,60 @@
+# DA_Heartsteel19_Quest_PrismaticQuest_MitigateDamage
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (126 bytes)
+  - hex: `00030000000000010000000021000000413630433631323634343141393446383237354136433846383635434246444100450000004d69746967617465203c54465443757276655461626c6520726f773d2244616d6167654d69746967617465645265712220636f6c756d6e3d2231222f3e2064616d6167650000000000`
+  - ascii: `A60C6126441A94F8275A6C8F865CBFDA`, `Mitigate <TFTCurveTable row="DamageMitigatedReq" column="1"/> damage`
+- 2: TFTGameplayAbilityRef (413 bytes)
+  - hex: `0004010302000000000000000800000000000000000000000100000003000000f8ffffff3b6905e0a84285449d6e4d60394ee94d0c000000000000000d0000000000eaffffff79d11e706d94fb459c515575fdf71d920b000000000000000b0000000000e9ffffffdd82b6daa994d64aa7212e2f5fd56e6f03000000000000000b010100000000da000000000701000000000000000500000000000000000000000005f4ffffff070000000000000003000000000722000000506879736963616c44616d6167654d697469676174656454686973436f6d62617400010000000a00000000000000fcfffffffcffffff00071f0000004d6167696344616d6167654d697469676174656454686973436f6d62617400010000000900000000000000fcfffffffcffffff00072300000044616d6167654d69746967617465644279536869656c647354686973436f6d62617400010000000600000000000000fcfffffffcffffff030000003b6905e0a84285449d6e4d60394ee94d79d11e706d94fb459c515575fdf71d92dd82b6daa994d64aa7212e2f5fd56e6f00000000`
+  - ascii: `nM`9N`, `!./_`, `PhysicalDamageMitigatedThisCombat`, `MagicDamageMitigatedThisCombat`, `DamageMitigatedByShieldsThisCombat`, `nM`9N`, `!./_`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Heartsteel19_Quest_PrismaticQuest_MitigateDamage (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (28 bytes)
+  - hex: `0003010300050000803f0005f4ffffff070000000000000000000000`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDamageTrackingAttributes <- /Script/TFTDamage
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Traits/Heartsteel/Trait/PrismaticQuest/CT_Heartsteel19_PrismaticQuest)
+- 12: /Script/Engine
+- 13: /Script/GameplayAbilities
+- 14: /Script/TFTAbility
+- 15: /Script/TFTDamage
+- 16: /Script/TFTData
+- 17: /Script/TFTQuest
+- 18: /Script/TFTTooltip
+- 19: /Script/TFTView
+- 20: Null
+- 21: CurveTableRowHandle <- /Script/Engine
+- 22: GameplayAttribute <- /Script/GameplayAbilities
+- 23: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 24: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 26: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: Default__TFTQuestData <- /Script/TFTQuest
+- 30: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 31: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 32: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

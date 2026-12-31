@@ -1,0 +1,143 @@
+# DA_Malzahar19_UniqueTrait
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000080000000900000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 3: CalculationDataComponent (417 bytes)
+  - hex: `00050200000080090200070d00000047656e6572696343616c633100010000000a00000000000000fafffffffaffffff000b018007018005038003018013600000070000803f0005e0ffffff1100000000000000800301800701800503800301800701800503800301800706000706000000537461636b00010000000e00000000000000ecffffffecffffff8005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070d00000047656e6572696343616c633200010000000b00000000000000fafffffffaffffff000b018007018005038003018013600000070000803f0005e0ffffff120000000000000080030180070180050380030180070180050380030180070600070d00000047656e6572696343616c633100010000000a00000000000000fafffffffaffffff8005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301000000000000000007000000000000000000000000000000`
+  - ascii: `GenericCalc1`, `Stack`, `GenericCalc2`, `GenericCalc1`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (474 bytes)
+  - hex: `00030000000000010000000021000000383033433535303034373143343641444232463135333830333233374534433600a10100004d7973746963616c20496e737472756d656e74732063616e2061707065617220696e20796f75722053686f702e205468657265206973206f6e65206f662065616368207261726974792e200d0a0d0a466f722065616368206f6e6520796f7520686176652c20796f7572207465616d206761696e73203c54465443757276655461626c6520726f773d22556e6971756554726169745f4150506572496e737472756d656e742220666f726d61743d2270657263656e74222f3e204162696c69747920506f7765722e204d616c7a61686172206761696e7320646f75626c652e0d0a0d0a496620686520686173206465616c74203c54465443757276655461626c6520726f773d22556e6971756554726169745f44616d6167654465616c745f544f4f4c5449504f4e4c5945444954554e4c4f434b434f4e444954494f4e222f3e2064616d61676520616e6420796f75206861766520616c6c203520696e737472756d656e74732c204d616c7a616861722077726974657320686973206d617374657270696563652c20756e6c6f636b696e67204261726f6e204e6173686f722e0000000000`
+  - ascii: `803C5500471C46ADB2F153803237E4C6`, `Mystical Instruments can appear in your Shop. There is one of each rarity. `, `For each one you have, your team gains <TFTCurveTable row="UniqueTrait_APPerInstrument" format="percent"/> Ability Power. Malzahar gains double.`, `If he has dealt <TFTCurveTable row="UniqueTrait_DamageDealt_TOOLTIPONLYEDITUNLOCKCONDITION"/> damage and you have all 5 instruments, Malzahar writes his masterpiece, unlocking Baron Nashor.`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003020000000000000008000000000000000000000000000000`
+- 8: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000001000000fdffffff04f1568b1f0e034ab32124f6c48572cd05000000000000000d000000000016000000000301000000000000000600000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000303000000000000000f000000000000000000000000000000`
+- 10: IdentifierComponent (46 bytes)
+  - hex: `00051a00000044415f4d616c7a6168617231395f556e6971756554726169740000030c0000000000000000000000`
+  - ascii: `DA_Malzahar19_UniqueTrait`
+- 11: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 12: NameComponent (66 bytes)
+  - hex: `0003000000000001000000002100000044443841363137363444454532434138444431454632424246313032443544450009000000436f6d706f7365720000000000`
+  - ascii: `DD8A61764DEE2CA8DD1EF2BBF102D5DE`, `Composer`
+- 13: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 14: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000007000000000000000000000000000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 18: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 19: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 20: DA_Malzahar19_UniqueTrait (106 bytes)
+  - hex: `0026030201050100000010000000000000000b0000000d0000000a00000007000000160000001a0000001900000010000000040000001c0000001b0000001700000012000000130000001800000014000000060000000c00000011000000010000000500000000000000`
+- 21: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 22: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 23: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 24: PostTierDescriptionComponent (293 bytes)
+  - hex: `00030000000000010000000021000000423845423839353234363235303246373543433541334236333032393837423300ec0000003c52756c65733e5465616d20426f6e75733a3c2f3e203c5446544174747269627574652061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c633122207374796c653d2272756c65732220666f726d61743d2270657263656e74222f3e203c696d672069643d2249636f6e2e4150222f3e0d0a3c52756c65733e44616d616765204465616c743a3c2f3e203c5446544174747269627574652061747472696275746549443d225446545472616974417474726962757465732e537461636b3322207374796c653d2272756c6573222f3e0000000000`
+  - ascii: `B8EB8952462502F75CC5A3B6302987B3`, `<Rules>Team Bonus:</> <TFTAttribute attributeID="TFTCalculationAttributes.GenericCalc1" style="rules" format="percent"/> <img id="Icon.AP"/>`, `<Rules>Damage Dealt:</> <TFTAttribute attributeID="TFTTraitAttributes.Stack3" style="rules"/>`
+- 25: PreTierDescriptionComponent (155 bytes)
+  - hex: `0002010300000000000100000000210000003041333439334533343245363739373841353446313538323531373336313742005f0000003c54465441747472696275746520707265636973696f6e3d2230222061747472696275746549643d225446545472616974417474726962757465732e537461636b222f3e202f203520496e737472756d656e747320436f6c6c6563746564000100000000`
+  - ascii: `0A3493E342E67978A54F15825173617B`, `<TFTAttribute precision="0" attributeId="TFTTraitAttributes.Stack"/> / 5 Instruments Collected`
+- 26: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 27: TiersComponent (145 bytes)
+  - hex: `0003010000008017e000030d000000000000000d000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c010000020000008011c802000000020000000e000000feffffff00000000800701800503800301030000008011c802000000030000000f000000ffffffff000000008007018005038003010300000000000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Champions/Malzahar/UniqueTrait/GE_Malzahar19_MalzaharAP)
+- 1: PkgImport(pkg=0 -> /Set_19/Champions/Malzahar/UniqueTrait/GE_Malzahar19_TeamwideAP)
+- 2: ChronoDef <- /Script/RGIChronoRuntime
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTCalculationAttributes <- /Script/TFTAbility
+- 6: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 15: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 16: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 17: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTTraitAttributes <- /Script/TFTTrait
+- 20: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 21: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 22: TFTTraitData <- /Script/TFTTrait
+- 23: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 24: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 25: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 26: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 27: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 28: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 29: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 30: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 31: PkgImport(pkg=2 -> /Set_19/Champions/Malzahar/CT_Malzahar19)
+- 32: PkgImport(pkg=1 -> /Set_19/Champions/Malzahar/UniqueTrait/GE_Malzahar19_MalzaharAP)
+- 33: PkgImport(pkg=0 -> /Set_19/Champions/Malzahar/UniqueTrait/GE_Malzahar19_TeamwideAP)
+- 34: /Script/GameplayAbilities
+- 35: /Script/GameplayTags
+- 36: /Script/RGIChronoRuntime
+- 37: /Script/TFTAbility
+- 38: /Script/TFTDamage
+- 39: /Script/TFTData
+- 40: /Script/TFTMusic
+- 41: /Script/TFTTarget
+- 42: /Script/TFTTooltip
+- 43: /Script/TFTTrait
+- 44: /Script/TFTView
+- 45: Null
+- 46: Null
+- 47: Null
+- 48: GameplayAttribute <- /Script/GameplayAbilities
+- 49: GameplayTag <- /Script/GameplayTags
+- 50: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 52: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 53: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 58: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 59: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 63: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: Default__TFTTraitData <- /Script/TFTTrait
+- 69: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 73: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 75: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

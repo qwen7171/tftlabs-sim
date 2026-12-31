@@ -1,0 +1,52 @@
+# CD_Camille19_DashMiddle
+
+## Exports
+- 0: CD_Camille19_DashMiddle (56 bytes)
+  - hex: `01020403020000000005000000000100000004000000000000007f7c40400100000080050101000000800502040000000000000000000000`
+- 1: root (46 bytes)
+  - hex: `020504000000090000000a0000000800000007000000040000000500000004000000030000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 6: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ecffffff000000001904403f030000008005020180070201e05f7f3e0600000000000000`
+- 7: TFTChronoModuleAnimation (60 bytes)
+  - hex: `010205021e02070401037777773f000300000000000000000200000000000000000000000200000080050201800702010000803f0300000000000000`
+  - ascii: `www?`
+- 8: TFTChronoModuleGameplayTag (38 bytes)
+  - hex: `00021204010301000000030000000000000080050201800702010000803f0500000000000000`
+- 9: TFTChronoModuleMovement (51 bytes)
+  - hex: `0302050404040a02070401030b00000001010101000000000000000100000080050201800702010000803f0400000000000000`
+- 10: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000614500000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 9: TFTChronoModuleMovement <- /Script/TFTChrono
+- 10: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 11: /Script/GameplayTags
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: /Script/TFTMovement
+- 16: Null
+- 17: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 18: GameplayTag <- /Script/GameplayTags
+- 19: PkgImport(pkg=0 -> /Set_19/Champions/Camille_/Chronos/Audio/A_sfx_Camille19_Spell_Passive_MissileLaunch_Cue)
+- 20: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 21: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 22: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 23: Default__TFTFixedSpeedMovement <- /Script/TFTMovement

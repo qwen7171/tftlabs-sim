@@ -1,0 +1,98 @@
+# DA_TacticiansShield
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddOwnArmyTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (286 bytes)
+  - hex: `00030000000000010000000021000000353544323634393234354634333235464339343442303841433245383432324300e5000000596f7572207465616d206761696e73202b3c54465443757276655461626c6520726f773d22426f6e75735465616d53697a65222f3e206d6178696d756d207465616d2073697a652e0d0a0d0a3c54465443757276655461626c6520726f773d22254368616e6365546f44726f70476f6c642220666f726d61743d2270657263656e74222f3e206368616e636520746f2064726f70203120676f6c64207768656e2074686520686f6c64657220646965732e0d0a0d0a3c72756c65733e496d6275656420776974682061205068696c6f736f70686572277320776973646f6d2e2e2e3c2f3e0000000000`
+  - ascii: `55D2649245F4325FC944B08AC2E8422C`, `Your team gains +<TFTCurveTable row="BonusTeamSize"/> maximum team size.`, `<TFTCurveTable row="%ChanceToDropGold" format="percent"/> chance to drop 1 gold when the holder dies.`, `<rules>Imbued with a Philosopher's wisdom...</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000303000000000000000a000000000000000000000000000000`
+- 9: IdentifierComponent (40 bytes)
+  - hex: `00051400000044415f54616374696369616e73536869656c64000003070000000000000000000000`
+  - ascii: `DA_TacticiansShield`
+- 10: DA_TacticiansShield (144 bytes)
+  - hex: `02020102051a0102010502000000080000000000000009000000000000000100000000050000000000000000050000000000000000000000000000000000000005000000000000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (75 bytes)
+  - hex: `000300000000000100000000210000003633354643464146343545363232334544463242344142334638393632303532001200000054616374696369616e7320536869656c640000000000`
+  - ascii: `635FCFAF45E6223EDF2B4AB3F8962052`, `Tacticians Shield`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/TacticiansShield/GE_TacticiansShield_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddOwnArmyTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=0 -> /Item_Shared/Item/TacticiansShield/GE_TacticiansShield_Stats)
+- 21: Null
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTDrag
+- 27: /Script/TFTItem
+- 28: /Script/TFTShop
+- 29: /Script/TFTTarget
+- 30: /Script/TFTTooltip
+- 31: /Script/TFTView
+- 32: GameplayTag <- /Script/GameplayTags
+- 33: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: Default__TFTAddOwnArmyTargetRule <- /Script/TFTTarget
+- 35: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 41: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: Default__TFTItemData <- /Script/TFTItem
+- 44: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

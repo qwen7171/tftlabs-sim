@@ -1,0 +1,124 @@
+# DA_EDM19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105011200000000000000`
+- 2: CalculationDataComponent (26 bytes)
+  - hex: `0103030000000000000007000000000000000000000000000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 6: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000001000000feffffff04f1568b1f0e034ab32124f6c48572cd05000000000000000d000000000016000000000302000000000000000600000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 7: IconComponent (26 bytes)
+  - hex: `000301000000000000000c000000000000000000000000000000`
+- 8: IdentifierComponent (29 bytes)
+  - hex: `00050900000044415f45444d31390000030a0000000000000000000000`
+  - ascii: `DA_EDM19`
+- 9: MusicGenreComponent (26 bytes)
+  - hex: `0003000000000000000008000000000000000000000000000000`
+- 10: NameComponent (61 bytes)
+  - hex: `000300000000000100000000210000003432304130363341344243313541364145413235393438424131303438363944000400000045444d0000000000`
+  - ascii: `420A063A4BC15A6AEA25948BA104869D`
+- 11: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 12: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000007000000000000000000000000000000`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 15: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 16: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 17: DA_EDM19 (106 bytes)
+  - hex: `002603020105010000000d00000000000000090000000b00000008000000060000001300000017000000160000000d000000030000001900000018000000140000000f000000100000001500000011000000050000000a0000000e000000010000000400000000000000`
+- 18: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 19: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 20: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 21: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 22: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 23: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 24: TiersComponent (214 bytes)
+  - hex: `0003010000008017e000040b000000000000000b000000000000000000000000000000000100000000210000003144333243343645344339353535313232443535384142383144344641353436003f0000002832292045444d204162696c6974696573206265636f6d65206861726465722c206265747465722c206661737465722c20616e64207374726f6e6765722e0000000000ff000000000000000000000000020000002c010000010000008011c802000000020000000c000000ffffffff000000008007018005038003010300000000000000`
+  - ascii: `1D32C46E4C9555122D558AB81D4FA546`, `(2) EDM Abilities become harder, better, faster, and stronger.`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/EDM/Trait/GE_EDM19_TwoPieceActive)
+- 1: ChronoDef <- /Script/RGIChronoRuntime
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 13: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 14: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 15: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 16: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 17: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 18: TFTTraitData <- /Script/TFTTrait
+- 19: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 20: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 21: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 22: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 23: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 24: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 25: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 26: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 27: PkgImport(pkg=0 -> /Set_19/Traits/EDM/Trait/GE_EDM19_TwoPieceActive)
+- 28: /Script/GameplayTags
+- 29: /Script/RGIChronoRuntime
+- 30: /Script/TFTAbility
+- 31: /Script/TFTDamage
+- 32: /Script/TFTData
+- 33: /Script/TFTMusic
+- 34: /Script/TFTTarget
+- 35: /Script/TFTTooltip
+- 36: /Script/TFTTrait
+- 37: /Script/TFTView
+- 38: Null
+- 39: GameplayTag <- /Script/GameplayTags
+- 40: PkgImport(pkg=0 -> /Set_19/Traits/EDM/Trait/GE_EDM19_TwoPieceActive)
+- 41: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 42: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 43: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 44: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 45: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 46: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 47: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 48: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 50: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 53: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 58: Default__TFTTraitData <- /Script/TFTTrait
+- 59: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

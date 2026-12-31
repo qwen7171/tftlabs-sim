@@ -1,0 +1,53 @@
+# CD_Nidalee19_SlideBack
+
+## Exports
+- 0: CD_Nidalee19_SlideBack (56 bytes)
+  - hex: `01020403020000000005000000000100000007000000000000001f0e513e0100000080050101000000800502070000000000000000000000`
+- 1: root (62 bytes)
+  - hex: `0205060000000d0000000e000000090000000b0000000c0000000a0000000600000004000000030000000600000005000000070000000800000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 8: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803e00aa23c02000000080000000000000003800702019f747e3f800702019f747e3f0600000000000000`
+- 9: TFTChronoModuleAnimation (65 bytes)
+  - hex: `000405021d0407040103d5b7d93e4f52663f000302000000000000000600000000000000000000000105000000800502018007020111ca7a3f0800000000000000`
+  - ascii: `>ORf?`
+- 10: TFTChronoModuleAnimation (67 bytes)
+  - hex: `010205021e0207040103cdcc4c3e00020303010000000000000005000000000000000000000001038103010300000080050201800702019f747e3f0500000000000000`
+- 11: TFTChronoModuleAnimation (61 bytes)
+  - hex: `010205021d0407040103d5b7d93e00030200000000000000060000000000000000000000010400000080050201800702019f747e3f0700000000000000`
+- 12: TFTChronoModuleAnimation (68 bytes)
+  - hex: `000405021d02080401033a2eec403d0a0541000203030000000000000000040000000000000000000000010381030101800502018007020154aa783f0400000000000000`
+- 13: TFTChronoModuleMovement (53 bytes)
+  - hex: `03028202020205040a0207040103010f0000000101030000000000000001000000800502018007020111ca7a3f0300000000000000`
+- 14: TFTFixedTimeMovement (7 bytes)
+  - hex: `80030100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: EventChronoModule <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoModuleMovement <- /Script/TFTChrono
+- 9: TFTFixedTimeMovement <- /Script/TFTMovement
+- 10: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 11: /Script/RGIChronoRuntime
+- 12: /Script/TFTChrono
+- 13: /Script/TFTMovement
+- 14: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 15: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 16: Default__TFTFixedTimeMovement <- /Script/TFTMovement

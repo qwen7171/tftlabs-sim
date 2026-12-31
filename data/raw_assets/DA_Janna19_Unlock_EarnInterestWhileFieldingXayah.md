@@ -1,0 +1,60 @@
+# DA_Janna19_Unlock_EarnInterestWhileFieldingXayah
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (125 bytes)
+  - hex: `00030000000000010000000021000000354435353345344434393731413634393430313231443846444136334434323500440000004561726e203c54465443757276655461626c6520726f773d22496e746572657374222f3e20696e746572657374207768696c65206669656c64696e672058617961682e0000000000`
+  - ascii: `5D553E4D4971A64940121D8FDA63D425`, `Earn <TFTCurveTable row="Interest"/> interest while fielding Xayah.`
+- 2: TFTGameplayAbilityRef (294 bytes)
+  - hex: `0004010303000000000000000700000000000000000000000100000004000000e9ffffff8dc016d70e3b954d8d5d4a82650d573609000000000000000b0000000000f5ffffffc59cb4f002fd6041ad21e0ec3edc90280b000000000000000d010100000000fcffffffbe38a5005ebb1a419889237300c94fe10a000000000000000d010100000000f8ffffffd48985441c017c4faf4c9dc7ef137b050c000000000000000d00000000004000000000090005f3ffffff0800000000000000000000000100000002000000000000000600000000000000000000000100000000000000050000000000000000000000030000008dc016d70e3b954d8d5d4a82650d5736be38a5005ebb1a419889237300c94fe1d48985441c017c4faf4c9dc7ef137b0500000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Janna19_Unlock_EarnInterestWhileFieldingXayah (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (189 bytes)
+  - hex: `0005010300050000803f0005f3ffffff0800000000000000000502000000030000000d000000000000000001000000004600000044415f4a616e6e6131395f556e6c6f636b5f4561726e496e7465726573745768696c654669656c64696e6758617961685f4d696c6573746f6e654465736372697074696f6e003b0000004561726e207b56616c75657d2f7b526571756972656456616c75657d20696e746572657374207768696c65206669656c64696e672058617961680000000000`
+  - ascii: `DA_Janna19_Unlock_EarnInterestWhileFieldingXayah_MilestoneDescription`, `Earn {Value}/{RequiredValue} interest while fielding Xayah`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTCharacterData <- /Script/TFTCharacter
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTTraitData <- /Script/TFTTrait
+- 11: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 12: PkgImport(pkg=0 -> /Set_19/Champions/Janna/CT_Janna19_UnlockCurve)
+- 13: /Script/Engine
+- 14: /Script/TFTAbility
+- 15: /Script/TFTCharacter
+- 16: /Script/TFTData
+- 17: /Script/TFTQuest
+- 18: /Script/TFTTooltip
+- 19: /Script/TFTTrait
+- 20: /Script/TFTView
+- 21: Null
+- 22: CurveTableRowHandle <- /Script/Engine
+- 23: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 24: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 26: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: Default__TFTQuestData <- /Script/TFTQuest
+- 30: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 31: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 32: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

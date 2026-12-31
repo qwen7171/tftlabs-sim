@@ -1,0 +1,63 @@
+# DA_Sona19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (178 bytes)
+  - hex: `00030000000000010000000021000000454138434241434234424644314131304543454432313834444333354436333200790000003c696d672069643d2249636f6e2e436f6c6c6162222f3e20436f6c6c6162206368616d70696f6e732061726520696e737069726564203c54465443757276655461626c6520726f773d224e756d496e737069726174696f6e73222f3e2074696d657320647572696e6720706c6179657220636f6d6261742e0000000000`
+  - ascii: `EA8CBACB4BFD1A10ECED2184DC35D632`, `<img id="Icon.Collab"/> Collab champions are inspired <TFTCurveTable row="NumInspirations"/> times during player combat.`
+- 2: TFTGameplayAbilityRef (369 bytes)
+  - hex: `0004010302000000000000000600000000000000000000000100000006000000e8ffffffdffe22e3096ea34f86b0fe1c7751af8308000000000000000b0000000000f5ffffff424eedea0182e841bfa37d512ee07df10b000000000000000d010100000000fcffffff7e55067337af6f4e8637eb166f4553240a000000000000000d010100000000f8ffffff21e04b0fc3912e40884e1b7e99d42db70d000000000000000d0000000000e7ffffff118da0d9c5355348805d98ab2c20ceb805000000000000000b000000000000000000849860a4fef09440a379dce267de27a2070000000000000001000000000037000000000d0005f3ffffff09000000000000000000000000000000010000000000000004000000000000000000000000030c000000000000000104000000dffe22e3096ea34f86b0fe1c7751af8321e04b0fc3912e40884e1b7e99d42db7118da0d9c5355348805d98ab2c20ceb8849860a4fef09440a379dce267de27a200000000`
+  - ascii: `oES$`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Sona19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (152 bytes)
+  - hex: `0005010300050000803f0005f3ffffff0900000000000000000503000000050000000a0000000f000000080000000001000000002600000044415f536f6e6131395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e00320000007b56616c75657d2f7b526571756972656456616c75657d20436f6c6c6162204368616d70696f6e7320696e7370697265640000000000`
+  - ascii: `DA_Sona19_Unlock_MilestoneDescription`, `{Value}/{RequiredValue} Collab Champions inspired`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTCharacterData <- /Script/TFTCharacter
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTTraitData <- /Script/TFTTrait
+- 11: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 12: PkgImport(pkg=0 -> /Set_19/Champions/Sona/Champion/CT_Sona19_UnlockCurve)
+- 13: /Script/Engine
+- 14: /Script/GameplayTags
+- 15: /Script/TFTAbility
+- 16: /Script/TFTCharacter
+- 17: /Script/TFTData
+- 18: /Script/TFTQuest
+- 19: /Script/TFTTooltip
+- 20: /Script/TFTTrait
+- 21: /Script/TFTView
+- 22: Null
+- 23: CurveTableRowHandle <- /Script/Engine
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 28: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 31: Default__TFTQuestData <- /Script/TFTQuest
+- 32: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 33: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 34: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

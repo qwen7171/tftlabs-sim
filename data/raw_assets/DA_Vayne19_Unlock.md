@@ -1,0 +1,58 @@
+# DA_Vayne19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (188 bytes)
+  - hex: `00030000000000010000000021000000383744364530383834393345393144443343434536433837434433313945373000830000003c54465443757276655461626c6520726f773d22537461724c6576656c73222f3e20756e697175652073746172206c6576656c73206f66203c696d672069643d2249636f6e2e44656d6f6e766973696f6e222f3e20526f636b206f72203c696d672069643d2249636f6e2e547269636b73686f74222f3e20547269636b73686f742e0000000000`
+  - ascii: `87D6E088493E91DD3CCE6C87CD319E70`, `<TFTCurveTable row="StarLevels"/> unique star levels of <img id="Icon.Demonvision"/> Rock or <img id="Icon.Trickshot"/> Trickshot.`
+- 2: TFTGameplayAbilityRef (265 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000003000000f5ffffff3d729d012f37ab45b2470b0c01fd1dd60e000000000000000d010100000000f8fffffff30f3684b6559f4da335c367e6ab4c510d000000000000000d0000000000fcffffff3f2fa88eb1c50349ba20fe672ae1ea410b000000000000000d0000000000560000000007020000000200000000000000060000000000000000000000030000000000000007000000000000000000000001000000000000000800000000000000000000000a000000000000000a0000000000000000000000020000003d729d012f37ab45b2470b0c01fd1dd6f30f3684b6559f4da335c367e6ab4c5100000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Vayne19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (152 bytes)
+  - hex: `0005010300050000803f0005f3ffffff0c0000000000000000050100000005000000000000000009000000544654517565737400180000005661796e6531395f556e6c6f636b4d696c6573746f6e6500400000007b56616c75657d2f7b526571756972656456616c75657d20756e697175652073746172206c6576656c73206f6620526f636b206f7220547269636b73686f740000000000`
+  - ascii: `TFTQuest`, `Vayne19_UnlockMilestone`, `{Value}/{RequiredValue} unique star levels of Rock or Trickshot`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTArmy <- /Script/TFTArmy
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTTraitData <- /Script/TFTTrait
+- 11: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 12: PkgImport(pkg=0 -> /Set_19/Champions/Vayne/CT_Vayne19_UnlockCurve)
+- 13: /Script/TFTAbility
+- 14: /Script/TFTArmy
+- 15: /Script/TFTData
+- 16: /Script/TFTQuest
+- 17: /Script/TFTTooltip
+- 18: /Script/TFTTrait
+- 19: /Script/TFTView
+- 20: Null
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

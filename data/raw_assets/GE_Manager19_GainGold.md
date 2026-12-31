@@ -1,0 +1,51 @@
+# GE_Manager19_GainGold
+
+## Exports
+- 0: GE_Manager19_GainGold_C (104 bytes)
+  - hex: `140100000000f7ffffff000000000000000000000000000000000000000000008400fbffffff0200000000000000000000000000000000000000040000000000000001000000030000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: GA_Manager19_CombatStats_C (20 bytes)
+  - hex: `07030005f5ffffff030000000000000000000000`
+- 2: Default__GE_Manager19_GainGold_C (90 bytes)
+  - hex: `000209020c0201020404050301020000000005fcffffff000000000005fdffffff000000000103010000000100000000000000000301000000050000000000000002010000000300000005000000040000000600000000000000`
+- 3: TargetTagRequirementsGameplayEffectComponent (34 bytes)
+  - hex: `01050103010000000100000000000000000301000000050000000000000000000000`
+- 4: TFTAbilitiesEffectComponent (33 bytes)
+  - hex: `000301000000800b140200000000070000803f800503800301ffffffff00000000`
+- 5: TFTRestrictToPhaseGameplayEffectComponent (10 bytes)
+  - hex: `00030002000000000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=0 -> /Set_19/Traits/Manager/Trait/GA_Manager19_CombatGainGold)
+- 2: PkgImport(pkg=2 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ADAP)
+- 3: PkgImport(pkg=1 -> /Set_19/Traits/Manager/Trait/GE_Manager19_AddMana)
+- 4: Object <- /Script/CoreUObject
+- 5: BlueprintGeneratedClass <- /Script/Engine
+- 6: TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 7: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 8: TFTGameplayEffect <- /Script/TFTAbility
+- 9: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 10: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Trait/CT_Manager19)
+- 11: PkgImport(pkg=0 -> /Set_19/Traits/Manager/Trait/GA_Manager19_CombatGainGold)
+- 12: PkgImport(pkg=2 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ADAP)
+- 13: PkgImport(pkg=1 -> /Set_19/Traits/Manager/Trait/GE_Manager19_AddMana)
+- 14: /Script/CoreUObject
+- 15: /Script/Engine
+- 16: /Script/GameplayAbilities
+- 17: /Script/GameplayTags
+- 18: /Script/TFTAbility
+- 19: /Script/TFTRound
+- 20: Null
+- 21: Null
+- 22: Null
+- 23: Null
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: Default__TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 26: PkgImport(pkg=1 -> /Set_19/Traits/Manager/Trait/GE_Manager19_AddMana)
+- 27: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 28: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 29: PkgImport(pkg=1 -> /Set_19/Traits/Manager/Trait/GE_Manager19_AddMana)
+- 30: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 31: PkgImport(pkg=2 -> /Set_19/Traits/Manager/Trait/GE_Manager19_ADAP)
+- 32: PkgImport(pkg=1 -> /Set_19/Traits/Manager/Trait/GE_Manager19_AddMana)

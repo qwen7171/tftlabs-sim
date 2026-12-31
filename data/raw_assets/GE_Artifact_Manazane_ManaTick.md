@@ -1,0 +1,25 @@
+# GE_Artifact_Manazane_ManaTick
+
+## Exports
+- 0: GE_Artifact_Manazane_ManaTick_C (104 bytes)
+  - hex: `140100000000fcffffff000000000000000000000000000000000000000000008400feffffff0100000000000000000000000000000000000000050000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__GE_Artifact_Manazane_ManaTick_C (14 bytes)
+  - hex: `2503010000000300000000000000`
+- 2: TFTManaEffectComponent (164 bytes)
+  - hex: `00030002020501000000800702000b038007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050100030200000000000000000301000303000000000000000003040000000000000000000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: Object <- /Script/CoreUObject
+- 2: BlueprintGeneratedClass <- /Script/Engine
+- 3: TFTGameplayEffect <- /Script/TFTAbility
+- 4: TFTManaEffectComponent <- /Script/TFTCharacter
+- 5: /Script/CoreUObject
+- 6: /Script/Engine
+- 7: /Script/GameplayTags
+- 8: /Script/TFTAbility
+- 9: /Script/TFTCharacter
+- 10: GameplayTag <- /Script/GameplayTags
+- 11: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 12: Default__TFTManaEffectComponent <- /Script/TFTCharacter

@@ -1,0 +1,26 @@
+# CD_Samira19_Celebration
+
+## Exports
+- 0: CD_Samira19_Celebration (110 bytes)
+  - hex: `0004040303000000040000000000000006000000000000000500000000000000020000000005000000000200000004000000000000006e6f3b400600000000000000b69efb400100000080050102000000800502040000000000000000050600000000000000ffffffff00000000`
+  - ascii: `no;@`
+- 1: root (26 bytes)
+  - hex: `0205020000000500000004000000010000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 3: TFTChronoModuleAnimation (74 bytes)
+  - hex: `01020502260401020403bcbbfb40000300000000000000000200000000000000000000000007010100000013441b3a000701010000000000803f03000000010000000000000000000000`
+- 4: TFTChronoModuleAnimation (67 bytes)
+  - hex: `01020502260401020503bcbb3b4000030100000000000000030000000000000000000000800502010007010100000013441b3a03000000010000000100000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 7: /Script/RGIChronoRuntime
+- 8: /Script/TFTChrono
+- 9: Default__TFTChronoModuleAnimation <- /Script/TFTChrono

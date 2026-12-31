@@ -1,0 +1,79 @@
+# DA_BandOfThieves
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_BandOfThieves (135 bytes)
+  - hex: `0206050201100102010500000000000000000d000000000000000000000000030a000000000000000300000007000000000000000800000000000000090000000000000001000000000501010000000b000000000000000a0000000c000000090000000e000000030000000800000005000000060000000d000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (123 bytes)
+  - hex: `00030000000000010000000021000000343444423743394434443145303441334344354439414133414631413730363100420000004761696e203c54465443757276655461626c6520726f773d22416d6f756e744f66476c6f76657341745374617274222f3e205468696566277320476c6f7665732e0000000000`
+  - ascii: `44DB7C9D4D1E04A3CD5D9AA3AF1A7061`, `Gain <TFTCurveTable row="AmountOfGlovesAtStart"/> Thief's Gloves.`
+- 6: TFTGameplayAbilityRef (287 bytes)
+  - hex: `0004010301000000000000000f00000000000000000000000100000004000000e4ffffff52f1d1f85e92da42b92f350c3fabe2ca05000000000000000b0000000000e4ffffffe63aa45306de6a488bb3a810b4a723ac14000000000000000b0000000000f7ffffff3c6ce5529915f04aaf2c3dbab88898c616000000000000000c010100000000f1ffffff03622792adb3b84999f3a81b6ea540ff13000000000000000d00000000003a00000000090005efffffff04000000000000000005efffffff0c00000000000000010000000b00000003000000000000000e00000000000000000000000300000052f1d1f85e92da42b92f350c3fabe2cae63aa45306de6a488bb3a810b4a723ac3c6ce5529915f04aaf2c3dbab88898c600000000`
+- 7: TagsComponent (26 bytes)
+  - hex: `0003020000000b00000000000000060000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000015000000000000000000000000000000`
+- 9: IdentifierComponent (37 bytes)
+  - hex: `00051100000044415f42616e644f6654686965766573000003100000000000000000000000`
+  - ascii: `DA_BandOfThieves`
+- 10: TFTItemTagDataTableFilter (30 bytes)
+  - hex: `000501000000120000000000000001000000110000000000000000000000`
+- 11: NameComponent (73 bytes)
+  - hex: `000300000000000100000000210000003741464630333344343946393333364533383537454538323843363946453645001000000042616e64206f6620546869657665730000000000`
+  - ascii: `7AFF033D49F9336E3857EE828C69FE6E`, `Band of Thieves`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDataTableFilter <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTItemTagDataTableFilter <- /Script/TFTItem
+- 14: TFTLootData <- /Script/TFTLoot
+- 15: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 16: PkgImport(pkg=0 -> /Item_Shared/Augment/BandOfThieves/CT_BandOfThieves)
+- 17: Null
+- 18: /Script/Engine
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTAugment
+- 22: /Script/TFTDamage
+- 23: /Script/TFTData
+- 24: /Script/TFTItem
+- 25: /Script/TFTLoot
+- 26: /Script/TFTTooltip
+- 27: CurveTableRowHandle <- /Script/Engine
+- 28: GameplayTag <- /Script/GameplayTags
+- 29: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: Default__TFTAugmentData <- /Script/TFTAugment
+- 31: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 36: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: Default__TFTItemTagDataTableFilter <- /Script/TFTItem
+- 40: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

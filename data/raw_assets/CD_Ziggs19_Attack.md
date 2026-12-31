@@ -1,0 +1,55 @@
+# CD_Ziggs19_Attack
+
+## Exports
+- 0: CD_Ziggs19_Attack (59 bytes)
+  - hex: `01020403020000000005000000000100000004000000000000001821803f010000008005010100000000050400000000000000f401000000000000`
+- 1: root (41 bytes)
+  - hex: `0107010000008007010300000009000000010000000a00000002000000090000000800000000000000`
+- 2: AttackGroup (44 bytes)
+  - hex: `0004010300030100000000050d00000001010000008007010400000005000000010000000500000000000000`
+- 3: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000050e00000001020000000b0000000c00000002000000060000000700000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 9: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005efffffff000000001821803f0100000080050201800702010000803f0800000000000000`
+- 10: TFTChronoModuleAnimation (100 bytes)
+  - hex: `01020204010203021e02030401030000803f013333333f00030000000000000000020000000000000000000000020000008007040500000000000000cdcccc3e80070407000000000000003333333f018005020180070201e1bd7f3f0600000000000000`
+  - ascii: `333?`, `333?`
+- 11: TFTChronoModuleAnimation (106 bytes)
+  - hex: `01020204010203021a020302030401030000803f013333333f00030100000000000000030000000000000000000000020000008007040600000000000000cdcccc3e80070407000000000000003333333f01000000018005020180070201e1bd7f3f0700000000000000`
+  - ascii: `333?`, `333?`
+- 12: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 13: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 10: TFTSequenceCondition <- /Script/TFTChrono
+- 11: /Script/RGIChronoAudioRuntime
+- 12: /Script/RGIChronoRuntime
+- 13: /Script/TFTChrono
+- 14: Null
+- 15: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 16: PkgImport(pkg=0 -> /Set_19/Champions/Ziggs/Chronos/Audio/A_sfx_Ziggs19_Attack_Missile_Cue)
+- 17: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 18: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 19: Default__TFTSequenceCondition <- /Script/TFTChrono

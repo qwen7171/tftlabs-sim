@@ -1,0 +1,160 @@
+# DA_Prodigy19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000f00000000000000`
+- 1: TFTAddAlliesWithoutTraitRule (11 bytes)
+  - hex: `0105011d00000000000000`
+- 2: TFTAddAlliesWithoutTraitRule (11 bytes)
+  - hex: `0105011d00000000000000`
+- 3: TFTAddAlliesWithoutTraitRule (11 bytes)
+  - hex: `0105011d00000000000000`
+- 4: TFTAddAlliesWithoutTraitRule (11 bytes)
+  - hex: `0105011d00000000000000`
+- 5: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 6: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 7: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 8: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 9: TFTAddOwnArmyTargetRule (6 bytes)
+  - hex: `030100000000`
+- 10: CalculationDataComponent (6 bytes)
+  - hex: `040100000000`
+- 11: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 12: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 13: DescriptionComponent (160 bytes)
+  - hex: `0003000000000001000000002100000031423533423045303445434230374244324441393042393442384331413930420067000000596f7572207465616d206761696e73203c54465443757276655461626c6520726f773d22416c6c79426f6e75734d616e61526567656e2220636f6c756d6e3d2231222f3e204d616e6120526567656e2e2050726f646967696573206761696e206d6f72652e200000000000`
+  - ascii: `1B53B0E04ECB07BD2DA90B94B8C1A90B`, `Your team gains <TFTCurveTable row="AllyBonusManaRegen" column="1"/> Mana Regen. Prodigies gain more. `
+- 14: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010303000000000000000700000000000000000000000100000001000000fbffffff04f1568b1f0e034ab32124f6c48572cd04000000000000000d000000000016000000000301000000000000000500000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 15: IconComponent (26 bytes)
+  - hex: `000300000000000000000a000000000000000000000000000000`
+- 16: IdentifierComponent (33 bytes)
+  - hex: `00050d00000044415f50726f646967793139000003080000000000000000000000`
+  - ascii: `DA_Prodigy19`
+- 17: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 18: NameComponent (65 bytes)
+  - hex: `000300000000000100000000210000004233393230413541343741354234373230433033314442384143373930463738000800000050726f646967790000000000`
+  - ascii: `B3920A5A47A5B4720C031DB8AC790F78`, `Prodigy`
+- 19: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 20: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 21: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 22: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 23: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 24: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 25: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 26: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 27: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 28: DA_Prodigy19 (106 bytes)
+  - hex: `002603020105010000000b000000000000001100000013000000100000000e0000001e0000002200000021000000180000000b00000024000000230000001f0000001a0000001b000000200000001c0000000d0000001200000019000000010000000c00000000000000`
+- 29: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 30: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 31: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 32: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 33: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 34: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 35: TiersComponent (1203 bytes)
+  - hex(head): `0003040000008017e000010900000000000000090000000000000000000000000000000001000000002100000039454535303930433442323835313444424345464139384443414638463032460052000000283229203c54465443757276655461626c6520726f773d2250726f64696779426f6e75734d616e61526567656e2220636f6c756d6e3d2231222069636f6e3d2269636f6e2e4d616e61526567656e222f3e0000000000ff0000000000000000000000000200000002000000020000008011c80100000003000000fdffffff00000000800701800503800301030000008011c8020000000700000014000000fcffffff000000008007018005038003`
+  - ascii: `9EE5090C4B28514DBCEFA98DCAF8F02F`, `(2) <TFTCurveTable row="ProdigyBonusManaRegen" column="1" icon="icon.ManaRegen"/>`, `360B2C2241AD93492C7FB1A86E2FF01D`, `(3) <TFTCurveTable row="ProdigyBonusManaRegen" column="2" icon="icon.ManaRegen"/>`, `17F793CE4AE8BACD114F89833BDB4AA3`, `(4) <TFTCurveTable row="ProdigyBonusManaRegen" column="3" icon="icon.ManaRegen"/>`, `1AEE3B914AB0C4A1ABFEFE9724716662`, `(5) <TFTCurveTable row="ProdigyBonusManaRegen" column="4" icon="icon.ManaRegen"/>; The lowest Health ally heals for <TFTCurveTable row="PercentDamageAllyHeal" format="p" column="4"/> of damage dealt by Prodigies' abilties.`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Set_19/Traits/Prodigy/Trait/GA_19_Prodigy_AllyHeal)
+- 1: PkgImport(pkg=1 -> /Set_19/Traits/Prodigy/Trait/GE_19_Prodigy_GrantAllyHealAbility)
+- 2: PkgImport(pkg=0 -> /Set_19/Traits/Prodigy/Trait/GE_19_Prodigy_NonTrait)
+- 3: PkgImport(pkg=3 -> /Set_19/Traits/Prodigy/Trait/GE_19_Prodigy_Trait)
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: TFTAbilityDataComponent <- /Script/TFTAbility
+- 6: TFTCalcDataComponent <- /Script/TFTAbility
+- 7: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 8: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 9: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 10: TFTCommentDataComponent <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 16: TFTAddAlliesWithoutTraitRule <- /Script/TFTTarget
+- 17: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 18: TFTAddOwnArmyTargetRule <- /Script/TFTTarget
+- 19: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 22: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 23: TFTTraitData <- /Script/TFTTrait
+- 24: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 25: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 26: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 27: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 28: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 29: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 30: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 31: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 32: PkgImport(pkg=1 -> /Set_19/Traits/Prodigy/Trait/GE_19_Prodigy_GrantAllyHealAbility)
+- 33: PkgImport(pkg=1 -> /Set_19/Traits/Prodigy/Trait/GE_19_Prodigy_GrantAllyHealAbility)
+- 34: PkgImport(pkg=0 -> /Set_19/Traits/Prodigy/Trait/GE_19_Prodigy_NonTrait)
+- 35: PkgImport(pkg=3 -> /Set_19/Traits/Prodigy/Trait/GE_19_Prodigy_Trait)
+- 36: /Script/GameplayTags
+- 37: /Script/RGIChronoRuntime
+- 38: /Script/TFTAbility
+- 39: /Script/TFTDamage
+- 40: /Script/TFTData
+- 41: /Script/TFTMusic
+- 42: /Script/TFTTarget
+- 43: /Script/TFTTooltip
+- 44: /Script/TFTTrait
+- 45: /Script/TFTView
+- 46: Null
+- 47: Null
+- 48: Null
+- 49: Null
+- 50: GameplayTag <- /Script/GameplayTags
+- 51: PkgImport(pkg=1 -> /Set_19/Traits/Prodigy/Trait/GE_19_Prodigy_GrantAllyHealAbility)
+- 52: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: Default__TFTAddAlliesWithoutTraitRule <- /Script/TFTTarget
+- 54: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 55: Default__TFTAddOwnArmyTargetRule <- /Script/TFTTarget
+- 56: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 58: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 59: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 61: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 66: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: Default__TFTTraitData <- /Script/TFTTrait
+- 72: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 73: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 75: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 76: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 77: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 78: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

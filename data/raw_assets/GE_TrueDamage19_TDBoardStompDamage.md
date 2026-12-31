@@ -1,0 +1,27 @@
+# GE_TrueDamage19_TDBoardStompDamage
+
+## Exports
+- 0: GE_TrueDamage19_TDBoardStompDamage_C (104 bytes)
+  - hex: `140100000000fcffffff000000000000000000000000000000000000000000008400feffffff0400000000000000000000000000000000000000050000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__GE_TrueDamage19_TDBoardStompDamage_C (23 bytes)
+  - hex: `1f02830201030101000000010000000300000000000000`
+- 2: TFTDamageEffectComponent (187 bytes)
+  - hex: `000301000000000b01000000800702800b0100070000803f0005faffffff06000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003010000000000030300000000000000000302000000000000000003010000000000000000000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: Object <- /Script/CoreUObject
+- 2: BlueprintGeneratedClass <- /Script/Engine
+- 3: TFTGameplayEffect <- /Script/TFTAbility
+- 4: TFTDamageEffectComponent <- /Script/TFTDamage
+- 5: PkgImport(pkg=0 -> /Set_19/Traits/TrueDamage/Trait/PrismaticTrait/CT_TrueDamage19_PrismaticTrait)
+- 6: /Script/CoreUObject
+- 7: /Script/Engine
+- 8: /Script/GameplayTags
+- 9: /Script/TFTAbility
+- 10: /Script/TFTDamage
+- 11: Null
+- 12: GameplayTag <- /Script/GameplayTags
+- 13: Default__TFTDamageEffectComponent <- /Script/TFTDamage
+- 14: Default__TFTGameplayEffect <- /Script/TFTAbility

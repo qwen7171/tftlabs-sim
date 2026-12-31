@@ -1,0 +1,114 @@
+# DA_Heartsteel19_Selector1
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (190 bytes)
+  - hex: `0003000000000001000000002100000042464130324642413443444646444244384643334146393535323645304234300085000000557365206f6e2061204865617274737465656c206368616d70696f6e20746f206d616b65207468656d20796f7572204269617320616e6420696d70726f7665207468656972204162696c6974792e0d0a0d0a7b53657431392e54726169742e4865617274737465656c2e53656c65637465642e53656c656374656431546f6f6c7469707d0000000000`
+  - ascii: `BFA02FBA4CDFFDBD8FC3AF95526E0B40`, `Use on a Heartsteel champion to make them your Bias and improve their Ability.`, `{Set19.Trait.Heartsteel.Selected.Selected1Tooltip}`
+- 5: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 6: TFTGameplayAbilityRef (296 bytes)
+  - hex: `0004010300000000000000000d00000000000000000000000100000004000000dcfffffffb0e72be8292f14587efdb1fb522201d1a000000000000000b0000000000fbffffffa5b21342e5a5f04ca9154733285a25d80c000000000000000f0000000000dcffffff09d793cd181ddc49b687eff345dcfcf80f000000000000000b0000000000dcffffff40360dbf36b535409cc5cbb689301cb014000000000000000b0000000000340000000009000316000000000000000400000000000000100000000000000000000000000318000000000000000003170000000000000004000000fb0e72be8292f14587efdb1fb522201da5b21342e5a5f04ca9154733285a25d809d793cd181ddc49b687eff345dcfcf840360dbf36b535409cc5cbb689301cb000000000`
+  - ascii: `G3(Z%`, `G3(Z%`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000301000000000000000e000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003050000000000000019000000000000000000000000000000`
+- 9: IdentifierComponent (39 bytes)
+  - hex: `00031d00000054465431395f4865617274737465656c31395f53656c6563746f72310000000000`
+  - ascii: `TFT19_Heartsteel19_Selector1`
+- 10: DA_Heartsteel19_Selector1 (275 bytes)
+  - hex: `02048402011a01020105010300000011000000000000001200000000000000130000000000000004000000000901000000120000000200031b000000000000000200000000000000080000000000000000000000000901000000100000000200031b0000000000000006000000000000000a0000000000000000000000000901000000110000000200031b000000000000000300000000000000090000000000000000000000000901000000170000000200031b0000000000000007000000000000000b000000000000000000000005000000130000000a0000000f000000090000001400000006000000160000000e00000002000000040000000c0000000d00000015000000010000000300000000000000`
+- 11: ItemEffectsComponent (6 bytes)
+  - hex: `030100000000`
+- 12: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (74 bytes)
+  - hex: `0003000000000001000000002100000038443538323138313441343446363641324131393246384438374637343336460011000000426961732053656c6563746f722023310000000000`
+  - ascii: `8D5821814A44F66A2A192F8D87F7436F`, `Bias Selector #1`
+- 15: TFTRemoveBenchUnitsTargetRule (6 bytes)
+  - hex: `010100000000`
+- 16: TFTRemoveIfHasTagTargetRule (16 bytes)
+  - hex: `00030003150000000000000000000000`
+- 17: TFTRemoveIfNotHasTraitTargetRule (10 bytes)
+  - hex: `0003c6ffffff00000000`
+- 18: RichTextCurveTableComponent (6 bytes)
+  - hex: `030100000000`
+- 19: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 20: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 21: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 22: TR_Remove_ALLUnitsIfPhaseIs_C (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_ALLUnitsIfPhaseIs)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayEffect <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTRemoveBenchUnitsTargetRule <- /Script/TFTTarget
+- 19: TFTRemoveIfHasTagTargetRule <- /Script/TFTTarget
+- 20: TFTRemoveIfNotHasTraitTargetRule <- /Script/TFTTarget
+- 21: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 22: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 23: /Script/GameplayTags
+- 24: /Script/TFTAbility
+- 25: /Script/TFTDamage
+- 26: /Script/TFTData
+- 27: /Script/TFTDrag
+- 28: /Script/TFTItem
+- 29: /Script/TFTShop
+- 30: /Script/TFTTarget
+- 31: /Script/TFTTooltip
+- 32: /Script/TFTView
+- 33: Null
+- 34: Null
+- 35: GameplayTag <- /Script/GameplayTags
+- 36: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 43: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: Default__TFTItemData <- /Script/TFTItem
+- 46: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTRemoveBenchUnitsTargetRule <- /Script/TFTTarget
+- 51: Default__TFTRemoveIfHasTagTargetRule <- /Script/TFTTarget
+- 52: Default__TFTRemoveIfNotHasTraitTargetRule <- /Script/TFTTarget
+- 53: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: PkgImport(pkg=0 -> /Set_19/Traits/Heartsteel/Trait/DA_Heartsteel19)
+- 58: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_ALLUnitsIfPhaseIs)

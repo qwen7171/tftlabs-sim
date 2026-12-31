@@ -1,0 +1,54 @@
+# DA_Seraphine19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (126 bytes)
+  - hex: `00030000000000010000000021000000313839443846363034344235363432333843463436443844333237464341414100450000005265726f6c6c203c54465443757276655461626c6520726f773d225265726f6c6c73222f3e2074696d6573206265666f72652053746167652032204361726f7573656c2e0000000000`
+  - ascii: `189D8F6044B564238CF46D8D327FCAAA`, `Reroll <TFTCurveTable row="Rerolls"/> times before Stage 2 Carousel.`
+- 2: TFTGameplayAbilityRef (224 bytes)
+  - hex: `00040103020000000000000005000000000000000000000001000000030000000000000012daf4f2ea96624aa4d51903bf032e040700000000000000030000000000000000000dfa6870a2ee15489194893926a26b980600000000000000030000000000f9fffffff73a12263db6aa4aa3c2db1aa1a317c609000000000000000d00000000001e0000000007020000000400000001000000000000000400000000000000000000000300000012daf4f2ea96624aa4d51903bf032e040dfa6870a2ee15489194893926a26b98f73a12263db6aa4aa3c2db1aa1a317c600000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Seraphine19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (159 bytes)
+  - hex: `0005010300050000803f0005f5ffffff08000000000000000005020000000200000003000000000000000001000000002b00000044415f536572617068696e6531395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e00380000007b56616c75657d2f7b526571756972656456616c75657d207265726f6c6c73206265666f72652053746167652032204361726f7573656c0000000000`
+  - ascii: `DA_Seraphine19_Unlock_MilestoneDescription`, `{Value}/{RequiredValue} rerolls before Stage 2 Carousel`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 10: PkgImport(pkg=0 -> /Set_19/Champions/Seraphine/Unlock/CT_Seraphine19_UnlockCurve)
+- 11: /Script/TFTAbility
+- 12: /Script/TFTData
+- 13: /Script/TFTQuest
+- 14: /Script/TFTTooltip
+- 15: /Script/TFTView
+- 16: Null
+- 17: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 18: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 19: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 20: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTQuestData <- /Script/TFTQuest
+- 24: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

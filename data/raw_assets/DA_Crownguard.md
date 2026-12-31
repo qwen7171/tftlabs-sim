@@ -1,0 +1,102 @@
+# DA_Crownguard
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: DA_Crownguard:TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (329 bytes)
+  - hex: `0003000000000001000000002100000034374137433037463430313242443337334342373144393537393145414444300010010000436f6d6261742073746172743a204761696e2061203c54465443757276655461626c6520726f773d224d61784865616c7468536869656c6450657263656e74222f3e25206d6178204865616c746820536869656c6420666f72203c54465443757276655461626c6520726f773d22536869656c644475726174696f6e222f3e207365636f6e64732e0d0a0d0a416c6c206865616c696e6720616e6420736869656c64696e67206170706c69656420746f2074686520686f6c64657220697320696e63726561736564206279203c54465443757276655461626c6520726f773d224865616c696e67536869656c64696e674d756c7469706c6965722220666f726d61743d2270657263656e74222f3e2e0000000000`
+  - ascii: `47A7C07F4012BD373CB71D95791EADD0`, `Combat start: Gain a <TFTCurveTable row="MaxHealthShieldPercent"/>% max Health Shield for <TFTCurveTable row="ShieldDuration"/> seconds.`, `All healing and shielding applied to the holder is increased by <TFTCurveTable row="HealingShieldingMultiplier" format="percent"/>.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (148 bytes)
+  - hex: `000503000000000000000e00000000000000000000000100000002000000feffffffa6a79c6de2c1174399383b2072cf175a09000000000000000f0000000000feffffff4a8471e70b2f4142a040532c278269d308000000000000000f00000000002a0000000005050000000000000010000000000000000000000004000000000000000f000000000000000000000000000000`
+  - ascii: `8; r`, `@S,'`
+- 8: IconComponent (26 bytes)
+  - hex: `0003070000000000000014000000000000000000000000000000`
+- 9: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f43726f776e6775617264000003110000000000000000000000`
+  - ascii: `DA_Crownguard`
+- 10: DA_Crownguard (166 bytes)
+  - hex: `020201020102031a01020105020000001300000000000000120000000000000001000000000501000000000000000c000000000000000000000000000000000000000b000000000000000000000006000000000000000d000000000000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (257 bytes)
+  - hex: `00030000000000010000000021000000454236343845363934434330414441414541393943374143333046394342353600c80000003c54465443757276655461626c6520726f773d224865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224162696c697479506f776572222069636f6e3d2269636f6e2e41502220747970653d22737461742220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d2241726d6f72222069636f6e3d2269636f6e2e41726d6f722220747970653d2273746174222f3e0000000000`
+  - ascii: `EB648E694CC0ADAAEA99C7AC30F9CB56`, `<TFTCurveTable row="Health" icon="icon.Health" type="stat"/> <TFTCurveTable row="AbilityPower" icon="icon.AP" type="stat" format="percent"/> <TFTCurveTable row="Armor" icon="icon.Armor" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (68 bytes)
+  - hex: `000300000000000100000000210000004141303943463031344533373239453131393332384442444433383632453638000b00000043726f776e67756172640000000000`
+  - ascii: `AA09CF014E3729E119328DBDD3862E68`, `Crownguard`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `000302000000000000000a000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Crownguard/AppliedOverrideAssets/GE_Crownguard)
+- 1: GameplayEffect <- /Script/GameplayAbilities
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/Crownguard/AppliedOverrideAssets/GE_Crownguard)
+- 22: Null
+- 23: /Script/GameplayAbilities
+- 24: /Script/GameplayTags
+- 25: /Script/TFTAbility
+- 26: /Script/TFTDamage
+- 27: /Script/TFTData
+- 28: /Script/TFTDrag
+- 29: /Script/TFTItem
+- 30: /Script/TFTShop
+- 31: /Script/TFTTarget
+- 32: /Script/TFTTooltip
+- 33: /Script/TFTView
+- 34: GameplayTag <- /Script/GameplayTags
+- 35: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 37: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 43: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: Default__TFTItemData <- /Script/TFTItem
+- 46: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

@@ -1,0 +1,111 @@
+# CD_Briar19_Attack
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e6ffffff00000000`
+- 1: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e5ffffff00000000`
+- 2: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e7ffffff00000000`
+- 3: CD_Briar19_Attack (59 bytes)
+  - hex: `010204030500000000050000000001000000110000000000000089882840010000008005010100000000051100000000000000ffffffff00000000`
+- 4: root (31 bytes)
+  - hex: `01020103010000008007010600000016000000010000001600000000000000`
+- 5: AttackGroup (59 bytes)
+  - hex: `000401030003010000000005200000000102000000800701070000000b000000800701090000000a000000020000000b0000000a00000000000000`
+- 6: Empowered (78 bytes)
+  - hex: `000900030100000000051f0000000101000000800701080000000c0000000400000022000000210000001d0000001c000000050000000e0000000d000000100000000f0000000c00000000000000`
+- 7: EmpoweredSequence (53 bytes)
+  - hex: `0002010500030100000000052300000001030000001700000018000000190000000300000011000000120000001300000000000000`
+- 8: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000052400000001020000001b0000001a00000002000000140000001500000000000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 16: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 17: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 18: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 19: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 20: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 21: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 22: TFTChronoModuleAnimation (111 bytes)
+  - hex: `01020202020203041d0203040103898828400100030100000000000000090000000000000000000000020000008007040f00000000000000397ef83e8007041b000000000000009ed3863f0100000080090a01000000cdcccc3d0180050201800702010000803f1100000000000000`
+- 23: TFTChronoModuleAnimation (102 bytes)
+  - hex: `01020202020203021a020302030401038988284001000302000000000000000a0000000000000000000000020000008007040f00000000000000397ef83e8007041b000000000000009ed3863f010000000180050201800702010000803f1200000000000000`
+- 24: TFTChronoModuleAnimation (102 bytes)
+  - hex: `01020202020203021a020302030401031111314001000304000000000000000c0000000000000000000000020000008007040f000000000000009889023f8007041b0000000000000044a78d3f020000000180050201800702010000803f1300000000000000`
+- 25: TFTChronoModuleAnimation (117 bytes)
+  - hex: `01020202020203041902030203040103cdcccc3f01000303000000000000000b0000000000000000000000020000008007041600000000000000016ca83e8007041b000000000000000ad7233f0100000080090a02000000cdcccc3d010000000180050201800702019bcb7f3f1500000000000000`
+- 26: TFTChronoModuleAnimation (111 bytes)
+  - hex: `01020202020203041d0203040103cdcccc3f0100030000000000000000080000000000000000000000020000008007041600000000000000016ca83e8007041b000000000000000ad7233f0100000080090a03000000cdcccc3d0180050201800702010000803f1400000000000000`
+- 27: TFTChronoModuleSubmeshVisibility (52 bytes)
+  - hex: `02020c020704010302000000120000000000000014000000000000000300000080050201800702010000803f0f00000000000000`
+- 28: TFTChronoModuleSubmeshVisibility (61 bytes)
+  - hex: `82040b020704010302030000001a000000000000000e0000000000000013000000000000000200000080050201800702010000803f1000000000000000`
+- 29: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003050000000000000010000000000000000000000000000000`
+- 30: TFTChronoTagCondition (20 bytes)
+  - hex: `00030003010000000d0000000000000000000000`
+- 31: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 32: TFTNiagaraChronoModule (76 bytes)
+  - hex: `080203020702070401030002070706000000000000001700000000000000000000000101010003010205031500000000000000010100000080050201800702010d44253f0d00000000000000`
+- 33: TFTNiagaraChronoModule (65 bytes)
+  - hex: `080203020f0401030003070000000000000018000000000000000000000000030102050319000000000000000180050201800702010d44253f0e00000000000000`
+- 34: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+- 35: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: ChronoGroup <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 11: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 12: TFTChronoTagCondition <- /Script/TFTChrono
+- 13: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 14: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 15: TFTSequenceCondition <- /Script/TFTChrono
+- 16: /Script/Engine
+- 17: /Script/GameplayTags
+- 18: /Script/RGIChronoRuntime
+- 19: /Script/TFTChrono
+- 20: Null
+- 21: Null
+- 22: Null
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: PkgImport(pkg=1 -> /Set_19/Champions/Briar/Audio/A_sfx_Briar19_Attack_Cast_Cue)
+- 25: PkgImport(pkg=0 -> /Set_19/Champions/Briar/Audio/A_sfx_Briar19_Attack_Frenzy_Cast_Cue)
+- 26: PkgImport(pkg=2 -> /Set_19/Champions/Briar/Audio/A_sfx_Briar19_Attack_Shackle_Cast_Cue)
+- 27: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 28: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 29: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 30: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 31: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 32: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 33: Default__TFTSequenceCondition <- /Script/TFTChrono

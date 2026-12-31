@@ -1,0 +1,120 @@
+# DA_Bodyguard19_Emblem
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddCarouselUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: EmblemSelf_ResistConversion (6 bytes)
+  - hex: `030100000000`
+- 3: CalcComponent (726 bytes)
+  - hex: `0005040000008009020007100000004475726162696c69747943616c633100010000000a00000000000000fafffffffaffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000a00000000000000fafffffffaffffff800b010007000080bf0005e7ffffff0c000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000fafffffffaffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000fafffffffaffffff800b0100070000803f0005e7ffffff0b000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301030000000000000006000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`, `AttackSpeedCalc1`, `AttackSpeedCalc1`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (315 bytes)
+  - hex: `000300000000000100000000210000003839354646383531343930344439463033373435453139454244343136304439000201000054686520686f6c646572206761696e732074686520426f647967756172642074726169742e0d0a0d0a4761696e2041747461636b2044616d61676520657175616c20746f203c54465443757276655461626c6520726f773d22526573697374436f6e76657273696f6e526174696f2220666f726d61743d2270657263656e74222f3e206f6620746f74616c2041726d6f7220616e64204162696c69747920506f77657220657175616c20746f203c54465443757276655461626c6520726f773d22526573697374436f6e76657273696f6e526174696f2220666f726d61743d2270657263656e74222f3e206f6620746f74616c204d61676963205265736973742e0000000000`
+  - ascii: `895FF8514904D9F03745E19EBD4160D9`, `The holder gains the Bodyguard trait.`, `Gain Attack Damage equal to <TFTCurveTable row="ResistConversionRatio" format="percent"/> of total Armor and Ability Power equal to <TFTCurveTable row="ResistConversionRatio" format="percent"/> of total Magic Resist.`
+- 7: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000011000000000000000000000000000000`
+- 9: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f426f6479677561726431395f456d626c656d0000030d0000000000000000000000`
+  - ascii: `DA_Bodyguard19_Emblem`
+- 10: DA_Bodyguard19_Emblem (199 bytes)
+  - hex: `0206051a01020105030000000e000000000000000f000000000000001000000000000000010000000009020000001000000002000000020003120000000000000004000000000000000700000000000000000000000100000000050100000000000000090000000000000000000000000000000000000008000000000000000000000007000000110000000a0000000f000000090000001200000008000000140000000e00000004000000060000000c0000000d00000013000000010000000500000000000000`
+- 11: ItemEffectsComponent (40 bytes)
+  - hex: `000302000000800704ffffffff0100000015000000800704feffffff010000000300000000000000`
+- 12: StatLineComponent (181 bytes)
+  - hex: `000300000000000100000000210000003338333035353245343439304432324645304630344142363335454632303438007c0000003c54465443757276655461626c6520726f773d22456d626c656d41726d6f72222069636f6e3d2269636f6e2e41726d6f722220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22456d626c656d4d52222069636f6e3d2269636f6e2e4d522220747970653d2273746174222f3e0000000000`
+  - ascii: `3830552E4490D22FE0F04AB635EF2048`, `<TFTCurveTable row="EmblemArmor" icon="icon.Armor" type="stat"/> <TFTCurveTable row="EmblemMR" icon="icon.MR" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (74 bytes)
+  - hex: `0003000000000001000000002100000035324639353843383439363142303433303841313230413946344239423031390011000000426f6479677561726420456d626c656d0000000000`
+  - ascii: `52F958C84961B04308A120A9F4B9B019`, `Bodyguard Emblem`
+- 15: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `0003beffffff00000000`
+- 16: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000006000000000000000000000000000000`
+- 17: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 20: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=4 -> /Set_19/Traits/Bodyguard/Emblem/GE_Bodyguard19_Emblem)
+- 1: PkgImport(pkg=3 -> /Set_19/Traits/Bodyguard/Emblem/GE_Bodyguard19_Emblem_ResistConversion)
+- 2: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTCalculationAttributes <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTDragDataComponent <- /Script/TFTDrag
+- 14: TFTItemData <- /Script/TFTItem
+- 15: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 16: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 17: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 18: TFTShopDataComponent <- /Script/TFTShop
+- 19: TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 20: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 21: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 22: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 23: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 24: PkgImport(pkg=0 -> /Set_19/Traits/Bodyguard/Emblem/CT_Bodyguard19_Emblem)
+- 25: PkgImport(pkg=4 -> /Set_19/Traits/Bodyguard/Emblem/GE_Bodyguard19_Emblem)
+- 26: PkgImport(pkg=3 -> /Set_19/Traits/Bodyguard/Emblem/GE_Bodyguard19_Emblem_ResistConversion)
+- 27: /Script/GameplayAbilities
+- 28: /Script/GameplayTags
+- 29: /Script/TFTAbility
+- 30: /Script/TFTDamage
+- 31: /Script/TFTData
+- 32: /Script/TFTDrag
+- 33: /Script/TFTItem
+- 34: /Script/TFTShop
+- 35: /Script/TFTTarget
+- 36: /Script/TFTTooltip
+- 37: /Script/TFTView
+- 38: Null
+- 39: Null
+- 40: Null
+- 41: Null
+- 42: Null
+- 43: GameplayAttribute <- /Script/GameplayAbilities
+- 44: GameplayTag <- /Script/GameplayTags
+- 45: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: Default__TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 47: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 48: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: Default__TFTItemData <- /Script/TFTItem
+- 56: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 60: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 61: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 63: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 64: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 65: PkgImport(pkg=2 -> /Set_19/Traits/Bodyguard/Trait/DA_Bodyguard19)
+- 66: PkgImport(pkg=4 -> /Set_19/Traits/Bodyguard/Emblem/GE_Bodyguard19_Emblem)
+- 67: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)

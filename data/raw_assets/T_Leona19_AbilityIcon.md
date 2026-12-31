@@ -1,0 +1,11 @@
+# T_Leona19_AbilityIcon
+
+## Exports
+- 0: T_Leona19_AbilityIcon (2977 bytes)
+  - hex(head): `0404090340000000400000001a2342fa98626540a7030f0298cbf7342b000000000500050001000000010000000100000000000000640b000000000000000000000000000000000000000000004000000040000000010000000800000050465f445854310000000000070000000000000008de072802020309f4ffa7ee2a2a292dfffff0ff70c08002f8ff8dff5f7bea88adffc5a25658f0e047ab2720575f5e7c0718051057d6f6a625100308bef8f880271804102b092535282003085e78e0c023100308ffffffff03102308aaaaaaaa03102308aaaaaaaa03102408aaaaaaaa06182208ffffefef03102308aaaaaaaae7e507202d2dadadedffa3c40b2e2b`
+  - ascii: `PF_DXT1`, `**)-`, `' W_^|`, `%5( `, `~xp``, `UUWT( `, `Iy_#`, `H %%5`, `G8\p`, `'aH(UUW\`, `H' U`, `pX\V% `, `_^\\#`, `@V\xx`, `F@% u`, `%8% U`, `$0_XX^`, `X" TTVV#`, `Hixp`, `ieHW~`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

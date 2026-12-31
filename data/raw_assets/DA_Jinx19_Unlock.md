@@ -1,0 +1,59 @@
+# DA_Jinx19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (189 bytes)
+  - hex: `00030000000000010000000021000000303943324633323634333536443946393641423144384246334546354238393000840000003c54465443757276655461626c6520726f773d224e756d4974656d73222f3e206974656d73206f6e20616e203c696d672069643d2249636f6e2e496f6e6963537061726b222f3e20496f6e696320537061726b206f72203c696d672069643d2249636f6e2e4869746d616b6572222f3e204869746d616b6572206368616d70696f6e2e0000000000`
+  - ascii: `09C2F3264356D9F96AB1D8BF3EF5B890`, `<TFTCurveTable row="NumItems"/> items on an <img id="Icon.IonicSpark"/> Ionic Spark or <img id="Icon.Hitmaker"/> Hitmaker champion.`
+- 2: TFTGameplayAbilityRef (310 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000004000000ebffffff4bc34b8077686a49ab9bd6ddd828bf3d0b000000000000000b0000000000f6ffffff42271b6e3a6dca4e8f4c84737510d3fb0d000000000000000d010100000000f9ffffff7622235d64faaf4dafc4b854e0e504c20c000000000000000d00000000000000000096b6f6b5bf272445a63bd53fbc1b681d0a00000000000000030000000000510000008009080005f4ffffff0b0000000000000002000000030000000000000007000000000000000000000002000000000000000600000000000000000000000100000000000000080000000000000000000000030000004bc34b8077686a49ab9bd6ddd828bf3d42271b6e3a6dca4e8f4c84737510d3fb7622235d64faaf4dafc4b854e0e504c200000000`
+  - ascii: `whjI`, `v"#]d`, `whjI`, `v"#]d`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Jinx19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (167 bytes)
+  - hex: `0005010300050000803f0005f4ffffff0b000000000000000005020000000200000003000000000000000001000000002600000044415f4a696e7831395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e00450000007b56616c75657d2f7b526571756972656456616c75657d206974656d73206f6e20616e20496f6e696320537061726b206f72204869746d616b6572204368616d70696f6e0000000000`
+  - ascii: `DA_Jinx19_Unlock_MilestoneDescription`, `{Value}/{RequiredValue} items on an Ionic Spark or Hitmaker Champion`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTTraitData <- /Script/TFTTrait
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/Jinx/CT_Jinx19_UnlockCurve)
+- 12: /Script/Engine
+- 13: /Script/TFTAbility
+- 14: /Script/TFTData
+- 15: /Script/TFTQuest
+- 16: /Script/TFTTooltip
+- 17: /Script/TFTTrait
+- 18: /Script/TFTView
+- 19: Null
+- 20: CurveTableRowHandle <- /Script/Engine
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

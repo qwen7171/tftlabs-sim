@@ -1,0 +1,58 @@
+# CD_GoldenGamble_Heads
+
+## Exports
+- 0: CD_GoldenGamble_Heads (56 bytes)
+  - hex: `0102040302000000000500000000010000000100000000000000cdcccc3f0100000080050101000000800502010000000000000000000000`
+- 1: root (31 bytes)
+  - hex: `01020103010000008007010300000008000000010000000800000000000000`
+- 2: ChronoGroup (61 bytes)
+  - hex: `0002010500030100000000050d0000000104000000090000000e0000000b0000000a000000040000000400000005000000060000000700000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: EventChronoModule (38 bytes)
+  - hex: `0a02040401030200000000000000800702010000703f800702010000803f0400000000000000`
+- 9: RGIChronoAudioModule (68 bytes)
+  - hex: `02020502010203020602070401030003010000000005ecffffff00000000000300030200225da03f0300000080070201562e5e3e800702010000803f0700000000000000`
+  - ascii: `V.^>`
+- 10: RGIChronoAudioModule (64 bytes)
+  - hex: `02020502010203020602070401030003010000000005ebffffff00000000000300030200cdcccc3f0200000080050201800702010000803f0600000000000000`
+- 11: TFTChronoScreenSpaceTransform (10 bytes)
+  - hex: `01030000484300000000`
+- 12: TFTLocallyOwnedCondition (6 bytes)
+  - hex: `010100000000`
+- 13: TFTNiagaraChronoModule (75 bytes)
+  - hex: `08020302070207040103000300000000000000000300000000000000000000000003010205050400000000000000010c0000000100000080050201800702010000803f0500000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoScreenSpaceTransform <- /Script/TFTChrono
+- 10: TFTLocallyOwnedCondition <- /Script/TFTChrono
+- 11: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: Null
+- 14: Null
+- 15: /Script/RGIChronoAudioRuntime
+- 16: /Script/RGIChronoRuntime
+- 17: /Script/TFTChrono
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: PkgImport(pkg=0 -> /Item_Shared/Augment/GoldenGamble/Audio/A_sfx_CoinFlip_Heads_CoinsExplo_Cue)
+- 20: PkgImport(pkg=1 -> /Item_Shared/Augment/GoldenGamble/Audio/A_sfx_CoinFlip_Heads_Cue)
+- 21: Default__TFTChronoScreenSpaceTransform <- /Script/TFTChrono
+- 22: Default__TFTLocallyOwnedCondition <- /Script/TFTChrono
+- 23: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

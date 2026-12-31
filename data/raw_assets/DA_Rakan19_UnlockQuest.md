@@ -1,0 +1,57 @@
+# DA_Rakan19_UnlockQuest
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (120 bytes)
+  - hex: `000300000000000100000000210000004241323735434644344141363445353034423932413738354639354536364433003f00000057696e203c54465443757276655461626c6520726f773d2253747265616b222f3e20636f6d6261747320696e206120726f77206174204c6576656c20382b0000000000`
+  - ascii: `BA275CFD4AA64E504B92A785F95E66D3`, `Win <TFTCurveTable row="Streak"/> combats in a row at Level 8+`
+- 2: TFTGameplayAbilityRef (269 bytes)
+  - hex: `0004010302000000000000000600000000000000000000000100000004000000edffffff02705e68eed1584d98c5b3961933df4a09000000000000000b0000000000f9ffffff737dc0af765f794baa0e46de551ba5280a000000000000000d0000000000000000001d276d3565189c40bdbe3110dd31ec160700000000000000030000000000000000001ab61fd0c7643f49b9c37f36b7244e080300000000000000010000000000290000008009080005f5ffffff08000000000000000100000000000000050000000000000000000000080000000300000002705e68eed1584d98c5b3961933df4a737dc0af765f794baa0e46de551ba5281d276d3565189c40bdbe3110dd31ec1600000000`
+  - ascii: `v_yK`, `'m5e`, `v_yK`, `'m5e`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Rakan19_UnlockQuest (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (119 bytes)
+  - hex: `0005010300050000803f0005f5ffffff080000000000000001030000000000010000000021000000413832384134344134414333453242393941373135383835304632453838323100260000007b56616c75657d2f7b526571756972656456616c75657d2057696e7320696e206120726f770000000000`
+  - ascii: `A828A44A4AC3E2B99A7158850F2E8821`, `{Value}/{RequiredValue} Wins in a row`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 10: PkgImport(pkg=0 -> /Set_19/Champions/Rakan/CT_Rakan19_Unlock)
+- 11: /Script/Engine
+- 12: /Script/TFTAbility
+- 13: /Script/TFTData
+- 14: /Script/TFTQuest
+- 15: /Script/TFTTooltip
+- 16: /Script/TFTView
+- 17: Null
+- 18: CurveTableRowHandle <- /Script/Engine
+- 19: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 20: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 22: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 24: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: Default__TFTQuestData <- /Script/TFTQuest
+- 26: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

@@ -1,0 +1,59 @@
+# DA_BaronNashor19_Unlock_CollectInstruments
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (131 bytes)
+  - hex: `000300000000000100000000210000003145384637454331343441324444414439423439323542344542364433343633004a000000436f6c6c65637420616c6c203c54465443757276655461626c6520726f773d224e756d506965636573222f3e206d656d62657273206f66204261726f6e277320656e73656d626c652e0000000000`
+  - ascii: `1E8F7EC144A2DDAD9B4925B4EB6D3463`, `Collect all <TFTCurveTable row="NumPieces"/> members of Baron's ensemble.`
+- 2: TFTGameplayAbilityRef (341 bytes)
+  - hex: `0004010308000000000000001200000000000000000000000100000003000000fbffffff88bbf73cbdea964c991209023351a67d14000000000000000d010100000000f7ffffff758c9f896f738c4eafe495a62e8f154115000000000000000d0000000000fcffffff4f253acf2681f84d857de1018add5d3b09000000000000000d00000000009200000000070500000000000000000000000c000000000000000000000005000000000000000e000000000000000000000006000000000000000f0000000000000000000000070000000000000010000000000000000000000001000000000000000d0000000000000000000000040000000000000011000000000000000000000002000000000000000b00000000000000000000000300000088bbf73cbdea964c991209023351a67d758c9f896f738c4eafe495a62e8f15414f253acf2681f84d857de1018add5d3b00000000`
+  - ascii: `AO%:`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_BaronNashor19_Unlock_CollectInstruments (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (157 bytes)
+  - hex: `0005010300050000803f0005f3ffffff130000000000000000050500000001000000020000000300000004000000050000000000000000010000000021000000413130423033334334454637383533423731313644364138383544413243373500340000007b56616c75657d2f7b526571756972656456616c75657d206d656d62657273206f66204261726f6e277320656e73656d626c650000000000`
+  - ascii: `A10B033C4EF7853B7116D6A885DA2C75`, `{Value}/{RequiredValue} members of Baron's ensemble`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `000303000000000000000a000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTActorData <- /Script/TFTActor
+- 4: TFTChampionData <- /Script/TFTChampion
+- 5: TFTDescriptionDataComponent <- /Script/TFTData
+- 6: TFTIconDataComponent <- /Script/TFTData
+- 7: TFTNameDataComponent <- /Script/TFTData
+- 8: TFTQuestData <- /Script/TFTQuest
+- 9: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 10: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 11: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 12: PkgImport(pkg=0 -> /Set_19/Champions/BaronNashor/CT_BaronNashor19_UnlockCurve)
+- 13: /Script/TFTAbility
+- 14: /Script/TFTActor
+- 15: /Script/TFTChampion
+- 16: /Script/TFTData
+- 17: /Script/TFTQuest
+- 18: /Script/TFTTooltip
+- 19: /Script/TFTView
+- 20: Null
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

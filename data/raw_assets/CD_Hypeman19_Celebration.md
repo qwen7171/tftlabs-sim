@@ -1,0 +1,31 @@
+# CD_Hypeman19_Celebration
+
+## Exports
+- 0: CD_Hypeman19_Celebration (56 bytes)
+  - hex: `01020403020000000005000000000100000000000000000000006766e63f0100000080050101000000800502000000000000000000000000`
+- 1: root (30 bytes)
+  - hex: `020502000000050000000600000002000000040000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 4: RGIChronoAudioModule (48 bytes)
+  - hex: `02020b020e0401030003010000000005f3ffffff000000009399d93f800502018007020114c7713f0400000000000000`
+- 5: RGIChronoAudioModule (63 bytes)
+  - hex: `02020102010207020602070401030003010000000005f2ffffff0000000001cdcc4c3ecdcc4c3f010000008005020180070201398ee33e0300000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: Null
+- 8: /Script/RGIChronoAudioRuntime
+- 9: /Script/RGIChronoRuntime
+- 10: Null
+- 11: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 12: PkgImport(pkg=0 -> /Audio_Shared/SoundWaves/SFX/Traits/A_sfx_trait_activate_generic_Cue)
+- 13: PkgImport(pkg=1 -> /Set_19/Champions/Teemo/Champion/Chrono/Audio/A_sfx_Teemo19_Spell_Cast_Cue)

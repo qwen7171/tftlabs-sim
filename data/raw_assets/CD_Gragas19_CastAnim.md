@@ -1,0 +1,66 @@
+# CD_Gragas19_CastAnim
+
+## Exports
+- 0: CD_Gragas19_CastAnim (56 bytes)
+  - hex: `01020403020000000005000000000100000007000000000000001864333f0100000080050101000000800502070000000000000000000000`
+- 1: root (73 bytes)
+  - hex: `010701000000800701030000000400000005000000100000000e0000000d0000000b0000000c0000000600000009000000080000000700000006000000050000000400000000000000`
+- 2: VO (22 bytes)
+  - hex: `0205010000000f000000010000000a00000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 10: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d03000000090000000000000003800702014ddd7b3f800702014ddd7b3f0600000000000000`
+- 11: RGIChronoAudioModule (63 bytes)
+  - hex: `02020102010207020602070401030003010000000005e9ffffff00000000010000803f1864333f0400000080050201800702010000803f0500000000000000`
+- 12: TFTChronoModuleAnimation (70 bytes)
+  - hex: `010205021e02070401020503bcbbbb3e0003000000000000000003000000000000000000000002000000800502018007020147d1043f07000000010000000100000000000000`
+- 13: TFTChronoModuleAnimation (76 bytes)
+  - hex: `010285061c02070401020403020000003f0003010000000000000004000000000000000000000001010000008007020147d1043f800702010000803f08000000010000000200000000000000`
+- 14: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030500000000000000000301000000000511000000010380050201800502010a00000000000000`
+- 15: TFTNiagaraChronoModule (69 bytes)
+  - hex: `0802030206020804010300030200000000000000080000000000000000000000000301020405060000000000000001010180050201800702010ab71f3f0900000000000000`
+- 16: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 12: TFTProbabilityCondition <- /Script/TFTChrono
+- 13: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 14: /Script/GameplayTags
+- 15: /Script/RGIChronoAudioRuntime
+- 16: /Script/RGIChronoRuntime
+- 17: /Script/TFTAudio
+- 18: /Script/TFTChrono
+- 19: Null
+- 20: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 21: GameplayTag <- /Script/GameplayTags
+- 22: PkgImport(pkg=0 -> /Set_19/Champions/Gragas/Chronos/Audio/A_sfx_Gragas19_Spell_Drink_Cue)
+- 23: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 24: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 25: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 26: Default__TFTProbabilityCondition <- /Script/TFTChrono

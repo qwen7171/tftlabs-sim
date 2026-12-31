@@ -1,0 +1,94 @@
+# DA_CyberneticUplink_Gold
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000900000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddBenchUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: DA_CyberneticUplink_Gold (158 bytes)
+  - hex: `020806100102010500000000000000000a0000000000000000000000000307000000000000000200000006000000000000000500000000000000010000008011c00400000002000000030000000e0000000f000000ffffffff000000000100070000803f800503800301030000000c0000000d0000000b00000011000000050000000a000000070000000800000010000000010000000600000000000000`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (219 bytes)
+  - hex: `00030000000000010000000021000000374142443637333534433431364235353936354446373937463936413734393800a2000000596f7572206368616d70696f6e7320686f6c64696e6720616e206974656d206761696e203c54465443757276655461626c6520726f773d22485046726f6d476f6c64222f3e204865616c746820616e64203c54465443757276655461626c6520726f773d224d616e61526567656e46726f6d476f6c64222f3e204d616e6120526567656e2e204761696e20612054656172204f662054686520476f64646573732e0000000000`
+  - ascii: `7ABD67354C416B55965DF797F96A7498`, `Your champions holding an item gain <TFTCurveTable row="HPFromGold"/> Health and <TFTCurveTable row="ManaRegenFromGold"/> Mana Regen. Gain a Tear Of The Goddess.`
+- 8: TFTGameplayAbilityRef (282 bytes)
+  - hex: `0004010304000000000000000e00000000000000000000000100000005000000f6ffffff6b59d0aeda9d2d46bccf5eda722be37e0d000000000000000d010100000000f1ffffffeb518e1659cd25418cb19899d599229710000000000000000d0000000000dfffffff436325fd3c0f4147991f0dd9365f8ac211000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41200000000000000010000000000ccffffff3624ad98a7ac8d449573279b84e34cef14000000000000000a000000000033000000800b080100000002000000000000000c000000000000000000000003000000000000000b000000000000000000000080050301010000006b59d0aeda9d2d46bccf5eda722be37e00000000`
+- 9: TagsComponent (26 bytes)
+  - hex: `0003020000000800000000000000090000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003010000000000000013000000000000000000000000000000`
+- 11: IdentifierComponent (45 bytes)
+  - hex: `00051900000044415f43796265726e6574696355706c696e6b5f476f6c640000030f0000000000000000000000`
+  - ascii: `DA_CyberneticUplink_Gold`
+- 12: NameComponent (75 bytes)
+  - hex: `000300000000000100000000210000003331333438363732343131353538343545453838303542433638313133433336001200000043796265726e657469632055706c696e6b0000000000`
+  - ascii: `3134867241155845EE8805BC68113C36`, `Cybernetic Uplink`
+- 13: TFTRemoveIfNotHasItemsTargetRule (6 bytes)
+  - hex: `020100000000`
+- 14: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 15: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 16: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Augment/CyberneticUplink/GE_CyberneticUplink_Gold)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTData <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTLootData <- /Script/TFTLoot
+- 15: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 16: TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 17: TFTRemoveIfNotHasItemsTargetRule <- /Script/TFTTarget
+- 18: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: PkgImport(pkg=0 -> /Item_Shared/Augment/CyberneticUplink/GE_CyberneticUplink_Gold)
+- 21: Null
+- 22: /Script/Engine
+- 23: /Script/GameplayTags
+- 24: /Script/TFTAbility
+- 25: /Script/TFTAugment
+- 26: /Script/TFTDamage
+- 27: /Script/TFTData
+- 28: /Script/TFTLoot
+- 29: /Script/TFTTarget
+- 30: /Script/TFTTooltip
+- 31: Null
+- 32: CurveTableRowHandle <- /Script/Engine
+- 33: GameplayTag <- /Script/GameplayTags
+- 34: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 36: Default__TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 37: Default__TFTAugmentData <- /Script/TFTAugment
+- 38: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 43: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: Default__TFTRemoveIfNotHasItemsTargetRule <- /Script/TFTTarget
+- 48: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 49: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

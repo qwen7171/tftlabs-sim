@@ -1,0 +1,103 @@
+# DA_Minion_Scuttle19
+
+## Exports
+- 0: AbilityComponent (463 bytes)
+  - hex: `000201020103000500000000050000000007090000004c6576656c4d617800010000001b00000000000000f8fffffff8ffffff0000004000070c00000041747461636b537065656400010000000e00000000000000f3fffffff3ffffff0000803f00070a0000004865616c74684d617800010000001a00000000000000f3fffffff3ffffff00007a430007150000005465616d53697a65436f6e747269627574696f6e00010000002000000000000000f3fffffff3ffffff0000000000070d00000041747461636b44616d61676500010000000d00000000000000f3fffffff3ffffff0000803f0000000001000000000712000000426173696341747461636b44616d61676500010000001000000000000000f3fffffff3ffffff000b018007018005038003018013600000070000803f0005eaffffff0f0000000000000080030180070180050380030180070180050380030180070600070d00000041747461636b44616d61676500010000000d00000000000000f3fffffff3ffffff8005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030101000000ffffffff0300000008000000090000000a00000000000000`
+  - ascii: `LevelMax`, `AttackSpeed`, `HealthMax`, `TeamSizeContribution`, `AttackDamage`, `BasicAttackDamage`, `AttackDamage`
+- 1: RoleDataComponent (6 bytes)
+  - hex: `040100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: MeshComponent (94 bytes)
+  - hex: `0004010500000000000000000b000000000000000000000001000000000000000c000000000000000000000002000000000000001d00000000000000000000000003010000001c000000000000001c000000000000000000000000000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: CustomSpatialWidgetComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000001800000000000000000000000100000001000000feffffff3dfd9f848b5e4b428077073ff6ac1aff15000000000000000d00000000001600000000030300000000000000120000000000000000000000010000003dfd9f848b5e4b428077073ff6ac1aff00000000`
+- 8: TFTGameplayAbilityRef (170 bytes)
+  - hex: `000401030a000000000000001700000000000000000000000100000002000000feffffff66e043a43d1e434e8fa313d91309f75715000000000000000d0000000000feffffff312506059e8f3a4d96400104a4ee876d16000000000000000d00000000002a0000000005060000000000000014000000000000000000000009000000000000001300000000000000000000000100000066e043a43d1e434e8fa313d91309f75700000000`
+- 9: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003050000000000000019000000000000000000000000000000`
+- 10: TFTHealthBarDataComponent (38 bytes)
+  - hex: `04051100000000000000000000000000000000000000000000000000000000003e4000000000`
+- 11: IconComponent (26 bytes)
+  - hex: `000307000000000000001e000000000000000000000000000000`
+- 12: DA_Minion_Scuttle19 (72 bytes)
+  - hex: `000c010c0102010503000000020000000e0000000c0000001000000011000000060000000b0000000700000004000000130000000f00000012000000010000000500000000000000`
+- 13: NameComponent (70 bytes)
+  - hex: `000300000000000100000000210000003241364143373839343336463030453539363836443038413141454335453945000d00000053637574746c6520437261620000000000`
+  - ascii: `2A6AC789436F00E59686D08A1AEC5E9E`, `Scuttle Crab`
+- 14: NiagaraDataComponent (6 bytes)
+  - hex: `030100000000`
+- 15: SpellComponent (84 bytes)
+  - hex: `000508000000000000001f000000000000000000000000000000000100000000210000003832424545353442343743314246353743323542393341333945454646413237000700000044616e6365210000000000`
+  - ascii: `82BEE54B47C1BF57C25B93A39EEFFA27`, `Dance!`
+- 16: SpellDescriptionComponent (111 bytes)
+  - hex: `00030000000000010000000021000000413744434344303034443436373736324342443839463841373736353739363200360000003c4272696768743e506173736976653a3c2f3e2044616e636521204f6e2064656174682c2064726f70206578747261206c6f6f74210000000000`
+  - ascii: `A7DCCD004D467762CBD89F8A77657962`, `<Bright>Passive:</> Dance! On death, drop extra loot!`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipDataComponent (6 bytes)
+  - hex: `080100000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Encounters/ScuttleParty/GE_ScuttleParty_KeepFacingForward)
+- 1: ChronoDef <- /Script/RGIChronoRuntime
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTCustomSpatialWidgetDataComponent <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTLevelAttributes <- /Script/TFTActor
+- 8: TFTSpellDataComponent <- /Script/TFTChampion
+- 9: TFTSpellDescriptionDataComponent <- /Script/TFTChampion
+- 10: TFTCharacterDataComponent <- /Script/TFTCharacter
+- 11: TFTHealthBarDataComponent <- /Script/TFTCharacter
+- 12: TFTDamageAttributes <- /Script/TFTDamage
+- 13: TFTCommentDataComponent <- /Script/TFTData
+- 14: TFTIconDataComponent <- /Script/TFTData
+- 15: TFTNameDataComponent <- /Script/TFTData
+- 16: TFTDragDataComponent <- /Script/TFTDrag
+- 17: TFTMinionData <- /Script/TFTMinion
+- 18: TFTNiagaraDataComponent <- /Script/TFTNiagara
+- 19: TFTActorRoleDataComponent <- /Script/TFTRole
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: PkgImport(pkg=1 -> /Set_19/Minions/Minion_Scuttle19/CT_Minion_Scuttle19)
+- 22: PkgImport(pkg=0 -> /Set_19/Encounters/ScuttleParty/GE_ScuttleParty_KeepFacingForward)
+- 23: /Script/GameplayAbilities
+- 24: /Script/RGIChronoRuntime
+- 25: /Script/TFTAbility
+- 26: /Script/TFTActor
+- 27: /Script/TFTChampion
+- 28: /Script/TFTCharacter
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTDrag
+- 32: /Script/TFTMinion
+- 33: /Script/TFTNiagara
+- 34: /Script/TFTRole
+- 35: /Script/TFTTooltip
+- 36: Null
+- 37: Null
+- 38: GameplayAttribute <- /Script/GameplayAbilities
+- 39: AbilityComponent <- Default__TFTMinionData <- /Script/TFTMinion
+- 40: RoleDataComponent <- Default__TFTMinionData <- /Script/TFTMinion
+- 41: CalcComponent <- Default__TFTMinionData <- /Script/TFTMinion
+- 42: MeshComponent <- Default__TFTMinionData <- /Script/TFTMinion
+- 43: CommentComponent <- Default__TFTMinionData <- /Script/TFTMinion
+- 44: CustomSpatialWidgetComponent <- Default__TFTMinionData <- /Script/TFTMinion
+- 45: DragComponent <- Default__TFTMinionData <- /Script/TFTMinion
+- 46: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 47: TFTHealthBarDataComponent_0 <- Default__TFTMinionData <- /Script/TFTMinion
+- 48: IconComponent <- Default__TFTMinionData <- /Script/TFTMinion
+- 49: Default__TFTMinionData <- /Script/TFTMinion
+- 50: NameComponent <- Default__TFTMinionData <- /Script/TFTMinion
+- 51: NiagaraDataComponent <- Default__TFTMinionData <- /Script/TFTMinion
+- 52: SpellComponent <- Default__TFTMinionData <- /Script/TFTMinion
+- 53: SpellDescriptionComponent <- Default__TFTMinionData <- /Script/TFTMinion
+- 54: TelemetryComponent <- Default__TFTMinionData <- /Script/TFTMinion
+- 55: TooltipDataComponent <- Default__TFTMinionData <- /Script/TFTMinion

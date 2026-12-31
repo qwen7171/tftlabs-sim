@@ -1,0 +1,28 @@
+# DA_Role_MagicSpecialist_Rage
+
+## Exports
+- 0: TFTIconDataComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 1: TFTNameDataComponent (74 bytes)
+  - hex: `00030000000000010000000021000000333641303932324534453744314446423042434137393839303844384543363400110000004d61676963205370656369616c6973740000000000`
+  - ascii: `36A0922E4E7D1DFB0BCA798908D8EC64`, `Magic Specialist`
+- 2: RecommendedItemsComponent (6 bytes)
+  - hex: `050100000000`
+- 3: DA_Role_MagicSpecialist_Rage (156 bytes)
+  - hex: `010f0200000002000000000000000300000000000000000301000000000000000000000000010000000021000000413039464331434334333146314143453133364433373845333537433937433000310000005370656369616c697374732067656e6572617465207265736f757263657320696e206120756e69717565207761792e2000010000000000000002000000010000000300000000000000`
+  - ascii: `A09FC1CC431F1ACE136D378E357C97C0`, `Specialists generate resources in a unique way. `
+
+## Imports
+- 0: TFTIconDataComponent <- /Script/TFTData
+- 1: TFTNameDataComponent <- /Script/TFTData
+- 2: TFTRecommendedItemsDataComponent <- /Script/TFTItem
+- 3: TFTRoleData <- /Script/TFTRole
+- 4: /Script/GameplayTags
+- 5: /Script/TFTData
+- 6: /Script/TFTItem
+- 7: /Script/TFTRole
+- 8: GameplayTag <- /Script/GameplayTags
+- 9: TFTIconDataComponent_0 <- Default__TFTRoleData <- /Script/TFTRole
+- 10: TFTNameDataComponent_0 <- Default__TFTRoleData <- /Script/TFTRole
+- 11: RecommendedItemsComponent <- Default__TFTRoleData <- /Script/TFTRole
+- 12: Default__TFTRoleData <- /Script/TFTRole

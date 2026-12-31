@@ -1,0 +1,104 @@
+# DA_Artifact_MogulsMail
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (562 bytes)
+  - hex: `00030000000000010000000021000000363633454346414134334337353730313338333643333936373237363033363900f90100004772616e7473203c54465443757276655461626c6520726f773d2241726d6f72506572537461636b222f3e2041726d6f722c203c54465443757276655461626c6520726f773d224d52506572537461636b222f3e204d61676963205265736973742c20616e64203c54465443757276655461626c6520726f773d224865616c7468506572537461636b222f3e204865616c7468207768656e2074616b696e672064616d6167652c20737461636b696e6720757020746f203c54465443757276655461626c6520726f773d224d6178537461636b73222f3e2074696d65732e0d0a0d0a41742066756c6c20737461636b732c206772616e74203c696d672069643d2269636f6e2e436f696e222f3e203120676f6c6420616e6420636f6e74696e7565206761696e696e67203c696d672069643d2269636f6e2e436f696e222f3e203120676f6c64206576657279203c54465443757276655461626c6520726f773d22476f6c644672657175656e6379222f3e207365636f6e64732e0d0a0d0a476f6c642067656e65726174656420746869732067616d653a203c5446544174747269627574652061747472696275746549643d225446544974656d417474726962757465732e537461636b32222f3e0d0a0d0a3c72756c65733e556e69717565202d206f6e6c79203120706572206368616d70696f6e3c2f3e0000000000`
+  - ascii: `663ECFAA43C757013836C39672760369`, `Grants <TFTCurveTable row="ArmorPerStack"/> Armor, <TFTCurveTable row="MRPerStack"/> Magic Resist, and <TFTCurveTable row="HealthPerStack"/> Health when taking damage, stacking up to <TFTCurveTable row="MaxStacks"/> times.`, `At full stacks, grant <img id="icon.Coin"/> 1 gold and continue gaining <img id="icon.Coin"/> 1 gold every <TFTCurveTable row="GoldFrequency"/> seconds.`, `Gold generated this game: <TFTAttribute attributeId="TFTItemAttributes.Stack2"/>`, `<rules>Unique - only 1 per champion</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010302000000000000000700000000000000000000000100000001000000fbffffffde033d6841807140a1f6793af80f785f0a000000000000000f0000000000160000000003030000000000000008000000000000000000000001000000de033d6841807140a1f6793af80f785f00000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000304000000000000000f000000000000000000000000000000`
+- 9: IdentifierComponent (43 bytes)
+  - hex: `00051700000044415f41727469666163745f4d6f67756c734d61696c000003090000000000000000000000`
+  - ascii: `DA_Artifact_MogulsMail`
+- 10: DA_Artifact_MogulsMail (164 bytes)
+  - hex: `020202020102021a01020105030000000b000000000000000d000000000000000c00000000000000010000000100000000000000060000000000000000000000000706000000537461636b00010000000e00000000000000f2fffffff2ffffff06000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+  - ascii: `Stack`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (118 bytes)
+  - hex: `000300000000000100000000210000003637413236344246344339393536324545363734394639394230353737463233003d0000003c54465443757276655461626c6520726f773d224865616c74682220747970653d2273746174222069636f6e3d2269636f6e2e4865616c7468222f3e0000000000`
+  - ascii: `67A264BF4C99562EE6749F99B0577F23`, `<TFTCurveTable row="Health" type="stat" icon="icon.Health"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (70 bytes)
+  - hex: `000300000000000100000000210000003036304530383935344632433232334231383535323838413633464436464238000d0000004d6f67756c2773204d61696c0000000000`
+  - ascii: `060E08954F2C223B1855288A63FD6FB8`, `Mogul's Mail`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_MogulsMail/GE_Artifact_MogulsMail)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayEffect <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemAttributes <- /Script/TFTItem
+- 14: TFTItemData <- /Script/TFTItem
+- 15: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 16: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 17: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 18: TFTShopDataComponent <- /Script/TFTShop
+- 19: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_MogulsMail/GE_Artifact_MogulsMail)
+- 23: Null
+- 24: /Script/GameplayAbilities
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTDrag
+- 30: /Script/TFTItem
+- 31: /Script/TFTShop
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: /Script/TFTView
+- 35: GameplayAttribute <- /Script/GameplayAbilities
+- 36: GameplayTag <- /Script/GameplayTags
+- 37: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 39: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 45: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: Default__TFTItemData <- /Script/TFTItem
+- 48: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

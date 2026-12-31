@@ -1,0 +1,55 @@
+# DA_Gwen19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (148 bytes)
+  - hex: `000300000000000100000000210000003933424345443641344435393644443931373734444538413739433931303645005b0000003c696d672069643d2249636f6e2e496f6e6963537061726b222f3e20496f6e696320537061726b2066616e73206368656572203c54465443757276655461626c6520726f773d224e756d436865657273222f3e2074696d65732e0000000000`
+  - ascii: `93BCED6A4D596DD91774DE8A79C9106E`, `<img id="Icon.IonicSpark"/> Ionic Spark fans cheer <TFTCurveTable row="NumCheers"/> times.`
+- 2: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010302000000000000000500000000000000000000000100000001000000f9ffffffef20c72d2926604da4d038cee7025e2007000000000000000d0000000000160000000003010000000000000004000000000000000000000001000000ef20c72d2926604da4d038cee7025e2000000000`
+  - ascii: `-)&`M`, `-)&`M`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Gwen19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (151 bytes)
+  - hex: `0005010300050000803f0005f5ffffff06000000000000000005020000004600000096000000080000000001000000002600000044415f4777656e31395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e00350000007b56616c75657d2f7b526571756972656456616c75657d206368656572732066726f6d20496f6e696320537061726b2066616e730000000000`
+  - ascii: `DA_Gwen19_Unlock_MilestoneDescription`, `{Value}/{RequiredValue} cheers from Ionic Spark fans`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 10: PkgImport(pkg=0 -> /Set_19/Champions/Gwen/CT_Gwen19_UnlockCurve)
+- 11: /Script/TFTAbility
+- 12: /Script/TFTData
+- 13: /Script/TFTQuest
+- 14: /Script/TFTTooltip
+- 15: /Script/TFTView
+- 16: Null
+- 17: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 18: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 19: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 20: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTQuestData <- /Script/TFTQuest
+- 24: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

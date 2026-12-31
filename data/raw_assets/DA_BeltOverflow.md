@@ -1,0 +1,85 @@
+# DA_BeltOverflow
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: DA_BeltOverflow (146 bytes)
+  - hex: `02080610010201050000000000000000090000000000000000000000000308000000000000000200000006000000000000000700000000000000010000008011c00100000002000000ffffffff000000000100070000803f800503800301030000000b0000000c0000000a0000000e000000040000000900000006000000070000000d000000010000000500000000000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (191 bytes)
+  - hex: `00030000000000010000000021000000373037373131323734333333443643353934343838424236303343374330304300860000004761696e203c54465443757276655461626c6520726f773d224e756d42656c7473222f3e204769616e7427732042656c74732e20596f7572204769616e7427732042656c7473206772616e74202b3c54465443757276655461626c6520726f773d22426f6e75734865616c746850657242656c74222f3e20626f6e7573204865616c74682e0000000000`
+  - ascii: `707711274333D6C594488BB603C7C00C`, `Gain <TFTCurveTable row="NumBelts"/> Giant's Belts. Your Giant's Belts grant +<TFTCurveTable row="BonusHealthPerBelt"/> bonus Health.`
+- 7: TFTGameplayAbilityRef (325 bytes)
+  - hex: `0004010304000000000000000d00000000000000000000000100000005000000f6ffffff6b59d0aeda9d2d46bccf5eda722be37e0c000000000000000d010100000000f1ffffffeb518e1659cd25418cb19899d59922970f000000000000000d0000000000e0ffffff436325fd3c0f4147991f0dd9365f8ac211000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41200000000000000010000000000d0ffffff3624ad98a7ac8d449573279b84e34cef14000000000000000a00000000003e000000000b0100000002000000000000000b000000000000000000000003000000000000000a00000000000000000000000005eeffffff10000000000000000101030000006b59d0aeda9d2d46bccf5eda722be37e436325fd3c0f4147991f0dd9365f8ac2061a20d81192754881d2536a4cf534a400000000`
+  - ascii: `~Cc%`
+- 8: TagsComponent (18 bytes)
+  - hex: `000301000000050000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003010000000000000013000000000000000000000000000000`
+- 10: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f42656c744f766572666c6f770000030e0000000000000000000000`
+  - ascii: `DA_BeltOverflow`
+- 11: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000003444414334323836343534344646303235433335373738393734423045423136000e00000042656c74204f766572666c6f770000000000`
+  - ascii: `4DAC42864544FF025C35778974B0EB16`, `Belt Overflow`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Augment/BeltOverflow/GE_BeltOverflow)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTData <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTLootData <- /Script/TFTLoot
+- 15: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: PkgImport(pkg=2 -> /Item_Shared/Augment/BeltOverflow/CT_BeltOverflow)
+- 18: PkgImport(pkg=0 -> /Item_Shared/Augment/BeltOverflow/GE_BeltOverflow)
+- 19: Null
+- 20: Null
+- 21: /Script/Engine
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTAugment
+- 25: /Script/TFTDamage
+- 26: /Script/TFTData
+- 27: /Script/TFTLoot
+- 28: /Script/TFTTarget
+- 29: /Script/TFTTooltip
+- 30: Null
+- 31: CurveTableRowHandle <- /Script/Engine
+- 32: GameplayTag <- /Script/GameplayTags
+- 33: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 35: Default__TFTAugmentData <- /Script/TFTAugment
+- 36: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 41: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

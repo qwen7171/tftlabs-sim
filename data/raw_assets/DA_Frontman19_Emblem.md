@@ -1,0 +1,117 @@
+# DA_Frontman19_Emblem
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddCarouselUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (726 bytes)
+  - hex: `0005040000008009020007100000004475726162696c69747943616c633100010000000b00000000000000fbfffffffbffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000b00000000000000fbfffffffbffffff800b010007000080bf0005e8ffffff0d000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000600000000000000fbfffffffbffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000600000000000000fbfffffffbffffff800b0100070000803f0005e8ffffff0c000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301030000000000000007000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`, `AttackSpeedCalc1`, `AttackSpeedCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (285 bytes)
+  - hex: `00030000000000010000000021000000454144333734443434413339343437454635453743374237373630413633414500e400000054686520686f6c646572206761696e73207468652046726f6e746d616e2074726169742e200d0a0d0a4576657279203c54465443757276655461626c6520726f773d22456d706f776572656441747461636b436164656e6365222f3e207365636f6e64732c20746865206e6578742061747461636b206465616c73203c54465443757276655461626c6520726f773d2250657263656e744865616c746844616d6167652220666f726d61743d2270657263656e74222f3e206f662074686520686f6c6465722773206d6178204865616c7468206173206d616769632064616d6167652e0000000000`
+  - ascii: `EAD374D44A39447EF5E7C7B7760A63AE`, `The holder gains the Frontman trait. `, `Every <TFTCurveTable row="EmpoweredAttackCadence"/> seconds, the next attack deals <TFTCurveTable row="PercentHealthDamage" format="percent"/> of the holder's max Health as magic damage.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000304000000000000000e000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000013000000000000000000000000000000`
+- 9: IdentifierComponent (41 bytes)
+  - hex: `00051500000044415f46726f6e746d616e31395f456d626c656d0000030f0000000000000000000000`
+  - ascii: `DA_Frontman19_Emblem`
+- 10: DA_Frontman19_Emblem (199 bytes)
+  - hex: `0206051a010201050300000010000000000000001100000000000000120000000000000001000000000902000000100000000200000002000314000000000000000500000000000000080000000000000000000000010000000005000000000000000009000000000000000000000001000000000000000a000000000000000000000006000000110000000a0000000f000000090000001200000007000000140000000e00000003000000050000000c0000000d00000013000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000001500000000000000`
+- 12: StatLineComponent (125 bytes)
+  - hex: `00030000000000010000000021000000393031393530393434423930353043313138323037394242334231354146353900440000003c54465443757276655461626c6520726f773d22456d626c656d4865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e200000000000`
+  - ascii: `901950944B9050C1182079BB3B15AF59`, `<TFTCurveTable row="EmblemHealth" icon="icon.Health" type="stat"/> `
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (73 bytes)
+  - hex: `000300000000000100000000210000004243363134303442344643323942334234373844443538433131453243424546001000000046726f6e746d616e20456d626c656d0000000000`
+  - ascii: `BC61404B4FC29B3B478DD58C11E2CBEF`, `Frontman Emblem`
+- 15: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `0003c1ffffff00000000`
+- 16: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000007000000000000000000000000000000`
+- 17: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 20: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Traits/Frontman/Emblem/GE_Frontman19_Emblem)
+- 1: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTCalculationAttributes <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTDragDataComponent <- /Script/TFTDrag
+- 14: TFTItemData <- /Script/TFTItem
+- 15: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 16: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 17: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 18: TFTShopDataComponent <- /Script/TFTShop
+- 19: TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 20: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 21: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 22: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 23: PkgImport(pkg=2 -> /Set_19/Traits/Frontman/Emblem/CT_Frontman19_Emblem)
+- 24: PkgImport(pkg=1 -> /Set_19/Traits/Frontman/Emblem/GE_Frontman19_Emblem)
+- 25: /Script/GameplayAbilities
+- 26: /Script/GameplayTags
+- 27: /Script/TFTAbility
+- 28: /Script/TFTDamage
+- 29: /Script/TFTData
+- 30: /Script/TFTDrag
+- 31: /Script/TFTItem
+- 32: /Script/TFTShop
+- 33: /Script/TFTTarget
+- 34: /Script/TFTTooltip
+- 35: /Script/TFTView
+- 36: Null
+- 37: Null
+- 38: Null
+- 39: Null
+- 40: GameplayAttribute <- /Script/GameplayAbilities
+- 41: GameplayTag <- /Script/GameplayTags
+- 42: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: Default__TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 44: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 50: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: Default__TFTItemData <- /Script/TFTItem
+- 53: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 58: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 60: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: PkgImport(pkg=3 -> /Set_19/Traits/Frontman/Trait/DA_Frontman19)
+- 63: PkgImport(pkg=1 -> /Set_19/Traits/Frontman/Emblem/GE_Frontman19_Emblem)
+- 64: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)

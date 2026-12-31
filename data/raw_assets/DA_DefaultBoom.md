@@ -1,0 +1,51 @@
+# DA_DefaultBoom
+
+## Exports
+- 0: DA_DefaultBoom (40 bytes)
+  - hex: `0102010f08000000090000000600000002000000040000000a000000050000000300000000000000`
+- 1: CatalogComponent (6 bytes)
+  - hex: `070100000000`
+- 2: CosmeticFeatureComponent (6 bytes)
+  - hex: `030100000000`
+- 3: CosmeticImageComponent (6 bytes)
+  - hex: `090100000000`
+- 4: CosmeticTierComponent (6 bytes)
+  - hex: `040100000000`
+- 5: DescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 6: CeremonyRef (6 bytes)
+  - hex: `040100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003000000000000000001000000000000000000000000000000`
+- 8: NameComponent (65 bytes)
+  - hex: `000300000000000100000000210000003134424636303143343346443743323341343544383841304231343243373130000800000044656661756c740000000000`
+  - ascii: `14BF601C43FD7C23A45D88A0B142C710`, `Default`
+- 9: PassRewardComponent (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 1: TFTBoomData <- /Script/TFTBoom
+- 2: TFTCatalogDataComponent <- /Script/TFTCatalog
+- 3: TFTCosmeticFeatureDataComponent <- /Script/TFTCosmetic
+- 4: TFTCosmeticImageDataComponent <- /Script/TFTCosmetic
+- 5: TFTCosmeticTierDataComponent <- /Script/TFTCosmetic
+- 6: TFTDescriptionDataComponent <- /Script/TFTData
+- 7: TFTNameDataComponent <- /Script/TFTData
+- 8: TFTPassRewardDataComponent <- /Script/TFTReward
+- 9: /Script/TFTAbility
+- 10: /Script/TFTBoom
+- 11: /Script/TFTCatalog
+- 12: /Script/TFTCosmetic
+- 13: /Script/TFTData
+- 14: /Script/TFTReward
+- 15: Default__TFTBoomData <- /Script/TFTBoom
+- 16: CatalogComponent <- Default__TFTBoomData <- /Script/TFTBoom
+- 17: CosmeticFeatureComponent <- Default__TFTBoomData <- /Script/TFTBoom
+- 18: CosmeticImageComponent <- Default__TFTBoomData <- /Script/TFTBoom
+- 19: CosmeticTierComponent <- Default__TFTBoomData <- /Script/TFTBoom
+- 20: DescriptionComponent <- Default__TFTBoomData <- /Script/TFTBoom
+- 21: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 22: CeremonyRef <- Default__TFTBoomData <- /Script/TFTBoom
+- 23: NameComponent <- Default__TFTBoomData <- /Script/TFTBoom
+- 24: PassRewardComponent <- Default__TFTBoomData <- /Script/TFTBoom

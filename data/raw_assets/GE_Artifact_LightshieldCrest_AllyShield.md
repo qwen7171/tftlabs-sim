@@ -1,0 +1,34 @@
+# GE_Artifact_LightshieldCrest_AllyShield
+
+## Exports
+- 0: GE_Artifact_LightshieldCrest_AllyShield_C (104 bytes)
+  - hex: `140100000000fbffffff000000000000000000000000000000000000000000008400fdffffff0200000000000000000000000000000000000000050000000000000001000000020000000100000001000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__GE_Artifact_LightshieldCrest_AllyShield_C (43 bytes)
+  - hex: `0004230302010300050000803f0005f8ffffff000000000000000002000000040000000300000000000000`
+- 2: TFTChronoEffectComponent (10 bytes)
+  - hex: `0003feffffff00000000`
+- 3: TFTShieldEffectComponent (284 bytes)
+  - hex: `00030002010302000000800702000b038007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050100030300000000000000000301800702000b038007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501000304000000000000000003010003060000000000000000000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_LightshieldCrest/CD_LightshieldCrest_Shield)
+- 2: Object <- /Script/CoreUObject
+- 3: BlueprintGeneratedClass <- /Script/Engine
+- 4: TFTGameplayEffect <- /Script/TFTAbility
+- 5: TFTChronoEffectComponent <- /Script/TFTChrono
+- 6: TFTShieldEffectComponent <- /Script/TFTDamage
+- 7: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_LightshieldCrest/CT_Artifact_LightshieldCrest)
+- 8: Null
+- 9: Null
+- 10: /Script/CoreUObject
+- 11: /Script/Engine
+- 12: /Script/GameplayTags
+- 13: /Script/TFTAbility
+- 14: /Script/TFTChrono
+- 15: /Script/TFTDamage
+- 16: GameplayTag <- /Script/GameplayTags
+- 17: Default__TFTChronoEffectComponent <- /Script/TFTChrono
+- 18: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 19: Default__TFTShieldEffectComponent <- /Script/TFTDamage

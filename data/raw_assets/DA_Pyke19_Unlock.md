@@ -1,0 +1,57 @@
+# DA_Pyke19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (125 bytes)
+  - hex: `000300000000000100000000210000004535383939433735344331324432414131314236304641304443303535454639004400000048617665203c54465443757276655461626c6520726f773d22476f6c64222f3e206f72206d6f726520676f6c642061742074686520656e64206f6620636f6d6261742e0000000000`
+  - ascii: `E5899C754C12D2AA11B60FA0DC055EF9`, `Have <TFTCurveTable row="Gold"/> or more gold at the end of combat.`
+- 2: TFTGameplayAbilityRef (180 bytes)
+  - hex: `0004010302000000000000000500000000000000000000000100000002000000edffffff7ee33de0441f3745a68f3467305bf85f07000000000000000b0000000000f9ffffffec8f7ee39f0f1740bf722abdda645dc008000000000000000d00000000002400000000050005f5ffffff06000000000000000100000000000000040000000000000000000000020000007ee33de0441f3745a68f3467305bf85fec8f7ee39f0f1740bf722abdda645dc000000000`
+  - ascii: `4g0[`, `4g0[`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Pyke19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (153 bytes)
+  - hex: `0005010300050000803f0005f5ffffff06000000000000000005010000005500000000000000000100000000210000003341373431393337343834463333374237443742373639414644313238374534004000000048617665207b56616c75657d2f7b526571756972656456616c75657d206f72206d6f726520476f6c642061742074686520656e64206f6620636f6d6261742e0000000000`
+  - ascii: `3A741937484F337B7D7B769AFD1287E4`, `Have {Value}/{RequiredValue} or more Gold at the end of combat.`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 10: PkgImport(pkg=0 -> /Set_19/Champions/Pyke/CT_Pyke19_UnlockCurve)
+- 11: /Script/Engine
+- 12: /Script/TFTAbility
+- 13: /Script/TFTData
+- 14: /Script/TFTQuest
+- 15: /Script/TFTTooltip
+- 16: /Script/TFTView
+- 17: Null
+- 18: CurveTableRowHandle <- /Script/Engine
+- 19: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 20: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 22: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 24: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: Default__TFTQuestData <- /Script/TFTQuest
+- 26: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

@@ -1,0 +1,113 @@
+# CD_Vayne19_TumbleMove
+
+## Exports
+- 0: CD_Vayne19_TumbleMove (56 bytes)
+  - hex: `0102040302000000000500000000010000000a00000000000000e4ee673e01000000800501010000008005020a0000000000000000000000`
+- 1: root (88 bytes)
+  - hex: `0107020000008007010300000012000000800701060000000d000000050000001e0000001a000000190000001500000021000000070000001200000010000000110000000f0000000e000000130000000d00000000000000`
+- 2: ChooseTumble (59 bytes)
+  - hex: `0004010300030100000000051f00000001020000008007010500000008000000800701040000000700000002000000080000000700000000000000`
+- 3: NormalTumble (22 bytes)
+  - hex: `02050100000017000000010000000900000000000000`
+- 4: UltTumble (53 bytes)
+  - hex: `000201050003010000000005160000000103000000180000001c0000001d000000030000000c0000000b0000000a00000000000000`
+- 5: VO (22 bytes)
+  - hex: `0205010000001b000000010000001400000000000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 16: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 17: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 18: ChronoTrack (10 bytes)
+  - hex: `0003f0ffffff00000000`
+- 19: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 20: RGIChronoAudioModule (57 bytes)
+  - hex: `0202020208020602070401030003010000000005e4ffffff0000000001e4ee673e0400000080050201800702010000803f0e00000000000000`
+- 21: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103000301000000170000000000000000000000`
+- 22: TFTChronoModuleAnimation (54 bytes)
+  - hex: `01020502260401038092643e000300000000000000000300000000000000000000008005020180070201514a7c3f0900000000000000`
+  - ascii: `QJ|?`
+- 23: TFTChronoModuleAnimation (54 bytes)
+  - hex: `01020502260401037d92643e000301000000000000000400000000000000000000008005020180070201514a7c3f0c00000000000000`
+  - ascii: `QJ|?`
+- 24: TFTChronoModuleGameplayTag (44 bytes)
+  - hex: `00020a020704010301000000070000000000000003000000800502018007020183527b3f0f00000000000000`
+- 25: TFTChronoModuleMovement (50 bytes)
+  - hex: `0302050205040a0207040103200000000101150000000000000002000000800502018007020183527b3f1100000000000000`
+- 26: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030500000000000000000301000000000522000000010380050201800502011400000000000000`
+- 27: TFTChronoModuleSubmeshVisibility (116 bytes)
+  - hex: `02020c02070401030a00000009000000000000000b000000000000000c000000000000000d000000000000000e000000000000000f0000000000000010000000000000001100000000000000120000000000000014000000000000000100000080050201800702010000803f0b00000000000000`
+- 28: TFTChronoModuleSubmeshVisibility (53 bytes)
+  - hex: `82040b02070401030202000000080000000000000013000000000000000200000080050201800702010000803f0a00000000000000`
+- 29: TFTChronoModuleSubmeshVisibility (44 bytes)
+  - hex: `02020c02070401030100000018000000000000000100000080050201800702010000803f1000000000000000`
+- 30: TFTFirstActiveGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 31: TFTFixedTimeMovement (6 bytes)
+  - hex: `010100000000`
+- 32: TFTNiagaraChronoModule (74 bytes)
+  - hex: `05020202030207020704010301000302000000000000001600000000000000000000000003010205030600000000000000010500000080050201800702010000803f1300000000000000`
+- 33: TFTProbabilityCondition (10 bytes)
+  - hex: `00031e00000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 9: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 12: TFTChronoModuleMovement <- /Script/TFTChrono
+- 13: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 14: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 15: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 16: TFTProbabilityCondition <- /Script/TFTChrono
+- 17: TFTFixedTimeMovement <- /Script/TFTMovement
+- 18: /Script/GameplayTags
+- 19: /Script/RGIChronoAudioRuntime
+- 20: /Script/RGIChronoRuntime
+- 21: /Script/TFTAudio
+- 22: /Script/TFTChrono
+- 23: /Script/TFTMovement
+- 24: Null
+- 25: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 26: GameplayTag <- /Script/GameplayTags
+- 27: PkgImport(pkg=0 -> /Set_19/Champions/Vayne/Chronos/Audio/A_sfx_Vayne19_Tumble_Cast_Cue)
+- 28: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 29: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 30: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 31: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 32: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 33: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 34: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 35: Default__TFTFixedTimeMovement <- /Script/TFTMovement
+- 36: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 37: Default__TFTProbabilityCondition <- /Script/TFTChrono

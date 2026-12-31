@@ -1,0 +1,36 @@
+# DA_SandboxArmy19
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: DA_SandboxArmy19 (322 bytes)
+  - hex: `00048106010201050401000000010000000000000007000000000d00000000000000000200000000000000000000000000000000000000000000000110000000000d00000000000000000200000000000000000000000000000000000000000000000112000000000d0000000000000000020000000000000000000000000000000000000000000000010c000000000d0000000000000000020000000000000000000000000000000000000000000000010e000000000d0000000000000000020000000000000000000000000000000000000000000000010a000000000d00000000000000000200000000000000000000000000000000000000000000000108000000000d00000000000000000200000000000000000000000000000000000000000000000114000000060000000400000005000000010000000300000000000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: ItemHolderDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 5: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 2: TFTArmyData <- /Script/TFTArmy
+- 3: TFTCommentDataComponent <- /Script/TFTData
+- 4: TFTItemHolderDataComponent <- /Script/TFTItem
+- 5: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 6: /Script/GameplayTags
+- 7: /Script/TFTAbility
+- 8: /Script/TFTArmy
+- 9: /Script/TFTData
+- 10: /Script/TFTItem
+- 11: /Script/TFTTooltip
+- 12: GameplayTag <- /Script/GameplayTags
+- 13: AbilityComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 14: Default__TFTArmyData <- /Script/TFTArmy
+- 15: CommentComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 16: ItemHolderDataComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 17: TelemetryComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 18: TooltipComponent <- Default__TFTArmyData <- /Script/TFTArmy

@@ -1,0 +1,406 @@
+# DT_19_ChampionsTable
+
+## Exports
+- 0: DT_19_ChampionsTable (3814 bytes)
+  - hex(head): `0102010301000000f5ffffff5e000000800d02120000000000000070000000000000000000000001000000010000003900000000000000800d02170000000000000075000000000000000000000001000000010000001300000000000000800d02220000000000000080000000000000000000000001000000010000002f00000000000000800d02240000000000000082000000000000000000000001000000010000001c00000000000000800d02250000000000000083000000000000000000000001000000010000005100000000000000800d022600000000000000840000000000000000000000010000000100000008000000010000006f000000800d`
+- 1: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 2: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 3: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000394002000000a10000008000000000000000`
+- 4: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 5: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 6: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 7: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `000201030000000000003e4002000000a20000008100000000000000`
+- 8: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000244002000000a30000008200000000000000`
+- 9: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 10: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 11: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 12: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 13: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 14: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000324002000000a40000008300000000000000`
+- 15: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 16: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 17: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000a50000008400000000000000`
+- 18: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 19: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 20: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 21: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 22: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 23: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 24: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000a60000008500000000000000`
+- 25: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 26: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 27: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 28: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 29: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 30: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000a70000008600000000000000`
+- 31: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 32: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000244002000000a80000008700000000000000`
+- 33: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 34: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000a90000008800000000000000`
+- 35: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000244002000000aa0000008900000000000000`
+- 36: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000ab0000008a00000000000000`
+- 37: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 38: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 39: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000244002000000ac0000008b00000000000000`
+- 40: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 41: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 42: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 43: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000ad0000008c00000000000000`
+- 44: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000394002000000ae0000008d00000000000000`
+- 45: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000244002000000af0000008e00000000000000`
+- 46: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 47: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 48: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000b00000008f00000000000000`
+- 49: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000b10000009000000000000000`
+- 50: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000244002000000b20000009100000000000000`
+- 51: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000394002000000b30000009200000000000000`
+- 52: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 53: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000224000000000`
+- 54: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000224000000000`
+- 55: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000224000000000`
+- 56: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 57: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000244002000000b40000009300000000000000`
+- 58: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 59: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 60: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000b50000009400000000000000`
+- 61: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 62: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 63: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 64: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000224000000000`
+- 65: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000324002000000b60000009500000000000000`
+- 66: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000224000000000`
+- 67: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000b70000009600000000000000`
+- 68: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 69: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000224000000000`
+- 70: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 71: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 72: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 73: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000244002000000b80000009700000000000000`
+- 74: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 75: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000394002000000b90000009800000000000000`
+- 76: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 77: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 78: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 79: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 80: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 81: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000224000000000`
+- 82: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000ba0000009900000000000000`
+- 83: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000244002000000bb0000009a00000000000000`
+- 84: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 85: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000bc0000009b00000000000000`
+- 86: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000bd0000009c00000000000000`
+- 87: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 88: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 89: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000be0000009d00000000000000`
+- 90: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 91: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000bf0000009e00000000000000`
+- 92: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 93: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000394002000000c00000009f00000000000000`
+- 94: TFTShopPoolTableWeightCalculation (28 bytes)
+  - hex: `00020103000000000000224002000000c1000000a000000000000000`
+- 95: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 96: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 97: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 98: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 99: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 100: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 101: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 102: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 103: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 104: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 105: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 106: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 107: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 108: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 109: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 110: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 111: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 112: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 113: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 114: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 115: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 116: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 117: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 118: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 119: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 120: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 121: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 122: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 123: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 124: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 125: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 126: TFTUnlockDataTableFilter (6 bytes)
+  - hex: `000100000000`
+- 127: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 128: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 129: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 130: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 131: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 132: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 133: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 134: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 135: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 136: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 137: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 138: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 139: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 140: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 141: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 142: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 143: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 144: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 145: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 146: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 147: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 148: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 149: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 150: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 151: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 152: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 153: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 154: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 155: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 156: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 157: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 158: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 159: TFTUnlockNoncontestedOddsWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 160: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 161: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 162: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 163: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 164: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 165: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 166: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 167: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 168: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 169: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 170: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 171: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 172: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 173: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 174: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 175: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 176: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 177: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 178: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 179: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 180: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 181: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 182: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 183: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 184: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 185: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 186: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 187: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 188: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 189: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 190: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 191: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+- 192: TFTUnlockSkipUnlockWeightModifier (6 bytes)
+  - hex: `000100000000`
+
+## Imports
+- 0: TFTDataTable <- /Script/TFTData
+- 1: TFTShopPoolTableWeightCalculation <- /Script/TFTShop
+- 2: TFTUnlockDataTableFilter <- /Script/TFTUnlock
+- 3: TFTUnlockNoncontestedOddsWeightModifier <- /Script/TFTUnlock
+- 4: TFTUnlockSkipUnlockWeightModifier <- /Script/TFTUnlock
+- 5: /Script/TFTData
+- 6: /Script/TFTShop
+- 7: /Script/TFTUnlock
+- 8: Null
+- 9: Default__TFTDataTable <- /Script/TFTData
+- 10: PkgImport(pkg=0 -> /Set_19/Shared/DataTables/DA_19_NoShopChampions)
+- 11: Default__TFTShopPoolTableWeightCalculation <- /Script/TFTShop
+- 12: Default__TFTUnlockDataTableFilter <- /Script/TFTUnlock
+- 13: Default__TFTUnlockNoncontestedOddsWeightModifier <- /Script/TFTUnlock
+- 14: Default__TFTUnlockSkipUnlockWeightModifier <- /Script/TFTUnlock

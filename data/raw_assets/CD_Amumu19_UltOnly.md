@@ -1,0 +1,69 @@
+# CD_Amumu19_UltOnly
+
+## Exports
+- 0: CD_Amumu19_UltOnly (107 bytes)
+  - hex: `000404030300000008000000000000000d00000000000000090000000000000002000000000500000000020000000800000000000000c1f14c3f0d00000000000000bcce4c3e010000008005010200000080050208000000000000008005020d0000000000000000000000`
+- 1: root (78 bytes)
+  - hex: `0205090000000a000000120000000c0000000b0000000e0000000f000000110000000d00000010000000070000000700000006000000040000000300000005000000090000000800000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 9: EventChronoModule (41 bytes)
+  - hex: `00020902830b08030a00000000000000038007020156d2aa3e8007020156d2aa3e0700000000000000`
+- 10: EventChronoModule (59 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d020000000f0000000000000003000701010000009cc56d3f000701010000009cc56d3f0400000000000000`
+- 11: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d020000000e0000000000000003800702014cd2aa3e800702014cd2aa3e0400000000000000`
+- 12: RGIChronoAudioModule (57 bytes)
+  - hex: `02020b020602070401030003010000000005eaffffff00000000b812803f0500000080050201000701010000000000803f0900000000000000`
+- 13: TFTChronoModuleAnimation (82 bytes)
+  - hex: `010285061c0207040102040302cdcc4c3e00030000000000000000040000000000000000000000010300000000070101000000969f153b000701010000000000803f03000000010000000500000000000000`
+- 14: TFTChronoModuleAnimation (73 bytes)
+  - hex: `010205021e02070401020503bcbbbb3f00030100000000000000050000000000000000000000030000008005020100070101000000969f153b03000000010000000400000000000000`
+- 15: TFTChronoModulePlayAudioFromTag (53 bytes)
+  - hex: `000205020202860b080003060000000000000000030100000000051300000001060000000380050201800502010800000000000000`
+- 16: TFTNiagaraChronoModule (64 bytes)
+  - hex: `08020302070207040103000302000000000000000b00000000000000000000000003070301040000008007020156d2aa3e000501010000000500000000000000`
+- 17: TFTNiagaraChronoModule (70 bytes)
+  - hex: `08020302070207040103000303000000000000000c00000000000000000000000003010205030700000000000000010100000080050201000501010000000600000000000000`
+- 18: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: TFTProbabilityCondition <- /Script/TFTChrono
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: /Script/GameplayTags
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTAudio
+- 17: /Script/TFTChrono
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: GameplayTag <- /Script/GameplayTags
+- 21: PkgImport(pkg=0 -> /Set_19/Champions/Amumu/Chronos/Audio/A_sfx_Amumu19_Spell_Cast_Cue)
+- 22: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 23: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 24: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 25: Default__TFTProbabilityCondition <- /Script/TFTChrono

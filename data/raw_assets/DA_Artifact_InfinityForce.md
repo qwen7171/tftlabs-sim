@@ -1,0 +1,95 @@
+# DA_Artifact_InfinityForce
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (87 bytes)
+  - hex: `000300000000000100000000210000004443453239313438444631353745373144453930394433304446313537453731001e0000003c52756c65733e546f6e73206f662045564552595448494e47213c2f3e0000000000`
+  - ascii: `DCE29148DF157E71DE909D30DF157E71`, `<Rules>Tons of EVERYTHING!</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003010000000000000005000000000000000000000000000000`
+- 8: IdentifierComponent (46 bytes)
+  - hex: `00051a00000044415f41727469666163745f496e66696e697479466f726365000003030000000000000000000000`
+  - ascii: `DA_Artifact_InfinityForce`
+- 9: DA_Artifact_InfinityForce (88 bytes)
+  - hex: `0202071a01020105010000000400000000000000060000000f000000090000000e000000080000001000000007000000120000000d00000003000000050000000b0000000c00000011000000010000000400000000000000`
+- 10: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 11: StatLineComponent (486 bytes)
+  - hex: `00030000000000010000000021000000383038303845383734423634453230373137303137424237413437313542434500ad0100003c54465443757276655461626c6520726f773d224865616c7468222069636f6e3d2249636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d2241747461636b44616d616765222069636f6e3d2249636f6e2e41442220747970653d22737461742220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d224162696c697479506f776572222069636f6e3d2249636f6e2e41502220747970653d22737461742220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d2241726d6f72222069636f6e3d2249636f6e2e41726d6f722220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224d61676963526573697374222069636f6e3d2249636f6e2e4d522220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d2241747461636b5370656564222069636f6e3d2249636f6e2e41532220747970653d22737461742220666f726d61743d2250657263656e744d696e75734f6e65222f3e0000000000`
+  - ascii: `80808E874B64E20717017BB7A4715BCE`, `<TFTCurveTable row="Health" icon="Icon.Health" type="stat"/> <TFTCurveTable row="AttackDamage" icon="Icon.AD" type="stat" format="percent"/> <TFTCurveTable row="AbilityPower" icon="Icon.AP" type="stat" format="percent"/> <TFTCurveTable row="Armor" icon="Icon.Armor" type="stat"/> <TFTCurveTable row="MagicResist" icon="Icon.MR" type="stat"/> <TFTCurveTable row="AttackSpeed" icon="Icon.AS" type="stat" format="PercentMinusOne"/>`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000003231434236453746343035433035323546343335373039463745434243343531000f000000496e66696e69747920466f7263650000000000`
+  - ascii: `21CB6E7F405C0525F435709F7ECBC451`, `Infinity Force`
+- 14: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 15: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_InfinityForce/GE_Artifact_InfinityForce)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 5: TFTCommentDataComponent <- /Script/TFTData
+- 6: TFTDescriptionDataComponent <- /Script/TFTData
+- 7: TFTIconDataComponent <- /Script/TFTData
+- 8: TFTIdentifierDataComponent <- /Script/TFTData
+- 9: TFTNameDataComponent <- /Script/TFTData
+- 10: TFTDragDataComponent <- /Script/TFTDrag
+- 11: TFTItemData <- /Script/TFTItem
+- 12: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 13: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 14: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 15: TFTShopDataComponent <- /Script/TFTShop
+- 16: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 19: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_InfinityForce/GE_Artifact_InfinityForce)
+- 20: Null
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTDamage
+- 24: /Script/TFTData
+- 25: /Script/TFTDrag
+- 26: /Script/TFTItem
+- 27: /Script/TFTShop
+- 28: /Script/TFTTarget
+- 29: /Script/TFTTooltip
+- 30: /Script/TFTView
+- 31: GameplayTag <- /Script/GameplayTags
+- 32: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 33: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 34: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTItemData <- /Script/TFTItem
+- 42: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

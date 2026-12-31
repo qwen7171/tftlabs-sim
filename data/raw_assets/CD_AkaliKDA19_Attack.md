@@ -1,0 +1,79 @@
+# CD_AkaliKDA19_Attack
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eaffffff00000000`
+- 1: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eaffffff00000000`
+- 2: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eaffffff00000000`
+- 3: CD_AkaliKDA19_Attack (59 bytes)
+  - hex: `010204030500000000050000000001000000090000000000000000004040010000008005010100000000050900000000000000ffffffff00000000`
+- 4: root (41 bytes)
+  - hex: `010701000000800701060000000f0000000100000013000000020000000e0000000f00000000000000`
+- 5: AttackGroup (59 bytes)
+  - hex: `0004010300030100000000051600000001020000008007010700000009000000800701080000000a00000002000000090000000a00000000000000`
+- 6: CritAttack (37 bytes)
+  - hex: `00020105000301000000000515000000010100000010000000010000000b00000000000000`
+- 7: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000051700000001020000001100000012000000020000000c0000000d00000000000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 15: TFTChronoModuleAnimation (112 bytes)
+  - hex: `01020202020202061d02030401031111913f010003020000000000000006000000000000000000000001020000008007040b000000000000002635c43e8007040c00000000000000d509e83e0100000080090a010000000ad7233c0180050201800702010000803f0b00000000000000`
+- 16: TFTChronoModuleAnimation (111 bytes)
+  - hex: `01020202020203041d0203040103dedd3d400100030000000000000000040000000000000000000000020000008007040b00000000000000cac2973e8007040c00000000000000f5db973f0100000080090a02000000cdcc4c3d0180050201800702010000803f0c00000000000000`
+- 17: TFTChronoModuleAnimation (117 bytes)
+  - hex: `01020202020203041902030203040103000040400100030100000000000000050000000000000000000000020000008007040b00000000000000cedf9c3e8007040c000000000000009a99993f0100000080090a03000000cdcc4c3d010000000180050201800702010000803f0d00000000000000`
+- 18: TFTChronoModuleSubmeshVisibility (39 bytes)
+  - hex: `82041304010302010000000a0000000000000080050201800702010000803f0e00000000000000`
+- 19: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003030000000000000008000000000000000000000000000000`
+- 20: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000070000000000000000000000`
+- 21: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 22: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: ChronoGroup <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 11: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 12: TFTChronoTagCondition <- /Script/TFTChrono
+- 13: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 14: TFTSequenceCondition <- /Script/TFTChrono
+- 15: /Script/Engine
+- 16: /Script/GameplayTags
+- 17: /Script/RGIChronoRuntime
+- 18: /Script/TFTChrono
+- 19: Null
+- 20: GameplayTag <- /Script/GameplayTags
+- 21: PkgImport(pkg=0 -> /Set_19/Champions/Akali_KDA/Chronos/Audio/A_sfx_Akali_KDA19_Attack_Cast_Cue)
+- 22: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 23: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 24: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 25: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 26: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 27: Default__TFTSequenceCondition <- /Script/TFTChrono

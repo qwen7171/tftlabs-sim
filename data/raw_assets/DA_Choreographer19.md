@@ -1,0 +1,257 @@
+# DA_Choreographer19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000001a00000000000000`
+- 1: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 2: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 3: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 4: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 5: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 6: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 7: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 8: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 9: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 10: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 11: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 12: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 13: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 14: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 15: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 16: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 17: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 18: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 19: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 20: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00036000000000000000`
+- 21: CalculationDataComponent (186 bytes)
+  - hex: `00030100000080090200070d00000047656e6572696343616c633100010000000900000000000000f1fffffff1ffffff800b0100070000803f0005d8ffffff06000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `GenericCalc1`
+- 22: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 23: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 24: DescriptionComponent (170 bytes)
+  - hex: `0003000000000001000000002100000042463744414145363438424230353343374230364345423642324638373932330071000000416c6c6965732077686f20737461727420696e207468652066726f6e74203220726f7773206761696e20536869656c642e20416c6c206f7468657220616c6c696573206761696e2044616d61676520416d702e2043686f72656f6772617068657273206761696e20646f75626c652e200000000000`
+  - ascii: `BF7DAAE648BB053C7B06CEB6B2F87923`, `Allies who start in the front 2 rows gain Shield. All other allies gain Damage Amp. Choreographers gain double. `
+- 25: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010303000000000000000800000000000000000000000100000001000000f4ffffff04f1568b1f0e034ab32124f6c48572cd04000000000000000d000000000016000000000301000000000000000500000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 26: IconComponent (26 bytes)
+  - hex: `000300000000000000000c000000000000000000000000000000`
+- 27: IdentifierComponent (39 bytes)
+  - hex: `00051300000044415f43686f72656f6772617068657231390000030a0000000000000000000000`
+  - ascii: `DA_Choreographer19`
+- 28: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 29: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000003536444633333833344335343045353845323243433238343131434546343931000e00000043686f72656f677261706865720000000000`
+  - ascii: `56DF33834C540E58E22CC28411CEF491`, `Choreographer`
+- 30: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 31: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 32: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 33: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 34: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 35: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 36: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 37: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 38: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 39: DA_Choreographer19 (106 bytes)
+  - hex: `002603020105010000000d000000000000001c0000001e0000001b00000019000000290000002d0000002c00000023000000160000002f0000002e0000002a00000025000000260000002b00000027000000180000001d00000024000000010000001700000000000000`
+- 40: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 41: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 42: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 43: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 44: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 45: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 46: TiersComponent (1731 bytes)
+  - hex(head): `0003040000008017e000010b000000000000000b0000000000000000000000000000000001000000002100000045383333363736393437413030423645353932324537384132463445343445380089000000283229203c54465443757276655461626c6520726f773d22536869656c642220636f6c756d6e3d2231222f3e20536869656c643b203c54465443757276655461626c6520726f773d2244616d616765416d702220636f6c756d6e3d22312220666f726d61743d2270657263656e74222069636f6e3d2269636f6e2e44616d616765416d70222f3e200000000000ff000000000000000000000000020000000200000005000000801148010000003c`
+  - ascii: `E833676947A00B6E5922E78A2F4E44E8`, `(2) <TFTCurveTable row="Shield" column="1"/> Shield; <TFTCurveTable row="DamageAmp" column="1" format="percent" icon="icon.DamageAmp"/> `, `75D7D1244749F7C0B3A8DAA9AE435ECD`, `(3) <TFTCurveTable row="Shield" column="2"/> Shield; <TFTCurveTable row="DamageAmp" column="2" format="percent" icon="icon.DamageAmp"/> `, `85F151D4466DE65736BB2E86FD7149BD`, `(4) <TFTCurveTable row="Shield" column="3"/> Shield; <TFTCurveTable row="DamageAmp" column="3" format="percent" icon="icon.DamageAmp"/>  `, `7C37872948D4A82913E646AF3461AA0B`, `(5) <TFTCurveTable row="Shield" column="4"/> Shield; <TFTCurveTable row="DamageAmp" column="4" format="percent" icon="icon.DamageAmp"/> `
+- 47: TR_Add_ActorsWithoutTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 48: TR_Add_ActorsWithoutTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 49: TR_Add_ActorsWithoutTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 50: TR_Add_ActorsWithoutTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 51: TR_Add_ActorsWithoutTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 52: TR_Add_ActorsWithoutTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 53: TR_Add_ActorsWithoutTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 54: TR_Add_ActorsWithoutTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 55: TR_Add_ActorsWithTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 56: TR_Add_ActorsWithTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 57: TR_Add_ActorsWithTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 58: TR_Add_ActorsWithTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 59: TR_Add_ActorsWithTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 60: TR_Add_ActorsWithTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 61: TR_Add_ActorsWithTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 62: TR_Add_ActorsWithTraitInRows_C (26 bytes)
+  - hex: `0005020000000000000001000000010000002800000000000000`
+- 63: TR_Add_UnitsWithinRowByGridCoord_C (14 bytes)
+  - hex: `0004020303000000010100000000`
+- 64: TR_Add_UnitsWithinRowByGridCoord_C (14 bytes)
+  - hex: `0004020303000000010100000000`
+- 65: TR_Add_UnitsWithinRowByGridCoord_C (14 bytes)
+  - hex: `0004020303000000010100000000`
+- 66: TR_Add_UnitsWithinRowByGridCoord_C (14 bytes)
+  - hex: `0004020302000000010100000000`
+- 67: TR_Add_UnitsWithinRowByGridCoord_C (14 bytes)
+  - hex: `0004020302000000010100000000`
+- 68: TR_Add_UnitsWithinRowByGridCoord_C (14 bytes)
+  - hex: `0004020302000000010100000000`
+- 69: TR_Add_UnitsWithinRowByGridCoord_C (14 bytes)
+  - hex: `0004020303000000010100000000`
+- 70: TR_Add_UnitsWithinRowByGridCoord_C (14 bytes)
+  - hex: `0004020302000000010100000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/Choreographer/Trait/GA_Choreographer19_AggroDrop)
+- 1: PkgImport(pkg=11 -> /Set_19/Traits/Choreographer/Trait/GA_Choreographer_Backline)
+- 2: PkgImport(pkg=9 -> /Set_19/Traits/Choreographer/Trait/GA_Choreographer_Frontline)
+- 3: PkgImport(pkg=1 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer)
+- 4: PkgImport(pkg=7 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer_Backline)
+- 5: PkgImport(pkg=10 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer_BacklineInTrait)
+- 6: PkgImport(pkg=8 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer_BacklineNotInTrait)
+- 7: PkgImport(pkg=6 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer_Frontline)
+- 8: PkgImport(pkg=3 -> /Set_Shared/TargetRule/TR_Add/TR_Add_ActorsWithoutTraitInRows)
+- 9: PkgImport(pkg=5 -> /Set_Shared/TargetRule/TR_Add/TR_Add_ActorsWithTraitInRows)
+- 10: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_UnitsWithinRowByGridCoord)
+- 11: ChronoDef <- /Script/RGIChronoRuntime
+- 12: TFTAbilityDataComponent <- /Script/TFTAbility
+- 13: TFTCalcDataComponent <- /Script/TFTAbility
+- 14: TFTCalculationAttributes <- /Script/TFTAbility
+- 15: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 16: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 17: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 18: TFTCommentDataComponent <- /Script/TFTData
+- 19: TFTDescriptionDataComponent <- /Script/TFTData
+- 20: TFTIconDataComponent <- /Script/TFTData
+- 21: TFTIdentifierDataComponent <- /Script/TFTData
+- 22: TFTNameDataComponent <- /Script/TFTData
+- 23: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 24: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 25: TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 26: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 27: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 28: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 29: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 30: TFTTraitData <- /Script/TFTTrait
+- 31: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 32: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 33: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 34: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 35: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 36: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 37: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 38: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 39: PkgImport(pkg=4 -> /Set_19/Traits/Choreographer/Trait/CT_Choreographer19)
+- 40: PkgImport(pkg=1 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer)
+- 41: PkgImport(pkg=7 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer_Backline)
+- 42: PkgImport(pkg=6 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer_Frontline)
+- 43: PkgImport(pkg=7 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer_Backline)
+- 44: PkgImport(pkg=10 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer_BacklineInTrait)
+- 45: PkgImport(pkg=8 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer_BacklineNotInTrait)
+- 46: PkgImport(pkg=1 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer)
+- 47: PkgImport(pkg=6 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer_Frontline)
+- 48: /Script/GameplayAbilities
+- 49: /Script/GameplayTags
+- 50: /Script/RGIChronoRuntime
+- 51: /Script/TFTAbility
+- 52: /Script/TFTDamage
+- 53: /Script/TFTData
+- 54: /Script/TFTMusic
+- 55: /Script/TFTTarget
+- 56: /Script/TFTTooltip
+- 57: /Script/TFTTrait
+- 58: /Script/TFTView
+- 59: Null
+- 60: Null
+- 61: Null
+- 62: Null
+- 63: Null
+- 64: Null
+- 65: Null
+- 66: Null
+- 67: Null
+- 68: Null
+- 69: Null
+- 70: Null
+- 71: GameplayAttribute <- /Script/GameplayAbilities
+- 72: GameplayTag <- /Script/GameplayTags
+- 73: PkgImport(pkg=1 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer)
+- 74: PkgImport(pkg=7 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer_Backline)
+- 75: PkgImport(pkg=6 -> /Set_19/Traits/Choreographer/Trait/GE_Choreographer_Frontline)
+- 76: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 77: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 78: Default__TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 79: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 80: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 81: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 82: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 83: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 84: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 85: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 86: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 87: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 88: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 89: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 90: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 91: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 92: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 93: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 94: Default__TFTTraitData <- /Script/TFTTrait
+- 95: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 96: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 97: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 98: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 99: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 100: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 101: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 102: PkgImport(pkg=3 -> /Set_Shared/TargetRule/TR_Add/TR_Add_ActorsWithoutTraitInRows)
+- 103: PkgImport(pkg=5 -> /Set_Shared/TargetRule/TR_Add/TR_Add_ActorsWithTraitInRows)
+- 104: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_UnitsWithinRowByGridCoord)

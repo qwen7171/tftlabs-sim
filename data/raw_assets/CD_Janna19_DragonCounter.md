@@ -1,0 +1,32 @@
+# CD_Janna19_DragonCounter
+
+## Exports
+- 0: CD_Janna19_DragonCounter (67 bytes)
+  - hex: `0102040502000000000500000000010000000600000000000000fe430040010000008005010100000000050600000000000000ffffffff010000000300000000000000`
+- 1: root (22 bytes)
+  - hex: `02050100000006000000010000000400000000000000`
+- 2: ChronoParameterDefComponent (65 bytes)
+  - hex: `00030100000080112a07000000000000000000803f0000803f0000803f0000803f0000803f08000000000000000800000000000000000000000000000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 4: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 5: TFTNiagaraChronoModule (214 bytes)
+  - hex: `0802030203020102090401030004060701000000000000000900000000000000000000000002030301000000800b1203000000000000000000803f800502000900000000ffff7f7f040401000000800b160400000000000000800502000900000000ffff7f7f0404010101000301020503020000000000000001010100000080090c3400000044656661756c74446174612e537461746963506172616d5365742e466c6f6174506172616d65746572735b305d2e56616c756500070000000000000080050201800702010000803f0400000000000000`
+  - ascii: `DefaultData.StaticParamSet.FloatParameters[0].Value`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 9: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 10: /Script/RGIChronoRuntime
+- 11: /Script/TFTChrono
+- 12: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 13: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

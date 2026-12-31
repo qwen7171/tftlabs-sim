@@ -1,0 +1,56 @@
+# CD_Rell19_Death
+
+## Exports
+- 0: CD_Rell19_Death (56 bytes)
+  - hex: `0102040302000000000500000000010000000600000000000000cdcc4c400100000080050101000000800502060000000000000000000000`
+- 1: root (31 bytes)
+  - hex: `01020103010000008007010300000006000000010000000600000000000000`
+- 2: Selector (59 bytes)
+  - hex: `0004010300030100000000051000000001020000008007010500000007000000800701040000000800000002000000070000000800000000000000`
+- 3: Mounted (37 bytes)
+  - hex: `0002010500030100000000050b00000001010000000d000000010000000900000000000000`
+- 4: Unmounted (37 bytes)
+  - hex: `0002010500030100000000050c00000001010000000e000000010000000a00000000000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 10: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103000301000000070000000000000000000000`
+- 11: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103010301000000070000000000000000000000`
+- 12: TFTChronoModuleAnimation (54 bytes)
+  - hex: `0102050226040103cdcc4c400003010000000000000004000000000000000000000080050201800702010000803f0900000000000000`
+- 13: TFTChronoModuleAnimation (54 bytes)
+  - hex: `0102050226040103f23e4d400003000000000000000003000000000000000000000080050201800702010000803f0a00000000000000`
+- 14: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000005000000000000000000000000000000`
+- 15: TFTFirstActiveGroupCondition (6 bytes)
+  - hex: `010100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 11: /Script/GameplayTags
+- 12: /Script/RGIChronoRuntime
+- 13: /Script/TFTChrono
+- 14: GameplayTag <- /Script/GameplayTags
+- 15: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 16: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 17: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 18: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono

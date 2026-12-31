@@ -1,0 +1,98 @@
+# DA_WovenMagic
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000080000000900000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: DA_WovenMagic (346 bytes)
+  - hex: `010a06100102010500000000000100000000210000004643354437383835343937434632384133333341303039423133464543413246009d0000003c52756c65733e4d616e61205370656e743a3c2f3e203c544654417474726962757465207374796c653d2272756c6573222061747472696275746549643d225446544175676d656e74417474726962757465732e537461636b222f3e3c72756c65733e2f3c2f3e3c54465443757276655461626c65207374796c653d2272756c65732220726f773d224d616e61506572436f6d706f6e656e74222f3e0000000000000000000a000000000000000000000000030800000000000000010000000700000000000000010000008011c8020000000200000010000000feffffff00000000800701800503800301030000000c0000000d0000000b0000000f000000040000000a00000006000000070000000e000000010000000500000000000000`
+  - ascii: `FC5D7885497CF28A333A009B13FECA2F`, `<Rules>Mana Spent:</> <TFTAttribute style="rules" attributeId="TFTAugmentAttributes.Stack"/><rules>/</><TFTCurveTable style="rules" row="ManaPerComponent"/>`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (312 bytes)
+  - hex: `00030000000000010000000021000000464242313545463134353542363137304246423737364242304631333133333200ff0000004761696e20612072616e646f6d206974656d20636f6d706f6e656e742e204576657279203c54465443757276655461626c6520726f773d224d616e61506572436f6d706f6e656e74222f3e204d616e61207370656e7420627920796f7572206368616d70696f6e732c206772616e747320616e206164646974696f6e616c20636f6d706f6e656e7420286d61783a203c5446544174747269627574652061747472696275746549643d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6331222f3e2f3c54465443757276655461626c6520726f773d224e756d6265724f66436f6d706f6e656e7473222f3e292e0000000000`
+  - ascii: `FBB15EF1455B6170BFB776BB0F131332`, `Gain a random item component. Every <TFTCurveTable row="ManaPerComponent"/> Mana spent by your champions, grants an additional component (max: <TFTAttribute attributeId="TFTCalculationAttributes.GenericCalc1"/>/<TFTCurveTable row="NumberOfComponents"/>).`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000012000000000000000000000000000000`
+- 8: TFTGameplayAbilityRef (470 bytes)
+  - hex: `000401030500000000000000110000000000000000000000010000000a000000f4ffffff8ab62a77cde6d941979f6409a9651caf0d000000000000000d0000000000eeffffff7651d075ed8ce7448a71de975926cfe314000000000000000d0000000000d9ffffff55ac53cb84210d4091b5b9532c0e5b9415000000000000000b000000000000000000faa49d6397a42449b72b7a51d98e78e71900000000000000010000000000e9ffffffaa7d713f55704f40a0a6acc5aa76b32c17000000000000000a00000000000000000094100eafbadef24ca84357184b667e7b1800000000000000010000000000eaffffff341e7796dbc0a246a07f0ed9f574d0f80e000000000000000a0000000000f3ffffff5b0799ab2ec1a5419cb0d89a6b4bb1ed16000000000000000c010100000000000000009a05d016e4c8f843bfade32cc5dc2c8d1000000000000000010000000000ebffffffcfb61ca618ab084a978d7c4b429b08ca0f000000000000000a0000000000350000008015380103000000000000000c000000000000000000000004000000000000000b0000000000000000000000800503010000000003020000008ab62a77cde6d941979f6409a9651caf7651d075ed8ce7448a71de975926cfe300000000`
+  - ascii: `}q?UpO@`, `Kf~{`
+- 9: TagsComponent (26 bytes)
+  - hex: `0003020000000900000000000000060000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `000302000000000000001a000000000000000000000000000000`
+- 11: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f576f76656e4d61676963000003130000000000000000000000`
+  - ascii: `DA_WovenMagic`
+- 12: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000003642324433374344344643313235463830463139374341323936333439373546000c000000576f76656e204d616769630000000000`
+  - ascii: `6B2D37CD4FC125F80F197CA29634975F`, `Woven Magic`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 15: TR_Remove_IfNotGameplayChampion_C (6 bytes)
+  - hex: `010100000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Augment/WovenMagic/GA_WovenMagic_ManaSpend_UnitTracker)
+- 1: PkgImport(pkg=2 -> /Item_Shared/Augment/WovenMagic/GE_WovenMagic_ApplyUnitTrackerGA)
+- 2: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_IfNotGameplayChampion)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTAugmentData <- /Script/TFTAugment
+- 9: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 10: TFTCommentDataComponent <- /Script/TFTData
+- 11: TFTDataTable <- /Script/TFTData
+- 12: TFTDataTableFilter <- /Script/TFTData
+- 13: TFTDescriptionDataComponent <- /Script/TFTData
+- 14: TFTIconDataComponent <- /Script/TFTData
+- 15: TFTIdentifierDataComponent <- /Script/TFTData
+- 16: TFTNameDataComponent <- /Script/TFTData
+- 17: TFTLootData <- /Script/TFTLoot
+- 18: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: ETFTGrantContentDeliveryDestination <- /Script/TFTArmy
+- 21: ETFTGrantContentFallbackDeliveryPolicy <- /Script/TFTArmy
+- 22: ETFTDataTablePickStrategy <- /Script/TFTData
+- 23: PkgImport(pkg=2 -> /Item_Shared/Augment/WovenMagic/GE_WovenMagic_ApplyUnitTrackerGA)
+- 24: PkgImport(pkg=2 -> /Item_Shared/Augment/WovenMagic/GE_WovenMagic_ApplyUnitTrackerGA)
+- 25: Null
+- 26: Null
+- 27: /Script/Engine
+- 28: /Script/GameplayTags
+- 29: /Script/TFTAbility
+- 30: /Script/TFTArmy
+- 31: /Script/TFTAugment
+- 32: /Script/TFTDamage
+- 33: /Script/TFTData
+- 34: /Script/TFTLoot
+- 35: /Script/TFTTarget
+- 36: /Script/TFTTooltip
+- 37: Null
+- 38: CurveTableRowHandle <- /Script/Engine
+- 39: GameplayTag <- /Script/GameplayTags
+- 40: PkgImport(pkg=2 -> /Item_Shared/Augment/WovenMagic/GE_WovenMagic_ApplyUnitTrackerGA)
+- 41: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 43: Default__TFTAugmentData <- /Script/TFTAugment
+- 44: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 49: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 52: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 53: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 54: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 55: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_IfNotGameplayChampion)

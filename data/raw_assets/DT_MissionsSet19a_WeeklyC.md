@@ -1,0 +1,20 @@
+# DT_MissionsSet19a_WeeklyC
+
+## Exports
+- 0: DT_MissionsSet19a_WeeklyC (2147 bytes)
+  - hex(head): `0003f9ffffff00000000050000000400000000000000801fd8150000000000010000000021000000394530463544393634384635444341393838303943423935423944393935343000090000004d69632044726f7000012498ad121748b042b2d129806d7fb39c0100000080136c00160000003139615f42505f506879736963616c44616d6167650000000000000100000000210000004334374541344234344242313035323746424431313038424632374130344336001d0000004465616c203230302c30303020706879736963616c2064616d6167650001000000c4765ec0594bd72c78f55c9060f1721301000000f6ffffff30000000800f1000030100`
+  - ascii: `9E0F5D9648F5DCA98809CB95B9D99540`, `Mic Drop`, `19a_BP_PhysicalDamage`, `C47EA4B44BB10527FBD1108BF27A04C6`, `Deal 200,000 physical damage`, `1d2aa725-6f15-45e4-83ae-b6e6c39ae96d`, `99748747431146E7F3CCDA9D481FEBBD`, `Turn It Up`, `GLA.`, `19a_BP_BuyXP`, `7CD46FAE41E3B5DCDAC094816CB97F20`, `Purchase XP 35 times`, `1d2aa725-6f15-45e4-83ae-b6e6c39ae96d`, `EA579B6BE69049D892CA1E4B6AD3EC62`, `Speedy Tempo`, `19a_BP_SlayerSilver`, `B55887E3598F4190BDED330F580BD9FC`, `Win a player combat with the Slayer trait at Silver-tier or higher.`, `19a_BP_SwiftSilver`, `7D0A2E7A43C74255845B3ACD58FD338C`
+
+## Imports
+- 0: DataTable <- /Script/Engine
+- 1: Default__DataTable <- /Script/Engine
+- 2: /Script/Engine
+- 3: /Script/GameplayTags
+- 4: /Script/TFTMissions
+- 5: GameplayTag <- /Script/GameplayTags
+- 6: TFTMissionRow <- /Script/TFTMissions
+- 7: TFTMissionTrackerDefinitionBuyExperience <- /Script/TFTMissions
+- 8: TFTMissionTrackerDefinitionCompleteMatch <- /Script/TFTMissions
+- 9: TFTMissionTrackerDefinitionDealDamage <- /Script/TFTMissions
+- 10: TFTMissionTrackerDefinitionDealPlayerDamage <- /Script/TFTMissions
+- 11: TFTMissionTrackerDefinitionWinCombats <- /Script/TFTMissions

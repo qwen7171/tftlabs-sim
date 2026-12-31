@@ -1,0 +1,68 @@
+# CD_Camille19_Attack
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eaffffff00000000`
+- 1: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eaffffff00000000`
+- 2: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eaffffff00000000`
+- 3: CD_Camille19_Attack (59 bytes)
+  - hex: `010204030500000000050000000001000000060000000000000000000040010000008005010100000000050600000000000000ffffffff00000000`
+- 4: root (41 bytes)
+  - hex: `010701000000800701060000000d000000010000000e000000020000000d0000000c00000000000000`
+- 5: AttackGroup (44 bytes)
+  - hex: `0004010300030100000000051200000001010000008007010700000008000000010000000800000000000000`
+- 6: SequentialAttack (53 bytes)
+  - hex: `00020105000301000000000513000000010300000011000000100000000f000000030000000a000000090000000b00000000000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 13: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ebffffff0000000039b44e3f01000000800502018007020139b4ce3e0c00000000000000`
+- 14: TFTChronoModuleAnimation (117 bytes)
+  - hex: `01020202020203041902030203040103000000400100030200000000000000050000000000000000000000020000008007040700000000000000fc538a3e8007040800000000000000cdcc4c3f0100000080090a01000000295c8f3e020000000180050201800702010000803f0b00000000000000`
+- 15: TFTChronoModuleAnimation (117 bytes)
+  - hex: `010202020202030419020302030401033333134001000301000000000000000400000000000000000000000200000080070407000000000000005d52ad3e80070408000000000000001f856b3f0100000080090a02000000295c8f3e010000000180050201800702010000803f0900000000000000`
+- 16: TFTChronoModuleAnimation (111 bytes)
+  - hex: `01020202020203041d02030401033333134001000300000000000000000300000000000000000000000200000080070407000000000000005d52ad3e80070408000000000000001f856b3f0100000080090a03000000295c8f3e0180050201800702010000803f0a00000000000000`
+- 17: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 18: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: ChronoGroup <- /Script/RGIChronoRuntime
+- 9: ChronoTrack <- /Script/RGIChronoRuntime
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 12: TFTSequenceCondition <- /Script/TFTChrono
+- 13: /Script/Engine
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: Null
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: PkgImport(pkg=0 -> /Set_19/Champions/Camille_/Chronos/Audio/A_sfx_Camille19_Attack_Cast_Cue)
+- 21: PkgImport(pkg=1 -> /Set_19/Champions/Camille_/Chronos/Audio/A_sfx_Camille19_Attack_Hit_Cue)
+- 22: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 23: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 24: Default__TFTSequenceCondition <- /Script/TFTChrono

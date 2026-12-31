@@ -1,0 +1,108 @@
+# DA_Artifact_AegisOfDawn
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (183 bytes)
+  - hex: `000301000000000900070d00000047656e6572696343616c633100010000000500000000000000fcfffffffcffffff03000b028007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000000beeffffff8007018005038003018007018005038003018007018005038003010005e9ffffff080000000000000080050180030100030100000000`
+  - ascii: `GenericCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (474 bytes)
+  - hex: `00030000000000010000000021000000314634463445323734384539434334433342424346433931393830454344333100a10100004576657279203c54465443757276655461626c6520726f773d22414f454672657175656e6379222f3e207365636f6e64732c20737465616c203c54465443757276655461626c6520726f773d2241726d6f72537465616c222f3e2041726d6f722066726f6d20656e656d6965732077697468696e20312d68657820616e64206865616c203c5446544174747269627574652061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c63312220666f726d61743d2270657263656e74222f3e206f662074686520686f6c64657227732041726d6f722e0d0a0d0a4966204165676973206f66204475736b20697320616c736f2065717569707065642c20747269676765722074686973206974656d277320656666656374206576657279203c54465443757276655461626c6520726f773d224475736b426f6e75734672657175656e6379222f3e207365636f6e647320696e73746561642e0d0a0d0a3c52756c65733e4865616c696e6720696e63726561736573206261736564206f6e2053746167652e3c2f3e0000000000`
+  - ascii: `1F4F4E2748E9CC4C3BBCFC91980ECD31`, `Every <TFTCurveTable row="AOEFrequency"/> seconds, steal <TFTCurveTable row="ArmorSteal"/> Armor from enemies within 1-hex and heal <TFTAttribute attributeID="TFTCalculationAttributes.GenericCalc1" format="percent"/> of the holder's Armor.`, `If Aegis of Dusk is also equipped, trigger this item's effect every <TFTCurveTable row="DuskBonusFrequency"/> seconds instead.`, `<Rules>Healing increases based on Stage.</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000009000000000000000000000000000000`
+- 9: IdentifierComponent (44 bytes)
+  - hex: `00051800000044415f41727469666163745f41656769734f664461776e000003060000000000000000000000`
+  - ascii: `DA_Artifact_AegisOfDawn`
+- 10: DA_Artifact_AegisOfDawn (88 bytes)
+  - hex: `0202071a0102010501000000070000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (185 bytes)
+  - hex: `00030000000000010000000021000000354132313843353834424235443041443931433531344241313135463032383500800000003c54465443757276655461626c6520726f773d22426173654865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224261736541726d6f72222069636f6e3d2269636f6e2e41726d6f722220747970653d2273746174222f3e0000000000`
+  - ascii: `5A218C584BB5D0AD91C514BA115F0285`, `<TFTCurveTable row="BaseHealth" icon="icon.Health" type="stat"/> <TFTCurveTable row="BaseArmor" icon="icon.Armor" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000004332373644354634343231353838463737374130423842383332393230463434000e0000004165676973206f66204461776e0000000000`
+  - ascii: `C276D5F4421588F777A0B8B832920F44`, `Aegis of Dawn`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_AegisOfDawn/GE_Artifact_AegisOfDawn_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTCalculationAttributes <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTStageMagnitude <- /Script/TFTRound
+- 18: TFTShopDataComponent <- /Script/TFTShop
+- 19: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_AegisOfDawn/CT_Artifact_AegisOfDawn)
+- 23: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_AegisOfDawn/GE_Artifact_AegisOfDawn_Stats)
+- 24: Null
+- 25: Null
+- 26: /Script/GameplayAbilities
+- 27: /Script/GameplayTags
+- 28: /Script/TFTAbility
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTDrag
+- 32: /Script/TFTItem
+- 33: /Script/TFTRound
+- 34: /Script/TFTShop
+- 35: /Script/TFTTarget
+- 36: /Script/TFTTooltip
+- 37: /Script/TFTView
+- 38: GameplayAttribute <- /Script/GameplayAbilities
+- 39: GameplayTag <- /Script/GameplayTags
+- 40: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_AegisOfDawn/GE_Artifact_AegisOfDawn_Stats)
+- 41: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 43: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 49: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: Default__TFTItemData <- /Script/TFTItem
+- 52: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

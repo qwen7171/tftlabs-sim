@@ -1,0 +1,107 @@
+# DA_AdaptiveHelm
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (436 bytes)
+  - hex: `000300000000000100000000210000003332423830333543343939444145354135423436373839384332443333364535007b0100004761696e20616e206164646974696f6e616c203c54465443757276655461626c6520726f773d224d616e614d756c7469706c69657246726f6d416c6c536f75726365732220666f726d61743d2270657263656e74222f3e204d616e612066726f6d20616c6c20736f75726365732e2054686520776561726572206761696e7320616e206164646974696f6e616c20626f6e7573206261736564206f6e20746865697220526f6c653a0d0a0d0a54616e6b7320616e642046696768746572733a204761696e203c54465443757276655461626c6520726f773d2241726d6f72466f7254616e6b73416e644669676874657273222f3e2041726d6f7220616e64204d6167696320526573697374616e63652e0d0a0d0a4f7468657220526f6c65733a204761696e203c54465443757276655461626c6520726f773d224144466f724f74686572732220666f726d61743d2270657263656e74222f3e2041747461636b2044616d61676520616e64204162696c69747920506f7765722e0000000000`
+  - ascii: `32B8035C499DAE5A5B467898C2D336E5`, `Gain an additional <TFTCurveTable row="ManaMultiplierFromAllSources" format="percent"/> Mana from all sources. The wearer gains an additional bonus based on their Role:`, `Tanks and Fighters: Gain <TFTCurveTable row="ArmorForTanksAndFighters"/> Armor and Magic Resistance.`, `Other Roles: Gain <TFTCurveTable row="ADForOthers" format="percent"/> Attack Damage and Ability Power.`
+- 8: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000302000000000000000e000000000000000000000000000000`
+- 10: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f416461707469766548656c6d000003090000000000000000000000`
+  - ascii: `DA_AdaptiveHelm`
+- 11: DA_AdaptiveHelm (182 bytes)
+  - hex: `020201020102031a01020105040000000c000000000000000a000000000000000b000000000000000d0000000000000001000000000504000000000000000800000000000000000000000300000000000000070000000000000000000000010000000000000006000000000000000000000008000000110000000b000000100000000a0000001200000009000000140000000f00000005000000070000000d0000000e00000013000000010000000600000000000000`
+- 12: ItemEffectsComponent (55 bytes)
+  - hex: `000303000000800704feffffff0100000004000000800704ffffffff0100000003000000800704fdffffff010000000200000000000000`
+- 13: StatLineComponent (194 bytes)
+  - hex: `00030000000000010000000021000000324344383830373634423946323033463744333436334238414632463931324400890000003c54465443757276655461626c6520726f773d224d61676963526573697374426173652220747970653d2273746174222069636f6e3d2249636f6e2e4d52222f3e203c54465443757276655461626c6520726f773d224d616e61526567656e426173652220747970653d2273746174222069636f6e3d2249636f6e2e4d616e61526567656e222f3e0000000000`
+  - ascii: `2CD880764B9F203F7D3463B8AF2F912D`, `<TFTCurveTable row="MagicResistBase" type="stat" icon="Icon.MR"/> <TFTCurveTable row="ManaRegenBase" type="stat" icon="Icon.ManaRegen"/>`
+- 14: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 15: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000004344314246313838344642323530453030373043423338453137434230433439000e00000041646170746976652048656c6d0000000000`
+  - ascii: `CD1BF1884FB250E0070CB38E17CB0C49`, `Adaptive Helm`
+- 16: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 17: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Item_Shared/Item/AdaptiveHelm/Base/GE_AdaptiveHelm_OtherRoles)
+- 1: PkgImport(pkg=0 -> /Item_Shared/Item/AdaptiveHelm/Base/GE_AdaptiveHelm_Stats)
+- 2: PkgImport(pkg=1 -> /Item_Shared/Item/AdaptiveHelm/Base/GE_AdaptiveHelm_TankFighter)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=2 -> /Item_Shared/Item/AdaptiveHelm/Base/GE_AdaptiveHelm_OtherRoles)
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/AdaptiveHelm/Base/GE_AdaptiveHelm_Stats)
+- 23: PkgImport(pkg=1 -> /Item_Shared/Item/AdaptiveHelm/Base/GE_AdaptiveHelm_TankFighter)
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: /Script/GameplayTags
+- 28: /Script/TFTAbility
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTDrag
+- 32: /Script/TFTItem
+- 33: /Script/TFTShop
+- 34: /Script/TFTTarget
+- 35: /Script/TFTTooltip
+- 36: /Script/TFTView
+- 37: GameplayTag <- /Script/GameplayTags
+- 38: PkgImport(pkg=2 -> /Item_Shared/Item/AdaptiveHelm/Base/GE_AdaptiveHelm_OtherRoles)
+- 39: PkgImport(pkg=1 -> /Item_Shared/Item/AdaptiveHelm/Base/GE_AdaptiveHelm_TankFighter)
+- 40: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 42: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: Default__TFTItemData <- /Script/TFTItem
+- 50: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

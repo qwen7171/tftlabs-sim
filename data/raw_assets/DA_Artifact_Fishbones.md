@@ -1,0 +1,108 @@
+# DA_Artifact_Fishbones
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (123 bytes)
+  - hex: `000300000000000100000000210000004535413033444636344539374146384342334341353739443744394241413335004200000054686520686f6c64657227732061747461636b73207461726765742072616e646f6d20656e656d6965732e204761696e202b322041747461636b2052616e67652e0000000000`
+  - ascii: `E5A03DF64E97AF8CB3CA579D7D9BAA35`, `The holder's attacks target random enemies. Gain +2 Attack Range.`
+- 7: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003010000000000000005000000000000000000000000000000`
+- 9: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f41727469666163745f46697368626f6e6573000003030000000000000000000000`
+  - ascii: `DA_Artifact_Fishbones`
+- 10: DA_Artifact_Fishbones (88 bytes)
+  - hex: `0202071a0102010501000000040000000000000007000000100000000a0000000f000000090000001100000008000000130000000e00000004000000060000000c0000000d00000012000000010000000500000000000000`
+- 11: ItemEffectsComponent (40 bytes)
+  - hex: `000302000000800704fdffffff0100000002000000800704feffffff010000000300000000000000`
+- 12: StatLineComponent (225 bytes)
+  - hex: `00030000000000010000000021000000334143313932413534384634443541414335354139433937443346334435423400a80000003c54465443757276655461626c6520726f773d2241747461636b44616d6167652220747970653d22737461742220666f726d61743d2270657263656e74222069636f6e3d2249636f6e2e4144222f3e203c54465443757276655461626c6520726f773d2241747461636b53706565642220747970653d22737461742220666f726d61743d2270657263656e744d696e75734f6e65222069636f6e3d2249636f6e2e4153222f3e200000000000`
+  - ascii: `3AC192A548F4D5AAC55A9C97D3F3D5B4`, `<TFTCurveTable row="AttackDamage" type="stat" format="percent" icon="Icon.AD"/> <TFTCurveTable row="AttackSpeed" type="stat" format="percentMinusOne" icon="Icon.AS"/> `
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (67 bytes)
+  - hex: `000300000000000100000000210000003143353439354634343044423745433134393137423841323631423336383142000a00000046697368626f6e65730000000000`
+  - ascii: `1C5495F440DB7EC14917B8A261B3681B`, `Fishbones`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 16: ShopComponent (158 bytes)
+  - hex: `00050000000000010000000021000000394446364134353834304437303542344545423236343841324336423746343600510000004761696e202b322061747461636b2072616e67652c20616e64206361757365732065616368206f662074686569722061747461636b7320746f2074617267657420612072616e646f6d20656e656d792e00010000000000000005000000000000000000000000000000`
+  - ascii: `9DF6A45840D705B4EEB2648A2C6B7F46`, `Gain +2 attack range, and causes each of their attacks to target a random enemy.`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Item_Shared/Item/Artifact_Fishbones/GA_Artifact_Fishbones)
+- 1: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_Fishbones/GE_Artifact_Fishbones_Stats)
+- 2: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_Fishbones/GE_Artifact_Fishbones_Targeting)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_Fishbones/GE_Artifact_Fishbones_Targeting)
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_Fishbones/GE_Artifact_Fishbones_Stats)
+- 23: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_Fishbones/GE_Artifact_Fishbones_Targeting)
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: /Script/GameplayTags
+- 28: /Script/TFTAbility
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTDrag
+- 32: /Script/TFTItem
+- 33: /Script/TFTShop
+- 34: /Script/TFTTarget
+- 35: /Script/TFTTooltip
+- 36: /Script/TFTView
+- 37: GameplayTag <- /Script/GameplayTags
+- 38: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_Fishbones/GE_Artifact_Fishbones_Targeting)
+- 39: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_Fishbones/GE_Artifact_Fishbones_Targeting)
+- 40: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 42: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_Fishbones/GE_Artifact_Fishbones_Targeting)
+- 43: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTItemData <- /Script/TFTItem
+- 51: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_Fishbones/GE_Artifact_Fishbones_Targeting)
+- 55: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

@@ -1,0 +1,92 @@
+# DA_ComponentBuffet
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000080000000700000000000000`
+- 1: DA_ComponentBuffet (78 bytes)
+  - hex: `0304071001020105000308000000000000000100000007000000000000000b0000000d0000000a0000000f000000030000000900000005000000060000000e000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (178 bytes)
+  - hex: `00030000000000010000000021000000364331363445434634323830324234303235323335423836383733433131373500790000005768656e6576657220796f7520776f756c6420676574206120636f6d706f6e656e742c206761696e206120636f6d706f6e656e7420616e76696c20696e73746561642e204761696e20612072616e646f6d20636f6d706f6e656e742e2054686520616e76696c206f666665727320342063686f696365732e0000000000`
+  - ascii: `6C164ECF42802B4025235B86873C1175`, `Whenever you would get a component, gain a component anvil instead. Gain a random component. The anvil offers 4 choices.`
+- 6: TFTGameplayAbilityRef (94 bytes)
+  - hex: `000500000000000000000f00000000000000000000000100000001000000f0fffffff09682b5ca1d1c4494dfb0e23e6cf5ed05000000000000000d0000000000160000000003140000000000000014000000000000000000000000000000`
+- 7: TFTGameplayAbilityRef (629 bytes)
+  - hex: `000401030400000000000000100000000000000000000000010000000d000000f7ffffff8ab62a77cde6d941979f6409a9651caf0b000000000000000d0000000000efffffff7651d075ed8ce7448a71de975926cfe313000000000000000d0000000000dcffffff55ac53cb84210d4091b5b9532c0e5b9416000000000000000b000000000000000000faa49d6397a42449b72b7a51d98e78e71c00000000000000010000000000eaffffffaa7d713f55704f40a0a6acc5aa76b32c19000000000000000a00000000000000000094100eafbadef24ca84357184b667e7b1b00000000000000010000000000ebffffff341e7796dbc0a246a07f0ed9f574d0f80c000000000000000a0000000000f6ffffff5b0799ab2ec1a5419cb0d89a6b4bb1ed18000000000000000c010100000000000000009a05d016e4c8f843bfade32cc5dc2c8d0e00000000000000010000000000ecffffffcfb61ca618ab084a978d7c4b429b08ca0d000000000000000a0000000000dbffffffe30458e99158ba46b10a21ca5e771d5a17000000000000000b00000000000000000075601257c1aad849a442e96706c10d571a00000000000000010000000000cbffffffc7ca091044ec414589a23d27efb6a4881e000000000000000a00000000004e000000801b3809020000000000000009000000000000000000000003000000000000000a00000000000000000000000005edffffff150000000000000001010000000c0000000380070180050380030101040000007651d075ed8ce7448a71de975926cfe38ab62a77cde6d941979f6409a9651caf55ac53cb84210d4091b5b9532c0e5b945b0799ab2ec1a5419cb0d89a6b4bb1ed00000000`
+  - ascii: `}q?UpO@`, `Kf~{`
+- 8: TagsComponent (18 bytes)
+  - hex: `000301000000060000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000301000000000000001d000000000000000000000000000000`
+- 10: IdentifierComponent (39 bytes)
+  - hex: `00051300000044415f436f6d706f6e656e74427566666574000003110000000000000000000000`
+  - ascii: `DA_ComponentBuffet`
+- 11: TFTItemTagDataTableFilter (18 bytes)
+  - hex: `010301000000120000000000000000000000`
+- 12: NameComponent (74 bytes)
+  - hex: `0003000000000001000000002100000041463730413244363433393332353639304443414332383732463933314630360011000000436f6d706f6e656e74204275666665740000000000`
+  - ascii: `AF70A2D6439325690DCAC2872F931F06`, `Component Buffet`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDataTable <- /Script/TFTData
+- 9: TFTDataTableFilter <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTItemTagDataTableFilter <- /Script/TFTItem
+- 15: TFTAbilityTask_WaitForLootGranted <- /Script/TFTLoot
+- 16: TFTLootData <- /Script/TFTLoot
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: PkgImport(pkg=0 -> /Item_Shared/Augment/ComponentBuffet/CT_ComponentBuffet)
+- 19: ETFTGrantContentDeliveryDestination <- /Script/TFTArmy
+- 20: ETFTGrantContentFallbackDeliveryPolicy <- /Script/TFTArmy
+- 21: ETFTDataTablePickStrategy <- /Script/TFTData
+- 22: Null
+- 23: /Script/Engine
+- 24: /Script/GameplayAbilities
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTArmy
+- 28: /Script/TFTAugment
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTItem
+- 32: /Script/TFTLoot
+- 33: /Script/TFTTooltip
+- 34: Null
+- 35: CurveTableRowHandle <- /Script/Engine
+- 36: ScalableFloat <- /Script/GameplayAbilities
+- 37: GameplayTag <- /Script/GameplayTags
+- 38: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: Default__TFTAugmentData <- /Script/TFTAugment
+- 40: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 45: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: Default__TFTItemTagDataTableFilter <- /Script/TFTItem
+- 49: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 52: PkgImport(pkg=1 -> /Set_Shared/Loot/E_TargetLocationToSpawnLootTo)

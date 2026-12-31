@@ -1,0 +1,79 @@
+# DA_Augment19_Heartsteel_SmallSquad
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000090000000a00000000000000`
+- 1: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007d9ffffff050100000000`
+- 2: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007d9ffffff050200000000`
+- 3: DA_Augment19_Heartsteel_SmallSquad (227 bytes)
+  - hex: `020601020102010201100102010502000000000000000d000000000000000000000000030a0000000000000003000000070000000000000008000000000000000900000000000000d9ffffff02000000000700000000000000000200000000050100000009000000000000000100000006000000000000000007000000000000000003000000000501000000080000000000000001000000060000000000000001000000000501010000000c000000000000000d0000000e0000000c00000010000000050000000b00000007000000080000000f000000010000000600000000000000`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (261 bytes)
+  - hex: `00030000000000010000000021000000383233393832373334343744454644384343374534334230363444453833323600cc0000005768656e20796f75206669656c64203c54465443757276655461626c6520726f773d224d61784865617274737465656c4368616d7073222f3e206f72206665776572204865617274737465656c206368616d70696f6e732c20696e63726561736520746865697220626f6e75736573206279203c54465443757276655461626c6520726f773d22426f6e757350657263656e74496e6372656173652220666f726d61743d2270657263656e74222f3e2e204761696e2061205365747420616e6420616e20457a7265616c2e0000000000`
+  - ascii: `82398273447DEFD8CC7E43B064DE8326`, `When you field <TFTCurveTable row="MaxHeartsteelChamps"/> or fewer Heartsteel champions, increase their bonuses by <TFTCurveTable row="BonusPercentIncrease" format="percent"/>. Gain a Sett and an Ezreal.`
+- 8: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003030000000000000011000000000000000000000000000000`
+- 9: TFTGameplayAbilityRef (141 bytes)
+  - hex: `0004010305000000000000001200000000000000000000000100000001000000f6ffffff22928f9f48e19b46b7fb1d4ec399281710000000000000000d0101000000002e00000000030200000001000000000000000f000000000000000000000000000000000000000e00000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 10: TagsComponent (18 bytes)
+  - hex: `0003010000000b0000000000000000000000`
+- 11: IconComponent (26 bytes)
+  - hex: `0003040000000000000014000000000000000000000000000000`
+- 12: IdentifierComponent (55 bytes)
+  - hex: `00052300000044415f4175676d656e7431395f4865617274737465656c5f536d616c6c5371756164000003130000000000000000000000`
+  - ascii: `DA_Augment19_Heartsteel_SmallSquad`
+- 13: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000004333453836454643344537373746364246424539313241324135364631444236000c000000536d616c6c2053717561640000000000`
+  - ascii: `C3E86EFC4E777F6BFBE912A2A56F1DB6`, `Small Squad`
+- 14: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 15: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTData <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: /Script/GameplayTags
+- 16: /Script/TFTAbility
+- 17: /Script/TFTArmy
+- 18: /Script/TFTAugment
+- 19: /Script/TFTDamage
+- 20: /Script/TFTData
+- 21: /Script/TFTTooltip
+- 22: Null
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 25: Default__TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 26: Default__TFTAugmentData <- /Script/TFTAugment
+- 27: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 32: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: PkgImport(pkg=0 -> /Set_19/Traits/Heartsteel/Trait/DA_Heartsteel19)

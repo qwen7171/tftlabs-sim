@@ -1,0 +1,107 @@
+# CD_Lucian19__Attack
+
+## Exports
+- 0: CD_Lucian19__Attack (59 bytes)
+  - hex: `0102040302000000000500000000010000000d000000000000000000c03f010000008005010100000000050d00000000000000f401000000000000`
+- 1: root (41 bytes)
+  - hex: `010701000000800701030000000d000000010000001a000000020000000d0000000c00000000000000`
+- 2: FirstActiveGroup (59 bytes)
+  - hex: `0004010300030100000000052600000001020000008007010400000018000000800701080000001900000002000000180000001900000000000000`
+- 3: Attack1_InOrder (44 bytes)
+  - hex: `0004010300030100000000051b00000001010000008007010500000012000000010000001200000000000000`
+- 4: Attack1 (59 bytes)
+  - hex: `000401030003010000000005240000000102000000800701060000000f000000800701070000000e000000020000000f0000000e00000000000000`
+- 5: Crit (37 bytes)
+  - hex: `0002010500030100000000052200000001010000001d000000010000001000000000000000`
+- 6: NoCrit (22 bytes)
+  - hex: `0205010000001e000000010000001100000000000000`
+- 7: Attack2_InOrder (44 bytes)
+  - hex: `0004010300030100000000051c00000001010000008007010900000017000000010000001700000000000000`
+- 8: Attack2 (59 bytes)
+  - hex: `0004010300030100000000052500000001020000008007010a000000140000008007010b0000001300000002000000140000001300000000000000`
+- 9: Crit2 (37 bytes)
+  - hex: `0002010500030100000000052300000001010000001f000000010000001500000000000000`
+- 10: NoCrit (22 bytes)
+  - hex: `02050100000020000000010000001600000000000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 16: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 17: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 18: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 19: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 20: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 21: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 22: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 23: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 24: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 25: RGIChronoAudioModule (48 bytes)
+  - hex: `02021202070401030003010000000005ebffffff0000000001000000800502018007020151781d3f0c00000000000000`
+- 26: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000a0000000000000000000000`
+- 27: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000b0000000000000000000000`
+- 28: TFTChronoModuleAnimation (97 bytes)
+  - hex: `01020202020202041e02030401030000c03f010003020000000000000007000000000000000000000001020000008007040e00000000000000dd24863e80070410000000000000009a99193f0180050201800702010000803f1000000000000000`
+- 29: TFTChronoModuleAnimation (96 bytes)
+  - hex: `01020202020203021e02030401030000c03f0100030000000000000000050000000000000000000000020000008007040e00000000000000fbcc693e80070410000000000000009a99193f0180050201800702010000803f1100000000000000`
+- 30: TFTChronoModuleAnimation (97 bytes)
+  - hex: `01020202020202041e02030401030000c03f010003030000000000000008000000000000000000000001020000008007040f00000000000000dd24863e80070410000000000000009a99193f0180050201800702010000803f1500000000000000`
+- 31: TFTChronoModuleAnimation (96 bytes)
+  - hex: `01020202020203021e02030401030000c03f0100030100000000000000060000000000000000000000020000008007040f00000000000000fbcc693e80070410000000000000009a99193f0180050201800702010000803f1600000000000000`
+- 32: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `000304000000000000000c000000000000000000000000000000`
+- 33: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000090000000000000000000000`
+- 34: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000090000000000000000000000`
+- 35: TFTFirstActiveGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 36: TFTFirstActiveGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 37: TFTFirstActiveGroupCondition (6 bytes)
+  - hex: `010100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTChronoTagCondition <- /Script/TFTChrono
+- 12: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 13: /Script/GameplayTags
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: Null
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: GameplayTag <- /Script/GameplayTags
+- 20: PkgImport(pkg=0 -> /Set_19/Champions/Lucian/Chronos/Audio/A_sfx_Lucian19_Attack_Cast_Cue)
+- 21: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 22: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 23: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 24: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 25: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono

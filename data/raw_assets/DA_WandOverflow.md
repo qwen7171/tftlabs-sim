@@ -1,0 +1,86 @@
+# DA_WandOverflow
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: DA_WandOverflow (150 bytes)
+  - hex: `02080610010201050000000000000000090000000000000000000000000308000000000000000200000007000000000000000600000000000000010000008011c002000000020000000d000000ffffffff000000000100070000803f800503800301030000000b0000000c0000000a0000000f000000040000000900000006000000070000000e000000010000000500000000000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (222 bytes)
+  - hex: `00030000000000010000000021000000333133313533313734344246373746454643433730454146343446434635323300a50000004761696e203c54465443757276655461626c6520726f773d224e756d526f6473222f3e204e6565646c6573736c79204c6172676520526f64732e20596f7572204e6565646c6573736c79204c6172676520526f6473206772616e74202b3c54465443757276655461626c6520726f773d2241747461636b5370656564506572526f642220666f726d61743d2270657263656e74222f3e2041747461636b2053706565642e0000000000`
+  - ascii: `3131531744BF77FEFCC70EAF44FCF523`, `Gain <TFTCurveTable row="NumRods"/> Needlessly Large Rods. Your Needlessly Large Rods grant +<TFTCurveTable row="AttackSpeedPerRod" format="percent"/> Attack Speed.`
+- 7: TFTGameplayAbilityRef (342 bytes)
+  - hex: `0004010304000000000000000d00000000000000000000000100000005000000f6ffffff6b59d0aeda9d2d46bccf5eda722be37e0c000000000000000d010100000000f1ffffffeb518e1659cd25418cb19899d59922970f000000000000000d0000000000e1ffffff436325fd3c0f4147991f0dd9365f8ac210000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41100000000000000010000000000d0ffffff3624ad98a7ac8d449573279b84e34cef13000000000000000a00000000006f000000800b080400000002000000000000000b000000000000000000000002000000000000000b000000000000000000000002000000000000000b000000000000000000000002000000000000000b000000000000000000000003000000000000000a000000000000000000000080050301010000006b59d0aeda9d2d46bccf5eda722be37e00000000`
+- 8: TagsComponent (18 bytes)
+  - hex: `000301000000050000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003010000000000000012000000000000000000000000000000`
+- 10: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f57616e644f766572666c6f770000030e0000000000000000000000`
+  - ascii: `DA_WandOverflow`
+- 11: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000004635413641464243343431463144314543343042453842384146364139313237000e00000057616e64204f766572666c6f770000000000`
+  - ascii: `F5A6AFBC441F1D1EC40BE8B8AF6A9127`, `Wand Overflow`
+- 12: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Item_Shared/Augment/WandOverflow/GE_WandOverflow)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTData <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTLootData <- /Script/TFTLoot
+- 15: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 16: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: PkgImport(pkg=1 -> /Item_Shared/Augment/WandOverflow/GE_WandOverflow)
+- 19: Null
+- 20: /Script/Engine
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTAugment
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTLoot
+- 27: /Script/TFTTarget
+- 28: /Script/TFTTooltip
+- 29: Null
+- 30: CurveTableRowHandle <- /Script/Engine
+- 31: GameplayTag <- /Script/GameplayTags
+- 32: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 34: Default__TFTAugmentData <- /Script/TFTAugment
+- 35: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 40: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 45: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: PkgImport(pkg=0 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

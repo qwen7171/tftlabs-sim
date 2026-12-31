@@ -1,0 +1,60 @@
+# BP_GiftOrb
+
+## Exports
+- 0: BP_GiftOrb_C (244 bytes)
+  - hex: `080202030800000000000000010000000700000000000000da4dce1aa9303540a0be07def638442600000000f6ffffff00000000020000000600000000000000040000000000000001002000010000000800000004000800040000000000050000000000000000f8ffffff0900000000000000070000000000000001002000010000000400000005000100000000000000050000000000000000e9ffffff00000000000000000000000004008400feffffff0300000000000000000000000000000000000000050000000000000001000000020000000100000001000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__BP_GiftOrb_C (30 bytes)
+  - hex: `010616023d03ff3300ff090000000a0000000b0000000500000000000000`
+- 2: Niagara_GEN_VARIABLE (46 bytes)
+  - hex: `000202027f000703f3ffffff07010000000000000000000000000000000000000000000059400000000000000000`
+- 3: DefaultSceneRoot_GEN_VARIABLE (10 bytes)
+  - hex: `2f010000000000000000`
+- 4: RootComponent (10 bytes)
+  - hex: `2f010000000000000000`
+- 5: SCS_Node (40 bytes)
+  - hex: `00040705fcffffff04000000c6271d40ef25344eb590d4ea6fd543d0020000000000000000000000`
+- 6: SCS_Node (53 bytes)
+  - hex: `0004020201020205f8ffffff030000000800000000000000011c6a5e58f0755847902bc96e80b98617040000000000000000000000`
+- 7: SimpleConstructionScript (26 bytes)
+  - hex: `0007010000000700000001000000070000000600000000000000`
+- 8: SphereComponent (46 bytes)
+  - hex: `00027702050300004842050000000000000000000840000000000000084000000000000008400000000000000000`
+- 9: TacticianHasteSphereComponent (14 bytes)
+  - hex: `7803050000000000000000000000`
+- 10: AbilitySystemComponent (10 bytes)
+  - hex: `33010000000000000000`
+- 11: MovementComponent (10 bytes)
+  - hex: `19010000000000000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: Object <- /Script/CoreUObject
+- 2: BlueprintGeneratedClass <- /Script/Engine
+- 3: SceneComponent <- /Script/Engine
+- 4: SCS_Node <- /Script/Engine
+- 5: SimpleConstructionScript <- /Script/Engine
+- 6: SphereComponent <- /Script/Engine
+- 7: NiagaraComponent <- /Script/Niagara
+- 8: TFTAbilitySystemComponent <- /Script/TFTAbility
+- 9: TFTLoot <- /Script/TFTLoot
+- 10: TFTMovementComponent <- /Script/TFTMovement
+- 11: Default__NiagaraComponent <- /Script/Niagara
+- 12: PkgImport(pkg=0 -> /Proto_VFX/Map/TFT_VFX_Library/TFT_LootOrb_ChristmasGift_Idle/VFX/NSL_TFT_LootOrb_ChristmasGift_Idle)
+- 13: Null
+- 14: /Script/CoreUObject
+- 15: /Script/Engine
+- 16: /Script/Niagara
+- 17: /Script/TFTAbility
+- 18: /Script/TFTLoot
+- 19: /Script/TFTMovement
+- 20: Default__SceneComponent <- /Script/Engine
+- 21: RootComponent <- Default__TFTLoot <- /Script/TFTLoot
+- 22: Color <- /Script/CoreUObject
+- 23: Default__SCS_Node <- /Script/Engine
+- 24: Default__SimpleConstructionScript <- /Script/Engine
+- 25: SphereComponent <- Default__TFTLoot <- /Script/TFTLoot
+- 26: TacticianHasteSphereComponent <- Default__TFTLoot <- /Script/TFTLoot
+- 27: AbilitySystemComponent <- Default__TFTLoot <- /Script/TFTLoot
+- 28: Default__TFTLoot <- /Script/TFTLoot
+- 29: MovementComponent <- Default__TFTLoot <- /Script/TFTLoot

@@ -1,0 +1,41 @@
+# CD_Gwen19_3StarCeremony
+
+## Exports
+- 0: CD_Gwen19_3StarCeremony (56 bytes)
+  - hex: `01020403020000000005000000000100000006000000000000004c209a400100000080050101000000800502060000000000000000000000`
+- 1: root (42 bytes)
+  - hex: `0205040000000600000007000000080000000a0000000300000004000000050000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: TFTChronoModuleAnimation (68 bytes)
+  - hex: `00040502260401020503ec03d84011112941000300000000000000000300000000000000000000008005020180070201d0d54a3f04000000010000000100000000000000`
+- 6: TFTChronoModuleAnimation (84 bytes)
+  - hex: `00048506240401020403020000803f73f6b83f000207030000000000000000030000000000000000000000010301039a99993e0180070201d0d54a3f80070201b1de7f3f04000000010000000000000000000000`
+- 7: TFTChronoModuleScale (64 bytes)
+  - hex: `0106080207040103000000000000f83f000000000000f83f000000000000f83f0000803e0000803e010000008005020180070201d0d54a3f0500000000000000`
+- 8: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000005000000000000000000000000000000`
+- 9: TFTNiagaraChronoModule (121 bytes)
+  - hex: `080203020702070401030003010000000000000007000000000000000000000000030102010402030400000000000000000000000000000000000000000000001842cefbff7f56c0000000000000f83f000000000000f83f000000000000f83f0102000000800502018007020112874d3f0300000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 7: TFTChronoModuleScale <- /Script/TFTChrono
+- 8: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 9: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 10: /Script/RGIChronoRuntime
+- 11: /Script/TFTChrono
+- 12: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 13: Default__TFTChronoModuleScale <- /Script/TFTChrono
+- 14: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 15: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

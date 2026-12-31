@@ -1,0 +1,69 @@
+# DA_ItemGrabBag
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_ItemGrabBag (78 bytes)
+  - hex: `0304071001020105000305000000000000000100000004000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (87 bytes)
+  - hex: `000300000000000100000000210000003846393942453645343730463541344541343644383742373333453636314544001e0000004761696e20312072616e646f6d20636f6d706c65746564206974656d2e0000000000`
+  - ascii: `8F99BE6E470F5A4EA46D87B733E661ED`, `Gain 1 random completed item.`
+- 6: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010302000000000000000700000000000000000000000100000001000000f3ffffffe6f0d062f6cd5f4a92656cc47481df2e09000000000000000d0000000000160000000003000000000000000006000000000000000000000001000000e6f0d062f6cd5f4a92656cc47481df2e00000000`
+- 7: TagsComponent (18 bytes)
+  - hex: `000301000000030000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000301000000000000000a000000000000000000000000000000`
+- 9: IdentifierComponent (35 bytes)
+  - hex: `00050f00000044415f4974656d47726162426167000003080000000000000000000000`
+  - ascii: `DA_ItemGrabBag`
+- 10: NameComponent (71 bytes)
+  - hex: `000308000000000100000000210000003145364143343039343245313737303737344337334339424542394234343146000e0000004974656d2047726162204261670000000000`
+  - ascii: `1E6AC40942E1770774C73C9BEB9B441F`, `Item Grab Bag`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTLootData <- /Script/TFTLoot
+- 13: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 14: /Script/GameplayTags
+- 15: /Script/TFTAbility
+- 16: /Script/TFTAugment
+- 17: /Script/TFTDamage
+- 18: /Script/TFTData
+- 19: /Script/TFTLoot
+- 20: /Script/TFTTooltip
+- 21: GameplayTag <- /Script/GameplayTags
+- 22: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 23: Default__TFTAugmentData <- /Script/TFTAugment
+- 24: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 25: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 26: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 29: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

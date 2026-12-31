@@ -1,0 +1,84 @@
+# CD_Lillia19_Spell
+
+## Exports
+- 0: CD_Lillia19_Spell (56 bytes)
+  - hex: `01020403020000000005000000000100000009000000000000009f9eae3f0100000080050101000000800502090000000000000000000000`
+- 1: root (97 bytes)
+  - hex: `010701000000800701030000000400000008000000130000000e0000000f0000001000000016000000170000001100000012000000090000000600000005000000090000000a0000000c00000007000000080000000b0000000400000000000000`
+- 2: VO (22 bytes)
+  - hex: `02050100000014000000010000000d00000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 13: EventChronoModule (45 bytes)
+  - hex: `0002010204020202830b0803d044a03f010000000a000000000000000380050201800502010500000000000000`
+- 14: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d044a03f0200000008000000000000000380070201f20e143f80070201f20e143f0900000000000000`
+- 15: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d030000000d0000000000000003800702016b017d3f800702016b017d3f0a00000000000000`
+- 16: RGIChronoAudioModule (57 bytes)
+  - hex: `0202020208020602070401030003010000000005e6ffffff0000000001ccdc8b3f060000008005020180070201660b4d3f0800000000000000`
+- 17: RGIChronoAudioModule (57 bytes)
+  - hex: `0202020208020602070401030003010000000005e7ffffff00000000019f9eae3f0700000080050201800702010000803f0b00000000000000`
+- 18: TFTChronoModuleAnimation (56 bytes)
+  - hex: `0102850624040103029f9eae3f000300000000000000000400000000000000000000000180050201800702010000803f0600000000000000`
+- 19: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030500000000000000000301000000000518000000010380050201800502010d00000000000000`
+- 20: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 21: TFTNiagaraChronoModule (102 bytes)
+  - hex: `080203020702070401030002070702000000000000000b000000000000000000000001010100030102020202030e00000000000000000000000000004000000000000000400000000000000040010400000080050201800702016993293f0c00000000000000`
+- 22: TFTNiagaraChronoModule (126 bytes)
+  - hex: `080203020702070401030002070703000000000000000c00000000000000000000000101010003010201040203060000000000000001000000000048bdd0d27819b210483d946a13fdff7f56c0030000080000f03f030000080000f03f030000080000f03f010500000080050201800702010000803f0700000000000000`
+- 23: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 12: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 13: TFTProbabilityCondition <- /Script/TFTChrono
+- 14: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 15: Null
+- 16: /Script/GameplayTags
+- 17: /Script/RGIChronoAudioRuntime
+- 18: /Script/RGIChronoRuntime
+- 19: /Script/TFTAudio
+- 20: /Script/TFTChrono
+- 21: Null
+- 22: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: PkgImport(pkg=1 -> /Audio_Shared/SoundWaves/SFX/CombatEffects/A_sfx_CombatEffect_healovertime_Cue)
+- 25: PkgImport(pkg=0 -> /Set_19/Champions/Lillia/Chronos/Audio/A_sfx_Lillia19_Spell_Cast_Cue)
+- 26: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 27: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 28: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 29: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 30: Default__TFTProbabilityCondition <- /Script/TFTChrono

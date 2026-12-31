@@ -1,0 +1,102 @@
+# DA_GiantSlayer
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (160 bytes)
+  - hex: `00030000000000010000000021000000364344433330453234443735334331443632333133454144343945383043303100670000004761696e203c54465443757276655461626c6520726f773d22416d70526174696f416761696e737454616e6b732220666f726d61743d2270657263656e74222f3e206164646974696f6e616c2044616d61676520416d7020616761696e73742054616e6b732e0000000000`
+  - ascii: `6CDC30E24D753C1D62313EAD49E80C01`, `Gain <TFTCurveTable row="AmpRatioAgainstTanks" format="percent"/> additional Damage Amp against Tanks.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000b00000000000000000000000100000001000000feffffff5194332574726848b44be801f9231c0111000000000000000f000000000016000000000303000000000000000c0000000000000000000000010000005194332574726848b44be801f9231c0100000000`
+  - ascii: `3%trhH`, `3%trhH`
+- 8: IconComponent (26 bytes)
+  - hex: `0003060000000000000012000000000000000000000000000000`
+- 9: IdentifierComponent (35 bytes)
+  - hex: `00050f00000044415f4769616e74536c617965720000030d0000000000000000000000`
+  - ascii: `DA_GiantSlayer`
+- 10: DA_GiantSlayer (174 bytes)
+  - hex: `020201020102031a010201050300000010000000000000000e000000000000000f000000000000000100000000050100000000000000090000000000000000000000000000000000000008000000000000000000000005000000000000000a000000000000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (403 bytes)
+  - hex: `000300000000000100000000210000003441443538323642343435423234363434394431374142363839433236343436005a0100003c54465443757276655461626c6520726f773d2241747461636b44616d616765222069636f6e3d2269636f6e2e41442220666f726d61743d2270657263656e742220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224162696c697479506f776572222069636f6e3d2269636f6e2e41502220666f726d61743d2270657263656e742220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d2241747461636b5370656564222069636f6e3d2269636f6e2e41532220666f726d61743d2270657263656e744d696e75734f6e652220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224f7574676f696e6744616d6167654d756c7469706c696572222069636f6e3d2269636f6e2e44616d616765416d702220666f726d61743d2270657263656e742220747970653d2273746174222f3e0000000000`
+  - ascii: `4AD5826B445B246449D17AB689C26446`, `<TFTCurveTable row="AttackDamage" icon="icon.AD" format="percent" type="stat"/> <TFTCurveTable row="AbilityPower" icon="icon.AP" format="percent" type="stat"/> <TFTCurveTable row="AttackSpeed" icon="icon.AS" format="percentMinusOne" type="stat"/> <TFTCurveTable row="OutgoingDamageMultiplier" icon="icon.DamageAmp" format="percent" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (70 bytes)
+  - hex: `000300000000000100000000210000003043304431443244344537303638303630343634364639463130383039343231000d0000004769616e7420536c617965720000000000`
+  - ascii: `0C0D1D2D4E70680604646F9F10809421`, `Giant Slayer`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/GiantSlayer/Base/GE_GiantSlayer_Stats)
+- 1: GameplayEffect <- /Script/GameplayAbilities
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/GiantSlayer/Base/GE_GiantSlayer_Stats)
+- 22: Null
+- 23: /Script/GameplayAbilities
+- 24: /Script/GameplayTags
+- 25: /Script/TFTAbility
+- 26: /Script/TFTDamage
+- 27: /Script/TFTData
+- 28: /Script/TFTDrag
+- 29: /Script/TFTItem
+- 30: /Script/TFTShop
+- 31: /Script/TFTTarget
+- 32: /Script/TFTTooltip
+- 33: /Script/TFTView
+- 34: GameplayTag <- /Script/GameplayTags
+- 35: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 37: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 43: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: Default__TFTItemData <- /Script/TFTItem
+- 46: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

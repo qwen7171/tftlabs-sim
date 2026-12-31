@@ -1,0 +1,54 @@
+# DA_Lulu19_UnlockQuest
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (178 bytes)
+  - hex: `00030000000000010000000021000000313146434433323834374437363546433444374545373935334143314630374300790000004861766520796f7572203c696d672069643d2249636f6e2e476c6974746572626f6d62222f3e204879706572706f70206368616d70696f6e732063617374203c54465443757276655461626c6520726f773d224361737473222f3e2074696d6573207769746820746865207472616974206163746976652e0000000000`
+  - ascii: `11FCD32847D765FC4D7EE7953AC1F07C`, `Have your <img id="Icon.Glitterbomb"/> Hyperpop champions cast <TFTCurveTable row="Casts"/> times with the trait active.`
+- 2: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Lulu19_UnlockQuest (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (160 bytes)
+  - hex: `0005010300050000803f0005f5ffffff020000000000000000050100000005000000080000000001000000002b00000044415f4c756c7531395f556e6c6f636b51756573745f4d696c6573746f6e654465736372697074696f6e003d0000007b56616c75657d2f7b526571756972656456616c75657d204879706572706f70206361737473207769746820746865207472616974206163746976650000000000`
+  - ascii: `DA_Lulu19_UnlockQuest_MilestoneDescription`, `{Value}/{RequiredValue} Hyperpop casts with the trait active`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 10: PkgImport(pkg=0 -> /Set_19/Champions/Lulu/CT_Lulu19_Unlock)
+- 11: /Script/TFTAbility
+- 12: /Script/TFTData
+- 13: /Script/TFTQuest
+- 14: /Script/TFTTooltip
+- 15: /Script/TFTView
+- 16: Null
+- 17: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 18: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 19: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 20: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTQuestData <- /Script/TFTQuest
+- 24: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

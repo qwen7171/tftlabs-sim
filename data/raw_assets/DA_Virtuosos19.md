@@ -1,0 +1,182 @@
+# DA_Virtuosos19
+
+## Exports
+- 0: AbilityComponent (65 bytes)
+  - hex: `00020303000300000000010000000007090000004c6576656c4d617800010000000b00000000000000f0fffffff0ffffff00002041010000000c00000000000000`
+  - ascii: `LevelMax`
+- 1: TFTAddAllEnemiesTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddAllEnemiesTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 4: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 5: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 6: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 7: CalculationDataComponent (6 bytes)
+  - hex: `040100000000`
+- 8: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 9: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 10: DescriptionComponent (312 bytes)
+  - hex: `00030000000000010000000021000000463444354236444334443244463233373738453131443843334537373346364100ff000000436c6173736963616c206368616d70696f6e73203c6b6579776f72643e4361707469766174653c2f3e20656e656d69657320696e20756e6971756520776179732e2054686579206761696e2044616d61676520416d702c20696e63726561736564206279203c54465443757276655461626c6520726f773d22444146726f6d4361707469766174696e672220666f726d61743d2270657263656e742220636f6c756d6e3d2231222f3e206576657279203c54465443757276655461626c6520726f773d225365636f6e647350657244412220636f6c756d6e3d2231222f3e207365636f6e647320616e20656e656d7920697320436170746976617465642e0000000000`
+  - ascii: `F4D5B6DC4D2DF23778E11D8C3E773F6A`, `Classical champions <keyword>Captivate</> enemies in unique ways. They gain Damage Amp, increased by <TFTCurveTable row="DAFromCaptivating" format="percent" column="1"/> every <TFTCurveTable row="SecondsPerDA" column="1"/> seconds an enemy is Captivated.`
+- 11: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000001000000f5ffffff04f1568b1f0e034ab32124f6c48572cd05000000000000000d000000000016000000000302000000000000000600000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 12: IconComponent (26 bytes)
+  - hex: `000301000000000000000d000000000000000000000000000000`
+- 13: IdentifierComponent (35 bytes)
+  - hex: `00050f00000044415f56697274756f736f7331390000030a0000000000000000000000`
+  - ascii: `DA_Virtuosos19`
+- 14: MusicGenreComponent (26 bytes)
+  - hex: `0003000000000000000008000000000000000000000000000000`
+- 15: NameComponent (67 bytes)
+  - hex: `000300000000000100000000210000003443353336343635344434423641324639453945314239453644393041424542000a000000436c6173736963616c0000000000`
+  - ascii: `4C5364654D4B6A2F9E9E1B9E6D90ABEB`, `Classical`
+- 16: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 17: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 18: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 19: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000007000000000000000000000000000000`
+- 20: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 21: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 22: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 23: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 24: DA_Virtuosos19 (106 bytes)
+  - hex: `002603020105010000000e000000000000000e000000100000000d0000000b0000001a0000001e0000001d0000001400000008000000200000001f0000001b00000016000000170000001c000000180000000a0000000f00000015000000010000000900000000000000`
+- 25: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 26: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 27: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 28: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 29: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 30: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 31: TiersComponent (1194 bytes)
+  - hex(head): `0003030000008017e000010c000000000000000c00000000000000000000000000000000010000000021000000413731393532423534333831313035303945423939423845393741363539343500c9000000283229203c54465443757276655461626c6520726f773d2256697274756f736f44412220666f726d61743d2270657263656e742220636f6c756d6e3d2231222069636f6e3d2269636f6e2e64616d616765616d70222f3e3b207468652043617074697661746564206465616c203c54465443757276655461626c6520726f773d2243617074697661746544616d616765526564756374696f6e2220666f726d61743d2270657263656e742220636f`
+  - ascii: `A71952B5438110509EB99B8E97A65945`, `(2) <TFTCurveTable row="VirtuosoDA" format="percent" column="1" icon="icon.damageamp"/>; the Captivated deal <TFTCurveTable row="CaptivateDamageReduction" format="percent" column="1"/> reduced damage.`, `3FE6442048AB6A9E7864B9ABABBEF949`, `(4) <TFTCurveTable row="VirtuosoDA" format="percent" column="2" icon="icon.damageamp"/>; the Captivated throw roses on death, healing a Classical champion for <TFTCurveTable row="VirtuosoHeal" icon="icon.Health" column="2" format="percent"/>`, `18BE3BFC481DF5E7FC6BEAA22DAC396E`, `(6) <TFTCurveTable row="VirtuosoDA" format="percent" column="3" icon="icon.damageamp"/>; the Captivated have a <TFTCurveTable row="PercentCaptivateToBench" format="percent" column="3"/> chance to join your bench on death.`
+
+## Imports
+- 0: PkgImport(pkg=5 -> /Set_19/Traits/Virtuosos/Trait/GA_Virtuoso19_CaptivateAmpVisualChronoHandler)
+- 1: PkgImport(pkg=2 -> /Set_19/Traits/Virtuosos/Trait/GA_Virtuoso19_CaptivateChronoHandler)
+- 2: PkgImport(pkg=6 -> /Set_19/Traits/Virtuosos/Trait/GA_Virtuoso19_TrackCaptivatedDeaths)
+- 3: PkgImport(pkg=9 -> /Set_19/Traits/Virtuosos/Trait/GA_Virtuosos19_DamageAmp)
+- 4: PkgImport(pkg=3 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_CaptivateAmpVisualChronoHandler)
+- 5: PkgImport(pkg=8 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_CaptivateChronoHandler)
+- 6: PkgImport(pkg=1 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_TrackCaptivatedDeaths)
+- 7: PkgImport(pkg=7 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_VirtuosoDA)
+- 8: PkgImport(pkg=0 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuosos19_Activate)
+- 9: PkgImport(pkg=4 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuosos19_DamageAmpTracker)
+- 10: ChronoDef <- /Script/RGIChronoRuntime
+- 11: TFTAbilityDataComponent <- /Script/TFTAbility
+- 12: TFTCalcDataComponent <- /Script/TFTAbility
+- 13: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 14: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 15: TFTLevelAttributes <- /Script/TFTActor
+- 16: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 17: TFTCommentDataComponent <- /Script/TFTData
+- 18: TFTDescriptionDataComponent <- /Script/TFTData
+- 19: TFTIconDataComponent <- /Script/TFTData
+- 20: TFTIdentifierDataComponent <- /Script/TFTData
+- 21: TFTNameDataComponent <- /Script/TFTData
+- 22: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 23: TFTAddAllEnemiesTargetRule <- /Script/TFTTarget
+- 24: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 25: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 26: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 27: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 28: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 29: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 30: TFTTraitData <- /Script/TFTTrait
+- 31: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 32: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 33: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 34: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 35: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 36: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 37: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 38: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 39: PkgImport(pkg=3 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_CaptivateAmpVisualChronoHandler)
+- 40: PkgImport(pkg=8 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_CaptivateChronoHandler)
+- 41: PkgImport(pkg=1 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_TrackCaptivatedDeaths)
+- 42: PkgImport(pkg=4 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuosos19_DamageAmpTracker)
+- 43: PkgImport(pkg=3 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_CaptivateAmpVisualChronoHandler)
+- 44: PkgImport(pkg=8 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_CaptivateChronoHandler)
+- 45: PkgImport(pkg=1 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_TrackCaptivatedDeaths)
+- 46: PkgImport(pkg=7 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_VirtuosoDA)
+- 47: PkgImport(pkg=0 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuosos19_Activate)
+- 48: PkgImport(pkg=4 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuosos19_DamageAmpTracker)
+- 49: /Script/GameplayAbilities
+- 50: /Script/GameplayTags
+- 51: /Script/RGIChronoRuntime
+- 52: /Script/TFTAbility
+- 53: /Script/TFTActor
+- 54: /Script/TFTDamage
+- 55: /Script/TFTData
+- 56: /Script/TFTMusic
+- 57: /Script/TFTTarget
+- 58: /Script/TFTTooltip
+- 59: /Script/TFTTrait
+- 60: /Script/TFTView
+- 61: Null
+- 62: Null
+- 63: Null
+- 64: Null
+- 65: Null
+- 66: Null
+- 67: Null
+- 68: Null
+- 69: Null
+- 70: Null
+- 71: GameplayAttribute <- /Script/GameplayAbilities
+- 72: GameplayTag <- /Script/GameplayTags
+- 73: PkgImport(pkg=8 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_CaptivateChronoHandler)
+- 74: PkgImport(pkg=4 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuosos19_DamageAmpTracker)
+- 75: PkgImport(pkg=3 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_CaptivateAmpVisualChronoHandler)
+- 76: PkgImport(pkg=8 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_CaptivateChronoHandler)
+- 77: PkgImport(pkg=1 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_TrackCaptivatedDeaths)
+- 78: PkgImport(pkg=4 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuosos19_DamageAmpTracker)
+- 79: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 80: Default__TFTAddAllEnemiesTargetRule <- /Script/TFTTarget
+- 81: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 82: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 83: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 84: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 85: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 86: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 87: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 88: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 89: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 90: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 91: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 92: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 93: PkgImport(pkg=8 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_CaptivateChronoHandler)
+- 94: PkgImport(pkg=1 -> /Set_19/Traits/Virtuosos/Trait/GE_Virtuoso19_TrackCaptivatedDeaths)
+- 95: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 96: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 97: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 98: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 99: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 100: Default__TFTTraitData <- /Script/TFTTrait
+- 101: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 102: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 103: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 104: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 105: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 106: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 107: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

@@ -1,0 +1,128 @@
+# DA_Gwen19_UniqueTrait
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000600000000000000`
+- 1: CalculationDataComponent (26 bytes)
+  - hex: `0103000000000000000006000000000000000000000000000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (309 bytes)
+  - hex: `00030000000000010000000021000000334539303232463434393039323432353832443842353931393131444138333000fc000000466f7220746865206669727374203c54465443757276655461626c6520726f773d22556e6971756554726169745365636f6e6473222f3e207365636f6e6473206f6620636f6d6261742c20796f7572207374726f6e67657374204777656e20697320737572726f756e646564206279204d69737420616e642063616e6e6f742062652074617267657465642062792061747461636b732e20416c6c696573206761696e203c54465443757276655461626c6520726f773d22556e69717565547261697444522220666f726d61743d2270657263656e74222f3e204475726162696c697479207768696c652077697468696e20746865204d6973742e0000000000`
+  - ascii: `3E9022F44909242582D8B591911DA830`, `For the first <TFTCurveTable row="UniqueTraitSeconds"/> seconds of combat, your strongest Gwen is surrounded by Mist and cannot be targeted by attacks. Allies gain <TFTCurveTable row="UniqueTraitDR" format="percent"/> Durability while within the Mist.`
+- 5: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010303000000000000000700000000000000000000000100000001000000fcffffff04f1568b1f0e034ab32124f6c48572cd04000000000000000d000000000016000000000301000000000000000500000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 6: IconComponent (26 bytes)
+  - hex: `000302000000000000000a000000000000000000000000000000`
+- 7: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f4777656e31395f556e697175655472616974000003080000000000000000000000`
+  - ascii: `DA_Gwen19_UniqueTrait`
+- 8: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 9: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000003130363842374334344439333332353437453146303842303843443635334546000e0000004d656c6f6469632048656172740000000000`
+  - ascii: `1068B7C44D9332547E1F08B08CD653EF`, `Melodic Heart`
+- 10: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000006000000000000000000000000000000`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 13: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 14: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 15: DA_Gwen19_UniqueTrait (106 bytes)
+  - hex: `002603020105010000000b00000000000000080000000a00000007000000050000001100000015000000140000000b000000020000001700000016000000120000000d0000000e000000130000000f00000004000000090000000c000000010000000300000000000000`
+- 16: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 17: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 18: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 19: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 20: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 21: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 22: TiersComponent (106 bytes)
+  - hex: `0003010000008017e00003090000000000000009000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c010000010000008011c00100000018000000feffffff00000000018007018005038003010300000000000000`
+- 23: TR_Add_StrongestOfSpecificSkin_C (10 bytes)
+  - hex: `0103ceffffff00000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Set_19/Champions/Gwen/UniqueTrait/GA_Gwen19_UniqueTrait_Mist)
+- 1: PkgImport(pkg=3 -> /Set_19/Champions/Gwen/UniqueTrait/GE_Gwen19_UniqueTrait_ApplyTraitGA)
+- 2: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 15: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 16: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 17: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 18: TFTTraitData <- /Script/TFTTrait
+- 19: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 20: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 21: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 22: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 23: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 24: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 25: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 26: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 27: PkgImport(pkg=3 -> /Set_19/Champions/Gwen/UniqueTrait/GE_Gwen19_UniqueTrait_ApplyTraitGA)
+- 28: PkgImport(pkg=3 -> /Set_19/Champions/Gwen/UniqueTrait/GE_Gwen19_UniqueTrait_ApplyTraitGA)
+- 29: /Script/GameplayTags
+- 30: /Script/RGIChronoRuntime
+- 31: /Script/TFTAbility
+- 32: /Script/TFTDamage
+- 33: /Script/TFTData
+- 34: /Script/TFTMusic
+- 35: /Script/TFTTooltip
+- 36: /Script/TFTTrait
+- 37: /Script/TFTView
+- 38: Null
+- 39: Null
+- 40: Null
+- 41: Null
+- 42: GameplayTag <- /Script/GameplayTags
+- 43: PkgImport(pkg=3 -> /Set_19/Champions/Gwen/UniqueTrait/GE_Gwen19_UniqueTrait_ApplyTraitGA)
+- 44: PkgImport(pkg=3 -> /Set_19/Champions/Gwen/UniqueTrait/GE_Gwen19_UniqueTrait_ApplyTraitGA)
+- 45: PkgImport(pkg=3 -> /Set_19/Champions/Gwen/UniqueTrait/GE_Gwen19_UniqueTrait_ApplyTraitGA)
+- 46: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 47: PkgImport(pkg=3 -> /Set_19/Champions/Gwen/UniqueTrait/GE_Gwen19_UniqueTrait_ApplyTraitGA)
+- 48: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: PkgImport(pkg=1 -> /Set_19/Champions/Gwen/DA_Gwen19)
+- 50: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 54: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 58: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 59: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: Default__TFTTraitData <- /Script/TFTTrait
+- 64: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)

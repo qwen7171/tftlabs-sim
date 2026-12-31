@@ -1,0 +1,107 @@
+# DA_Glitterbomb_PropData
+
+## Exports
+- 0: AbilityComponent (22 bytes)
+  - hex: `020303000000fdfffffffffffffffeffffff00000000`
+- 1: ArmyActorDataComponent (6 bytes)
+  - hex: `040100000000`
+- 2: MeshComponent (76 bytes)
+  - hex: `00020202010300000000000000000500000000000000000000000100000000000000060000000000000000000000020300000000000010400000000000001040000000000000104000000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: CustomSpatialWidgetComponent (6 bytes)
+  - hex: `030100000000`
+- 5: DescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTFloatingLabelDataEntry (212 bytes)
+  - hex: `00040103010000000000010000000021000000374341453033383634463938323337454146304345313939313136314342414600800000003c54465441747472696275746520707265636973696f6e3d2230222061747472696275746549443d225446545472616974417474726962757465732e537461636b32222f3e202f203c5446544174747269627574652061747472696275746549443d225446545472616974417474726962757465732e537461636b33222f3e0000000000000000000000000000000000000000000000594000000000`
+  - ascii: `7CAE03864F98237EAF0CE1991161CBAF`, `<TFTAttribute precision="0" attributeID="TFTTraitAttributes.Stack2"/> / <TFTAttribute attributeID="TFTTraitAttributes.Stack3"/>`
+- 8: FloatingLabelsComponent (14 bytes)
+  - hex: `0003010000000800000000000000`
+- 9: GameplayTagsDataComponent (18 bytes)
+  - hex: `000301000000030000000000000000000000`
+- 10: TFTHealthBarDataComponent (41 bytes)
+  - hex: `8202010501070000000000000000000000000000000000000000000000000000000080514000000000`
+- 11: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 12: ItemConverterComponent (6 bytes)
+  - hex: `050100000000`
+- 13: ItemHolderComponent (6 bytes)
+  - hex: `070100000000`
+- 14: NameDataComponent (80 bytes)
+  - hex: `000300000000000100000000210000004344323535304132343243424645453646373937314642373845333837423235001700000054465431395f476c6974746572626f6d625f50726f700000000000`
+  - ascii: `CD2550A242CBFEE6F7971FB78E387B25`, `TFT19_Glitterbomb_Prop`
+- 15: NiagaraDataComponent (6 bytes)
+  - hex: `030100000000`
+- 16: DA_Glitterbomb_PropData (122 bytes)
+  - hex: `001e01090f000000060000000c000000090000000a000000020000000e0000000d0000000203000000000000004000000000000000400000000000000040050000000b00000007000000030000001300000010000000120000000200000000000000040000000000000000000000010000000400000000000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipDataComponent (10 bytes)
+  - hex: `00030000000000000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_DoesNotBlockCombatResolution)
+- 1: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_DoesNotReinforce)
+- 2: PkgImport(pkg=2 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCustomSpatialWidgetDataComponent <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTArmyActorDataComponent <- /Script/TFTArmy
+- 8: TFTCharacterDataComponent <- /Script/TFTCharacter
+- 9: TFTHealthBarDataComponent <- /Script/TFTCharacter
+- 10: TFTCommentDataComponent <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTDragDataComponent <- /Script/TFTDrag
+- 15: TFTFloatingLabelDataEntry <- /Script/TFTFloatingLabel
+- 16: TFTFloatingLabelsDataComponent <- /Script/TFTFloatingLabel
+- 17: TFTItemConverterDataComponent <- /Script/TFTItem
+- 18: TFTItemHolderDataComponent <- /Script/TFTItem
+- 19: TFTNiagaraDataComponent <- /Script/TFTNiagara
+- 20: TFTPropData <- /Script/TFTProp
+- 21: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 22: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_DoesNotBlockCombatResolution)
+- 23: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_DoesNotReinforce)
+- 24: PkgImport(pkg=2 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTArmy
+- 28: /Script/TFTCharacter
+- 29: /Script/TFTData
+- 30: /Script/TFTDrag
+- 31: /Script/TFTFloatingLabel
+- 32: /Script/TFTItem
+- 33: /Script/TFTNiagara
+- 34: /Script/TFTProp
+- 35: /Script/TFTTooltip
+- 36: Null
+- 37: Null
+- 38: Null
+- 39: GameplayTag <- /Script/GameplayTags
+- 40: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_DoesNotBlockCombatResolution)
+- 41: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_DoesNotReinforce)
+- 42: PkgImport(pkg=2 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 43: AbilityComponent <- Default__TFTPropData <- /Script/TFTProp
+- 44: ArmyActorDataComponent <- Default__TFTPropData <- /Script/TFTProp
+- 45: MeshComponent <- Default__TFTPropData <- /Script/TFTProp
+- 46: CommentComponent <- Default__TFTPropData <- /Script/TFTProp
+- 47: CustomSpatialWidgetComponent <- Default__TFTPropData <- /Script/TFTProp
+- 48: DescriptionComponent <- Default__TFTPropData <- /Script/TFTProp
+- 49: DragComponent <- Default__TFTPropData <- /Script/TFTProp
+- 50: Default__TFTFloatingLabelDataEntry <- /Script/TFTFloatingLabel
+- 51: FloatingLabelsComponent <- Default__TFTPropData <- /Script/TFTProp
+- 52: GameplayTagsDataComponent <- Default__TFTPropData <- /Script/TFTProp
+- 53: TFTHealthBarDataComponent_0 <- Default__TFTPropData <- /Script/TFTProp
+- 54: IconDataComponent <- Default__TFTPropData <- /Script/TFTProp
+- 55: ItemConverterComponent <- Default__TFTPropData <- /Script/TFTProp
+- 56: ItemHolderComponent <- Default__TFTPropData <- /Script/TFTProp
+- 57: NameDataComponent <- Default__TFTPropData <- /Script/TFTProp
+- 58: NiagaraDataComponent <- Default__TFTPropData <- /Script/TFTProp
+- 59: Default__TFTPropData <- /Script/TFTProp
+- 60: TelemetryComponent <- Default__TFTPropData <- /Script/TFTProp
+- 61: TooltipDataComponent <- Default__TFTPropData <- /Script/TFTProp

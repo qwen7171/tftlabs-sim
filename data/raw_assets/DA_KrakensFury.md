@@ -1,0 +1,105 @@
+# DA_KrakensFury
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (263 bytes)
+  - hex: `00030000000000010000000021000000364239433632324334324143423233413143414637373839383136454633303700ce00000041747461636b73206772616e74203c54465443757276655461626c6520726f773d224144436f756e746572222f3e2520737461636b696e672041747461636b2044616d6167652c20757020746f2031352061747461636b732e204166746572203c54465443757276655461626c6520726f773d224d6178537461636b73222f3e2061747461636b732c206761696e203c54465443757276655461626c6520726f773d22426f6e75735f41532220666f726d61743d2270657263656e74222f3e2041747461636b2053706565642e0000000000`
+  - ascii: `6B9C622C42ACB23A1CAF7789816EF307`, `Attacks grant <TFTCurveTable row="ADCounter"/>% stacking Attack Damage, up to 15 attacks. After <TFTCurveTable row="MaxStacks"/> attacks, gain <TFTCurveTable row="Bonus_AS" format="percent"/> Attack Speed.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (186 bytes)
+  - hex: `0004010305000000000000000d00000000000000000000000100000002000000faffffff671ede7dbbf5234dbb292ab83f81654814000000000000000f0000000000feffffff87ac434e4ec139459219057697c4372c08000000000000000f00000000002a000000000504000000000000000f000000000000000000000003000000000000000e000000000000000000000002000000671ede7dbbf5234dbb292ab83f81654887ac434e4ec139459219057697c4372c00000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003070000000000000016000000000000000000000000000000`
+- 9: IdentifierComponent (35 bytes)
+  - hex: `00050f00000044415f4b72616b656e7346757279000003100000000000000000000000`
+  - ascii: `DA_KrakensFury`
+- 10: DA_KrakensFury (206 bytes)
+  - hex: `020201020104021a010201050300000012000000000000001300000000000000110000000000000001000000000501000000000000000b000000000000000000000000000000000000000a000000000000000000000006000000000000000c0000000000000000000000000706000000537461636b00010000001500000000000000f1fffffff1ffffff06000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+  - ascii: `Stack`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (273 bytes)
+  - hex: `00030000000000010000000021000000353433303730364634384144394136453932413138444144333538334635353800d80000003c54465443757276655461626c6520726f773d22426173655f41442220747970653d2273746174222069636f6e3d2249636f6e2e41442220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d22426173655f4d522220747970653d2273746174222069636f6e3d2249636f6e2e4d52222f3e203c54465443757276655461626c6520726f773d22426173655f41532220747970653d2273746174222069636f6e3d2249636f6e2e41532220666f726d61743d2270657263656e744d696e75734f6e65222f3e0000000000`
+  - ascii: `5430706F48AD9A6E92A18DAD3583F558`, `<TFTCurveTable row="Base_AD" type="stat" icon="Icon.AD" format="percent"/> <TFTCurveTable row="Base_MR" type="stat" icon="Icon.MR"/> <TFTCurveTable row="Base_AS" type="stat" icon="Icon.AS" format="percentMinusOne"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000003337424241364445343442394633303445354441394539373431343836304630000e0000004b72616b656e277320467572790000000000`
+  - ascii: `37BBA6DE44B9F304E5DA9E97414860F0`, `Kraken's Fury`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000009000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/KrakensFury/Base/GE_KrakensFury_Stats)
+- 1: GameplayEffect <- /Script/GameplayAbilities
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayEffect <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTDragDataComponent <- /Script/TFTDrag
+- 14: TFTItemAttributes <- /Script/TFTItem
+- 15: TFTItemData <- /Script/TFTItem
+- 16: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 17: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 18: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 19: TFTShopDataComponent <- /Script/TFTShop
+- 20: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 21: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 22: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 23: PkgImport(pkg=0 -> /Item_Shared/Item/KrakensFury/Base/GE_KrakensFury_Stats)
+- 24: Null
+- 25: /Script/GameplayAbilities
+- 26: /Script/GameplayTags
+- 27: /Script/TFTAbility
+- 28: /Script/TFTDamage
+- 29: /Script/TFTData
+- 30: /Script/TFTDrag
+- 31: /Script/TFTItem
+- 32: /Script/TFTShop
+- 33: /Script/TFTTarget
+- 34: /Script/TFTTooltip
+- 35: /Script/TFTView
+- 36: GameplayAttribute <- /Script/GameplayAbilities
+- 37: GameplayTag <- /Script/GameplayTags
+- 38: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 40: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 46: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: Default__TFTItemData <- /Script/TFTItem
+- 49: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

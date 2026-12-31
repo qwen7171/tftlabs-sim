@@ -1,0 +1,55 @@
+# CD_TrueDamage19_Prop_Start
+
+## Exports
+- 0: CD_TrueDamage19_Prop_Start (56 bytes)
+  - hex: `0102040302000000000500000000010000000000000000000000000060400100000080050101000000800502000000000000000000000000`
+- 1: root (56 bytes)
+  - hex: `01070200000080070104000000060000008007010300000007000000010000000b0000000300000005000000060000000700000000000000`
+- 2: LossSide (37 bytes)
+  - hex: `0002010500030100000000050d00000001010000000a000000010000000800000000000000`
+- 3: WinSide (37 bytes)
+  - hex: `0002010500030100000000050e00000001010000000c000000010000000900000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 9: RGIChronoAudioModule (65 bytes)
+  - hex: `02020202020205020702060401030003010000000005ecffffff000000000100030003020000204001800702012549923e800702010000803f0800000000000000`
+- 10: RGIChronoAudioModule (61 bytes)
+  - hex: `02020202020205020702060401030003010000000005edffffff000000000100030003020000c03f018005020180070201b76ddb3e0500000000000000`
+- 11: RGIChronoAudioModule (65 bytes)
+  - hex: `02020202020205020702060401030003010000000005ebffffff000000000100030003020100204001800702012349923e800702010000803f0900000000000000`
+- 12: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103000301000000010000000000000000000000`
+- 13: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103000301000000020000000000000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 9: /Script/GameplayTags
+- 10: /Script/RGIChronoAudioRuntime
+- 11: /Script/RGIChronoRuntime
+- 12: /Script/TFTChrono
+- 13: Null
+- 14: Null
+- 15: Null
+- 16: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 17: GameplayTag <- /Script/GameplayTags
+- 18: PkgImport(pkg=0 -> /Set_19/Traits/TrueDamage/Trait/Prop/Chronos/Audio/A_sfx_TrueDamage19_FlipSides_Cue)
+- 19: PkgImport(pkg=1 -> /Set_19/Traits/TrueDamage/Trait/Prop/Chronos/Audio/A_sfx_TrueDamage19_LosingSide_Cue)
+- 20: PkgImport(pkg=2 -> /Set_19/Traits/TrueDamage/Trait/Prop/Chronos/Audio/A_sfx_TrueDamage19_WinningSide_Cue)
+- 21: Default__TFTChronoActorTagCondition <- /Script/TFTChrono

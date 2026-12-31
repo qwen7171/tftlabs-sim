@@ -1,0 +1,103 @@
+# DA_LastWhisper
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (266 bytes)
+  - hex: `00030000000000010000000021000000343244414345394134443646463643344335363432334232464135433133384100d100000041747461636b7320616e64204162696c6974792064616d616765203c54465443757276655461626c6520726f773d2253756e64657250657263656e74222f3e25203c4b6579776f72643e53756e646572733c2f3e207468652074617267657420666f72203c54465443757276655461626c6520726f773d2253756e6465724475726174696f6e222f3e207365636f6e64732e20546869732065666665637420646f6573206e6f7420737461636b2e0d0a0d0a3c52756c65733e53756e6465723a205265647563652041726d6f723c2f3e0000000000`
+  - ascii: `42DACE9A4D6FF6C4C56423B2FA5C138A`, `Attacks and Ability damage <TFTCurveTable row="SunderPercent"/>% <Keyword>Sunders</> the target for <TFTCurveTable row="SunderDuration"/> seconds. This effect does not stack.`, `<Rules>Sunder: Reduce Armor</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (174 bytes)
+  - hex: `0004010303000000000000000b00000000000000000000000100000002000000dcffffffb46e67de25980e439301f1a4ede380e711000000000000000b0000000000dcffffff096650db73b5504e90bd2c26fcc4c5d80a000000000000000b00000000001e00000000050005ebffffff10000000000000000005ebffffff0f0000000000000002000000b46e67de25980e439301f1a4ede380e7096650db73b5504e90bd2c26fcc4c5d800000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003050000000000000012000000000000000000000000000000`
+- 9: IdentifierComponent (35 bytes)
+  - hex: `00050f00000044415f4c617374576869737065720000030c0000000000000000000000`
+  - ascii: `DA_LastWhisper`
+- 10: DA_LastWhisper (166 bytes)
+  - hex: `020201020102031a01020105020000000e000000000000000d0000000000000001000000000500000000000000000700000000000000000000000100000000000000080000000000000000000000040000000000000009000000000000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (310 bytes)
+  - hex: `00030000000000010000000021000000313437373846363434424635304335433032363930383842334330323945393300fd0000003c54465443757276655461626c6520726f773d2241747461636b44616d616765222069636f6e3d2249636f6e2e41442220666f726d61743d2270657263656e742220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d2241747461636b5370656564222069636f6e3d2249636f6e2e41532220666f726d61743d2270657263656e744d696e75734f6e652220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22437269744368616e6365222069636f6e3d2249636f6e2e437269746368616e63652220666f726d61743d2270657263656e742220747970653d2273746174222f3e0000000000`
+  - ascii: `14778F644BF50C5C0269088B3C029E93`, `<TFTCurveTable row="AttackDamage" icon="Icon.AD" format="percent" type="stat"/> <TFTCurveTable row="AttackSpeed" icon="Icon.AS" format="percentMinusOne" type="stat"/> <TFTCurveTable row="CritChance" icon="Icon.Critchance" format="percent" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (70 bytes)
+  - hex: `000300000000000100000000210000004630303531433938343233304345314444463937413441384435414336383832000d0000004c61737420576869737065720000000000`
+  - ascii: `F0051C984230CE1DDF97A4A8D5AC6882`, `Last Whisper`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/LastWhisper/Base/GE_LastWhisper_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=1 -> /Item_Shared/Item/LastWhisper/Base/CT_LastWhisper)
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/LastWhisper/Base/GE_LastWhisper_Stats)
+- 22: Null
+- 23: Null
+- 24: /Script/Engine
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTDrag
+- 30: /Script/TFTItem
+- 31: /Script/TFTShop
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: /Script/TFTView
+- 35: CurveTableRowHandle <- /Script/Engine
+- 36: GameplayTag <- /Script/GameplayTags
+- 37: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 39: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 45: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: Default__TFTItemData <- /Script/TFTItem
+- 48: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

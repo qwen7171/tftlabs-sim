@@ -1,0 +1,227 @@
+# TFTLoyaltyCompensationTooltipViewModel.OnShowMoreDetails
+UFunction VA=0x7ff49304ffb8  Func=0x7ff70a5098a0 (rva 0x5a298a0)
+## FUNC 0x5a298a0 size=0x31a
+  0x5a298a0 mov    rax, qword ptr [rdx + 0x20]
+  0x5a298a4 xor    r8d, r8d
+  0x5a298a7 test   rax, rax
+  0x5a298aa setne  r8b
+  0x5a298ae add    rcx, 0x278
+  0x5a298b5 add    r8, rax
+  0x5a298b8 mov    qword ptr [rdx + 0x20], r8
+  0x5a298bc jmp    0x10722a0  ; FN 0x10722a0 size=0x108
+  0x5a298c1 int3   
+  0x5a298c2 int3   
+  0x5a298c3 int3   
+  0x5a298c4 int3   
+  0x5a298c5 int3   
+  0x5a298c6 int3   
+  0x5a298c7 int3   
+  0x5a298c8 int3   
+  0x5a298c9 int3   
+  0x5a298ca int3   
+  0x5a298cb int3   
+  0x5a298cc int3   
+  0x5a298cd int3   
+  0x5a298ce int3   
+  0x5a298cf int3   
+  0x5a298d0 sub    rsp, 0x28
+  0x5a298d4 mov    rax, qword ptr [rip + 0x50ff445]
+  0x5a298db test   rax, rax
+  0x5a298de jne    0x5a298fa
+  0x5a298e0 lea    rdx, [rip + 0x384d521]
+  0x5a298e7 lea    rcx, [rip + 0x50ff432]
+  0x5a298ee call   0x1402380  ; FN 0x1402380 size=0x37
+  0x5a298f3 mov    rax, qword ptr [rip + 0x50ff426]
+  0x5a298fa add    rsp, 0x28
+  0x5a298fe ret    
+  0x5a298ff int3   
+  0x5a29900 sub    rsp, 0x28
+  0x5a29904 mov    rax, qword ptr [rip + 0x50ff435]
+  0x5a2990b test   rax, rax
+  0x5a2990e jne    0x5a29932
+  0x5a29910 call   0x5a298d0  ; FN 0x5a298d0 size=0x2f
+  0x5a29915 mov    rdx, rax
+  0x5a29918 lea    r8, [rip + 0x384d891]
+  0x5a2991f lea    rcx, [rip + 0x15a]
+  0x5a29926 call   0x1409cc0  ; FN 0x1409cc0 size=0xde
+  0x5a2992b mov    qword ptr [rip + 0x50ff40e], rax
+  0x5a29932 add    rsp, 0x28
+  0x5a29936 ret    
+  0x5a29937 int3   
+  0x5a29938 int3   
+  0x5a29939 int3   
+  0x5a2993a int3   
+  0x5a2993b int3   
+  0x5a2993c int3   
+  0x5a2993d int3   
+  0x5a2993e int3   
+  0x5a2993f int3   
+  0x5a29940 mov    r11, rsp
+  0x5a29943 sub    rsp, 0x78
+  0x5a29947 mov    rax, qword ptr [rip + 0x50ff402]
+  0x5a2994e test   rax, rax
+  0x5a29951 jne    0x5a299e9
+  0x5a29957 lea    rax, [rip - 0x233c25e]
+  0x5a2995e mov    qword ptr [r11 + 8], rax
+  0x5a29962 lea    r9, [rip + 0xcd7]  ; float=0.000112778
+  0x5a29969 lea    rax, [rip - 0x47b5dd0]
+  0x5a29970 mov    qword ptr [r11 - 0x10], rax
+  0x5a29974 lea    r8, [rip + 0x50ff3d5]
+  0x5a2997b lea    rax, [rip - 0x2379f72]
+  0x5a29982 mov    qword ptr [r11 - 0x18], rax
+  0x5a29986 lea    rdx, [rip + 0x384e99b]
+  0x5a2998d lea    rax, [r11 + 8]
+  0x5a29991 mov    qword ptr [r11 - 0x20], rax
+  0x5a29995 lea    rcx, [rip + 0x384d42c]
+  0x5a2999c lea    rax, [rip - 0x4a050b3]
+  0x5a299a3 mov    qword ptr [r11 - 0x28], rax
+  0x5a299a7 lea    rax, [rip + 0x242]
+  0x5a299ae mov    qword ptr [r11 - 0x30], rax
+  0x5a299b2 lea    rax, [rip + 0x219af77]
+  0x5a299b9 mov    qword ptr [r11 - 0x38], rax
+  0x5a299bd mov    qword ptr [r11 - 0x40], 0
+  0x5a299c5 mov    dword ptr [rsp + 0x30], 0x10000004
+  0x5a299cd mov    dword ptr [rsp + 0x28], 0x10
+  0x5a299d5 mov    dword ptr [rsp + 0x20], 0x5b0
+  0x5a299dd call   0x12f2200  ; FN 0x12f2200 size=0x94
+  0x5a299e2 mov    rax, qword ptr [rip + 0x50ff367]
+  0x5a299e9 add    rsp, 0x78
+  0x5a299ed ret    
+  0x5a299ee int3   
+  0x5a299ef int3   
+  0x5a299f0 sub    rsp, 0x28
+  0x5a299f4 mov    rax, qword ptr [rip + 0x50ff35d]
+  0x5a299fb test   rax, rax
+  0x5a299fe jne    0x5a29a1a
+  0x5a29a00 lea    rdx, [rip + 0x384dc39]
+  0x5a29a07 lea    rcx, [rip + 0x50ff34a]
+  0x5a29a0e call   0x1402020
+  0x5a29a13 mov    rax, qword ptr [rip + 0x50ff33e]
+  0x5a29a1a add    rsp, 0x28
+  0x5a29a1e ret    
+  0x5a29a1f int3   
+  0x5a29a20 sub    rsp, 0x28
+  0x5a29a24 mov    rax, qword ptr [rip + 0x50ff33d]
+  0x5a29a2b test   rax, rax
+  0x5a29a2e jne    0x5a29a4a
+  0x5a29a30 lea    rdx, [rip + 0x4ccdee1]
+  0x5a29a37 lea    rcx, [rip + 0x50ff32a]
+  0x5a29a3e call   0x1402030  ; FN 0x1402030 size=0x6e
+  0x5a29a43 mov    rax, qword ptr [rip + 0x50ff31e]
+  0x5a29a4a add    rsp, 0x28
+  0x5a29a4e ret    
+  0x5a29a4f int3   
+  0x5a29a50 sub    rsp, 0x28
+  0x5a29a54 mov    rax, qword ptr [rip + 0x50ff315]
+  0x5a29a5b test   rax, rax
+  0x5a29a5e jne    0x5a29a7a
+  0x5a29a60 lea    rdx, [rip + 0x4ccdee1]
+  0x5a29a67 lea    rcx, [rip + 0x50ff302]
+  0x5a29a6e call   0x1402030  ; FN 0x1402030 size=0x6e
+  0x5a29a73 mov    rax, qword ptr [rip + 0x50ff2f6]
+  0x5a29a7a add    rsp, 0x28
+  0x5a29a7e ret    
+  0x5a29a7f int3   
+  0x5a29a80 sub    rsp, 0x28
+  0x5a29a84 mov    rax, qword ptr [rip + 0x50ff2ad]
+  0x5a29a8b test   rax, rax
+  0x5a29a8e jne    0x5a29aaa
+  0x5a29a90 lea    rdx, [rip + 0x4ccdee1]
+  0x5a29a97 lea    rcx, [rip + 0x50ff29a]
+  0x5a29a9e call   0x14024f0  ; FN 0x14024f0 size=0x1a2
+  0x5a29aa3 mov    rax, qword ptr [rip + 0x50ff28e]
+  0x5a29aaa add    rsp, 0x28
+  0x5a29aae ret    
+  0x5a29aaf int3   
+  0x5a29ab0 sub    rsp, 0x28
+  0x5a29ab4 mov    ecx, 0x10
+  0x5a29ab9 call   0x57380d0
+  0x5a29abe test   rax, rax
+  0x5a29ac1 je     0x5a29ae0
+  0x5a29ac3 lea    rcx, [rip + 0x384dc96]
+  0x5a29aca mov    dword ptr [rax + 8], 0x14
+  0x5a29ad1 mov    qword ptr [rax], rcx
+  0x5a29ad4 mov    dword ptr [rax + 0xc], 4
+  0x5a29adb add    rsp, 0x28
+  0x5a29adf ret    
+  0x5a29ae0 add    rsp, 0x28
+  0x5a29ae4 ret    
+  0x5a29ae5 int3   
+  0x5a29ae6 int3   
+  0x5a29ae7 int3   
+  0x5a29ae8 int3   
+  0x5a29ae9 int3   
+  0x5a29aea int3   
+  0x5a29aeb int3   
+  0x5a29aec int3   
+  0x5a29aed int3   
+  0x5a29aee int3   
+  0x5a29aef int3   
+  0x5a29af0 sub    rsp, 0x28
+  0x5a29af4 mov    rax, qword ptr [rip + 0x50ff27d]
+  0x5a29afb test   rax, rax
+  0x5a29afe jne    0x5a29b1a
+  0x5a29b00 lea    rdx, [rip + 0x4ccdea9]
+  0x5a29b07 lea    rcx, [rip + 0x50ff26a]
+  0x5a29b0e call   0x14021e0  ; FN 0x14021e0 size=0x6e
+  0x5a29b13 mov    rax, qword ptr [rip + 0x50ff25e]
+  0x5a29b1a add    rsp, 0x28
+  0x5a29b1e ret    
+  0x5a29b1f int3   
+  0x5a29b20 sub    rsp, 0x28
+  0x5a29b24 mov    rax, qword ptr [rip + 0x50ff255]
+  0x5a29b2b test   rax, rax
+  0x5a29b2e jne    0x5a29b4a
+  0x5a29b30 lea    rdx, [rip + 0x4ccdea9]
+  0x5a29b37 lea    rcx, [rip + 0x50ff242]
+  0x5a29b3e call   0x14021e0  ; FN 0x14021e0 size=0x6e
+  0x5a29b43 mov    rax, qword ptr [rip + 0x50ff236]
+  0x5a29b4a add    rsp, 0x28
+  0x5a29b4e ret    
+  0x5a29b4f int3   
+  0x5a29b50 sub    rsp, 0x28
+  0x5a29b54 mov    rax, qword ptr [rip + 0x50ff22d]
+  0x5a29b5b test   rax, rax
+  0x5a29b5e jne    0x5a29b7a
+  0x5a29b60 lea    rdx, [rip + 0x4ccdea9]
+  0x5a29b67 lea    rcx, [rip + 0x50ff21a]
+  0x5a29b6e call   0x14021e0  ; FN 0x14021e0 size=0x6e
+  0x5a29b73 mov    rax, qword ptr [rip + 0x50ff20e]
+  0x5a29b7a add    rsp, 0x28
+  0x5a29b7e ret    
+  0x5a29b7f int3   
+  0x5a29b80 mov    byte ptr [rcx + 0x5a0], 1
+  0x5a29b87 ret    
+  0x5a29b88 int3   
+  0x5a29b89 int3   
+  0x5a29b8a int3   
+  0x5a29b8b int3   
+  0x5a29b8c int3   
+  0x5a29b8d int3   
+  0x5a29b8e int3   
+  0x5a29b8f int3   
+  0x5a29b90 mov    byte ptr [rcx + 0x5ac], 1
+  0x5a29b97 ret    
+  0x5a29b98 int3   
+  0x5a29b99 int3   
+  0x5a29b9a int3   
+  0x5a29b9b int3   
+  0x5a29b9c int3   
+  0x5a29b9d int3   
+  0x5a29b9e int3   
+  0x5a29b9f int3   
+  0x5a29ba0 xor    eax, eax
+  0x5a29ba2 mov    dword ptr [rcx + 0x10], 0x101
+  0x5a29ba9 mov    qword ptr [rcx], rax
+  0x5a29bac mov    qword ptr [rcx + 8], rax
+  0x5a29bb0 ret    
+  0x5a29bb1 int3   
+  0x5a29bb2 int3   
+  0x5a29bb3 int3   
+  0x5a29bb4 int3   
+  0x5a29bb5 int3   
+  0x5a29bb6 int3   
+  0x5a29bb7 int3   
+  0x5a29bb8 int3   
+  0x5a29bb9 int3   
+

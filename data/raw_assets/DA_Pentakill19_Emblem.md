@@ -1,0 +1,113 @@
+# DA_Pentakill19_Emblem
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddCarouselUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (726 bytes)
+  - hex: `0005040000008009020007100000004475726162696c69747943616c633100010000000a00000000000000fbfffffffbffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000a00000000000000fbfffffffbffffff800b010007000080bf0005e9ffffff0c000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000fbfffffffbffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000fbfffffffbffffff800b0100070000803f0005e9ffffff0b000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301030000000000000006000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`, `AttackSpeedCalc1`, `AttackSpeedCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (95 bytes)
+  - hex: `000300000000000100000000210000003632383335453545343335344144383830314134313242314443453533313043002600000054686520686f6c646572206761696e73207468652050656e74616b696c6c2074726169742e0000000000`
+  - ascii: `62835E5E4354AD8801A412B1DCE5310C`, `The holder gains the Pentakill trait.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003020000000000000011000000000000000000000000000000`
+- 8: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f50656e74616b696c6c31395f456d626c656d0000030d0000000000000000000000`
+  - ascii: `DA_Pentakill19_Emblem`
+- 9: DA_Pentakill19_Emblem (199 bytes)
+  - hex: `0206051a01020105030000000e000000000000000f000000000000001000000000000000010000000009020000000f0000000200000002000312000000000000000400000000000000070000000000000000000000010000000005010000000000000009000000000000000000000000000000000000000800000000000000000000000600000010000000090000000e000000080000001100000007000000130000000d00000003000000050000000b0000000c00000012000000010000000400000000000000`
+- 10: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000001400000000000000`
+- 11: StatLineComponent (276 bytes)
+  - hex: `00030000000000010000000021000000374444393646314334413444413137383543303831334237413834363745343000db0000003c54465443757276655461626c6520726f773d22456d626c656d4865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22456d626c656d4144222069636f6e3d2269636f6e2e41442220747970653d22737461742220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d22456d626c656d4150222069636f6e3d2269636f6e2e41502220747970653d22737461742220666f726d61743d2270657263656e74222f3e0000000000`
+  - ascii: `7DD96F1C4A4DA1785C0813B7A8467E40`, `<TFTCurveTable row="EmblemHealth" icon="icon.Health" type="stat"/> <TFTCurveTable row="EmblemAD" icon="icon.AD" type="stat" format="percent"/> <TFTCurveTable row="EmblemAP" icon="icon.AP" type="stat" format="percent"/>`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (74 bytes)
+  - hex: `000300000000000100000000210000004641434636364136343430394331374539303244464241423234363338434243001100000050656e74616b696c6c20456d626c656d0000000000`
+  - ascii: `FACF66A64409C17E902DFBAB24638CBC`, `Pentakill Emblem`
+- 14: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `0003c3ffffff00000000`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000006000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 19: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=3 -> /Set_19/Traits/Pentakill/Emblem/GE_Pentakill19_Emblem)
+- 1: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTCalculationAttributes <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 19: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=2 -> /Set_19/Traits/Pentakill/Emblem/CT_Pentakill19_Emblem)
+- 23: PkgImport(pkg=3 -> /Set_19/Traits/Pentakill/Emblem/GE_Pentakill19_Emblem)
+- 24: /Script/GameplayAbilities
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTDrag
+- 30: /Script/TFTItem
+- 31: /Script/TFTShop
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: /Script/TFTView
+- 35: Null
+- 36: Null
+- 37: Null
+- 38: Null
+- 39: GameplayAttribute <- /Script/GameplayAbilities
+- 40: GameplayTag <- /Script/GameplayTags
+- 41: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: Default__TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 43: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTItemData <- /Script/TFTItem
+- 51: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 56: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 60: PkgImport(pkg=1 -> /Set_19/Traits/Pentakill/Trait/DA_Pentakill19)
+- 61: PkgImport(pkg=3 -> /Set_19/Traits/Pentakill/Emblem/GE_Pentakill19_Emblem)
+- 62: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)

@@ -1,0 +1,89 @@
+# CD_Nidalee19_FinalPounce
+
+## Exports
+- 0: CD_Nidalee19_FinalPounce (56 bytes)
+  - hex: `0102040302000000000500000000010000000900000000000000eaa6193f0100000080050101000000800502090000000000000000000000`
+- 1: root (85 bytes)
+  - hex: `0107010000008007010300000004000000070000000c000000100000000d00000012000000110000000f0000000e0000000700000006000000090000000500000008000000070000000a0000000400000000000000`
+- 2: VO (22 bytes)
+  - hex: `02050100000013000000010000000b00000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 11: EventChronoModule (47 bytes)
+  - hex: `000201020702830b0803c8cccc3d03000000000000000380070201b8167d3f80070201b8167d3f0600000000000000`
+- 12: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803c8cccc3d0200000008000000000000000380070201fabd6a3f80070201fabd6a3f0500000000000000`
+- 13: RGIChronoAudioModule (57 bytes)
+  - hex: `0202010209020602070401030003010000000005e4ffffff0000000001cce2093f0500000080050201800702016abb653f0a00000000000000`
+- 14: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005e3ffffff0000000050254c3d0500000080070201f5bd6a3f800702010000803f0a00000000000000`
+  - ascii: `P%L=`
+- 15: TFTChronoModuleAnimation (80 bytes)
+  - hex: `000485061c0207040103023a2eec403d0a05410002030203030000000000000000040000000000000000000000010381030101038103010101000000800502018007020154aa783f0900000000000000`
+- 16: TFTChronoModuleMaterialParam (44 bytes)
+  - hex: `02021602070401030a000000000000000400000080070201b894763f800702010000803f0700000000000000`
+- 17: TFTChronoModuleMovement (46 bytes)
+  - hex: `0302820202021102070401030116000000010300000080070201ce45973d8007020154695d3f0800000000000000`
+  - ascii: `Ti]?`
+- 18: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030500000000000000000301000000000517000000010380050201800502010b00000000000000`
+- 19: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 20: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000006000000000000000000000000000000`
+- 21: TFTFixedTimeWithHeightMovement (7 bytes)
+  - hex: `81030100000000`
+- 22: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 12: TFTChronoModuleMovement <- /Script/TFTChrono
+- 13: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 14: TFTProbabilityCondition <- /Script/TFTChrono
+- 15: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 16: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 17: /Script/GameplayTags
+- 18: /Script/RGIChronoAudioRuntime
+- 19: /Script/RGIChronoRuntime
+- 20: /Script/TFTAudio
+- 21: /Script/TFTChrono
+- 22: /Script/TFTMovement
+- 23: Null
+- 24: Null
+- 25: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 26: GameplayTag <- /Script/GameplayTags
+- 27: PkgImport(pkg=1 -> /Set_19/Champions/Nidalee/Chronos/Audio/A_sfx_Nidalee19_Pounce_Cast_Cue)
+- 28: PkgImport(pkg=0 -> /Set_19/Champions/Nidalee/Chronos/Audio/A_sfx_Nidalee19_Pounce_Hit_Cue)
+- 29: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 30: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 31: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 32: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 33: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 34: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 35: Default__TFTProbabilityCondition <- /Script/TFTChrono

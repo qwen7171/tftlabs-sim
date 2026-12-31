@@ -1,0 +1,55 @@
+# CD_DrMundo19_3StarHeal
+
+## Exports
+- 0: CD_DrMundo19_3StarHeal (64 bytes)
+  - hex: `0102040502000000000500000000010000000300000000000000d66eca3f01000000800501010000008005020300000000000000010000000300000000000000`
+- 1: root (50 bytes)
+  - hex: `0205050000000d0000000b0000000c0000000800000009000000040000000500000004000000070000000600000000000000`
+- 2: ChronoParameterDefComponent (6 bytes)
+  - hex: `010100000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 7: EventChronoModule (44 bytes)
+  - hex: `070202020404010302000000040000000000000080070201a882243e800702013f42653e0700000000000000`
+  - ascii: `?Be>`
+- 8: RGIChronoAudioModule (62 bytes)
+  - hex: `0202010607020602070401030003010000000005ecffffff0000000001010000003fd66eca3f0300000080050201800702010000803f0600000000000000`
+- 9: TFTChronoActorTagCondition (6 bytes)
+  - hex: `030100000000`
+- 10: TFTChronoModuleAnimation (85 bytes)
+  - hex: `010205021b02020207040102050337f42c3f0003000000000000000002000000000000000000000000030100000000050a0000000101000000800502018007020195946c3f04000000010000000200000000000000`
+- 11: TFTChronoModuleAnimation (85 bytes)
+  - hex: `000405021e0207040102040337f42c3f8988883f0002030300000000000000000200000000000000000000000103810301010000008007020195946c3f800702010000803f04000000010000000100000000000000`
+- 12: TFTNiagaraChronoModule (116 bytes)
+  - hex: `080203020f040103000207070100000000000000050000000000000000000000010101000302020102020300000000000000000000000000000000befa78e8bbbf4fc00000000000000040000000000000004000000000000000400180070201eb17133e8007020146b2703f0500000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: EventChronoModule <- /Script/RGIChronoRuntime
+- 10: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 11: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 12: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 13: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: Null
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: PkgImport(pkg=0 -> /Set_19/Champions/DrMundo/Chronos/Audio/A_sfx_DrMundo19_3Star_Cast_Cue)
+- 20: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 21: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 22: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

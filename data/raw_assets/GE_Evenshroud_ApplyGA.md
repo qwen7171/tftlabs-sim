@@ -1,0 +1,55 @@
+# GE_Evenshroud_ApplyGA
+
+## Exports
+- 0: GE_Evenshroud_ApplyGA_C (104 bytes)
+  - hex: `140100000000f4ffffff000000000000000000000000000000000000000000008400f8ffffff0300000000000000000000000000000000000000040000000000000001000000030000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: GA_Evenshroud_C (103 bytes)
+  - hex: `02090005f2ffffff0500000000000000fdfffffff9ffffff010000008011c00100000006000000faffffff010000000005000302000000000000000007000070428005038003010100070000803f0005f2ffffff06000000000000008003010300000000000000`
+- 2: Default__GE_Evenshroud_ApplyGA_C (37 bytes)
+  - hex: `000216020d0301010301000000010000000000000002000000050000000400000000000000`
+- 3: TargetTagRequirementsGameplayEffectComponent (20 bytes)
+  - hex: `0103010301000000010000000000000000000000`
+- 4: TFTAbilitiesEffectComponent (33 bytes)
+  - hex: `000301000000800b140200000000070000803f800503800301ffffffff00000000`
+- 5: TFTAddAllEnemiesTargetRule (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_ArmorSunder)
+- 1: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_ArmorSunder)
+- 2: PkgImport(pkg=2 -> /Item_Shared/Item/Evenshroud/Base/GE_Evenshroud_StatBonusOnBattleStart)
+- 3: PkgImport(pkg=4 -> /Item_Shared/Item/Evenshroud/GA_Evenshroud)
+- 4: Default__BlueprintGeneratedClass <- /Script/Engine
+- 5: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_ArmorSunder)
+- 6: PkgImport(pkg=3 -> /Item_Shared/Item/Evenshroud/Base/CD_EvenshroudAreaTrigger)
+- 7: Object <- /Script/CoreUObject
+- 8: BlueprintGeneratedClass <- /Script/Engine
+- 9: TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 10: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 11: TFTGameplayEffect <- /Script/TFTAbility
+- 12: TFTAddAllEnemiesTargetRule <- /Script/TFTTarget
+- 13: PkgImport(pkg=0 -> /Item_Shared/Item/Evenshroud/Base/CT_Evenshroud)
+- 14: PkgImport(pkg=4 -> /Item_Shared/Item/Evenshroud/GA_Evenshroud)
+- 15: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_ArmorSunder)
+- 16: PkgImport(pkg=2 -> /Item_Shared/Item/Evenshroud/Base/GE_Evenshroud_StatBonusOnBattleStart)
+- 17: Null
+- 18: Null
+- 19: Null
+- 20: Null
+- 21: /Script/CoreUObject
+- 22: /Script/Engine
+- 23: /Script/GameplayAbilities
+- 24: /Script/GameplayTags
+- 25: /Script/TFTAbility
+- 26: /Script/TFTTarget
+- 27: Null
+- 28: GameplayTag <- /Script/GameplayTags
+- 29: Default__TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 30: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_ArmorSunder)
+- 31: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_ArmorSunder)
+- 32: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 33: PkgImport(pkg=4 -> /Item_Shared/Item/Evenshroud/GA_Evenshroud)
+- 34: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 35: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_ArmorSunder)
+- 36: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_ArmorSunder)

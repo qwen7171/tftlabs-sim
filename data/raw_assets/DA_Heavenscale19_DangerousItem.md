@@ -1,0 +1,117 @@
+# DA_Heavenscale19_DangerousItem
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000080000000900000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (202 bytes)
+  - hex: `000301000000000900070d00000047656e6572696343616c633100010000000900000000000000fcfffffffcffffff03000b018007018005038003018013600000070000803f0005e7ffffff0e000000000000008003018007018005038003018007018005038003018007020007070000004865616c746800010000000a00000000000000f9fffffff9ffffff018005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `GenericCalc1`, `Health`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (863 bytes)
+  - hex: `0003000000000001000000002100000046423346364131383430324538453733304134433042384138444445323137360026030000496d6d6564696174656c79206761696e20585020657175616c20746f203c54465443757276655461626c6520726f773d22506c617965724865616c7468585050657263656e742220666f726d61743d2270657263656e74222f3e206f6620796f757220506c61796572204865616c746820287b53657431392e54726169742e48656176656e7363616c652e546f6f6c7469702e506f737444616e6765726f757354616b656e58504761696e65647d3c5446544174747269627574652061747472696275746549643d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6331222f3e205850292e203c4b6579776f72643e5468652042656173742057686f204465766f75727320416c6c20536f6e673c2f3e206c6f6f6d73206f76657220796f7520666f72207468652072657374206f66207468652067616d652e20496620796f75206c6f7365203c54465443757276655461626c6520726f773d22436f6e73656375746976654c6f737365734265666f7265456174222f3e20706c6179657220636f6d6261747320696e206120726f772c203c4b6579776f72643e5468652042656173743c2f3e20636f6e73756d6573203c636f6c6f7253746174526564756365643e594f55213c2f3e0d0a0d0a5768656e20796f752077696e20706c6179657220636f6d6261742c206761696e203c54465443757276655461626c6520726f773d224261736557696e5850222f3e2058502c20696e6372656173656420746f203c54465443757276655461626c6520726f773d2246696e616c6557696e5850222f3e206174204c6576656c2031302e205265616368204c6576656c203131206279206761696e696e67203c54465443757276655461626c6520726f773d224c6576656c31315850222f3e20585020746f20656e6c69676874656e203c4b6579776f72643e5468652042656173743c2f3e20616e64206f627461696e203c636f6c6f7252616469616e743e48656176656e6c793c2f3e20706f7765722e0d0a0d0a3c52756c65733e4f6e6c792047752046656e67206368616d70696f6e732063616e20686f6c642074686973206974656d2e3c2f3e0000000000`
+  - ascii: `FB3F6A18402E8E730A4C0B8A8DDE2176`, `Immediately gain XP equal to <TFTCurveTable row="PlayerHealthXPPercent" format="percent"/> of your Player Health ({Set19.Trait.Heavenscale.Tooltip.PostDangerousTakenXPGained}<TFTAttribute attributeId="TFTCalculationAttributes.GenericCalc1"/> XP). <Keyword>The Beast Who Devours All Song</> looms over you for the rest of the game. If you lose <TFTCurveTable row="ConsecutiveLossesBeforeEat"/> player combats in a row, <Keyword>The Beast</> consumes <colorStatReduced>YOU!</>`, `When you win player combat, gain <TFTCurveTable row="BaseWinXP"/> XP, increased to <TFTCurveTable row="FinaleWinXP"/> at Level 10. Reach Level 11 by gaining <TFTCurveTable row="Level11XP"/> XP to enlighten <Keyword>The Beast</> and obtain <colorRadiant>Heavenly</> power.`, `<Rules>Only Gu Feng champions can hold this item.</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 8: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003030000000000000008000000000000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003040000000000000010000000000000000000000000000000`
+- 10: IdentifierComponent (51 bytes)
+  - hex: `00051f00000044415f48656176656e7363616c6531395f44616e6765726f75734974656d0000030b0000000000000000000000`
+  - ascii: `DA_Heavenscale19_DangerousItem`
+- 11: DA_Heavenscale19_DangerousItem (175 bytes)
+  - hex: `02040302021a01020105020000000d000000000000000c00000000000000010000000009010000001100000002000311000000000000000000000000000000060000000000000000000000000706000000537461636b00010000000f00000000000000f1fffffff1ffffff06000000120000000b000000100000000a0000001300000007000000150000000f00000003000000050000000d0000000e00000014000000010000000400000000000000`
+  - ascii: `Stack`
+- 12: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 13: StatLineComponent (362 bytes)
+  - hex: `00030000000000010000000021000000383445413345333234303543353743303335393036323936393544434136324200310100003c54465443757276655461626c6520726f773d22426173654144222069636f6e3d2269636f6e2e41442220747970653d22737461742220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d22426173654150222069636f6e3d2269636f6e2e41502220747970653d22737461742220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d22426173654f6d6e6976616d70222069636f6e3d2269636f6e2e4f6d6e6976616d702220666f726d61743d2270657263656e742220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22426173654d616e61526567656e222069636f6e3d2269636f6e2e4d616e61526567656e2220747970653d2273746174222f3e0000000000`
+  - ascii: `84EA3E32405C57C03590629695DCA62B`, `<TFTCurveTable row="BaseAD" icon="icon.AD" type="stat" format="percent"/> <TFTCurveTable row="BaseAP" icon="icon.AP" type="stat" format="percent"/> <TFTCurveTable row="BaseOmnivamp" icon="icon.Omnivamp" format="percent" type="stat"/> <TFTCurveTable row="BaseManaRegen" icon="icon.ManaRegen" type="stat"/>`
+- 14: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 15: NameComponent (77 bytes)
+  - hex: `00030000000000010000000021000000363045443932463934323542423236354543363839454146324435303536383700140000005363726f6c6c206f66205468652042656173740000000000`
+  - ascii: `60ED92F9425BB265EC689EAF2D505687`, `Scroll of The Beast`
+- 16: TFTRemoveIfNotHasTraitTargetRule (10 bytes)
+  - hex: `0003c0ffffff00000000`
+- 17: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000005000000000000000000000000000000`
+- 18: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 19: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 20: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Traits/Heavenscale/Trait/Items/DangerousItem/GE_Heavenscale19_DangerousItem_Base)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTCalculationAttributes <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTArmyAttributes <- /Script/TFTArmy
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTDragDataComponent <- /Script/TFTDrag
+- 14: TFTItemAttributes <- /Script/TFTItem
+- 15: TFTItemData <- /Script/TFTItem
+- 16: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 17: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 18: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 19: TFTShopDataComponent <- /Script/TFTShop
+- 20: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 21: TFTRemoveIfNotHasTraitTargetRule <- /Script/TFTTarget
+- 22: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 23: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 24: PkgImport(pkg=2 -> /Set_19/Traits/Heavenscale/Trait/Items/DangerousItem/CT_Heavenscale19_DangerousItem)
+- 25: PkgImport(pkg=1 -> /Set_19/Traits/Heavenscale/Trait/Items/DangerousItem/GE_Heavenscale19_DangerousItem_Base)
+- 26: /Script/GameplayAbilities
+- 27: /Script/GameplayTags
+- 28: /Script/TFTAbility
+- 29: /Script/TFTArmy
+- 30: /Script/TFTDamage
+- 31: /Script/TFTData
+- 32: /Script/TFTDrag
+- 33: /Script/TFTItem
+- 34: /Script/TFTShop
+- 35: /Script/TFTTarget
+- 36: /Script/TFTTooltip
+- 37: /Script/TFTView
+- 38: Null
+- 39: Null
+- 40: Null
+- 41: GameplayAttribute <- /Script/GameplayAbilities
+- 42: GameplayTag <- /Script/GameplayTags
+- 43: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 45: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 51: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: Default__TFTItemData <- /Script/TFTItem
+- 54: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: Default__TFTRemoveIfNotHasTraitTargetRule <- /Script/TFTTarget
+- 59: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 60: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 63: PkgImport(pkg=0 -> /Set_19/Traits/Heavenscale/Trait/DA_Heavenscale19)

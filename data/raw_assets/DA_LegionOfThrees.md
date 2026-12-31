@@ -1,0 +1,106 @@
+# DA_LegionOfThrees
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000900000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 3: DA_LegionOfThrees (186 bytes)
+  - hex: `0208061001020105000000000000000008000000000000000000000000030600000000000000010000000500000000000000020000008011c003000000020000000f00000010000000ffffffff000000000100070000803f800503800301030000008011c0020000000300000013000000ffffffff000000000100070000803f800503800301030000000c0000000e0000000b00000012000000050000000a000000070000000800000011000000010000000600000000000000`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (315 bytes)
+  - hex: `00030000000000010000000021000000394241363932344434303146333530363737334632414139413644343239333100020100004761696e20612072616e646f6d20456d626c656d2e20596f757220332d636f7374206368616d70696f6e7320616e6420616c6c20616c6c696573206571756970706564207769746820616e20456d626c656d206761696e203c54465443757276655461626c6520726f773d224865616c74684d6178416464222f3e204865616c746820616e64203c54465443757276655461626c6520726f773d2241747461636b537065656450657263656e742220666f726d61743d2270657263656e744d696e75734f6e65222f3e2041747461636b2053706565642e0d0a0d0a3c52756c65733e5265636b6f6e696e67204368616d70696f6e736869702c20323032313c2f3e0000000000`
+  - ascii: `9BA6924D401F3506773F2AA9A6D42931`, `Gain a random Emblem. Your 3-cost champions and all allies equipped with an Emblem gain <TFTCurveTable row="HealthMaxAdd"/> Health and <TFTCurveTable row="AttackSpeedPercent" format="percentMinusOne"/> Attack Speed.`, `<Rules>Reckoning Championship, 2021</>`
+- 8: TFTGameplayAbilityRef (507 bytes)
+  - hex: `0004010303000000000000000e0000000000000000000000010000000a000000f5ffffff8ab62a77cde6d941979f6409a9651caf0a000000000000000d0000000000eeffffff7651d075ed8ce7448a71de975926cfe311000000000000000d0000000000d8ffffff55ac53cb84210d4091b5b9532c0e5b9413000000000000000b000000000000000000faa49d6397a42449b72b7a51d98e78e71700000000000000010000000000e7ffffffaa7d713f55704f40a0a6acc5aa76b32c15000000000000000a00000000000000000094100eafbadef24ca84357184b667e7b1600000000000000010000000000e8ffffff341e7796dbc0a246a07f0ed9f574d0f80b000000000000000a0000000000f4ffffff5b0799ab2ec1a5419cb0d89a6b4bb1ed14000000000000000c010100000000000000009a05d016e4c8f843bfade32cc5dc2c8d0d00000000000000010000000000e9ffffffcfb61ca618ab084a978d7c4b429b08ca0c000000000000000a00000000003a000000801538001200000000000000120000000000000000000000020000000000000009000000000000000000000080050301010000000d0000000101040000009a05d016e4c8f843bfade32cc5dc2c8d5b0799ab2ec1a5419cb0d89a6b4bb1ed7651d075ed8ce7448a71de975926cfe3cfb61ca618ab084a978d7c4b429b08ca00000000`
+  - ascii: `}q?UpO@`, `Kf~{`
+- 9: TagsComponent (26 bytes)
+  - hex: `0003020000000400000000000000070000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003010000000000000018000000000000000000000000000000`
+- 11: IdentifierComponent (38 bytes)
+  - hex: `00051200000044415f4c6567696f6e4f665468726565730000030f0000000000000000000000`
+  - ascii: `DA_LegionOfThrees`
+- 12: TFTItemTagDataTableFilter (18 bytes)
+  - hex: `000301000000100000000000000000000000`
+- 13: NameComponent (74 bytes)
+  - hex: `00030000000000010000000021000000383834364238453234424145453032444341413735364231303533343642433000110000004c6567696f6e204f66205468726565730000000000`
+  - ascii: `8846B8E24BAEE02DCAA756B105346BC0`, `Legion Of Threes`
+- 14: TFTRemoveIfNotHasItemsTargetRule (20 bytes)
+  - hex: `0003000301000000100000000000000000000000`
+- 15: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 18: TR_RemoveIfNotInShopTierRange_C (8 bytes)
+  - hex: `0005030300000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Augment/LegionOfThrees/GE_LegionOfThrees)
+- 1: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Remove/TR_RemoveIfNotInShopTierRange)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDataTable <- /Script/TFTData
+- 11: TFTDataTableFilter <- /Script/TFTData
+- 12: TFTDescriptionDataComponent <- /Script/TFTData
+- 13: TFTIconDataComponent <- /Script/TFTData
+- 14: TFTIdentifierDataComponent <- /Script/TFTData
+- 15: TFTNameDataComponent <- /Script/TFTData
+- 16: TFTItemTagDataTableFilter <- /Script/TFTItem
+- 17: TFTLootData <- /Script/TFTLoot
+- 18: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 19: TFTRemoveIfNotHasItemsTargetRule <- /Script/TFTTarget
+- 20: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 21: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 22: ETFTGrantContentDeliveryDestination <- /Script/TFTArmy
+- 23: ETFTGrantContentFallbackDeliveryPolicy <- /Script/TFTArmy
+- 24: ETFTDataTablePickStrategy <- /Script/TFTData
+- 25: PkgImport(pkg=0 -> /Item_Shared/Augment/LegionOfThrees/GE_LegionOfThrees)
+- 26: Null
+- 27: /Script/Engine
+- 28: /Script/GameplayTags
+- 29: /Script/TFTAbility
+- 30: /Script/TFTArmy
+- 31: /Script/TFTAugment
+- 32: /Script/TFTDamage
+- 33: /Script/TFTData
+- 34: /Script/TFTItem
+- 35: /Script/TFTLoot
+- 36: /Script/TFTTarget
+- 37: /Script/TFTTooltip
+- 38: Null
+- 39: CurveTableRowHandle <- /Script/Engine
+- 40: GameplayTag <- /Script/GameplayTags
+- 41: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 43: Default__TFTAugmentData <- /Script/TFTAugment
+- 44: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 49: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 52: Default__TFTItemTagDataTableFilter <- /Script/TFTItem
+- 53: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 54: Default__TFTRemoveIfNotHasItemsTargetRule <- /Script/TFTTarget
+- 55: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 56: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 57: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 58: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Remove/TR_RemoveIfNotInShopTierRange)

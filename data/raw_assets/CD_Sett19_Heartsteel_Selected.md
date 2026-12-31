@@ -1,0 +1,69 @@
+# CD_Sett19_Heartsteel_Selected
+
+## Exports
+- 0: CD_Sett19_Heartsteel_Selected (56 bytes)
+  - hex: `0102040302000000000500000000010000000500000000000000676666400100000080050101000000800502050000000000000000000000`
+  - ascii: `gff@`
+- 1: root (70 bytes)
+  - hex: `0205070000000b000000100000000d0000000f0000000e0000000c0000000a000000070000000700000009000000040000000300000006000000080000000500000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 9: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ebffffff00000000676666400600000080050201800702010000803f0500000000000000`
+  - ascii: `gff@`
+- 10: TFTChronoModuleAnimation (54 bytes)
+  - hex: `0102050226040103dedd5d400003000000000000000002000000000000000000000080050201800702010000803f0700000000000000`
+- 11: TFTChronoModulePlayAudioFromTag (54 bytes)
+  - hex: `000205020204850b08000303000000000000000003010000000005120000000105000000010380050201800502010800000000000000`
+- 12: TFTChronoModuleSubmeshVisibility (49 bytes)
+  - hex: `82040b020704010302010000000700000000000000020000008007020196e8fa3d800702010fd43f3f0400000000000000`
+- 13: TFTChronoModuleSubmeshVisibility (48 bytes)
+  - hex: `02020c0207040103010000000600000000000000040000008007020196e8fa3d800702010fd43f3f0600000000000000`
+- 14: TFTChronoModuleSubmeshVisibility (45 bytes)
+  - hex: `82040b0207040103020100000006000000000000000300000080050201800702018b0c013e0300000000000000`
+- 15: TFTChronoModuleSubmeshVisibility (44 bytes)
+  - hex: `02020c02070401030100000007000000000000000100000080050201800702018b0c013e0900000000000000`
+- 16: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 17: TFTOwnerRelationshipCondition (10 bytes)
+  - hex: `00030100000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTOwnerRelationshipCondition <- /Script/TFTChrono
+- 12: /Script/GameplayTags
+- 13: /Script/RGIChronoAudioRuntime
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTAudio
+- 16: /Script/TFTChrono
+- 17: Null
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: GameplayTag <- /Script/GameplayTags
+- 20: PkgImport(pkg=0 -> /Set_19/Champions/Sett/ChronoDefs/Audio/A_sfx_Sett19_Spell_HeartsteelSelected_Cast_Cue)
+- 21: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 22: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 23: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 24: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 25: Default__TFTOwnerRelationshipCondition <- /Script/TFTChrono

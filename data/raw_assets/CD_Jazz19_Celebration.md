@@ -1,0 +1,40 @@
+# CD_Jazz19_Celebration
+
+## Exports
+- 0: CD_Jazz19_Celebration (56 bytes)
+  - hex: `010204030200000000050000000001000000040000000000000000f07f3f0100000080050101000000800502040000000000000000000000`
+- 1: root (46 bytes)
+  - hex: `020504000000070000000a0000000800000009000000040000000300000004000000060000000500000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: RGIChronoAudioModule (59 bytes)
+  - hex: `0202010607020702060401030003010000000005f2ffffff0000000001010000004000f07f3f0180050201800702010000803f0300000000000000`
+- 7: TFTNiagaraChronoModule (71 bytes)
+  - hex: `08020302070207040103000301000000000000000600000000000000000000000003010205030300000000000000010200000080050201800702010000803f0600000000000000`
+- 8: TFTNiagaraChronoModule (79 bytes)
+  - hex: `08020302070207040103000207050000000000000000050000000000000000000000010100030102050303000000000000000103000000800702013827983e800702010000803f0500000000000000`
+- 9: TFTNiagaraChronoModule (71 bytes)
+  - hex: `08020302070207040103000302000000000000000700000000000000000000000003010205030300000000000000010100000080050201800702010000803f0400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 8: /Script/RGIChronoAudioRuntime
+- 9: /Script/RGIChronoRuntime
+- 10: /Script/TFTChrono
+- 11: Null
+- 12: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 13: PkgImport(pkg=0 -> /Set_19/Traits/Jazz/Audio/A_sfx_Jazz19_Celebration_Cue)
+- 14: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

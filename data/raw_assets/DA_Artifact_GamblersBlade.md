@@ -1,0 +1,110 @@
+# DA_Artifact_GamblersBlade
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (372 bytes)
+  - hex: `00030200000080090200071100000041747461636b537065656443616c633100010000000500000000000000fcfffffffcffffff000b018007018005038003018013600000070000803f800503800301800701800503800301800701800503800301800706000705000000476f6c6400010000000c00000000000000f8fffffff8ffffff8005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301000900071100000041747461636b537065656443616c633100010000000500000000000000fcfffffffcffffff04800b0100070000803f0005e8ffffff11000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `AttackSpeedCalc1`, `Gold`, `AttackSpeedCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (458 bytes)
+  - hex: `00030000000000010000000021000000423641343939443334384632333841433241444137343833464139363341433400910100004772616e74203c54465443757276655461626c6520726f773d225363616c696e6741747461636b53706565642220666f726d61743d2270657263656e74222f3e20626f6e75732041747461636b2053706565642070657220676f6c6420696e20796f75722062616e6b2028757020746f203c54465443757276655461626c6520726f773d224d6178436f696e5363616c696e67222f3e20676f6c64292e0d0a0d0a456163682061747461636b206861732061203c54465443757276655461626c6520726f773d224368616e6365546f44726f70436f696e2220666f726d61743d2270657263656e74222f3e206368616e636520746f2064726f70203120676f6c642e0d0a0d0a476f6c642067656e65726174656420746869732067616d653a203c5446544174747269627574652061747472696275746549643d225446544974656d417474726962757465732e537461636b222069636f6e3d2249636f6e2e436f696e222f3e0d0a0d0a3c72756c65733e556e69717565202d206f6e6c79203120706572206368616d70696f6e3c2f3e0000000000`
+  - ascii: `B6A499D348F238AC2ADA7483FA963AC4`, `Grant <TFTCurveTable row="ScalingAttackSpeed" format="percent"/> bonus Attack Speed per gold in your bank (up to <TFTCurveTable row="MaxCoinScaling"/> gold).`, `Each attack has a <TFTCurveTable row="ChanceToDropCoin" format="percent"/> chance to drop 1 gold.`, `Gold generated this game: <TFTAttribute attributeId="TFTItemAttributes.Stack" icon="Icon.Coin"/>`, `<rules>Unique - only 1 per champion</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (180 bytes)
+  - hex: `0004010302000000000000000a00000000000000000000000100000002000000d7ffffff823ae78ba77c2a4b862914889b19161907000000000000000b0000000000faffffffd8a9324c49fea74a90ec7e859c4df9880e000000000000000f00000000002400000000050005e8ffffff060000000000000003000000000000000b000000000000000000000002000000d8a9324c49fea74a90ec7e859c4df988823ae78ba77c2a4b862914889b19161900000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003040000000000000012000000000000000000000000000000`
+- 9: IdentifierComponent (46 bytes)
+  - hex: `00051a00000044415f41727469666163745f47616d626c657273426c6164650000030d0000000000000000000000`
+  - ascii: `DA_Artifact_GamblersBlade`
+- 10: DA_Artifact_GamblersBlade (122 bytes)
+  - hex: `02020202041a01020105020000000f00000000000000100000000000000001000000010000000000000009000000000000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (144 bytes)
+  - hex: `00030000000000010000000021000000364145414343413234324445304532373746424444444234333830304344334100570000003c54465443757276655461626c6520726f773d2241747461636b5370656564222069636f6e3d2269636f6e2e41532220666f726d61743d2270657263656e744d696e75734f6e652220747970653d2273746174222f3e0000000000`
+  - ascii: `6AEACCA242DE0E277FBDDDB43800CD3A`, `<TFTCurveTable row="AttackSpeed" icon="icon.AS" format="percentMinusOne" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (73 bytes)
+  - hex: `000300000000000100000000210000003032323141454530343231344630324437424335333641343132363944374234001000000047616d626c6572277320426c6164650000000000`
+  - ascii: `0221AEE04214F02D7BC536A41269D7B4`, `Gambler's Blade`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000008000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_GamblersBlade/GE_Artifact_GamblersBlade_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTCalculationAttributes <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayEffect <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTArmyAttributes <- /Script/TFTArmy
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTDragDataComponent <- /Script/TFTDrag
+- 15: TFTItemData <- /Script/TFTItem
+- 16: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 17: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 18: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 19: TFTShopDataComponent <- /Script/TFTShop
+- 20: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 21: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 22: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 23: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_GamblersBlade/CT_Artifact_GamblersBlade)
+- 24: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_GamblersBlade/GE_Artifact_GamblersBlade_Stats)
+- 25: Null
+- 26: Null
+- 27: /Script/Engine
+- 28: /Script/GameplayAbilities
+- 29: /Script/GameplayTags
+- 30: /Script/TFTAbility
+- 31: /Script/TFTArmy
+- 32: /Script/TFTDamage
+- 33: /Script/TFTData
+- 34: /Script/TFTDrag
+- 35: /Script/TFTItem
+- 36: /Script/TFTShop
+- 37: /Script/TFTTarget
+- 38: /Script/TFTTooltip
+- 39: /Script/TFTView
+- 40: CurveTableRowHandle <- /Script/Engine
+- 41: GameplayAttribute <- /Script/GameplayAbilities
+- 42: GameplayTag <- /Script/GameplayTags
+- 43: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 45: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 51: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: Default__TFTItemData <- /Script/TFTItem
+- 54: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 60: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

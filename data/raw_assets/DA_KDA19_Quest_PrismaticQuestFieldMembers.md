@@ -1,0 +1,53 @@
+# DA_KDA19_Quest_PrismaticQuestFieldMembers
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (143 bytes)
+  - hex: `00030000000000010000000021000000374435304536393034374244363239464538354644303838413831333639363600560000004669656c64203c54465443757276655461626c6520726f773d225265717569726564537461724c6576656c73222f3e3c696d672069643d2269636f6e2e53746172222f3e204b2f44412073746172206c6576656c730000000000`
+  - ascii: `7D50E69047BD629FE85FD088A8136966`, `Field <TFTCurveTable row="RequiredStarLevels"/><img id="icon.Star"/> K/DA star levels`
+- 2: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010302000000000000000500000000000000000000000100000001000000f9ffffffdd6132ec1872d84a814315722bfde5d307000000000000000d0000000000160000000003010000000000000004000000000000000000000001000000dd6132ec1872d84a814315722bfde5d300000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_KDA19_Quest_PrismaticQuestFieldMembers (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (28 bytes)
+  - hex: `0003010300050000803f0005f5ffffff060000000000000000000000`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 10: PkgImport(pkg=0 -> /Set_19/Traits/KDA/Trait/PrismaticQuest/CT_KDA19_PrismaticQuest)
+- 11: /Script/TFTAbility
+- 12: /Script/TFTData
+- 13: /Script/TFTQuest
+- 14: /Script/TFTTooltip
+- 15: /Script/TFTView
+- 16: Null
+- 17: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 18: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 19: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 20: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTQuestData <- /Script/TFTQuest
+- 24: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

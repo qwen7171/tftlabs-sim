@@ -1,0 +1,93 @@
+# DA_Augment19_Manager_StakeholderMeeting
+
+## Exports
+- 0: DF_Army_HasUnitsSatisfyingTargetRules_C (18 bytes)
+  - hex: `000501000000030000000100000000000000`
+- 1: AbilityComponent (18 bytes)
+  - hex: `0403020000000a0000000900000000000000`
+- 2: TFTAddAlliesWithTraitRule (10 bytes)
+  - hex: `0203cdffffff00000000`
+- 3: DA_Augment19_Manager_StakeholderMeeting (157 bytes)
+  - hex: `020603020102011001020105030000000000000010000000000000000000000000030b00000000000000010000000a0000000000000001000000000700000000000000000f00000000050000000001000000090000000000000001000000000501010000000c000000000000000d0000000e0000000c00000011000000050000000b000000070000000800000010000000020000000600000000000000`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (383 bytes)
+  - hex: `00030000000000010000000021000000323132433244413834413943303646394539323036394146383842343045463600460100004761696e2032206164646974696f6e616c204d616e616765722068657865732e204d616e616765727320706c6163656420696e204d616e61676572206865786573206761696e203c54465443757276655461626c6520726f773d224865616c746850657263656e742220666f726d61743d2270657263656e744d696e75734f6e65222f3e206d6178204865616c746820616e6420616e206164646974696f6e616c203c54465443757276655461626c6520726f773d2248657850657263656e74496e6372656173652220666f726d61743d2270657263656e744d696e75734f6e65222f3e206f662068657820626f6e757365732e20496e203c54465443757276655461626c6520726f773d224e756d526f756e6473222f3e20726f756e6473206761696e2061204c656f6e6120616e6420322050726f64696779206368616d70696f6e732e0000000000`
+  - ascii: `212C2DA84A9C06F9E92069AF88B40EF6`, `Gain 2 additional Manager hexes. Managers placed in Manager hexes gain <TFTCurveTable row="HealthPercent" format="percentMinusOne"/> max Health and an additional <TFTCurveTable row="HexPercentIncrease" format="percentMinusOne"/> of hex bonuses. In <TFTCurveTable row="NumRounds"/> rounds gain a Leona and 2 Prodigy champions.`
+- 8: TFTGameplayAbilityRef (424 bytes)
+  - hex: `0004010306000000000000001700000000000000000000000100000007000000dfffffff5c29f0de7a5a174eaa9821d9008cbe571d000000000000000b0000000000f5ffffffb0cc11228a6c474aab7839c31d6ce17114000000000000000d010100000000000000007713f7f2f7c799468a58fb7387d07d191b00000000000000010000000000000000005023b1c2f726664d8bd55700ba60af601a0000000000000001000000000000000000afefc3e32787ae4ab421be4be4928648150000000000000006000000000000000000b15dfd439410fd41b4affcf0518992610e00000000000000060000000000dfffffffaff13d56c3f30e448e9ab13ab4097b950f000000000000000b00000000005d000000800f280005eeffffff190000000000000003000000000000000000000011000000000000000000000001000000000000001200000000000000000000000200000000000000130000000000000000000000010000000000000040800503030000005c29f0de7a5a174eaa9821d9008cbe57b0cc11228a6c474aab7839c31d6ce171afefc3e32787ae4ab421be4be492864800000000`
+- 9: TFTGameplayAbilityRef (121 bytes)
+  - hex: `0004010304000000000000001600000000000000000000000100000001000000ddffffffc28007ac33f5e843b26d50953ea758a007000000000000000b0101000000001a000000000302000000000503000000020000000005030000000400000001000000c28007ac33f5e843b26d50953ea758a000000000`
+- 10: TagsComponent (26 bytes)
+  - hex: `00030200000008000000000000000d0000000000000000000000`
+- 11: IconComponent (26 bytes)
+  - hex: `000305000000000000001c000000000000000000000000000000`
+- 12: IdentifierComponent (60 bytes)
+  - hex: `00052800000044415f4175676d656e7431395f4d616e616765725f5374616b65686f6c6465724d656574696e67000003180000000000000000000000`
+  - ascii: `DA_Augment19_Manager_StakeholderMeeting`
+- 13: NameComponent (80 bytes)
+  - hex: `00030000000000010000000021000000413045453535314134314530423036323136374233443936334144443345373300170000005374616b65686f6c646572204d616e6167656d656e740000000000`
+  - ascii: `A0EE551A41E0B062167B3D963ADD3E73`, `Stakeholder Management`
+- 14: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030100000000000000`
+- 15: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 16: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_Shared/DataFilters/DF_Army_HasUnitsSatisfyingTargetRules)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTScriptedArmyDataTableFilter <- /Script/TFTArmy
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTData <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: PkgImport(pkg=0 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/CT_Augment19_Manager_StakeholderMeeting)
+- 18: PkgImport(pkg=1 -> /Set_Shared/DataFilters/DF_Army_HasUnitsSatisfyingTargetRules)
+- 19: /Script/Engine
+- 20: /Script/GameplayTags
+- 21: /Script/TFTAbility
+- 22: /Script/TFTArmy
+- 23: /Script/TFTAugment
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTGrid
+- 27: /Script/TFTTarget
+- 28: /Script/TFTTooltip
+- 29: Null
+- 30: Null
+- 31: Null
+- 32: CurveTableRowHandle <- /Script/Engine
+- 33: GameplayTag <- /Script/GameplayTags
+- 34: TFTGridCoord <- /Script/TFTGrid
+- 35: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 37: Default__TFTAugmentData <- /Script/TFTAugment
+- 38: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 43: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: Default__TFTScriptedArmyDataTableFilter <- /Script/TFTArmy
+- 48: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: PkgImport(pkg=2 -> /Set_19/Traits/Manager/Trait/DA_Manager19)

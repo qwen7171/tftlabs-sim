@@ -1,0 +1,90 @@
+# DA_Kennen19_HeroAugment
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003ff01000000000000`
+- 2: DA_Kennen19_HeroAugment (265 bytes)
+  - hex: `0102010606100102010500000000000100000000210000003338433139313542343538334133364634444231433841424345464643373538005e000000426f6e757320547275652044616d6167653a203c5446544174747269627574652061747472696275746549443d225446544175676d656e74417474726962757465732e537461636b22207374796c653d22636f6c6f7254727565222f3e000003050000000000000001000000040000000000000001000000801148010000000f000000ffffffff0000000080070180050380030103000000020000000b0000000c0000000a0000000e000000040000000900000006000000070000000d000000010000000500000000000000`
+  - ascii: `38C1915B4583A36F4DB1C8ABCEFFC758`, `Bonus True Damage: <TFTAttribute attributeID="TFTAugmentAttributes.Stack" style="colorTrue"/>`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (177 bytes)
+  - hex: `00030000000000010000000021000000344433374430354234453832343944443143454143413844333846343835374400780000004761696e2061204b656e6e656e2e20596f7572207374726f6e67657374204b656e6e656e206265636f6d65732061204d6167696320417373617373696e2077686f207065726d616e656e746c79206164647320547275652044616d61676520746f20686973204162696c697479206f6e206b696c6c732e0000000000`
+  - ascii: `4D37D05B4E8249DD1CEACA8D38F4857D`, `Gain a Kennen. Your strongest Kennen becomes a Magic Assassin who permanently adds True Damage to his Ability on kills.`
+- 7: TFTGameplayAbilityRef (156 bytes)
+  - hex: `0004010302000000000000000900000000000000000000000100000002000000f5ffffff22928f9f48e19b46b7fb1d4ec399281708000000000000000d010100000000ceffffff23ed4574b19fef4b9f6c6e5772d33d320c000000000000000a00000000001b0000000005010000000100000000000000070000000000000000000000010100000022928f9f48e19b46b7fb1d4ec399281700000000`
+  - ascii: `lnWr`
+- 8: TagsComponent (26 bytes)
+  - hex: `0003020000000300000000000000060000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000300000000000000000b000000000000000000000000000000`
+- 10: IdentifierComponent (44 bytes)
+  - hex: `00051800000044415f4b656e6e656e31395f4865726f4175676d656e740000030a0000000000000000000000`
+  - ascii: `DA_Kennen19_HeroAugment`
+- 11: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000003142433036314546344443313132313038303231433542344632353938354538000e0000004865277320456c6563747269630000000000`
+  - ascii: `1BC061EF4DC112108021C5B4F25985E8`, `He's Electric`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 14: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103dcffffff0100000000`
+
+## Imports
+- 0: PkgImport(pkg=3 -> /Set_19/Augments/Kennen19_HeroAugment/GE_Kennen19_HeroAugment)
+- 1: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTData <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: PkgImport(pkg=3 -> /Set_19/Augments/Kennen19_HeroAugment/GE_Kennen19_HeroAugment)
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTAugment
+- 21: /Script/TFTDamage
+- 22: /Script/TFTData
+- 23: /Script/TFTTarget
+- 24: /Script/TFTTooltip
+- 25: Null
+- 26: Null
+- 27: Null
+- 28: Null
+- 29: GameplayTag <- /Script/GameplayTags
+- 30: PkgImport(pkg=3 -> /Set_19/Augments/Kennen19_HeroAugment/GE_Kennen19_HeroAugment)
+- 31: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: Default__TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 33: Default__TFTAugmentData <- /Script/TFTAugment
+- 34: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: PkgImport(pkg=1 -> /Set_19/Champions/Kennen/DA_Kennen19)
+- 36: PkgImport(pkg=3 -> /Set_19/Augments/Kennen19_HeroAugment/GE_Kennen19_HeroAugment)
+- 37: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: PkgImport(pkg=3 -> /Set_19/Augments/Kennen19_HeroAugment/GE_Kennen19_HeroAugment)
+- 40: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 42: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 49: PkgImport(pkg=2 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

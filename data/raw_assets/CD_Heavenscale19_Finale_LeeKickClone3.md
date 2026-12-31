@@ -1,0 +1,75 @@
+# CD_Heavenscale19_Finale_LeeKickClone3
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e8ffffff00000000`
+- 1: CD_Heavenscale19_Finale_LeeKickClone3 (56 bytes)
+  - hex: `0102040303000000000500000000010000000500000000000000784f74400100000080050101000000800502050000000000000000000000`
+  - ascii: `xOt@`
+- 2: root (81 bytes)
+  - hex: `010701000000800701040000000a000000060000000f0000000c000000100000000d00000012000000110000000700000006000000080000000500000009000000070000000b0000000a00000000000000`
+- 3: kick at about 1-1 seconds into sequence (6 bytes)
+  - hex: `050100000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 11: EventChronoModule (47 bytes)
+  - hex: `000206020202830b08030100000007000000000000000380070201d057063e80070201d057063e0800000000000000`
+- 12: EventChronoModule (47 bytes)
+  - hex: `000206020202830b08030300000004000000000000000380070201b296353f80070201b296353f0900000000000000`
+- 13: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103010301000000080000000000000000000000`
+- 14: TFTChronoModuleAnimation (95 bytes)
+  - hex: `0102050204022104010204039faaaa3e00020303000000000000000002000000000000000000000001030103cdcc4c3d0100000080090a01000000cdcccc3d800702012e1dbc3d800702012579373e06000000010000000200000000000000`
+  - ascii: `%y7>`
+- 15: TFTChronoModuleAnimation (70 bytes)
+  - hex: `010205021e020704010205037b142e3f000301000000000000000300000000000000000000000200000080050201800702012e1dbc3d05000000010000000000000000000000`
+- 16: TFTChronoModuleFacing (40 bytes)
+  - hex: `010282060602070401030313000000010500000080050201800702010000803f0b00000000000000`
+- 17: TFTChronoModuleMaterialParam (242 bytes)
+  - hex: `020206020404050402020704010306000000000000000003000306000000000000000000000000803f00000000000000000000000000000000020000834d0d3ee7c3573fcd011ebf00000000cd011ebf0000000002000082caa03ef6604e3ffe0a79be00000000fe0a79be00000000020100be9f1e3f47c7393fbc3bfabe00000000583bfabe000000000201005c8f623fd4649e3e267146c000000000157146c0000000000000000000803f00000000000000000000000000000000000000000000803f000020400100030100000000050e000000010400000080070201b42e283f80070201ad96433f0700000000000000`
+  - ascii: `>&qF`
+- 18: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: ChronoGroup <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: EventChronoModule <- /Script/RGIChronoRuntime
+- 10: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 11: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 12: TFTChronoModuleFacing <- /Script/TFTChrono
+- 13: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 14: TFTFaceTargetMovement <- /Script/TFTMovement
+- 15: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 16: /Script/Engine
+- 17: /Script/GameplayTags
+- 18: /Script/RGIChronoRuntime
+- 19: /Script/TFTChrono
+- 20: /Script/TFTMovement
+- 21: Null
+- 22: GameplayTag <- /Script/GameplayTags
+- 23: PkgImport(pkg=0 -> /Set_19/Traits/Heavenscale/Trait/Chronos/Finale/Audio/A_sfx_Gufeng19_Finale_LeeSin_Hit_Cue)
+- 24: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 25: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 26: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 27: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 28: Default__TFTFaceTargetMovement <- /Script/TFTMovement

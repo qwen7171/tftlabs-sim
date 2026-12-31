@@ -1,0 +1,71 @@
+# DA_CraftedCrafting
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_CraftedCrafting (119 bytes)
+  - hex: `02060502011001020105000000000000000008000000000000000000000000030500000000000000010000000400000000000000010000000005010100000007000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (146 bytes)
+  - hex: `00030000000000010000000021000000443034374245373434384146434532413741434335394244444235433842433100590000005768656e6576657220796f75206372616674206120636f6d706c65746564206974656d2c206761696e203c54465443757276655461626c6520726f773d224e756d467265655265726f6c6c73222f3e207265726f6c6c732e0000000000`
+  - ascii: `D047BE7448AFCE2A7ACC59BDDB5C8BC1`, `Whenever you craft a completed item, gain <TFTCurveTable row="NumFreeRerolls"/> rerolls.`
+- 6: TFTGameplayAbilityRef (110 bytes)
+  - hex: `0004010301000000000000000900000000000000000000000100000001000000e9ffffff892a84cb37125342a502e8575ace4a4f0c000000000000000b00000000001000000000030005f2ffffff0b0000000000000001000000892a84cb37125342a502e8575ace4a4f00000000`
+- 7: TagsComponent (26 bytes)
+  - hex: `0003020000000600000000000000030000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000302000000000000000d000000000000000000000000000000`
+- 9: IdentifierComponent (39 bytes)
+  - hex: `00051300000044415f437261667465644372616674696e670000030a0000000000000000000000`
+  - ascii: `DA_CraftedCrafting`
+- 10: NameComponent (74 bytes)
+  - hex: `000300000000000100000000210000004330424235434643343630363330363238314143393538393437413642364533001100000043726166746564204372616674696e670000000000`
+  - ascii: `C0BB5CFC4606306281AC958947A6B6E3`, `Crafted Crafting`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 13: PkgImport(pkg=0 -> /Item_Shared/Augment/CraftedCrafting/CT_CraftedCrafting)
+- 14: Null
+- 15: /Script/Engine
+- 16: /Script/GameplayTags
+- 17: /Script/TFTAbility
+- 18: /Script/TFTAugment
+- 19: /Script/TFTDamage
+- 20: /Script/TFTData
+- 21: /Script/TFTTooltip
+- 22: CurveTableRowHandle <- /Script/Engine
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 25: Default__TFTAugmentData <- /Script/TFTAugment
+- 26: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 31: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

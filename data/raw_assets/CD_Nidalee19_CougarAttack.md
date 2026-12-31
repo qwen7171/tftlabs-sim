@@ -1,0 +1,57 @@
+# CD_Nidalee19_CougarAttack
+
+## Exports
+- 0: CD_Nidalee19_CougarAttack (59 bytes)
+  - hex: `0102040302000000000500000000010000000600000000000000abaaaa3f010000008005010100000000050600000000000000f401000000000000`
+- 1: root (41 bytes)
+  - hex: `0107010000008007010300000009000000010000000a00000002000000090000000800000000000000`
+- 2: AttackGroup (44 bytes)
+  - hex: `0004010300030100000000050e00000001010000008007010400000005000000010000000500000000000000`
+- 3: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000050f00000001020000000b0000000c00000002000000060000000700000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 9: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005eeffffff000000009b0b8d3f0100000080050201800702016891533f0800000000000000`
+- 10: TFTChronoModuleAnimation (96 bytes)
+  - hex: `01020202020203021e0203040103abaaaa3f0100030000000000000000030000000000000000000000020000008007040700000000000000e57da43e80070408000000000000008388083f0180050201800702010000803f0600000000000000`
+- 11: TFTChronoModuleAnimation (102 bytes)
+  - hex: `01020202020203021a02030203040103abaaaa3f0100030100000000000000040000000000000000000000020000008007040700000000000000e57da43e80070408000000000000008388083f010000000180050201800702010000803f0700000000000000`
+- 12: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000005000000000000000000000000000000`
+- 13: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 14: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 11: TFTSequenceCondition <- /Script/TFTChrono
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: Null
+- 16: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 17: PkgImport(pkg=0 -> /Set_19/Champions/Nidalee/Chronos/Audio/A_sfx_NidaleeCougar19_Attack_Cast_Cue)
+- 18: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 19: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 20: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 21: Default__TFTSequenceCondition <- /Script/TFTChrono

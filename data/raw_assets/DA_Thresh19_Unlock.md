@@ -1,0 +1,56 @@
+# DA_Thresh19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (171 bytes)
+  - hex: `0003000000000001000000002100000042314237364135423430434641363235363134413944423646444233314542320072000000456e656d696573207370656e64203c54465443757276655461626c6520726f773d22436170746976617465645365636f6e6473222f3e207365636f6e64732043617074697661746564206279203c696d672069643d2249636f6e2e56697274756f736f222f3e20436c6173736963616c2e0000000000`
+  - ascii: `B1B76A5B40CFA625614A9DB6FDB31EB2`, `Enemies spend <TFTCurveTable row="CaptivatedSeconds"/> seconds Captivated by <img id="Icon.Virtuoso"/> Classical.`
+- 2: TFTGameplayAbilityRef (180 bytes)
+  - hex: `0004010302000000000000000600000000000000000000000100000002000000edffffff68838322dc28f34c91cd09d3baebf19e03000000000000000b0000000000f9ffffff16b414115582ba438cd2daba14a6567007000000000000000d00000000002400000000050005f5ffffff030000000000000001000000000000000500000000000000000000000200000068838322dc28f34c91cd09d3baebf19e16b414115582ba438cd2daba14a6567000000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Thresh19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (136 bytes)
+  - hex: `0005010300050000803f0005f5ffffff030000000000000000050200000064000000c800000000000000000100000000210000003143374446354135343430364337393131354133373942384238394341334643002b0000007b56616c75657d2f7b526571756972656456616c75657d207365636f6e647320436170746976617465640000000000`
+  - ascii: `1C7DF5A54406C79115A379B8B89CA3FC`, `{Value}/{RequiredValue} seconds Captivated`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 10: PkgImport(pkg=0 -> /Set_19/Champions/Thresh/CT_Thresh19_UnlockCurve)
+- 11: /Script/Engine
+- 12: /Script/TFTAbility
+- 13: /Script/TFTData
+- 14: /Script/TFTQuest
+- 15: /Script/TFTTooltip
+- 16: /Script/TFTView
+- 17: Null
+- 18: CurveTableRowHandle <- /Script/Engine
+- 19: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 20: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 22: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 24: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: Default__TFTQuestData <- /Script/TFTQuest
+- 26: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

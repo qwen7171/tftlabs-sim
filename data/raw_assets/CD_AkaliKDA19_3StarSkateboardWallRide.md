@@ -1,0 +1,59 @@
+# CD_AkaliKDA19_3StarSkateboardWallRide
+
+## Exports
+- 0: CD_AkaliKDA19_3StarSkateboardWallRide (56 bytes)
+  - hex: `010204030200000000050000000001000000060000000000000018909e3f0100000080050101000000800502060000000000000000000000`
+- 1: root (62 bytes)
+  - hex: `0205060000000e0000000a0000000b0000000c0000000d000000090000000600000003000000040000000700000008000000050000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 8: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005edffffff0000000018909e3f0500000080050201800702010000803f0600000000000000`
+- 9: TFTChronoModuleAnimation (71 bytes)
+  - hex: `000405021e0207040103c5fd9a3e6666a63f000203030100000000000000040000000000000000000000010381030101000000800502018007020164104a3e0400000000000000`
+- 10: TFTChronoModuleAnimation (75 bytes)
+  - hex: `000405021e0207040103bc24883f14e7c83f000203030000000000000000030000000000000000000000010381030102000000800702012c4bf33e800702016fbd463f0700000000000000`
+- 11: TFTChronoModuleAnimation (71 bytes)
+  - hex: `010205021e0207040103aafd343e000203030000000000000000030000000000000000000000010381030103000000800702017372423e80070201fa94f43e0800000000000000`
+  - ascii: `srB>`
+- 12: TFTChronoModuleGameplayTag (44 bytes)
+  - hex: `00020a02070401030100000007000000000000000400000080050201800702010000803f0500000000000000`
+- 13: TFTChronoModuleSubmeshVisibility (38 bytes)
+  - hex: `02021404010301000000080000000000000080050201800702010000803f0300000000000000`
+- 14: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000005000000000000000000000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 9: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: /Script/GameplayTags
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: Null
+- 16: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 17: GameplayTag <- /Script/GameplayTags
+- 18: PkgImport(pkg=0 -> /Set_19/Champions/Akali_KDA/Chronos/Audio/A_sfx_Akali_KDA19_Spell_Skateboarding_Flips_Cue)
+- 19: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 20: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 21: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 22: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono

@@ -1,0 +1,63 @@
+# CD_Character_Deployment
+
+## Exports
+- 0: CD_Character_Deployment (56 bytes)
+  - hex: `010204030200000000050000000001000000030000000000000090172e3f0100000080050101000000800502030000000000000000000000`
+- 1: root (62 bytes)
+  - hex: `0205060000000c0000000f0000000d0000000b000000090000000a0000000600000003000000070000000600000005000000040000000800000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 8: RGIChronoAudioModule (70 bytes)
+  - hex: `020201020102010205020602070401030003010000000005eaffffff00000000010000003f0003000302e1f8d13e04000000800502018007020171611a3f0400000000000000`
+- 9: RGIChronoAudioModule (68 bytes)
+  - hex: `02020502010203020602070401030003010000000005ebffffff000000000003000302003f368a3e050000008007020171611a3f800702010000803f0800000000000000`
+- 10: TFTChronoModuleHidden (30 bytes)
+  - hex: `07020704010303000000800502018007020171611a3f0500000000000000`
+- 11: TFTChronoModuleMaterialParam (216 bytes)
+  - hex: `0202030202020602100401030500000000000000010003000306000000000000f626063c2f33ec3c00000000000000000000000000000000020000834d0d3e8941e03dd3b3853e00000000d3b3853e000000000200008b95fe3e684c203e7298c33e000000007298c33e0000000002000025ef3e3fb2f4ae3e182c8b3f00000000182c8b3f000000000200004551713f700d243ff3c2254000000000f3c22540000000000000000000803f0000803f00000000000000000000000000000000018007020171611a3f800702010000803f0300000000000000`
+  - ascii: `>hL >r`, `EQq?p`
+- 12: TFTChronoModuleProjectile (82 bytes)
+  - hex: `020402020d020704010300030003020003000301010210020603040000000000000001000000000000000700000000000000000000000e00000002000000800502018007020171611a3f0600000000000000`
+- 13: TFTFixedTimeWithHeightMovement (10 bytes)
+  - hex: `00030000c84200000000`
+- 14: TFTNiagaraChronoModule (76 bytes)
+  - hex: `080203020702070401030003000000000000000006000000000000000000000080050201020503020000000000000001010000008007020171611a3f800702010000803f0700000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleHidden <- /Script/TFTChrono
+- 8: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 9: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 10: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 11: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: /Script/TFTMovement
+- 16: /Script/TFTProjectile
+- 17: Null
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: PkgImport(pkg=1 -> /Set_Shared/UnitCeremony/Audio/A_sfx_tft_unit_transition_arrive_Cue)
+- 21: PkgImport(pkg=0 -> /Set_Shared/UnitCeremony/Audio/A_sfx_tft_unit_transition_mis_Cue)
+- 22: Default__TFTChronoModuleHidden <- /Script/TFTChrono
+- 23: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 24: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 25: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 26: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

@@ -1,0 +1,76 @@
+# CD_Heavenscale19_Finale_LeeDashClone1
+
+## Exports
+- 0: CD_Heavenscale19_Finale_LeeDashClone1 (56 bytes)
+  - hex: `010204030200000000050000000001000000070000000000000066169e400100000080050101000000800502070000000000000000000000`
+- 1: root (94 bytes)
+  - hex: `02050a0000000f0000001400000013000000120000001100000010000000170000000e000000150000000d0000000a00000005000000060000000700000008000000090000000a0000000b000000040000000c0000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 12: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005edffffff0000000012b50a40090000008005020180070201d79de03e0300000000000000`
+- 13: TFTChronoModuleAnimation (71 bytes)
+  - hex: `000405021e02070401035651133e8988083f0002030302000000000000000500000000000000000000000103810301070000008005020180070201cb74a13d0400000000000000`
+- 14: TFTChronoModuleMaterialParam (40 bytes)
+  - hex: `020205021804010300000000000000000000803f80050201800702010000803f0500000000000000`
+- 15: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d0207040103010b000000000000005055793fbce9623fab42c33d0000803f0500000080050201800702010000803f0a00000000000000`
+  - ascii: `PUy?`
+- 16: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d0207040103010a00000000000000e067dc3cd7855f3d2a8ebb3e0000803f0400000080050201800702010000803f0900000000000000`
+- 17: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `020205021002070401030c000000000000000000403f0300000080050201800702010000803f0800000000000000`
+- 18: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `0202050210020704010309000000000000000000803f0200000080050201800702010000803f0700000000000000`
+- 19: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `0202050210020704010301000000000000000000803f0100000080050201800702010000803f0600000000000000`
+- 20: TFTChronoModuleMovement (50 bytes)
+  - hex: `0302050205040a02070401031600000001010400000000000000080000008005020180070201cb74a13d0c00000000000000`
+- 21: TFTFixedTimeMovement (6 bytes)
+  - hex: `010100000000`
+- 22: TFTNiagaraChronoModule (77 bytes)
+  - hex: `080203020702070401030002070703000000000000000800000000000000000000000101010003010204050600000000000000010106000000800502018007020172fd723f0b00000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 9: TFTChronoModuleMovement <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: TFTFixedTimeMovement <- /Script/TFTMovement
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: /Script/TFTMovement
+- 16: Null
+- 17: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 18: PkgImport(pkg=0 -> /Set_19/Traits/Heavenscale/Trait/Chronos/Finale/Audio/A_sfx_Gufeng19_Finale_LeeSin_Dash_Cue)
+- 19: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 20: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 21: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 22: Default__TFTFixedTimeMovement <- /Script/TFTMovement
+- 23: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

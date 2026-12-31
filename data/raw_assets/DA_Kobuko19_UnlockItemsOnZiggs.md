@@ -1,0 +1,59 @@
+# DA_Kobuko19_UnlockItemsOnZiggs
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (155 bytes)
+  - hex: `00030000000000010000000021000000453436363937433534463831443636414132363843453831423337303533414400620000003c54465443757276655461626c6520726f773d225a69676773537461724c6576656c222f3e2d73746172205a696767732077697468203c54465443757276655461626c6520726f773d224e756d4974656d734f6e5a69676773222f3e206974656d0000000000`
+  - ascii: `E46697C54F81D66AA268CE81B37053AD`, `<TFTCurveTable row="ZiggsStarLevel"/>-star Ziggs with <TFTCurveTable row="NumItemsOnZiggs"/> item`
+- 2: TFTGameplayAbilityRef (314 bytes)
+  - hex: `0004010303000000000000000700000000000000000000000100000004000000ebffffff05797d6b523e91418050d6f1267ef5780b000000000000000b0000000000ebffffffa480b4c459d99146a3980afa30c3fac908000000000000000b0000000000fcffffff1ab7d2fabddf024481713bf6bd1063050a000000000000000d0000000000f8ffffff613ad9ae18fecf4ba0073d5ee43d06150c000000000000000d00000000004600000000090005f4ffffff0d000000000000000005f4ffffff09000000000000000200000000000000060000000000000000000000010000000000000005000000000000000000000004000000a480b4c459d99146a3980afa30c3fac905797d6b523e91418050d6f1267ef5781ab7d2fabddf024481713bf6bd106305613ad9ae18fecf4ba0073d5ee43d061500000000`
+  - ascii: `y}kR>`, `y}kR>`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Kobuko19_UnlockItemsOnZiggs (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (153 bytes)
+  - hex: `0005010300050000803f0005f4ffffff090000000000000000050100000001000000000000000001000000003400000044415f4b6f62756b6f31395f556e6c6f636b4974656d734f6e5a696767735f4d696c6573746f6e654465736372697074696f6e002d0000007b56616c75657d2f7b526571756972656456616c75657d206974656d206f6e20322d73746172205a696767730000000000`
+  - ascii: `DA_Kobuko19_UnlockItemsOnZiggs_MilestoneDescription`, `{Value}/{RequiredValue} item on 2-star Ziggs`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTCharacterData <- /Script/TFTCharacter
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/Kobuko/CT_Kobuko19_UnlockCurve)
+- 12: /Script/Engine
+- 13: /Script/TFTAbility
+- 14: /Script/TFTCharacter
+- 15: /Script/TFTData
+- 16: /Script/TFTQuest
+- 17: /Script/TFTTooltip
+- 18: /Script/TFTView
+- 19: Null
+- 20: CurveTableRowHandle <- /Script/Engine
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

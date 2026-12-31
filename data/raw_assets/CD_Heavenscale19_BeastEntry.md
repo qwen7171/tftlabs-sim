@@ -1,0 +1,53 @@
+# CD_Heavenscale19_BeastEntry
+
+## Exports
+- 0: CD_Heavenscale19_BeastEntry (64 bytes)
+  - hex: `010204050200000000050000000001000000090000000000000076c3864001000000800501010000008005020900000000000000010000000300000000000000`
+- 1: root (46 bytes)
+  - hex: `020504000000080000000a000000090000000b000000040000000600000004000000050000000700000000000000`
+- 2: ChronoParameterDefComponent (62 bytes)
+  - hex: `00030100000080112c0700000000000000030000803f0000803f0000803f0000803f0b000000000000000b00000000000000000000000000000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 7: EventChronoModule (47 bytes)
+  - hex: `000201020702830b080355be14400a000000000000000380070201bf2f303f80070201bf2f303f0600000000000000`
+- 8: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ebffffff0000000000008040020000008005020180070201e026733f0500000000000000`
+- 9: TFTChronoModuleAnimation (72 bytes)
+  - hex: `010285061c0207040103026666e63f00020703010000000000000006000000000000000000000001030103cdcccc3e01010000008005020180070201bf2f303f0400000000000000`
+- 10: TFTChronoModulePlayAudio (76 bytes)
+  - hex: `00040802860b080300000000000000040000000000000000000000000000000000000005000000000000000000000003000000038007020112e60d3e8007020112e60d3e0700000000000000`
+- 11: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000008000000000000000000000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: EventChronoModule <- /Script/RGIChronoRuntime
+- 10: TFTChronoModulePlayAudio <- /Script/TFTAudio
+- 11: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 12: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 13: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTAudio
+- 17: /Script/TFTChrono
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: PkgImport(pkg=0 -> /Set_19/Traits/Heavenscale/Trait/Chronos/Audio/A_sfx_Gufeng19_ChoGath_BeastEntry_Cue)
+- 21: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 22: Default__TFTChronoModulePlayAudio <- /Script/TFTAudio
+- 23: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono

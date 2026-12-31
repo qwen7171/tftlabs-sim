@@ -1,0 +1,101 @@
+# DA_ProtectorsVow
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (334 bytes)
+  - hex: `0003000000000001000000002100000031393839393037373434303832413645454142363445424141394632304633350015010000436f6d6261742053746172743a204761696e203c54465443757276655461626c6520726f773d225374617274696e674d616e61222f3e204d616e612e0d0a0d0a4174203c54465443757276655461626c6520726f773d2250726f63254865616c74685468726573686f6c642220666f726d61743d2270657263656e74222f3e204865616c74682c206761696e203c54465443757276655461626c6520726f773d2250726f634761696e4d616e61222f3e204d616e6120616e64206120536869656c6420657175616c20746f203c54465443757276655461626c6520726f773d2250726f63536869656c64254d61784865616c74682220666f726d61743d2270657263656e74222f3e206d6178204865616c74682e0000000000`
+  - ascii: `1989907744082A6EEAB64EBAA9F20F35`, `Combat Start: Gain <TFTCurveTable row="StartingMana"/> Mana.`, `At <TFTCurveTable row="Proc%HealthThreshold" format="percent"/> Health, gain <TFTCurveTable row="ProcGainMana"/> Mana and a Shield equal to <TFTCurveTable row="ProcShield%MaxHealth" format="percent"/> max Health.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (256 bytes)
+  - hex: `0004010306000000000000000e00000000000000000000000100000003000000feffffff2fed87b464d0c24c89913b3ab715477117000000000000000f0000000000feffffffe0f09d8e1329564dbcd95e2a06136a3909000000000000000f0000000000feffffff1012fdb98b08204f848537be879bc80d16000000000000000f00000000003e0000000007050000000000000011000000000000000000000003000000000000000f00000000000000000000000400000000000000100000000000000000000000030000002fed87b464d0c24c89913b3ab7154771e0f09d8e1329564dbcd95e2a06136a391012fdb98b08204f848537be879bc80d00000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003080000000000000018000000000000000000000000000000`
+- 9: IdentifierComponent (37 bytes)
+  - hex: `00051100000044415f50726f746563746f7273566f77000003120000000000000000000000`
+  - ascii: `DA_ProtectorsVow`
+- 10: DA_ProtectorsVow (174 bytes)
+  - hex: `020201020102031a010201050300000014000000000000001300000000000000150000000000000001000000000500000000000000000b000000000000000000000001000000000000000c000000000000000000000007000000000000000d000000000000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (236 bytes)
+  - hex: `00030000000000010000000021000000363941434433443634444535334241393041453343443931324243354336364500b30000003c54465443757276655461626c6520726f773d2241726d6f72222069636f6e3d2249636f6e2e41726d6f722220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224d52222069636f6e3d2249636f6e2e4d522220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224d616e61526567656e222069636f6e3d2249636f6e2e4d616e61726567656e2220747970653d2273746174222f3e0000000000`
+  - ascii: `69ACD3D64DE53BA90AE3CD912BC5C66E`, `<TFTCurveTable row="Armor" icon="Icon.Armor" type="stat"/> <TFTCurveTable row="MR" icon="Icon.MR" type="stat"/> <TFTCurveTable row="ManaRegen" icon="Icon.Manaregen" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (73 bytes)
+  - hex: `000300000000000100000000210000003030413346324330343846433833314231323935394138464443453845363342001000000050726f746563746f72277320566f770000000000`
+  - ascii: `00A3F2C048FC831B12959A8FDCE8E63B`, `Protector's Vow`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `000302000000000000000a000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/ProtectorsVow/Base/GE_ProtectorsVow_Stats)
+- 1: GameplayEffect <- /Script/GameplayAbilities
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/ProtectorsVow/Base/GE_ProtectorsVow_Stats)
+- 22: Null
+- 23: /Script/GameplayAbilities
+- 24: /Script/GameplayTags
+- 25: /Script/TFTAbility
+- 26: /Script/TFTDamage
+- 27: /Script/TFTData
+- 28: /Script/TFTDrag
+- 29: /Script/TFTItem
+- 30: /Script/TFTShop
+- 31: /Script/TFTTarget
+- 32: /Script/TFTTooltip
+- 33: /Script/TFTView
+- 34: GameplayTag <- /Script/GameplayTags
+- 35: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 37: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 43: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: Default__TFTItemData <- /Script/TFTItem
+- 46: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

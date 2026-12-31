@@ -1,0 +1,23 @@
+# DA_ArmyPlan19_DemonVision_Fast9
+
+## Exports
+- 0: DA_ArmyPlan19_DemonVision_Fast9 (4244 bytes)
+  - hex(head): `00050c000000526f636b204661737420390008000000000f04000000020000000100000004000000000b01000000000000001e000000000000000000000001000000010005030000000500000000000000000b0b00000000000000340000000000000000000000020000000180050300000000000b05000000000000002a000000000000000000000002000000010005030000000100000000000000000b07000000000000002e000000000000000000000002000000010005030000000300000000000000000000000700000010000000000000001f000000000000000000000003000000110000000000000021000000000000000000000001000000120000`
+  - ascii: `Rock Fast 9`
+
+## Imports
+- 0: TFTArmyPlanData <- /Script/TFTArmy
+- 1: Null
+- 2: Null
+- 3: Null
+- 4: Null
+- 5: Null
+- 6: Null
+- 7: /Script/TFTArmy
+- 8: Default__TFTArmyPlanData <- /Script/TFTArmy
+- 9: PkgImport(pkg=5 -> /Item_Shared/Item/DragonsClaw/Base/DA_DragonsClaw)
+- 10: PkgImport(pkg=1 -> /Item_Shared/Item/GargoyleStoneplate/Base/DA_GargoyleStoneplate)
+- 11: PkgImport(pkg=2 -> /Item_Shared/Item/GuinsoosRageblade/Base/DA_GuinsoosRageblade)
+- 12: PkgImport(pkg=4 -> /Item_Shared/Item/InfinityEdge/Base/DA_InfinityEdge)
+- 13: PkgImport(pkg=0 -> /Item_Shared/Item/LastWhisper/Base/DA_LastWhisper)
+- 14: PkgImport(pkg=3 -> /Item_Shared/Item/WarmogsArmor/Base/DA_WarmogsArmor)

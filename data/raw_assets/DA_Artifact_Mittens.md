@@ -1,0 +1,98 @@
+# DA_Artifact_Mittens
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (601 bytes)
+  - hex: `00030000000000010000000021000000334231343037383734423035363336443132394643324233313533344431434200f0feffff53006800720069006e006b0073002000740068006500200068006f006c006400650072002c0020006700720061006e00740069006e00670020007400680065006d00200069006e00630072006500610073006500640020006d006f00760065006d0065006e007400200073007000650065006400200061006e006400200069006d006d0075006e00690074007900200074006f00200053006c006f0077002c0020004200750072006e002c00200061006e006400200057006f0075006e0064002e000d000a000d000a003c00720075006c00650073003e0053006c006f0077003a00200052006500640075006300650073002000410074007400610063006b002000530070006500650064002e003c002f003e000d000a003c00720075006c00650073003e004200750072006e003a0020004400650061006c007300200061002000700065007200630065006e00740020006f006600200074006800650020007400610072006700650074001920730020006d006100780020004800650061006c0074006800200061007300200074007200750065002000640061006d0061006700650020006500760065007200790020007300650063006f006e0064002e003c002f003e000d000a003c00720075006c00650073003e0057006f0075006e0064003a002000520065006400750063006500730020006800650061006c0069006e0067002000720065006300650069007600650064002e003c002f003e00000000000000`
+  - ascii: `3B1407874B05636D129FC2B31534D1CB`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003010000000000000005000000000000000000000000000000`
+- 8: IdentifierComponent (40 bytes)
+  - hex: `00051400000044415f41727469666163745f4d697474656e73000003030000000000000000000000`
+  - ascii: `DA_Artifact_Mittens`
+- 9: DA_Artifact_Mittens (88 bytes)
+  - hex: `0202071a01020105010000000400000000000000060000000f000000090000000e000000080000001000000007000000120000000d00000003000000050000000b0000000c00000011000000010000000400000000000000`
+- 10: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704feffffff010000000200000000000000`
+- 11: StatLineComponent (228 bytes)
+  - hex: `00030000000000010000000021000000344632373032344534424138374631383439363034333837313832363537454100ab0000003c54465443757276655461626c6520726f773d2241747461636b53706565642220747970653d22737461742220666f726d61743d2270657263656e744d696e75734f6e65222069636f6e3d2269636f6e2e4153222f3e203c54465443757276655461626c6520726f773d2244616d616765416d70222069636f6e3d2269636f6e2e44616d616765416d702220666f726d61743d2270657263656e742220747970653d2273746174222f3e0000000000`
+  - ascii: `4F27024E4BA87F1849604387182657EA`, `<TFTCurveTable row="AttackSpeed" type="stat" format="percentMinusOne" icon="icon.AS"/> <TFTCurveTable row="DamageAmp" icon="icon.DamageAmp" format="percent" type="stat"/>`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (65 bytes)
+  - hex: `00030000000000010000000021000000363743344630333434424131463043373834423039423832363336333735463200080000004d697474656e730000000000`
+  - ascii: `67C4F0344BA1F0C784B09B82636375F2`, `Mittens`
+- 14: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 15: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_Mittens/GE_Artifact_Mittens)
+- 1: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_Mittens/GE_Artifact_Mittens)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_Mittens/GE_Artifact_Mittens)
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_Mittens/GE_Artifact_Mittens)
+- 22: Null
+- 23: /Script/GameplayTags
+- 24: /Script/TFTAbility
+- 25: /Script/TFTDamage
+- 26: /Script/TFTData
+- 27: /Script/TFTDrag
+- 28: /Script/TFTItem
+- 29: /Script/TFTShop
+- 30: /Script/TFTTarget
+- 31: /Script/TFTTooltip
+- 32: /Script/TFTView
+- 33: GameplayTag <- /Script/GameplayTags
+- 34: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 36: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_Mittens/GE_Artifact_Mittens)
+- 38: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTItemData <- /Script/TFTItem
+- 45: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

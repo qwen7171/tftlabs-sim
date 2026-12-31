@@ -1,0 +1,167 @@
+# DA_KDA19
+
+## Exports
+- 0: DF_PrismaticQuest_TraitPrismaticQuestObtained_C (10 bytes)
+  - hex: `00031800000000000000`
+- 1: AbilityComponent (14 bytes)
+  - hex: `0403010000000a00000000000000`
+- 2: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 3: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 4: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 5: CalculationDataComponent (6 bytes)
+  - hex: `040100000000`
+- 6: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 7: DamageTrackingDataComponent (11 bytes)
+  - hex: `0004020302010100000000`
+- 8: DescriptionComponent (239 bytes)
+  - hex: `00030000000000010000000021000000343134373438303634434233364437314345304236393844313336393630453900b60000004b2f4441206368616d70696f6e732072656c65617365206e657720736f6e6773206261736564206f6e20746865697220746f74616c2073746172206c6576656c2e20417420636f6d62617420737461727420616e64206166746572203c54465443757276655461626c6520726f773d224d6964436f6d62617454726967676572222f3e207365636f6e64732c2074686579206761696e20706f77657220666f722065616368206f6620746865697220736f6e67732e0000000000`
+  - ascii: `414748064CB36D71CE0B698D136960E9`, `K/DA champions release new songs based on their total star level. At combat start and after <TFTCurveTable row="MidCombatTrigger"/> seconds, they gain power for each of their songs.`
+- 9: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010305000000000000000b00000000000000000000000100000001000000f8ffffff04f1568b1f0e034ab32124f6c48572cd06000000000000000d000000000016000000000302000000000000000700000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 10: TFTGameplayAbilityRef (6 bytes)
+  - hex: `040100000000`
+- 11: IconComponent (26 bytes)
+  - hex: `0003010000000000000012000000000000000000000000000000`
+- 12: IdentifierComponent (29 bytes)
+  - hex: `00050900000044415f4b444131390000030c0000000000000000000000`
+  - ascii: `DA_KDA19`
+- 13: MusicGenreComponent (26 bytes)
+  - hex: `000300000000000000000a000000000000000000000000000000`
+- 14: NameComponent (62 bytes)
+  - hex: `00030000000000010000000021000000464133344545383234333745414633344244393441453939453446324539313000050000004b2f44410000000000`
+  - ascii: `FA34EE82437EAF34BD94AE99E4F2E910`, `K/DA`
+- 15: TFTRemoveIfHasSpecificItemsTargetRule (15 bytes)
+  - hex: `000501000000b5ffffff0100000000`
+- 16: TFTRemoveIfMatchesTagQueryTargetRule (64 bytes)
+  - hex: `00030105040000000003110000000000000000030e0000000000000000030f000000000000000003100000000000000008000000000101040001020300000000`
+- 17: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000008000000000000000000000000000000`
+- 18: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030100000000000000`
+- 19: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 20: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 21: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 22: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 23: DA_KDA19 (106 bytes)
+  - hex: `0026030201050100000013000000000000000d0000000f0000000c00000009000000190000001d0000001c00000012000000060000001f0000001e0000001a00000015000000160000001b00000017000000080000000e00000014000000020000000700000000000000`
+- 24: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 25: EffectDataComponent (53 bytes)
+  - hex: `00030100000000038011c003000000030000001000000011000000fcffffff00000000018007018005038003010300000000000000`
+- 26: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 27: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 28: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 29: PrismaticQuestComponent (211 bytes)
+  - hex: `000501000700000000000100000000210000004535433045323143343744393841353844343244384639423132304444464443006a0000004174203c54465443757276655461626c6520726f773d225265717569726564537461724c6576656c73222f3e3c696d672069643d2269636f6e2e53746172222f3e2073746172206c6576656c732c204b2f44412072656c65617365732061206e657720747261636b2100040000000000000009000000000000000000000001000000800d22b2ffffff0b00000000000000ff000000000100000000`
+  - ascii: `E5C0E21C47D98A58D42D8F9B120DDFDC`, `At <TFTCurveTable row="RequiredStarLevels"/><img id="icon.Star"/> star levels, K/DA releases a new track!`
+- 30: TiersComponent (1778 bytes)
+  - hex(head): `0005070000008017e000010d000000000000000d000000000000000000000000000000000100000000210000003936354434334632343930323946303535304643424539433838363846434546006e00000028333c696d672069643d2269636f6e2e53746172222f3e2920504f502f53544152533a204162696c697469657320636f7374203c54465443757276655461626c6520726f773d224d616e61526564756374696f6e2220666f726d61743d2270222f3e206c657373204d616e612e0000000000ff00000000000000000000000003000000e7030000010000008011c80100000005000000fbffffff00000000800701800503800301030000008017e0`
+  - ascii: `965D43F249029F0550FCBE9C8868FCEF`, `(3<img id="icon.Star"/>) POP/STARS: Abilities cost <TFTCurveTable row="ManaReduction" format="p"/> less Mana.`, `A1C2CA6A4CDFFA43E34B68BB020DC4DE`, `(5<img id="icon.Star"/>) DRUM GO DUM: <TFTCurveTable row="MaxHealthShield" format="p"/> <img id="icon.Health"/> Shield for <TFTCurveTable row="ShieldDuration"/> seconds.`, `0716F2B746C309CDF43222957439845A`, `(7<img id="icon.Star"/>) VILLAIN: <TFTCurveTable row="DecayingAS" format="p"/> <img id="icon.AS"/> that decays over <TFTCurveTable row="ASDuration"/> seconds.`, `9145F74B4A27E37E9144C4B7545517FC`, `(10<img id="icon.Star"/>) I'LL SHOW YOU: Boost all previous effects by <TFTCurveTable row="PreviousTraitBoost" format="minus1"/>.`, `4605E3AC4E0CB318C79B0A970B249D13`, `(13<img id="icon.Star"/>) WATCH ME: Stun all enemies for <TFTCurveTable row="StunDuration"/> seconds.`, `835B910846A85102938EFF9F476CBD25`, `(15<img id="icon.Star"/>) FIRESTARTER: Enemies take <TFTCurveTable row="PercentMaxHealthDamage" format="p"/> max Health magic damage over <TFTCurveTable row="DamageOverSeconds"/> seconds.`, `A02CFBB1490789A6ED8CD19455BE0A93`, `(<TFTCurveTable row="PrismaticStarLevels"/><img id="icon.Star"/>) GIRLS: K/DA members ascend to 4-star. `
+
+## Imports
+- 0: PkgImport(pkg=6 -> /Set_19/Traits/KDA/Trait/GameplayEffects/GE_KDA19_StarLevelContribution)
+- 1: PkgImport(pkg=0 -> /Set_19/PrismaticQuests/DF_PrismaticQuest_TraitPrismaticQuestObtained)
+- 2: PkgImport(pkg=5 -> /Set_19/Traits/KDA/Trait/GA_KDA19)
+- 3: PkgImport(pkg=6 -> /Set_19/Traits/KDA/Trait/GameplayEffects/GE_KDA19_StarLevelContribution)
+- 4: PkgImport(pkg=7 -> /Set_19/Traits/KDA/Trait/GameplayEffects/GE_KDA19_Trait)
+- 5: PkgImport(pkg=3 -> /Set_19/Traits/KDA/Trait/PrismaticTrait/GA_KDA19_PrismaticTrait)
+- 6: PkgImport(pkg=2 -> /Set_19/Traits/KDA/Trait/PrismaticTrait/GE_KDA19_PrismaticTrait)
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: TFTAbilityDataComponent <- /Script/TFTAbility
+- 9: TFTCalcDataComponent <- /Script/TFTAbility
+- 10: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 11: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 12: TFTScriptedArmyDataTableFilter <- /Script/TFTArmy
+- 13: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 14: TFTCommentDataComponent <- /Script/TFTData
+- 15: TFTDescriptionDataComponent <- /Script/TFTData
+- 16: TFTIconDataComponent <- /Script/TFTData
+- 17: TFTIdentifierDataComponent <- /Script/TFTData
+- 18: TFTNameDataComponent <- /Script/TFTData
+- 19: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 20: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 21: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 22: TFTRemoveIfHasSpecificItemsTargetRule <- /Script/TFTTarget
+- 23: TFTRemoveIfMatchesTagQueryTargetRule <- /Script/TFTTarget
+- 24: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 25: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 26: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 27: TFTTraitData <- /Script/TFTTrait
+- 28: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 29: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 30: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 31: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 32: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 33: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 34: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 35: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 36: PkgImport(pkg=0 -> /Set_19/PrismaticQuests/DF_PrismaticQuest_TraitPrismaticQuestObtained)
+- 37: PkgImport(pkg=7 -> /Set_19/Traits/KDA/Trait/GameplayEffects/GE_KDA19_Trait)
+- 38: PkgImport(pkg=2 -> /Set_19/Traits/KDA/Trait/PrismaticTrait/GE_KDA19_PrismaticTrait)
+- 39: PkgImport(pkg=2 -> /Set_19/Traits/KDA/Trait/PrismaticTrait/GE_KDA19_PrismaticTrait)
+- 40: PkgImport(pkg=6 -> /Set_19/Traits/KDA/Trait/GameplayEffects/GE_KDA19_StarLevelContribution)
+- 41: PkgImport(pkg=7 -> /Set_19/Traits/KDA/Trait/GameplayEffects/GE_KDA19_Trait)
+- 42: /Script/GameplayTags
+- 43: /Script/RGIChronoRuntime
+- 44: /Script/TFTAbility
+- 45: /Script/TFTArmy
+- 46: /Script/TFTDamage
+- 47: /Script/TFTData
+- 48: /Script/TFTMusic
+- 49: /Script/TFTTarget
+- 50: /Script/TFTTooltip
+- 51: /Script/TFTTrait
+- 52: /Script/TFTView
+- 53: Null
+- 54: Null
+- 55: Null
+- 56: Null
+- 57: Null
+- 58: Null
+- 59: Null
+- 60: Null
+- 61: GameplayTag <- /Script/GameplayTags
+- 62: PkgImport(pkg=7 -> /Set_19/Traits/KDA/Trait/GameplayEffects/GE_KDA19_Trait)
+- 63: PkgImport(pkg=2 -> /Set_19/Traits/KDA/Trait/PrismaticTrait/GE_KDA19_PrismaticTrait)
+- 64: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 66: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 67: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 72: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 73: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: PkgImport(pkg=4 -> /Set_19/Traits/KDA/Emblem/DA_KDA19_Emblem)
+- 75: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 76: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 77: PkgImport(pkg=1 -> /Set_19/Traits/KDA/Trait/PrismaticQuest/DA_KDA19_Quest_PrismaticQuestFieldMembers)
+- 78: Default__TFTRemoveIfHasSpecificItemsTargetRule <- /Script/TFTTarget
+- 79: Default__TFTRemoveIfMatchesTagQueryTargetRule <- /Script/TFTTarget
+- 80: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 81: Default__TFTScriptedArmyDataTableFilter <- /Script/TFTArmy
+- 82: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 83: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 84: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 85: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 86: Default__TFTTraitData <- /Script/TFTTrait
+- 87: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 88: PkgImport(pkg=6 -> /Set_19/Traits/KDA/Trait/GameplayEffects/GE_KDA19_StarLevelContribution)
+- 89: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 90: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 91: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 92: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 93: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 94: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

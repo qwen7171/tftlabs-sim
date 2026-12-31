@@ -1,0 +1,97 @@
+# DA_Heavenscale19_HeavenlyPrayer
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (159 bytes)
+  - hex: `00030000000000010000000021000000344545453441434634423537303441303430333336423932424439353934434100660000004561636820726f756e643a20657175697020312072616e646f6d207265636f6d6d656e646564206974656d2e200d0a0d0a3c52756c65733e4f6e6c792047752046656e67206368616d70696f6e732063616e20686f6c642074686973206974656d2e3c2f3e0000000000`
+  - ascii: `4EEE4ACF4B5704A040336B92BD9594CA`, `Each round: equip 1 random recommended item. `, `<Rules>Only Gu Feng champions can hold this item.</>`
+- 5: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 6: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 7: IconComponent (26 bytes)
+  - hex: `000303000000000000000a000000000000000000000000000000`
+- 8: IdentifierComponent (52 bytes)
+  - hex: `00052000000044415f48656176656e7363616c6531395f48656176656e6c79507261796572000003070000000000000000000000`
+  - ascii: `DA_Heavenscale19_HeavenlyPrayer`
+- 9: DA_Heavenscale19_HeavenlyPrayer (141 bytes)
+  - hex: `0204061a010201050200000009000000000000000800000000000000010000000009010000000f0000000200030b0000000000000000000000000000000500000000000000000000000500000010000000090000000e000000080000001100000006000000130000000d00000002000000040000000b0000000c00000012000000010000000300000000000000`
+- 10: ItemEffectsComponent (6 bytes)
+  - hex: `030100000000`
+- 11: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (83 bytes)
+  - hex: `000300000000000100000000210000003639333336453538344543334446363239374138413741413241354235353645001a0000005363726f6c6c206f662048656176656e6c79205072617965720000000000`
+  - ascii: `69336E584EC3DF6297A8A7AA2A5B556E`, `Scroll of Heavenly Prayer`
+- 14: TFTRemoveIfNotHasTraitTargetRule (10 bytes)
+  - hex: `0003cdffffff00000000`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 5: TFTCommentDataComponent <- /Script/TFTData
+- 6: TFTDescriptionDataComponent <- /Script/TFTData
+- 7: TFTIconDataComponent <- /Script/TFTData
+- 8: TFTIdentifierDataComponent <- /Script/TFTData
+- 9: TFTNameDataComponent <- /Script/TFTData
+- 10: TFTDragDataComponent <- /Script/TFTDrag
+- 11: TFTItemData <- /Script/TFTItem
+- 12: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 13: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 14: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 15: TFTShopDataComponent <- /Script/TFTShop
+- 16: TFTRemoveIfNotHasTraitTargetRule <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTDamage
+- 22: /Script/TFTData
+- 23: /Script/TFTDrag
+- 24: /Script/TFTItem
+- 25: /Script/TFTShop
+- 26: /Script/TFTTarget
+- 27: /Script/TFTTooltip
+- 28: /Script/TFTView
+- 29: Null
+- 30: GameplayTag <- /Script/GameplayTags
+- 31: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 32: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 33: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 38: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: Default__TFTItemData <- /Script/TFTItem
+- 41: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: Default__TFTRemoveIfNotHasTraitTargetRule <- /Script/TFTTarget
+- 46: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: PkgImport(pkg=0 -> /Set_19/Traits/Heavenscale/Trait/DA_Heavenscale19)

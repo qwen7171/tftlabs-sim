@@ -1,0 +1,143 @@
+# DA_Renegade19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000a00000000000000`
+- 1: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 2: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 3: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 4: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 5: CalculationDataComponent (377 bytes)
+  - hex: `0005020000008009020007100000004475726162696c69747943616c633100010000000800000000000000fbfffffffbffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000800000000000000fbfffffffbffffff800b010007000080bf0005e3ffffff07000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301020000000000000006000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`
+- 6: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 7: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 8: DescriptionComponent (147 bytes)
+  - hex: `000300000000000100000000210000003630464634383430344641353338363844444643343539423946383342393638005a00000052656e656761646573206761696e203c4b6579776f72643e507265636973696f6e3c2f3e2c20437269746963616c20537472696b65204368616e63652c20616e6420437269746963616c20537472696b652044616d6167652e0000000000`
+  - ascii: `60FF48404FA53868DDFC459B9F83B968`, `Renegades gain <Keyword>Precision</>, Critical Strike Chance, and Critical Strike Damage.`
+- 9: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010303000000000000000900000000000000000000000100000001000000feffffff04f1568b1f0e034ab32124f6c48572cd04000000000000000d000000000016000000000301000000000000000500000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 10: IconComponent (26 bytes)
+  - hex: `000300000000000000000c000000000000000000000000000000`
+- 11: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f52656e656761646531390000030a0000000000000000000000`
+  - ascii: `DA_Renegade19`
+- 12: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (66 bytes)
+  - hex: `000300000000000100000000210000004330334335434544343546463938323835443333464239433642453038384337000900000052656e65676164650000000000`
+  - ascii: `C03C5CED45FF98285D33FB9C6BE088C7`, `Renegade`
+- 14: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 15: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 16: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 17: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 18: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 19: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 20: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 21: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 22: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 23: DA_Renegade19 (106 bytes)
+  - hex: `002603020105010000000d000000000000000c0000000e0000000b00000009000000190000001d0000001c00000013000000060000001f0000001e0000001a00000015000000160000001b00000017000000080000000d00000014000000010000000700000000000000`
+- 24: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 25: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 26: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 27: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 28: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 29: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 30: TiersComponent (1315 bytes)
+  - hex(head): `0003040000008017e000010b000000000000000b00000000000000000000000000000000010000000021000000454244373930303234303538413333324532334331383839413733323837413600a1000000283229203c54465443757276655461626c6520726f773d22437269744368616e63652220666f726d61743d22702220636f6c756d6e3d2231222069636f6e3d2249636f6e2e437269746368616e6365222f3e2c20203c54465443757276655461626c6520726f773d224372697444616d6167652220666f726d61743d22702220636f6c756d6e3d2231222069636f6e3d2249636f6e2e43726974646d67222f3e0000000000ff0000000000000000`
+  - ascii: `EBD790024058A332E23C1889A73287A6`, `(2) <TFTCurveTable row="CritChance" format="p" column="1" icon="Icon.Critchance"/>,  <TFTCurveTable row="CritDamage" format="p" column="1" icon="Icon.Critdmg"/>`, `A42D52B8403CAA9B437F069BEBFD15E0`, `(3) <TFTCurveTable row="CritChance" format="p" column="2" icon="Icon.Critchance"/>,  <TFTCurveTable row="CritDamage" format="p" column="2" icon="Icon.Critdmg"/>`, `5E5A55A8439AD7A6BBB856A6EE819A66`, `(4) <TFTCurveTable row="CritChance" format="p" column="3" icon="Icon.Critchance"/>,  <TFTCurveTable row="CritDamage" format="p" column="3" icon="Icon.Critdmg"/>`, `23FB0E914B4141C808F678A3DE5E3682`, `(5) <TFTCurveTable row="CritChance" format="p" column="4" icon="Icon.Critchance"/>,  <TFTCurveTable row="CritDamage" format="p" column="4" icon="Icon.Critdmg"/> Additionally, Renegades gain <TFTCurveTable row="Durability" format="p" column="4"/> Durability.`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Traits/Renegade/Trait/GE_Renegade19)
+- 1: ChronoDef <- /Script/RGIChronoRuntime
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTCalculationAttributes <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 14: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 15: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 18: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 19: TFTTraitData <- /Script/TFTTrait
+- 20: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 21: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 22: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 23: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 24: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 25: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 26: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 27: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 28: PkgImport(pkg=0 -> /Set_19/Traits/Renegade/Trait/CT_Renegade19)
+- 29: PkgImport(pkg=1 -> /Set_19/Traits/Renegade/Trait/GE_Renegade19)
+- 30: /Script/GameplayAbilities
+- 31: /Script/GameplayTags
+- 32: /Script/RGIChronoRuntime
+- 33: /Script/TFTAbility
+- 34: /Script/TFTDamage
+- 35: /Script/TFTData
+- 36: /Script/TFTMusic
+- 37: /Script/TFTTarget
+- 38: /Script/TFTTooltip
+- 39: /Script/TFTTrait
+- 40: /Script/TFTView
+- 41: Null
+- 42: Null
+- 43: GameplayAttribute <- /Script/GameplayAbilities
+- 44: GameplayTag <- /Script/GameplayTags
+- 45: PkgImport(pkg=1 -> /Set_19/Traits/Renegade/Trait/GE_Renegade19)
+- 46: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 47: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 48: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 50: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 53: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 58: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 59: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: Default__TFTTraitData <- /Script/TFTTrait
+- 64: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

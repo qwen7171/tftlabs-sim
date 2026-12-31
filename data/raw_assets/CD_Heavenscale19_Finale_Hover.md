@@ -1,0 +1,48 @@
+# CD_Heavenscale19_Finale_Hover
+
+## Exports
+- 0: CD_Heavenscale19_Finale_Hover (118 bytes)
+  - hex: `000404050300000001000000000000000400000000000000020000000000000002000000000500000000020000000100000000000000d926213f0400000000000000bc939d3f01000000800501020000008005020100000000000000000504000000000000000a000000010000000300000000000000`
+- 1: root (42 bytes)
+  - hex: `02050400000008000000090000000c000000070000000300000005000000040000000600000000000000`
+- 2: ChronoParameterDefComponent (114 bytes)
+  - hex: `00030200000080112c0700000000000000010000803f0000803f0000803f0000803f05000000000000000500000000000000000000000000000080112c0700000003000000010000803f0000803f0000803f0000803f05000000000000000500000000000000000000000000000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803a0001a3f020000000300000000000000038007020173a9ba3e8007020173a9ba3e0600000000000000`
+- 7: TFTChronoModuleMovement (64 bytes)
+  - hex: `0102010282020202190401030102030000000000000000000000000000000000000000000059400a000000018005020180070201617c7f3f0500000000000000`
+- 8: TFTChronoModuleMovement (70 bytes)
+  - hex: `0102010282028b02100401030302030000000000000000000000000000000000000000000059400b00000080070201617c7f3f00070101000000050c7f3f0500000000000000`
+- 9: TFTFixedTimeWithHeightMovement (11 bytes)
+  - hex: `8005024150a94200000000`
+- 10: TFTFixedTimeWithHeightMovement (11 bytes)
+  - hex: `800502c106fa4200000000`
+- 11: TFTNiagaraChronoModule (68 bytes)
+  - hex: `08020302070207040103000300000000000000000600000000000000000000000003070301010000008007020197df533f000701010000001a05dd3e0400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModuleMovement <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: /Script/TFTMovement
+- 16: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 17: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 18: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

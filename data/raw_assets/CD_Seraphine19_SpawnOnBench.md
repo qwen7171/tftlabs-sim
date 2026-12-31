@@ -1,0 +1,61 @@
+# CD_Seraphine19_SpawnOnBench
+
+## Exports
+- 0: CD_Seraphine19_SpawnOnBench (56 bytes)
+  - hex: `0102040302000000000500000000010000000400000000000000911100400100000080050101000000800502040000000000000000000000`
+- 1: root (54 bytes)
+  - hex: `0205050000000b0000000a0000000e000000080000000900000005000000070000000400000005000000060000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d030000000200000000000000038007020101341e3f8007020101341e3f0600000000000000`
+- 8: RGIChronoAudioModule (63 bytes)
+  - hex: `02020102010207020602070401030003010000000005ebffffff00000000019a99993e911100400400000080050201800702010000803f0300000000000000`
+- 9: TFTChronoModuleMovement (38 bytes)
+  - hex: `8306150207040103040f00000006010000008005020180070201a7240f3f0400000000000000`
+- 10: TFTChronoModuleMovement (33 bytes)
+  - hex: `030282021c040103010d0000008005020180070201665ce63e0700000000000000`
+- 11: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000003000000000000000000000000000000`
+- 12: TFTFixedTimeKnockupMovement (10 bytes)
+  - hex: `00030000c84200000000`
+- 13: TFTNiagaraChronoModule (93 bytes)
+  - hex: `08020302070207040103000207070000000000000000050000000000000000000000010101800502020204030000000000000000000000000000000000000000000049400102000000800502018007020101341e3f0500000000000000`
+- 14: TFTOrbitalMovement (14 bytes)
+  - hex: `0005000000400000803f00000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleMovement <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: TFTFixedTimeKnockupMovement <- /Script/TFTMovement
+- 12: TFTOrbitalMovement <- /Script/TFTMovement
+- 13: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: /Script/TFTMovement
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: PkgImport(pkg=0 -> /Set_19/Champions/Seraphine/Chrono/Audio/A_sfx_Seraphine19_UniqueTrait_SpawnOnBench_Cue)
+- 21: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 22: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 23: Default__TFTFixedTimeKnockupMovement <- /Script/TFTMovement
+- 24: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 25: Default__TFTOrbitalMovement <- /Script/TFTMovement

@@ -1,0 +1,44 @@
+# GE_KDA19_Emblem
+
+## Exports
+- 0: GE_KDA19_Emblem_C (104 bytes)
+  - hex: `140100000000f9ffffff000000000000000000000000000000000000000000008400fdffffff1200000000000000000000000000000000000000170000000000000001000000030000000100000005000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: GA_KDA19_Emblem_C (6 bytes)
+  - hex: `290100000000`
+- 2: Default__GE_KDA19_Emblem_C (2635 bytes)
+  - hex(head): `000205021e03010b000000800d0200070a0000004865616c74684d617800010000001300000000000000f7fffffff7ffffff800b0100070000803f0005f5ffffff0d000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b0100000000000000000000000000000000800d0200070600000041726d6f72`
+  - ascii: `HealthMax`, `Armor`, `MagicResist`, `IncomingDamageMultiplier`, `DurabilityCalc1`, `AttackDamage`, `AbilityPower`, `AttackSpeed`, `AttackSpeedCalc1`, `OutgoingDamageMultiplier`, `ManaPerSecond`, `CritChance`, `Omnivamp`
+- 3: TFTAbilitiesEffectComponent (33 bytes)
+  - hex: `000301000000800b140200000000070000803f800503800301ffffffff00000000`
+- 4: TFTTraitEffectComponent (153 bytes)
+  - hex: `0005e6ffffff000301000000800702800b0100070000803f0005f5ffffff11000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=1 -> /Set_19/Traits/KDA/Emblem/GA_KDA19_Emblem)
+- 2: Object <- /Script/CoreUObject
+- 3: BlueprintGeneratedClass <- /Script/Engine
+- 4: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 5: TFTCalculationAttributes <- /Script/TFTAbility
+- 6: TFTGameplayEffect <- /Script/TFTAbility
+- 7: TFTSpellAttributes <- /Script/TFTCharacter
+- 8: TFTDamageAttributes <- /Script/TFTDamage
+- 9: TFTTraitEffectComponent <- /Script/TFTTrait
+- 10: PkgImport(pkg=2 -> /Set_19/Traits/KDA/Emblem/CT_KDA19_Emblem)
+- 11: PkgImport(pkg=1 -> /Set_19/Traits/KDA/Emblem/GA_KDA19_Emblem)
+- 12: /Script/CoreUObject
+- 13: /Script/Engine
+- 14: /Script/GameplayAbilities
+- 15: /Script/TFTAbility
+- 16: /Script/TFTCharacter
+- 17: /Script/TFTDamage
+- 18: /Script/TFTTrait
+- 19: Null
+- 20: Null
+- 21: Null
+- 22: GameplayAttribute <- /Script/GameplayAbilities
+- 23: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 24: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 25: PkgImport(pkg=0 -> /Set_19/Traits/KDA/Trait/DA_KDA19)
+- 26: Default__TFTTraitEffectComponent <- /Script/TFTTrait

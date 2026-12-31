@@ -1,0 +1,101 @@
+# DA_SteraksGage
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (312 bytes)
+  - hex: `00030000000000010000000021000000424533423742373734374439383837444438343332364236433341463343383900ff0000004174203c54465443757276655461626c6520726f773d224d61784865616c746850726f635468726573686f6c642220666f726d61743d2270657263656e74222f3e204865616c74682c206761696e206120536869656c6420657175616c20746f203c54465443757276655461626c6520726f773d22536869656c644d61784865616c7468526174696f2220666f726d61743d2270657263656e74222f3e206f6620746865207765617265722773206d6178696d756d204865616c746820746861742072617069646c7920646563617973206f766572203c54465443757276655461626c6520726f773d224475726174696f6e222f3e207365636f6e64732e0000000000`
+  - ascii: `BE3B7B7747D9887DD84326B6C3AF3C89`, `At <TFTCurveTable row="MaxHealthProcThreshold" format="percent"/> Health, gain a Shield equal to <TFTCurveTable row="ShieldMaxHealthRatio" format="percent"/> of the wearer's maximum Health that rapidly decays over <TFTCurveTable row="Duration"/> seconds.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010303000000000000000b00000000000000000000000100000001000000feffffff92cbe296edf2474da038d31841af188910000000000000000f000000000016000000000304000000000000000c00000000000000000000000100000092cbe296edf2474da038d31841af188900000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003060000000000000011000000000000000000000000000000`
+- 9: IdentifierComponent (35 bytes)
+  - hex: `00050f00000044415f53746572616b73476167650000030d0000000000000000000000`
+  - ascii: `DA_SteraksGage`
+- 10: DA_SteraksGage (166 bytes)
+  - hex: `020201020102031a01020105020000000f000000000000000e000000000000000100000000050000000000000000080000000000000000000000010000000000000009000000000000000000000005000000000000000a000000000000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (196 bytes)
+  - hex: `000300000000000100000000210000003233393141334632343732443237424633444541334538303132423146423330008b0000003c54465443757276655461626c6520726f773d22426173654865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22426173654144222069636f6e3d2269636f6e2e41442220666f726d61743d2270657263656e742220747970653d2273746174222f3e0000000000`
+  - ascii: `2391A3F2472D27BF3DEA3E8012B1FB30`, `<TFTCurveTable row="BaseHealth" icon="icon.Health" type="stat"/> <TFTCurveTable row="BaseAD" icon="icon.AD" format="percent" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000004643304635433634343145373742353437393342344339384136353442443237000e00000053746572616b277320476167650000000000`
+  - ascii: `FC0F5C6441E77B54793B4C98A654BD27`, `Sterak's Gage`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/SteraksGage/Base/GE_SteraksGage_Stats)
+- 1: GameplayEffect <- /Script/GameplayAbilities
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/SteraksGage/Base/GE_SteraksGage_Stats)
+- 22: Null
+- 23: /Script/GameplayAbilities
+- 24: /Script/GameplayTags
+- 25: /Script/TFTAbility
+- 26: /Script/TFTDamage
+- 27: /Script/TFTData
+- 28: /Script/TFTDrag
+- 29: /Script/TFTItem
+- 30: /Script/TFTShop
+- 31: /Script/TFTTarget
+- 32: /Script/TFTTooltip
+- 33: /Script/TFTView
+- 34: GameplayTag <- /Script/GameplayTags
+- 35: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 37: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 43: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: Default__TFTItemData <- /Script/TFTItem
+- 46: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

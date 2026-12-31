@@ -1,0 +1,11 @@
+# T_IonicSpark19_GreaterEncore
+
+## Exports
+- 0: T_IonicSpark19_GreaterEncore (8329 bytes)
+  - hex(head): `0404090380000000800000007df89a338bfbf2469a71cee8ff1bc761320000000005000500010000000100000001000000000000004c20000000000000000000000000000000000000000000008000000080000000010000000800000050465f4458543100000000000100000000000000c3288218fdabababc328a22055aaaaaac328a22055aaaaaac328a220ff02020003318220ffaaaa0a2439a220ffabaa2a6441e328f5afaa0aa5490331d5ab2a0213ada549b525858da76aa54957be2b024983065255bfaa02cb93676255bfaa024da4c86a55ffaa02d3cde87255ff3f2a93c5297b56fcfca8f0b4297b55ffaa00efb4297b55ffaa802c9c087b55aaa0`
+  - ascii: `PF_DXT1`, `QD9U`, `ZD9UU`, `&ZdA`, `rmic`, `&ZD9Wz`, `1W_~`, `(UuoK`, ` UW^z`, `CAe9`, `(WWUx`, `UUU\(`, `rFbW^`, `&ZdA^\x`, `l{$9}ySP#9`, ` `px\D9`, `-UUq`, `D9UW`, `RUUU`, `X~_Un`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

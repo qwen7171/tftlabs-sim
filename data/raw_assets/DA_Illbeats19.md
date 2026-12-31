@@ -1,0 +1,239 @@
+# DA_Illbeats19
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000190000001800000000000000`
+- 1: TFTAddAlliesWithoutTraitRule (11 bytes)
+  - hex: `0105012900000000000000`
+- 2: TFTAddAlliesWithoutTraitRule (11 bytes)
+  - hex: `0105012900000000000000`
+- 3: TFTAddAlliesWithoutTraitRule (11 bytes)
+  - hex: `0105012900000000000000`
+- 4: TFTAddAlliesWithoutTraitRule (11 bytes)
+  - hex: `0105012900000000000000`
+- 5: TFTAddAlliesWithoutTraitRule (11 bytes)
+  - hex: `0105012900000000000000`
+- 6: TFTAddAlliesWithoutTraitRule (11 bytes)
+  - hex: `0105012900000000000000`
+- 7: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105012900000000000000`
+- 8: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105012900000000000000`
+- 9: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105012900000000000000`
+- 10: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 11: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 12: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 13: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 14: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 15: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 16: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 17: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 18: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 19: CalculationDataComponent (1494 bytes)
+  - hex(head): `0005080000000009000714000000506879736963616c44616d61676543616c633100010000001600000000000000edffffffedffffff03000b028007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000000bf6ffffff00070000803f80050380030180070180050380030180070180050380030180050380050180030100030100090007110000004d6167696344616d61676543616c633100010000001300000000000000edffffffedffffff03000b028007018005038003018013600000070000803f80050380030180070180`
+  - ascii: `PhysicalDamageCalc1`, `MagicDamageCalc1`, `HealthCalc1`, `GenericCalc2`, `PhysicalDamageCalc2`, `PhysicalDamageCalc1`, `MagicDamageCalc2`, `MagicDamageCalc1`, `HealthCalc2`, `HealthCalc1`, `GenericCalc3`, `GenericCalc2`
+- 20: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 21: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 22: DescriptionComponent (250 bytes)
+  - hex: `00030000000000010000000021000000373636323735453234313834464438454146333741433943383938303630443800c10000004f70656e2074686520496c6c6265617473204d6978657220746f20616c6c6f63617465204465636962656c732e20496c6c6265617473206368616d70696f6e73207265636569766520646966666572656e74207374617473206261736564206f6e20796f7572206d69782e20596f7572207465616d206761696e73203c54465443757276655461626c6520726f773d2253656c666c657373537461744d756c742220666f726d61743d2270657263656e74222f3e206f6620746865206d69782e0000000000`
+  - ascii: `766275E24184FD8EAF37AC9C898060D8`, `Open the Illbeats Mixer to allocate Decibels. Illbeats champions receive different stats based on your mix. Your team gains <TFTCurveTable row="SelflessStatMult" format="percent"/> of the mix.`
+- 23: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000304000000000000000c000000000000000000000000000000`
+- 24: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010307000000000000000d00000000000000000000000100000001000000f0ffffff04f1568b1f0e034ab32124f6c48572cd08000000000000000d000000000016000000000305000000000000000900000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 25: IconComponent (26 bytes)
+  - hex: `0003010000000000000020000000000000000000000000000000`
+- 26: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f496c6c62656174733139000003120000000000000000000000`
+  - ascii: `DA_Illbeats19`
+- 27: MusicGenreComponent (26 bytes)
+  - hex: `000300000000000000000b000000000000000000000000000000`
+- 28: NameComponent (66 bytes)
+  - hex: `0003000000000001000000002100000045383041303535313445323837463436303546393242383834344634443538410009000000496c6c62656174730000000000`
+  - ascii: `E80A05514E287F4605F92B8844F4D58A`, `Illbeats`
+- 29: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 30: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 31: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 32: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 33: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 34: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 35: RichTextCurveTableComponent (26 bytes)
+  - hex: `000306000000000000000a000000000000000000000000000000`
+- 36: TelemetryComponent (219 bytes)
+  - hex: `0103040000000005000706000000537461636b00010000001b00000000000000ddffffffddffffff10000000496c6c62656174735f4865616c7468000005000707000000537461636b3200010000001c00000000000000ddffffffddffffff0c000000496c6c62656174735f4144000005000707000000537461636b3300010000001d00000000000000ddffffffddffffff0c000000496c6c62656174735f4150000005000707000000537461636b3400010000001e00000000000000ddffffffddffffff0e000000496c6c62656174735f476f6c640000000000`
+  - ascii: `Stack`, `Illbeats_Health`, `Stack2`, `Illbeats_AD`, `Stack3`, `Illbeats_AP`, `Stack4`, `Illbeats_Gold`
+- 37: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 38: ClientEditableAttributeComponent (300 bytes)
+  - hex: `0003050000000007000706000000537461636b00010000001b00000000000000ddffffffddffffff8007018005038003010007000020418005038003010007000707000000537461636b3200010000001c00000000000000ddffffffddffffff8007018005038003010007000020418005038003010007000707000000537461636b3300010000001d00000000000000ddffffffddffffff8007018005038003010007000020418005038003010007000707000000537461636b3400010000001e00000000000000ddffffffddffffff8007018005038003010007000020418005038003010007000707000000537461636b3500010000001f00000000000000ddffffffddffffff80070180050380030100070000803f0005d1ffffff180000000000000080030100000000`
+  - ascii: `Stack`, `Stack2`, `Stack3`, `Stack4`, `Stack5`
+- 39: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 40: DA_Illbeats19 (122 bytes)
+  - hex: `002603020105030000002300000000000000210000000000000022000000000000001b0000001d0000001a000000170000002a0000002e0000002d0000002400000014000000300000002f0000002b00000026000000270000002c00000028000000160000001c00000025000000010000001500000000000000`
+- 41: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 42: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 43: TraitFunctionPanelWidgetComponent (88 bytes)
+  - hex: `000201050100000000000000200000000000000000000000ffffffff020000000005010000000200000000000000240000000000000000000000000506000000030000000000000025000000000000000000000000000000`
+- 44: PostTierDescriptionComponent (847 bytes)
+  - hex: `00030000000000010000000021000000333536424246323334304133384635344444463937333937313833314344383300160300004865616c74683a203c54465441747472696275746520666f726d61743d2270657263656e742220707265636973696f6e3d223122207374796c653d22222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e4865616c746843616c6331222f3e203c696d672069643d2269636f6e2e4865616c7468222f3e200d0a41747461636b2044616d6167653a203c54465441747472696275746520666f726d61743d2270657263656e742220707265636973696f6e3d223122207374796c653d22222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e506879736963616c44616d61676543616c6331222f3e203c696d672069643d2269636f6e2e4144222f3e0d0a4162696c69747920506f7765723a203c54465441747472696275746520666f726d61743d2270657263656e742220707265636973696f6e3d223122207374796c653d22222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e4d6167696344616d61676543616c6331222f3e203c696d672069643d2269636f6e2e4150222f3e200d0a476f6c64204368616e6365206f6e204b696c6c3a203c54465441747472696275746520666f726d61743d2270657263656e742220707265636973696f6e3d223122207374796c653d22222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6332222f3e203c696d672069643d2269636f6e2e436f696e222f3e3c544654436f6e646974696f6e616c5374796c652061747472696275746549643d225446545472616974417474726962757465732e537461636b38222076616c75653d223022206163746976655374796c653d2268696465223e0d0a3c72756c65733e28546f74616c20476f6c643a203c2f3e3c5446544174747269627574652061747472696275746549443d225446545472616974417474726962757465732e537461636b3822207374796c653d2272756c6573222f3e3c72756c65733e293c2f3e3c2f3e0000000000`
+  - ascii: `356BBF2340A38F54DDF973971831CD83`, `Health: <TFTAttribute format="percent" precision="1" style="" attributeID="TFTCalculationAttributes.HealthCalc1"/> <img id="icon.Health"/> `, `Attack Damage: <TFTAttribute format="percent" precision="1" style="" attributeID="TFTCalculationAttributes.PhysicalDamageCalc1"/> <img id="icon.AD"/>`, `Ability Power: <TFTAttribute format="percent" precision="1" style="" attributeID="TFTCalculationAttributes.MagicDamageCalc1"/> <img id="icon.AP"/> `, `Gold Chance on Kill: <TFTAttribute format="percent" precision="1" style="" attributeID="TFTCalculationAttributes.GenericCalc2"/> <img id="icon.Coin"/><TFTConditionalStyle attributeId="TFTTraitAttributes.Stack8" value="0" activeStyle="hide">`, `<rules>(Total Gold: </><TFTAttribute attributeID="TFTTraitAttributes.Stack8" style="rules"/><rules>)</></>`
+- 45: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 46: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 47: TiersComponent (1177 bytes)
+  - hex(head): `0003030000008017e000011500000000000000150000000000000000000000000000000001000000002100000046423143323334373439364545374130394541383341393830433033373035380035000000283229203c54465443757276655461626c6520726f773d2252656d69782220636f6c756d6e3d2231222f3e204465636962656c730000000000ff0000000000000000000000000200000002000000060000008011c80100000012000000f8ffffff00000000800701800503800301030000008011c00100000013000000f2ffffff0000000001800701800503800301030000008011c802000000090000001e000000f9ffffff0000000080070180`
+  - ascii: `FB1C2347496EE7A09EA83A980C037058`, `(2) <TFTCurveTable row="Remix" column="1"/> Decibels`, `E986FFFAA62D4F29AC0D701195600BCB`, `(3) <TFTCurveTable row="Remix" column="2"/> Decibels`, `BEFDB38B4201F15FFBC4A9A587800281`, `(4) <TFTCurveTable row="Remix" column="3"/> Decibels. The mix is <TFTCurveTable row="StatMult" column="3" format="percentMinusOne"/> stronger.`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/IllBeats/Mixer_UI/CommonStyles/CBS_Illbeats_MixerToggle)
+- 1: PkgImport(pkg=10 -> /Set_19/Traits/IllBeats/Trait/Abilities/GA_Illbeats19_GoldOnKill)
+- 2: PkgImport(pkg=11 -> /Set_19/Traits/IllBeats/Trait/Abilities/GA_Illbeats19_Trait)
+- 3: PkgImport(pkg=5 -> /Set_19/Traits/IllBeats/Trait/Abilities/GA_Illbeats19_UpdateStat)
+- 4: PkgImport(pkg=8 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantGoldPerKill)
+- 5: PkgImport(pkg=4 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantSelflessStats)
+- 6: PkgImport(pkg=9 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantStats)
+- 7: PkgImport(pkg=12 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantTrait)
+- 8: PkgImport(pkg=7 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_SelflessGrantGoldPerKill)
+- 9: PkgImport(pkg=14 -> /Set_19/Traits/IllBeats/Trait/MMC_Illbeats19_AD)
+- 10: PkgImport(pkg=2 -> /Set_19/Traits/IllBeats/Trait/MMC_Illbeats19_AP)
+- 11: PkgImport(pkg=6 -> /Set_19/Traits/IllBeats/Trait/MMC_Illbeats19_GoldChance)
+- 12: PkgImport(pkg=3 -> /Set_19/Traits/IllBeats/Trait/MMC_Illbeats19_Health)
+- 13: PkgImport(pkg=13 -> /Set_Shared/UITraits/GE_HasTraitTrackerButton)
+- 14: PkgImport(pkg=0 -> /Set_19/Traits/IllBeats/Mixer_UI/CommonStyles/CBS_Illbeats_MixerToggle)
+- 15: ChronoDef <- /Script/RGIChronoRuntime
+- 16: TFTAbilityDataComponent <- /Script/TFTAbility
+- 17: TFTCalcDataComponent <- /Script/TFTAbility
+- 18: TFTCalculationAttributes <- /Script/TFTAbility
+- 19: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 20: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 21: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 22: TFTCommentDataComponent <- /Script/TFTData
+- 23: TFTDescriptionDataComponent <- /Script/TFTData
+- 24: TFTIconDataComponent <- /Script/TFTData
+- 25: TFTIdentifierDataComponent <- /Script/TFTData
+- 26: TFTNameDataComponent <- /Script/TFTData
+- 27: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 28: TFTAddAlliesWithoutTraitRule <- /Script/TFTTarget
+- 29: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 30: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 31: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 32: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 33: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 34: TFTTraitAttributes <- /Script/TFTTrait
+- 35: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 36: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 37: TFTTraitData <- /Script/TFTTrait
+- 38: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 39: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 40: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 41: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 42: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 43: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 44: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 45: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 46: PkgImport(pkg=1 -> /Set_19/Traits/IllBeats/Trait/CT_Illbeats19)
+- 47: PkgImport(pkg=8 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantGoldPerKill)
+- 48: PkgImport(pkg=7 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_SelflessGrantGoldPerKill)
+- 49: PkgImport(pkg=12 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantTrait)
+- 50: PkgImport(pkg=4 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantSelflessStats)
+- 51: PkgImport(pkg=4 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantSelflessStats)
+- 52: PkgImport(pkg=4 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantSelflessStats)
+- 53: PkgImport(pkg=4 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantSelflessStats)
+- 54: PkgImport(pkg=9 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantStats)
+- 55: PkgImport(pkg=9 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantStats)
+- 56: PkgImport(pkg=9 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantStats)
+- 57: PkgImport(pkg=9 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantStats)
+- 58: PkgImport(pkg=13 -> /Set_Shared/UITraits/GE_HasTraitTrackerButton)
+- 59: PkgImport(pkg=8 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantGoldPerKill)
+- 60: PkgImport(pkg=4 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantSelflessStats)
+- 61: PkgImport(pkg=9 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantStats)
+- 62: PkgImport(pkg=12 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantTrait)
+- 63: PkgImport(pkg=7 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_SelflessGrantGoldPerKill)
+- 64: PkgImport(pkg=14 -> /Set_19/Traits/IllBeats/Trait/MMC_Illbeats19_AD)
+- 65: PkgImport(pkg=2 -> /Set_19/Traits/IllBeats/Trait/MMC_Illbeats19_AP)
+- 66: PkgImport(pkg=6 -> /Set_19/Traits/IllBeats/Trait/MMC_Illbeats19_GoldChance)
+- 67: PkgImport(pkg=3 -> /Set_19/Traits/IllBeats/Trait/MMC_Illbeats19_Health)
+- 68: /Script/GameplayAbilities
+- 69: /Script/GameplayTags
+- 70: /Script/RGIChronoRuntime
+- 71: /Script/TFTAbility
+- 72: /Script/TFTDamage
+- 73: /Script/TFTData
+- 74: /Script/TFTMusic
+- 75: /Script/TFTTarget
+- 76: /Script/TFTTooltip
+- 77: /Script/TFTTrait
+- 78: /Script/TFTView
+- 79: Null
+- 80: Null
+- 81: Null
+- 82: Null
+- 83: Null
+- 84: Null
+- 85: Null
+- 86: Null
+- 87: Null
+- 88: Null
+- 89: Null
+- 90: Null
+- 91: Null
+- 92: Null
+- 93: Null
+- 94: GameplayAttribute <- /Script/GameplayAbilities
+- 95: GameplayTag <- /Script/GameplayTags
+- 96: PkgImport(pkg=13 -> /Set_Shared/UITraits/GE_HasTraitTrackerButton)
+- 97: PkgImport(pkg=8 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantGoldPerKill)
+- 98: PkgImport(pkg=4 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantSelflessStats)
+- 99: PkgImport(pkg=9 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantStats)
+- 100: PkgImport(pkg=12 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_GrantTrait)
+- 101: PkgImport(pkg=7 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_SelflessGrantGoldPerKill)
+- 102: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 103: Default__TFTAddAlliesWithoutTraitRule <- /Script/TFTTarget
+- 104: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 105: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 106: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 107: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 108: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 109: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 110: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 111: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 112: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 113: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 114: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 115: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 116: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 117: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 118: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 119: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 120: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 121: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 122: Default__TFTTraitData <- /Script/TFTTrait
+- 123: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 124: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 125: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 126: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 127: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 128: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 129: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

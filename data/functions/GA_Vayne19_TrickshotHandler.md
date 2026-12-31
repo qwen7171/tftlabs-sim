@@ -1,0 +1,502 @@
+# GA_Vayne19_TrickshotHandler
+
+- exports: 17, imports: 103
+- parent_class: TFTGameplayAbility <- /Script/TFTAbility
+- class_export: GA_Vayne19_TrickshotHandler_C
+- parent_is_blueprint: no
+
+## Imports
+  0  Default__BlueprintGeneratedClass <- /Script/Engine
+  1  PkgImport(pkg=1,hash=0 -> /Set_19/Champions/Vayne/GE_Vayne19_UltBoltDamage_Trickshot)
+  2  PkgImport(pkg=3,hash=1 -> /Set_Shared/TargetRule/TR_Sort/TR_Sort_ByRowDistanceFromUnitTiebrokenAbsolute)
+  3  PkgImport(pkg=2,hash=2 -> /Set_19/Champions/Vayne/Chronos/CD_Vayne19_EmpoweredMisTrickshot)
+  4  Class <- /Script/CoreUObject
+  5  Function <- /Script/CoreUObject
+  6  Object <- /Script/CoreUObject
+  7  Actor <- /Script/Engine
+  8  BlueprintGeneratedClass <- /Script/Engine
+  9  DataTableFunctionLibrary <- /Script/Engine
+ 10  KismetMathLibrary <- /Script/Engine
+ 11  KismetSystemLibrary <- /Script/Engine
+ 12  AbilitySystemBlueprintLibrary <- /Script/GameplayAbilities
+ 13  GameplayAbility <- /Script/GameplayAbilities
+ 14  GameplayTask <- /Script/GameplayTasks
+ 15  TFTAbilitySubsystem <- /Script/TFTAbility
+ 16  TFTGameplayAbility <- /Script/TFTAbility
+ 17  TFTArmy <- /Script/TFTArmy
+ 18  TFTArmyFunctionLibrary <- /Script/TFTArmy
+ 19  TFTWorldSubsystem <- /Script/TFTBase
+ 20  TFTAbilityTask_PlayChrono <- /Script/TFTChrono
+ 21  TFTAbilityTask_WaitForChronoCombatTargetabilityChanged <- /Script/TFTCombat
+ 22  TFTAbilityTask_WaitForChronoProjectile <- /Script/TFTProjectile
+ 23  TFTProjectile <- /Script/TFTProjectile
+ 24  TFTAddAllEnemiesTargetRule <- /Script/TFTTarget
+ 25  TFTRemoveIfAllyTargetRule <- /Script/TFTTarget
+ 26  TFTRemoveIfHasTagTargetRule <- /Script/TFTTarget
+ 27  TFTTargetLibrary <- /Script/TFTTarget
+ 28  TFTTargetRule <- /Script/TFTTarget
+ 29  TFTTargetSubsystem <- /Script/TFTTarget
+ 30  TFTTraitSubsystem <- /Script/TFTTrait
+ 31  PkgImport(pkg=0,hash=3 -> /Set_19/Traits/Trickshot/Trait/CT_Trickshot19)
+ 32  TFTChronoTaskEventDelegate__DelegateSignature <- /Script/TFTChrono
+ 33  TFTWaitForChronoCombatTargetabilityChanged__DelegateSignature <- /Script/TFTCombat
+ 34  TFTWaitForProjectileDelegate__DelegateSignature <- /Script/TFTProjectile
+ 35  EEvaluateCurveTableResult <- /Script/Engine
+ 36  Default__Function <- /Script/CoreUObject
+ 37  K2_GetActorLocation <- Actor <- /Script/Engine
+ 38  EvaluateCurveTableRow <- DataTableFunctionLibrary <- /Script/Engine
+ 39  Conv_IntToDouble <- KismetMathLibrary <- /Script/Engine
+ 40  EqualEqual_DoubleDouble <- KismetMathLibrary <- /Script/Engine
+ 41  MultiplyMultiply_FloatFloat <- KismetMathLibrary <- /Script/Engine
+ 42  NotEqual_ByteByte <- KismetMathLibrary <- /Script/Engine
+ 43  IsValid <- KismetSystemLibrary <- /Script/Engine
+ 44  SetVectorPropertyByName <- KismetSystemLibrary <- /Script/Engine
+ 45  GetAllActorsFromTargetData <- AbilitySystemBlueprintLibrary <- /Script/GameplayAbilities
+ 46  SendGameplayEventToActor <- AbilitySystemBlueprintLibrary <- /Script/GameplayAbilities
+ 47  GetAbilityLevel <- GameplayAbility <- /Script/GameplayAbilities
+ 48  GetAvatarActorFromActorInfo <- GameplayAbility <- /Script/GameplayAbilities
+ 49  GetOwningActorFromActorInfo <- GameplayAbility <- /Script/GameplayAbilities
+ 50  K2_ActivateAbility <- GameplayAbility <- /Script/GameplayAbilities
+ 51  ReadyForActivation <- GameplayTask <- /Script/GameplayTasks
+ 52  ApplyGameplayEffectToTarget <- TFTAbilitySubsystem <- /Script/TFTAbility
+ 53  GetArmyForActor <- TFTArmyFunctionLibrary <- /Script/TFTArmy
+ 54  GetSubsystemByClass <- TFTWorldSubsystem <- /Script/TFTBase
+ 55  PlayChronoWithTargetActor <- TFTAbilityTask_PlayChrono <- /Script/TFTChrono
+ 56  SetTargetActor <- TFTAbilityTask_PlayChrono <- /Script/TFTChrono
+ 57  WaitForChronoCombatTargetabilityChanged <- TFTAbilityTask_WaitForChronoCombatTargetabilityChanged <- /Script/TFTCombat
+ 58  WaitForChronoProjectile <- TFTAbilityTask_WaitForChronoProjectile <- /Script/TFTProjectile
+ 59  GetTarget <- TFTProjectile <- /Script/TFTProjectile
+ 60  Apply <- TFTAddAllEnemiesTargetRule <- /Script/TFTTarget
+ 61  Apply <- TFTRemoveIfHasTagTargetRule <- /Script/TFTTarget
+ 62  CreateTargetData <- TFTTargetLibrary <- /Script/TFTTarget
+ 63  CreateTargetDataWithActor <- TFTTargetLibrary <- /Script/TFTTarget
+ 64  CreateTargetRule <- TFTTargetLibrary <- /Script/TFTTarget
+ 65  EvaluateTargetRuleDestructiveWithOutArray <- TFTTargetLibrary <- /Script/TFTTarget
+ 66  GetFirstActorFromTargetData <- TFTTargetLibrary <- /Script/TFTTarget
+ 67  TargetDataIsEmpty <- TFTTargetLibrary <- /Script/TFTTarget
+ 68  AddActorsToTargetData <- TFTTargetSubsystem <- /Script/TFTTarget
+ 69  RemoveActorsFromTargetData <- TFTTargetSubsystem <- /Script/TFTTarget
+ 70  GetTraitLevelForArmy <- TFTTraitSubsystem <- /Script/TFTTrait
+ 71  PkgImport(pkg=1,hash=4 -> /Set_19/Champions/Vayne/GE_Vayne19_UltBoltDamage_Trickshot)
+ 72  /Script/CoreUObject
+ 73  /Script/Engine
+ 74  /Script/GameplayAbilities
+ 75  /Script/GameplayTags
+ 76  /Script/GameplayTasks
+ 77  /Script/TFTAbility
+ 78  /Script/TFTArmy
+ 79  /Script/TFTBase
+ 80  /Script/TFTChrono
+ 81  /Script/TFTCombat
+ 82  /Script/TFTProjectile
+ 83  /Script/TFTTarget
+ 84  /Script/TFTTrait
+ 85  None
+ 86  None
+ 87  None
+ 88  None
+ 89  None
+ 90  Vector <- /Script/CoreUObject
+ 91  PointerToUberGraphFrame <- /Script/Engine
+ 92  ActiveGameplayEffectHandle <- /Script/GameplayAbilities
+ 93  GameplayAbilityTargetDataHandle <- /Script/GameplayAbilities
+ 94  GameplayEventData <- /Script/GameplayAbilities
+ 95  GameplayTag <- /Script/GameplayTags
+ 96  TFTChronoEvent <- /Script/TFTChrono
+ 97  PkgImport(pkg=1,hash=5 -> /Set_19/Champions/Vayne/GE_Vayne19_UltBoltDamage_Trickshot)
+ 98  PkgImport(pkg=1,hash=6 -> /Set_19/Champions/Vayne/GE_Vayne19_UltBoltDamage_Trickshot)
+ 99  Default__TFTGameplayAbility <- /Script/TFTAbility
+100  Default__TFTRemoveIfAllyTargetRule <- /Script/TFTTarget
+101  PkgImport(pkg=4,hash=7 -> /Set_19/Traits/Trickshot/Trait/DA_Trickshot19)
+102  PkgImport(pkg=3,hash=8 -> /Set_Shared/TargetRule/TR_Sort/TR_Sort_ByRowDistanceFromUnitTiebrokenAbsolute)
+
+## Functions
+
+### ExecuteUbergraph_GA_Vayne19_TrickshotHandler
+- FunctionFlags: 0x00808001 (Final|UbergraphFunction|HasDefaults)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+  - IntProperty EntryPoint  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] 
+  - NameProperty K2Node_CustomEvent_EventName_3  PropertyFlags=0x0 [None] 
+  - StructProperty K2Node_CustomEvent_EventData_3  PropertyFlags=0x8000000002 [ConstParm|ContainsInstancedReference] /Script/TFTChrono.TFTChronoEvent
+  - ObjectProperty K2Node_CustomEvent_EventChronoTask_3  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - NameProperty K2Node_CustomEvent_EventName_2  PropertyFlags=0x0 [None] 
+  - StructProperty K2Node_CustomEvent_EventData_2  PropertyFlags=0x8000000002 [ConstParm|ContainsInstancedReference] /Script/TFTChrono.TFTChronoEvent
+  - ObjectProperty K2Node_CustomEvent_EventChronoTask_2  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - DelegateProperty K2Node_CreateDelegate_OutputDelegate  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTChronoTaskEventDelegate__DelegateSignature
+  - NameProperty K2Node_CustomEvent_EventName  PropertyFlags=0x0 [None] 
+  - StructProperty K2Node_CustomEvent_EventData  PropertyFlags=0x8000000002 [ConstParm|ContainsInstancedReference] /Script/TFTChrono.TFTChronoEvent
+  - ObjectProperty K2Node_CustomEvent_EventChronoTask  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - DelegateProperty K2Node_CreateDelegate_OutputDelegate_2  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTChronoTaskEventDelegate__DelegateSignature
+  - ObjectProperty Temp_object_Variable  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - StructProperty Temp_struct_Variable  PropertyFlags=0x8000000000 [ContainsInstancedReference] /Script/TFTChrono.TFTChronoEvent
+  - NameProperty Temp_name_Variable  PropertyFlags=0x0 [None] 
+  - DelegateProperty K2Node_CreateDelegate_OutputDelegate_3  PropertyFlags=0x0 [None] /Script/TFTProjectile.TFTWaitForProjectileDelegate__DelegateSignature
+  - ObjectProperty K2Node_CustomEvent_Projectile_5  PropertyFlags=0x0 [None] /Script/TFTProjectile.TFTProjectile
+  - ObjectProperty K2Node_CustomEvent_ProjectileChronoTask_5  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - ObjectProperty K2Node_CustomEvent_Projectile_4  PropertyFlags=0x0 [None] /Script/TFTProjectile.TFTProjectile
+  - ObjectProperty K2Node_CustomEvent_ProjectileChronoTask_4  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - DelegateProperty K2Node_CreateDelegate_OutputDelegate_4  PropertyFlags=0x0 [None] /Script/TFTProjectile.TFTWaitForProjectileDelegate__DelegateSignature
+  - ObjectProperty K2Node_CustomEvent_Projectile_3  PropertyFlags=0x0 [None] /Script/TFTProjectile.TFTProjectile
+  - ObjectProperty K2Node_CustomEvent_ProjectileChronoTask_3  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - DelegateProperty K2Node_CreateDelegate_OutputDelegate_5  PropertyFlags=0x0 [None] /Script/TFTProjectile.TFTWaitForProjectileDelegate__DelegateSignature
+  - ObjectProperty K2Node_CustomEvent_Projectile_2  PropertyFlags=0x0 [None] /Script/TFTProjectile.TFTProjectile
+  - ObjectProperty K2Node_CustomEvent_ProjectileChronoTask_2  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - DelegateProperty K2Node_CreateDelegate_OutputDelegate_6  PropertyFlags=0x0 [None] /Script/TFTProjectile.TFTWaitForProjectileDelegate__DelegateSignature
+  - ObjectProperty K2Node_CustomEvent_Projectile  PropertyFlags=0x0 [None] /Script/TFTProjectile.TFTProjectile
+  - ObjectProperty K2Node_CustomEvent_ProjectileChronoTask  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - DelegateProperty K2Node_CreateDelegate_OutputDelegate_7  PropertyFlags=0x0 [None] /Script/TFTProjectile.TFTWaitForProjectileDelegate__DelegateSignature
+  - ObjectProperty Temp_object_Variable_2  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - ObjectProperty Temp_object_Variable_3  PropertyFlags=0x0 [None] /Script/TFTProjectile.TFTProjectile
+  - ObjectProperty CallFunc_GetTarget_ReturnValue  PropertyFlags=0x0 [None] /Script/Engine.Actor
+  - ObjectProperty CallFunc_GetSubsystemByClass_ReturnValue  PropertyFlags=0x0 [None] /Script/TFTAbility.TFTAbilitySubsystem
+  - DelegateProperty K2Node_CreateDelegate_OutputDelegate_8  PropertyFlags=0x0 [None] /Script/TFTCombat.TFTWaitForChronoCombatTargetabilityChanged__DelegateSignature
+  - ObjectProperty K2Node_CustomEvent_Target_3  PropertyFlags=0x2 [ConstParm] /Script/Engine.Actor
+  - ObjectProperty K2Node_CustomEvent_ChronoTask_3  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - ObjectProperty K2Node_CustomEvent_Target_2  PropertyFlags=0x2 [ConstParm] /Script/Engine.Actor
+  - ObjectProperty K2Node_CustomEvent_ChronoTask_2  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - DelegateProperty K2Node_CreateDelegate_OutputDelegate_9  PropertyFlags=0x0 [None] /Script/TFTCombat.TFTWaitForChronoCombatTargetabilityChanged__DelegateSignature
+  - ObjectProperty K2Node_CustomEvent_Target  PropertyFlags=0x2 [ConstParm] /Script/Engine.Actor
+  - ObjectProperty K2Node_CustomEvent_ChronoTask  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - DelegateProperty K2Node_CreateDelegate_OutputDelegate_10  PropertyFlags=0x0 [None] /Script/TFTCombat.TFTWaitForChronoCombatTargetabilityChanged__DelegateSignature
+  - ObjectProperty Temp_object_Variable_4  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - ObjectProperty Temp_object_Variable_5  PropertyFlags=0x0 [None] /Script/Engine.Actor
+  - StructProperty CallFunc_K2_GetActorLocation_ReturnValue  PropertyFlags=0x0 [None] /Script/CoreUObject.Vector
+  - ObjectProperty CallFunc_CreateTargetRule_ReturnValue  PropertyFlags=0x80000 [InstancedReference] /Script/TFTTarget.TFTTargetRule
+  - ArrayProperty K2Node_MakeArray_Array  PropertyFlags=0x8000000 [ReferenceParm] 
+  - StructProperty Temp_struct_Variable_2  PropertyFlags=0x0 [None] /Script/GameplayAbilities.GameplayAbilityTargetDataHandle
+  - ArrayProperty CallFunc_EvaluateTargetRuleDestructiveWithOutArray_ModifiedTargets  PropertyFlags=0x8000000 [ReferenceParm] 
+  - StructProperty CallFunc_EvaluateTargetRuleDestructiveWithOutArray_ReturnValue  PropertyFlags=0x0 [None] /Script/GameplayAbilities.GameplayAbilityTargetDataHandle
+  - ObjectProperty CallFunc_GetSubsystemByClass_ReturnValue_2  PropertyFlags=0x0 [None] /Script/TFTTarget.TFTTargetSubsystem
+  - StructProperty Temp_struct_Variable_3  PropertyFlags=0x0 [None] /Script/GameplayAbilities.GameplayAbilityTargetDataHandle
+  - ObjectProperty CallFunc_GetSubsystemByClass_ReturnValue_3  PropertyFlags=0x0 [None] /Script/TFTTarget.TFTTargetSubsystem
+  - BoolProperty CallFunc_TargetDataIsEmpty_ReturnValue  PropertyFlags=0x0 [None] 
+  - ObjectProperty CallFunc_GetFirstActorFromTargetData_ReturnValue  PropertyFlags=0x0 [None] /Script/Engine.Actor
+  - ArrayProperty K2Node_MakeArray_Array_2  PropertyFlags=0x8000000 [ReferenceParm] 
+  - StructProperty Temp_struct_Variable_4  PropertyFlags=0x0 [None] /Script/GameplayAbilities.GameplayAbilityTargetDataHandle
+  - ObjectProperty CallFunc_GetFirstActorFromTargetData_ReturnValue_2  PropertyFlags=0x0 [None] /Script/Engine.Actor
+  - ObjectProperty CallFunc_PlayChronoWithTargetActor_ReturnValue  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+  - BoolProperty CallFunc_IsValid_ReturnValue  PropertyFlags=0x0 [None] 
+  - ObjectProperty CallFunc_WaitForChronoProjectile_ReturnValue  PropertyFlags=0x0 [None] /Script/TFTProjectile.TFTAbilityTask_WaitForChronoProjectile
+  - BoolProperty CallFunc_IsValid_ReturnValue_2  PropertyFlags=0x0 [None] 
+  - ObjectProperty CallFunc_GetOwningActorFromActorInfo_ReturnValue  PropertyFlags=0x0 [None] /Script/Engine.Actor
+  - DelegateProperty K2Node_CreateDelegate_OutputDelegate_11  PropertyFlags=0x0 [None] /Script/TFTChrono.TFTChronoTaskEventDelegate__DelegateSignature
+  - IntProperty CallFunc_GetAbilityLevel_ReturnValue  PropertyFlags=0x0 [None] 
+  - ObjectProperty CallFunc_GetOwningActorFromActorInfo_ReturnValue_2  PropertyFlags=0x0 [None] /Script/Engine.Actor
+  - StructProperty CallFunc_CreateTargetDataWithActor_ReturnValue  PropertyFlags=0x0 [None] /Script/GameplayAbilities.GameplayAbilityTargetDataHandle
+  - ObjectProperty CallFunc_GetOwningActorFromActorInfo_ReturnValue_3  PropertyFlags=0x0 [None] /Script/Engine.Actor
+  - DoubleProperty CallFunc_GetTrickshotBounceMultiplier_NewParam  PropertyFlags=0x0 [None] 
+  - ObjectProperty CallFunc_GetOwningActorFromActorInfo_ReturnValue_4  PropertyFlags=0x0 [None] /Script/Engine.Actor
+  - MapProperty K2Node_MakeMap_Map  PropertyFlags=0x2 [ConstParm] 
+  - ObjectProperty CallFunc_WaitForChronoCombatTargetabilityChanged_ReturnValue  PropertyFlags=0x0 [None] /Script/TFTCombat.TFTAbilityTask_WaitForChronoCombatTargetabilityChanged
+  - ArrayProperty CallFunc_ApplyGameplayEffectToTarget_ReturnValue  PropertyFlags=0x8000000 [ReferenceParm] 
+  - BoolProperty CallFunc_IsValid_ReturnValue_3  PropertyFlags=0x0 [None] 
+  - ObjectProperty CallFunc_GetOwningActorFromActorInfo_ReturnValue_5  PropertyFlags=0x0 [None] /Script/Engine.Actor
+  - StructProperty CallFunc_CreateTargetData_ReturnValue  PropertyFlags=0x0 [None] /Script/GameplayAbilities.GameplayAbilityTargetDataHandle
+  - ArrayProperty CallFunc_GetAllActorsFromTargetData_ReturnValue  PropertyFlags=0x8000000 [ReferenceParm] 
+  - StructProperty CallFunc_RemoveActorsFromTargetData_OutModifiedTargetData  PropertyFlags=0x0 [None] /Script/GameplayAbilities.GameplayAbilityTargetDataHandle
+  - ArrayProperty CallFunc_RemoveActorsFromTargetData_OutModifiedTargets  PropertyFlags=0x8000000 [ReferenceParm] 
+  - StructProperty CallFunc_AddActorsToTargetData_OutModifiedTargetData  PropertyFlags=0x0 [None] /Script/GameplayAbilities.GameplayAbilityTargetDataHandle
+  - ArrayProperty CallFunc_AddActorsToTargetData_OutModifiedTargets  PropertyFlags=0x8000000 [ReferenceParm] 
+  - ObjectProperty CallFunc_GetOwningActorFromActorInfo_ReturnValue_6  PropertyFlags=0x0 [None] /Script/Engine.Actor
+  - StructProperty CallFunc_CreateTargetData_ReturnValue_2  PropertyFlags=0x0 [None] /Script/GameplayAbilities.GameplayAbilityTargetDataHandle
+  - DoubleProperty CallFunc_GetTrickshotBounceMultiplier_Exp_ImplicitCast  PropertyFlags=0x0 [None] 
+  - FloatProperty K2Node_MakeMap_Value_1_ImplicitCast  PropertyFlags=0x0 [None] 
+- Logic:
+  computedGoto(Local:EntryPoint@2)
+  Let[Temp_name_Variable@2] Local:Temp_name_Variable@2 = Local:K2Node_CustomEvent_EventName_3@2
+  Let[Temp_struct_Variable@2] Local:Temp_struct_Variable@2 = Local:K2Node_CustomEvent_EventData_3@2
+  LetObj: Local:Temp_object_Variable@2 = Local:K2Node_CustomEvent_EventChronoTask_3@2
+  goto 3389
+  Let[Temp_name_Variable@2] Local:Temp_name_Variable@2 = Local:K2Node_CustomEvent_EventName_2@2
+  Let[Temp_struct_Variable@2] Local:Temp_struct_Variable@2 = Local:K2Node_CustomEvent_EventData_2@2
+  LetObj: Local:Temp_object_Variable@2 = Local:K2Node_CustomEvent_EventChronoTask_2@2
+  goto 3389
+  Let[Temp_name_Variable@2] Local:Temp_name_Variable@2 = Local:K2Node_CustomEvent_EventName@2
+  Let[Temp_struct_Variable@2] Local:Temp_struct_Variable@2 = Local:K2Node_CustomEvent_EventData@2
+  LetObj: Local:Temp_object_Variable@2 = Local:K2Node_CustomEvent_EventChronoTask@2
+  goto 3389
+  LetObj: Local:Temp_object_Variable_3@2 = Local:K2Node_CustomEvent_Projectile_5@2
+  LetObj: Local:Temp_object_Variable_2@2 = Local:K2Node_CustomEvent_ProjectileChronoTask_5@2
+  goto 3389
+  LetObj: Local:Temp_object_Variable_3@2 = Local:K2Node_CustomEvent_Projectile_4@2
+  LetObj: Local:Temp_object_Variable_2@2 = Local:K2Node_CustomEvent_ProjectileChronoTask_4@2
+  LetObj: Local:CallFunc_GetTarget_ReturnValue@2 = Context(Local:Temp_object_Variable_3@2 RValue=CallFunc_GetTarget_ReturnValue@2 skip=10 -> TFTProjectile.GetTarget(<endparms>))
+  LetObj: Local:CallFunc_GetSubsystemByClass_ReturnValue@2 = TFTWorldSubsystem.GetSubsystemByClass(self, Object(/Script/TFTAbility.TFTAbilitySubsystem), <endparms>)
+  Let[CallFunc_GetAbilityLevel_ReturnValue@2] Local:CallFunc_GetAbilityLevel_ReturnValue@2 = GameplayAbility.GetAbilityLevel(<endparms>)
+  LetObj: Local:CallFunc_GetOwningActorFromActorInfo_ReturnValue_2@2 = GameplayAbility.GetOwningActorFromActorInfo(<endparms>)
+  Let[CallFunc_CreateTargetDataWithActor_ReturnValue@2] Local:CallFunc_CreateTargetDataWithActor_ReturnValue@2 = TFTTargetLibrary.CreateTargetDataWithActor(Local:CallFunc_GetOwningActorFromActorInfo_ReturnValue_2@2, Local:CallFunc_GetTarget_ReturnValue@2, <endparms>)
+  LetObj: Local:CallFunc_GetOwningActorFromActorInfo_ReturnValue_3@2 = GameplayAbility.GetOwningActorFromActorInfo(<endparms>)
+  Let[@0] Local:CallFunc_GetTrickshotBounceMultiplier_Exp_ImplicitCast@2 = Cast(4, (Inst:CurrentEventData@-14).EventMagnitude@-95)
+  GetTrickshotBounceMultiplier(Local:CallFunc_GetTrickshotBounceMultiplier_Exp_ImplicitCast@2, Local:CallFunc_GetTrickshotBounceMultiplier_NewParam@2, <endparms>)
+  Let[@0] Local:K2Node_MakeMap_Value_1_ImplicitCast@2 = Cast(3, Local:CallFunc_GetTrickshotBounceMultiplier_NewParam@2)
+  SetMap(Local:K2Node_MakeMap_Map@2, n=2)[Struct(/Script/GameplayTags.GameplayTag, size=12){NameConst(Set19.Trait.Trickshot.Effectiveness)}, (Inst:CurrentEventData@-14).EventMagnitude@-95, Struct(/Script/GameplayTags.GameplayTag, size=12){NameConst(Damage.SetByCaller.OnHitEffectivenessMultiplier)}, Local:K2Node_MakeMap_Value_1_ImplicitCast@2]
+  Let[CallFunc_ApplyGameplayEffectToTarget_ReturnValue@2] Local:CallFunc_ApplyGameplayEffectToTarget_ReturnValue@2 = Context(Local:CallFunc_GetSubsystemByClass_ReturnValue@2 RValue=CallFunc_ApplyGameplayEffectToTarget_ReturnValue@2 skip=60 -> TFTAbilitySubsystem.ApplyGameplayEffectToTarget(Local:CallFunc_GetOwningActorFromActorInfo_ReturnValue_3@2, Local:CallFunc_CreateTargetDataWithActor_ReturnValue@2, Object(PkgImport(pkg=1,hash=0)), Local:K2Node_MakeMap_Map@2, Local:CallFunc_GetAbilityLevel_ReturnValue@2, 1, <endparms>))
+  LetObj: Local:CallFunc_GetOwningActorFromActorInfo_ReturnValue@2 = GameplayAbility.GetOwningActorFromActorInfo(<endparms>)
+  AbilitySystemBlueprintLibrary.SendGameplayEventToActor(Local:CallFunc_GetOwningActorFromActorInfo_ReturnValue@2, Struct(/Script/GameplayTags.GameplayTag, size=12){NameConst(Set19.Trait.Trickshot.Bounce)}, Inst:CurrentEventData@-14, <endparms>)
+  goto 3389
+  LetObj: Local:Temp_object_Variable_3@2 = Local:K2Node_CustomEvent_Projectile_3@2
+  LetObj: Local:Temp_object_Variable_2@2 = Local:K2Node_CustomEvent_ProjectileChronoTask_3@2
+  goto 3389
+  LetObj: Local:Temp_object_Variable_3@2 = Local:K2Node_CustomEvent_Projectile_2@2
+  LetObj: Local:Temp_object_Variable_2@2 = Local:K2Node_CustomEvent_ProjectileChronoTask_2@2
+  goto 3389
+  LetObj: Local:Temp_object_Variable_3@2 = Local:K2Node_CustomEvent_Projectile@2
+  LetObj: Local:Temp_object_Variable_2@2 = Local:K2Node_CustomEvent_ProjectileChronoTask@2
+  goto 3389
+  LetObj: Local:Temp_object_Variable_5@2 = Local:K2Node_CustomEvent_Target_3@2
+  LetObj: Local:Temp_object_Variable_4@2 = Local:K2Node_CustomEvent_ChronoTask_3@2
+  LetObj: Local:CallFunc_GetOwningActorFromActorInfo_ReturnValue_5@2 = GameplayAbility.GetOwningActorFromActorInfo(<endparms>)
+  Let[CallFunc_CreateTargetData_ReturnValue@2] Local:CallFunc_CreateTargetData_ReturnValue@2 = TFTTargetLibrary.CreateTargetData(Local:CallFunc_GetOwningActorFromActorInfo_ReturnValue_5@2, <endparms>)
+  Let[Temp_struct_Variable_2@2] Local:Temp_struct_Variable_2@2 = Local:CallFunc_CreateTargetData_ReturnValue@2
+  SetArray(Local:K2Node_MakeArray_Array@2)[]
+  TFTAddAllEnemiesTargetRule.Apply(Local:Temp_struct_Variable_2@2, False, Local:K2Node_MakeArray_Array@2, <endparms>)
+  LetObj: Local:CallFunc_CreateTargetRule_ReturnValue@2 = TFTTargetLibrary.CreateTargetRule(self, Object(PkgImport(pkg=3,hash=1)), <endparms>)
+  Let[CallFunc_K2_GetActorLocation_ReturnValue@2] Local:CallFunc_K2_GetActorLocation_ReturnValue@2 = Context(Local:Temp_object_Variable_5@2 RValue=CallFunc_K2_GetActorLocation_ReturnValue@2 skip=10 -> Actor.K2_GetActorLocation(<endparms>))
+  KismetSystemLibrary.SetVectorPropertyByName(Local:CallFunc_CreateTargetRule_ReturnValue@2, NameConst(OverrideLocationForTieBreaks), Local:CallFunc_K2_GetActorLocation_ReturnValue@2, <endparms>)
+  SetArray(Local:CallFunc_EvaluateTargetRuleDestructiveWithOutArray_ModifiedTargets@2)[]
+  Let[CallFunc_EvaluateTargetRuleDestructiveWithOutArray_ReturnValue@2] Local:CallFunc_EvaluateTargetRuleDestructiveWithOutArray_ReturnValue@2 = TFTTargetLibrary.EvaluateTargetRuleDestructiveWithOutArray(Local:Temp_struct_Variable_2@2, Local:CallFunc_CreateTargetRule_ReturnValue@2, Local:CallFunc_EvaluateTargetRuleDestructiveWithOutArray_ModifiedTargets@2, <endparms>)
+  LetObj: Local:CallFunc_GetSubsystemByClass_ReturnValue_2@2 = TFTWorldSubsystem.GetSubsystemByClass(self, Object(/Script/TFTTarget.TFTTargetSubsystem), <endparms>)
+  Let[CallFunc_GetAllActorsFromTargetData_ReturnValue@2] Local:CallFunc_GetAllActorsFromTargetData_ReturnValue@2 = AbilitySystemBlueprintLibrary.GetAllActorsFromTargetData((Inst:CurrentEventData@-14).TargetData@-95, <endparms>)
+  SetArray(Local:CallFunc_RemoveActorsFromTargetData_OutModifiedTargets@2)[]
+  Context(Local:CallFunc_GetSubsystemByClass_ReturnValue_2@2 RValue=<None>@0 skip=46 -> TFTTargetSubsystem.RemoveActorsFromTargetData(Local:CallFunc_EvaluateTargetRuleDestructiveWithOutArray_ReturnValue@2, Local:CallFunc_GetAllActorsFromTargetData_ReturnValue@2, Local:CallFunc_RemoveActorsFromTargetData_OutModifiedTargetData@2, Local:CallFunc_RemoveActorsFromTargetData_OutModifiedTargets@2, <endparms>))
+  LetObj: Local:CallFunc_GetSubsystemByClass_ReturnValue_3@2 = TFTWorldSubsystem.GetSubsystemByClass(self, Object(/Script/TFTTarget.TFTTargetSubsystem), <endparms>)
+  Let[CallFunc_GetAllActorsFromTargetData_ReturnValue@2] Local:CallFunc_GetAllActorsFromTargetData_ReturnValue@2 = AbilitySystemBlueprintLibrary.GetAllActorsFromTargetData((Inst:CurrentEventData@-14).TargetData@-95, <endparms>)
+  SetArray(Local:CallFunc_AddActorsToTargetData_OutModifiedTargets@2)[]
+  Context(Local:CallFunc_GetSubsystemByClass_ReturnValue_3@2 RValue=<None>@0 skip=46 -> TFTTargetSubsystem.AddActorsToTargetData(Local:CallFunc_RemoveActorsFromTargetData_OutModifiedTargetData@2, Local:CallFunc_GetAllActorsFromTargetData_ReturnValue@2, Local:CallFunc_AddActorsToTargetData_OutModifiedTargetData@2, Local:CallFunc_AddActorsToTargetData_OutModifiedTargets@2, <endparms>))
+  Let[Temp_struct_Variable_3@2] Local:Temp_struct_Variable_3@2 = Local:CallFunc_AddActorsToTargetData_OutModifiedTargetData@2
+  TFTRemoveIfHasTagTargetRule.Apply(Local:Temp_struct_Variable_3@2, Struct(/Script/GameplayTags.GameplayTag, size=12){NameConst(Combat.Status.UntargetableByEnemies)}, <endparms>)
+  LetBool: Local:CallFunc_TargetDataIsEmpty_ReturnValue@2 = TFTTargetLibrary.TargetDataIsEmpty(Local:Temp_struct_Variable_3@2, <endparms>)
+  if not (Local:CallFunc_TargetDataIsEmpty_ReturnValue@2) goto 2046
+  LetObj: Local:CallFunc_GetOwningActorFromActorInfo_ReturnValue_6@2 = GameplayAbility.GetOwningActorFromActorInfo(<endparms>)
+  Let[CallFunc_CreateTargetData_ReturnValue_2@2] Local:CallFunc_CreateTargetData_ReturnValue_2@2 = TFTTargetLibrary.CreateTargetData(Local:CallFunc_GetOwningActorFromActorInfo_ReturnValue_6@2, <endparms>)
+  Let[Temp_struct_Variable_4@2] Local:Temp_struct_Variable_4@2 = Local:CallFunc_CreateTargetData_ReturnValue_2@2
+  SetArray(Local:K2Node_MakeArray_Array_2@2)[]
+  TFTAddAllEnemiesTargetRule.Apply(Local:Temp_struct_Variable_4@2, False, Local:K2Node_MakeArray_Array_2@2, <endparms>)
+  LetObj: Local:CallFunc_GetFirstActorFromTargetData_ReturnValue_2@2 = TFTTargetLibrary.GetFirstActorFromTargetData(Local:Temp_struct_Variable_4@2, <endparms>)
+  Context(Local:Temp_object_Variable_4@2 RValue=<None>@0 skip=19 -> TFTAbilityTask_PlayChrono.SetTargetActor(Local:CallFunc_GetFirstActorFromTargetData_ReturnValue_2@2, <endparms>))
+  LetObj: Local:CallFunc_GetFirstActorFromTargetData_ReturnValue_2@2 = TFTTargetLibrary.GetFirstActorFromTargetData(Local:Temp_struct_Variable_4@2, <endparms>)
+  LetObj: (Inst:CurrentEventData@-14).Target@-95 = Local:CallFunc_GetFirstActorFromTargetData_ReturnValue_2@2
+  goto 3389
+  LetObj: Local:CallFunc_GetFirstActorFromTargetData_ReturnValue@2 = TFTTargetLibrary.GetFirstActorFromTargetData(Local:Temp_struct_Variable_3@2, <endparms>)
+  Context(Local:Temp_object_Variable_4@2 RValue=<None>@0 skip=19 -> TFTAbilityTask_PlayChrono.SetTargetActor(Local:CallFunc_GetFirstActorFromTargetData_ReturnValue@2, <endparms>))
+  LetObj: Local:CallFunc_GetFirstActorFromTargetData_ReturnValue@2 = TFTTargetLibrary.GetFirstActorFromTargetData(Local:Temp_struct_Variable_3@2, <endparms>)
+  LetObj: (Inst:CurrentEventData@-14).Target@-95 = Local:CallFunc_GetFirstActorFromTargetData_ReturnValue@2
+  goto 3389
+  LetObj: Local:Temp_object_Variable_5@2 = Local:K2Node_CustomEvent_Target_2@2
+  LetObj: Local:Temp_object_Variable_4@2 = Local:K2Node_CustomEvent_ChronoTask_2@2
+  goto 3389
+  LetObj: Local:Temp_object_Variable_5@2 = Local:K2Node_CustomEvent_Target@2
+  LetObj: Local:Temp_object_Variable_4@2 = Local:K2Node_CustomEvent_ChronoTask@2
+  goto 3389
+  LetObj: Local:CallFunc_PlayChronoWithTargetActor_ReturnValue@2 = TFTAbilityTask_PlayChrono.PlayChronoWithTargetActor(self, Object(PkgImport(pkg=2,hash=2)), (Inst:CurrentEventData@-14).Instigator@-95, (Inst:CurrentEventData@-14).Target@-95, 1f, 0, False, <endparms>)
+  LetBool: Local:CallFunc_IsValid_ReturnValue@2 = KismetSystemLibrary.IsValid(Local:CallFunc_PlayChronoWithTargetActor_ReturnValue@2, <endparms>)
+  if not (Local:CallFunc_IsValid_ReturnValue@2) goto 2605
+  BindDelegate(OnEventBegin_F18EE59D45B8BB9F299689ACCDC9714E, Local:K2Node_CreateDelegate_OutputDelegate_2@2, self)
+  delegateAdd/Remove(Context(Local:CallFunc_PlayChronoWithTargetActor_ReturnValue@2 RValue=OnEventBegin@-21 skip=9 -> Inst:OnEventBegin@-21), Local:K2Node_CreateDelegate_OutputDelegate_2@2)
+  BindDelegate(OnEventEnd_F18EE59D45B8BB9F299689ACCDC9714E, Local:K2Node_CreateDelegate_OutputDelegate@2, self)
+  delegateAdd/Remove(Context(Local:CallFunc_PlayChronoWithTargetActor_ReturnValue@2 RValue=OnEventEnd@-21 skip=9 -> Inst:OnEventEnd@-21), Local:K2Node_CreateDelegate_OutputDelegate@2)
+  BindDelegate(OnChronoStopped_F18EE59D45B8BB9F299689ACCDC9714E, Local:K2Node_CreateDelegate_OutputDelegate_11@2, self)
+  delegateAdd/Remove(Context(Local:CallFunc_PlayChronoWithTargetActor_ReturnValue@2 RValue=OnChronoStopped@-21 skip=9 -> Inst:OnChronoStopped@-21), Local:K2Node_CreateDelegate_OutputDelegate_11@2)
+  Context(Local:CallFunc_PlayChronoWithTargetActor_ReturnValue@2 RValue=<None>@0 skip=10 -> GameplayTask.ReadyForActivation(<endparms>))
+  LetObj: Local:CallFunc_GetOwningActorFromActorInfo_ReturnValue_4@2 = GameplayAbility.GetOwningActorFromActorInfo(<endparms>)
+  LetObj: Local:CallFunc_WaitForChronoCombatTargetabilityChanged_ReturnValue@2 = TFTAbilityTask_WaitForChronoCombatTargetabilityChanged.WaitForChronoCombatTargetabilityChanged(self, Local:CallFunc_PlayChronoWithTargetActor_ReturnValue@2, Local:CallFunc_GetOwningActorFromActorInfo_ReturnValue_4@2, 1, False, False, <endparms>)
+  LetBool: Local:CallFunc_IsValid_ReturnValue_3@2 = KismetSystemLibrary.IsValid(Local:CallFunc_WaitForChronoCombatTargetabilityChanged_ReturnValue@2, <endparms>)
+  if not (Local:CallFunc_IsValid_ReturnValue_3@2) goto 2935
+  BindDelegate(OnChronoInvalid_87528D6E4383B984FFE10492C6727A3E, Local:K2Node_CreateDelegate_OutputDelegate_10@2, self)
+  delegateAdd/Remove(Context(Local:CallFunc_WaitForChronoCombatTargetabilityChanged_ReturnValue@2 RValue=OnChronoInvalid@-22 skip=9 -> Inst:OnChronoInvalid@-22), Local:K2Node_CreateDelegate_OutputDelegate_10@2)
+  BindDelegate(OnTargetValid_87528D6E4383B984FFE10492C6727A3E, Local:K2Node_CreateDelegate_OutputDelegate_9@2, self)
+  delegateAdd/Remove(Context(Local:CallFunc_WaitForChronoCombatTargetabilityChanged_ReturnValue@2 RValue=OnTargetValid@-22 skip=9 -> Inst:OnTargetValid@-22), Local:K2Node_CreateDelegate_OutputDelegate_9@2)
+  BindDelegate(OnTargetInvalid_87528D6E4383B984FFE10492C6727A3E, Local:K2Node_CreateDelegate_OutputDelegate_8@2, self)
+  delegateAdd/Remove(Context(Local:CallFunc_WaitForChronoCombatTargetabilityChanged_ReturnValue@2 RValue=OnTargetInvalid@-22 skip=9 -> Inst:OnTargetInvalid@-22), Local:K2Node_CreateDelegate_OutputDelegate_8@2)
+  Context(Local:CallFunc_WaitForChronoCombatTargetabilityChanged_ReturnValue@2 RValue=<None>@0 skip=10 -> GameplayTask.ReadyForActivation(<endparms>))
+  LetObj: Local:CallFunc_WaitForChronoProjectile_ReturnValue@2 = TFTAbilityTask_WaitForChronoProjectile.WaitForChronoProjectile(self, Local:CallFunc_PlayChronoWithTargetActor_ReturnValue@2, NameConst(Bolt), False, <endparms>)
+  LetBool: Local:CallFunc_IsValid_ReturnValue_2@2 = KismetSystemLibrary.IsValid(Local:CallFunc_WaitForChronoProjectile_ReturnValue@2, <endparms>)
+  if not (Local:CallFunc_IsValid_ReturnValue_2@2) goto 3389
+  BindDelegate(OnSpawn_1B39C6F34B99C4149A1C5FA534AACD73, Local:K2Node_CreateDelegate_OutputDelegate_7@2, self)
+  delegateAdd/Remove(Context(Local:CallFunc_WaitForChronoProjectile_ReturnValue@2 RValue=OnSpawn@-23 skip=9 -> Inst:OnSpawn@-23), Local:K2Node_CreateDelegate_OutputDelegate_7@2)
+  BindDelegate(OnOverlap_1B39C6F34B99C4149A1C5FA534AACD73, Local:K2Node_CreateDelegate_OutputDelegate_6@2, self)
+  delegateAdd/Remove(Context(Local:CallFunc_WaitForChronoProjectile_ReturnValue@2 RValue=OnOverlap@-23 skip=9 -> Inst:OnOverlap@-23), Local:K2Node_CreateDelegate_OutputDelegate_6@2)
+  BindDelegate(OnEndOverlap_1B39C6F34B99C4149A1C5FA534AACD73, Local:K2Node_CreateDelegate_OutputDelegate_5@2, self)
+  delegateAdd/Remove(Context(Local:CallFunc_WaitForChronoProjectile_ReturnValue@2 RValue=OnEndOverlap@-23 skip=9 -> Inst:OnEndOverlap@-23), Local:K2Node_CreateDelegate_OutputDelegate_5@2)
+  BindDelegate(OnArrived_1B39C6F34B99C4149A1C5FA534AACD73, Local:K2Node_CreateDelegate_OutputDelegate_4@2, self)
+  delegateAdd/Remove(Context(Local:CallFunc_WaitForChronoProjectile_ReturnValue@2 RValue=OnArrived@-23 skip=9 -> Inst:OnArrived@-23), Local:K2Node_CreateDelegate_OutputDelegate_4@2)
+  BindDelegate(OnFired_1B39C6F34B99C4149A1C5FA534AACD73, Local:K2Node_CreateDelegate_OutputDelegate_3@2, self)
+  delegateAdd/Remove(Context(Local:CallFunc_WaitForChronoProjectile_ReturnValue@2 RValue=OnFired@-23 skip=9 -> Inst:OnFired@-23), Local:K2Node_CreateDelegate_OutputDelegate_3@2)
+  Context(Local:CallFunc_WaitForChronoProjectile_ReturnValue@2 RValue=<None>@0 skip=10 -> GameplayTask.ReadyForActivation(<endparms>))
+  goto 3389
+  goto 2264
+  goto 3379
+  return nop
+
+### GetTrickshotBounceMultiplier
+- FunctionFlags: 0x1c420000 (Public|HasOutParms|BlueprintCallable|BlueprintEvent|BlueprintPure)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+  - DoubleProperty Exp  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] 
+  - DoubleProperty NewParam  PropertyFlags=0x180 [Parm|OutParm] 
+  - ObjectProperty CallFunc_GetSubsystemByClass_ReturnValue  PropertyFlags=0x0 [None] /Script/TFTTrait.TFTTraitSubsystem
+  - ObjectProperty CallFunc_GetAvatarActorFromActorInfo_ReturnValue  PropertyFlags=0x0 [None] /Script/Engine.Actor
+  - ObjectProperty CallFunc_GetArmyForActor_ReturnValue  PropertyFlags=0x0 [None] /Script/TFTArmy.TFTArmy
+  - IntProperty CallFunc_GetTraitLevelForArmy_ReturnValue  PropertyFlags=0x0 [None] 
+  - DoubleProperty CallFunc_Conv_IntToDouble_ReturnValue  PropertyFlags=0x0 [None] 
+  - ByteProperty CallFunc_EvaluateCurveTableRow_OutResult  PropertyFlags=0x0 [None] /Script/Engine.EEvaluateCurveTableResult
+  - FloatProperty CallFunc_EvaluateCurveTableRow_OutXY  PropertyFlags=0x0 [None] 
+  - BoolProperty K2Node_SwitchEnum_CmpSuccess  PropertyFlags=0x0 [None] 
+  - DoubleProperty CallFunc_MultiplyMultiply_FloatFloat_ReturnValue  PropertyFlags=0x0 [None] 
+  - BoolProperty CallFunc_EqualEqual_DoubleDouble_ReturnValue  PropertyFlags=0x0 [None] 
+  - FloatProperty CallFunc_EvaluateCurveTableRow_InXY_ImplicitCast  PropertyFlags=0x0 [None] 
+  - DoubleProperty CallFunc_MultiplyMultiply_FloatFloat_Base_ImplicitCast  PropertyFlags=0x0 [None] 
+- Logic:
+  LetObj: Local:CallFunc_GetSubsystemByClass_ReturnValue@3 = TFTWorldSubsystem.GetSubsystemByClass(self, Object(/Script/TFTTrait.TFTTraitSubsystem), <endparms>)
+  LetObj: Local:CallFunc_GetAvatarActorFromActorInfo_ReturnValue@3 = GameplayAbility.GetAvatarActorFromActorInfo(<endparms>)
+  LetObj: Local:CallFunc_GetArmyForActor_ReturnValue@3 = TFTArmyFunctionLibrary.GetArmyForActor(Local:CallFunc_GetAvatarActorFromActorInfo_ReturnValue@3, <endparms>)
+  Let[CallFunc_GetTraitLevelForArmy_ReturnValue@3] Local:CallFunc_GetTraitLevelForArmy_ReturnValue@3 = Context(Local:CallFunc_GetSubsystemByClass_ReturnValue@3 RValue=CallFunc_GetTraitLevelForArmy_ReturnValue@3 skip=28 -> TFTTraitSubsystem.GetTraitLevelForArmy(Local:CallFunc_GetArmyForActor_ReturnValue@3, Object(PkgImport(pkg=4,hash=7)), <endparms>))
+  Let[CallFunc_Conv_IntToDouble_ReturnValue@3] Local:CallFunc_Conv_IntToDouble_ReturnValue@3 = KismetMathLibrary.Conv_IntToDouble(Local:CallFunc_GetTraitLevelForArmy_ReturnValue@3, <endparms>)
+  Let[@0] Local:CallFunc_EvaluateCurveTableRow_InXY_ImplicitCast@3 = Cast(3, Local:CallFunc_Conv_IntToDouble_ReturnValue@3)
+  DataTableFunctionLibrary.EvaluateCurveTableRow(Object(PkgImport(pkg=0,hash=3)), NameConst(RichochetDamage), Local:CallFunc_EvaluateCurveTableRow_InXY_ImplicitCast@3, Local:CallFunc_EvaluateCurveTableRow_OutResult@3, Local:CallFunc_EvaluateCurveTableRow_OutXY@3, "", <endparms>)
+  LetBool: Local:K2Node_SwitchEnum_CmpSuccess@3 = KismetMathLibrary.NotEqual_ByteByte(Local:CallFunc_EvaluateCurveTableRow_OutResult@3, 0, <endparms>)
+  if not (Local:K2Node_SwitchEnum_CmpSuccess@3) goto 324
+  goto 585
+  Let[@0] Local:CallFunc_MultiplyMultiply_FloatFloat_Base_ImplicitCast@3 = Cast(4, Local:CallFunc_EvaluateCurveTableRow_OutXY@3)
+  Let[CallFunc_MultiplyMultiply_FloatFloat_ReturnValue@3] Local:CallFunc_MultiplyMultiply_FloatFloat_ReturnValue@3 = KismetMathLibrary.MultiplyMultiply_FloatFloat(Local:CallFunc_MultiplyMultiply_FloatFloat_Base_ImplicitCast@3, Local:Exp@3, <endparms>)
+  LetBool: Local:CallFunc_EqualEqual_DoubleDouble_ReturnValue@3 = KismetMathLibrary.EqualEqual_DoubleDouble(Local:CallFunc_MultiplyMultiply_FloatFloat_ReturnValue@3, 0.0, <endparms>)
+  if not (Local:CallFunc_EqualEqual_DoubleDouble_ReturnValue@3) goto 483
+  Let[NewParam@3] LocalOut:NewParam@3 = 1.0
+  goto 585
+  Let[@0] Local:CallFunc_MultiplyMultiply_FloatFloat_Base_ImplicitCast@3 = Cast(4, Local:CallFunc_EvaluateCurveTableRow_OutXY@3)
+  Let[CallFunc_MultiplyMultiply_FloatFloat_ReturnValue@3] Local:CallFunc_MultiplyMultiply_FloatFloat_ReturnValue@3 = KismetMathLibrary.MultiplyMultiply_FloatFloat(Local:CallFunc_MultiplyMultiply_FloatFloat_Base_ImplicitCast@3, Local:Exp@3, <endparms>)
+  Let[NewParam@3] LocalOut:NewParam@3 = Local:CallFunc_MultiplyMultiply_FloatFloat_ReturnValue@3
+  return nop
+
+### K2_ActivateAbility
+- FunctionFlags: 0x08080800 (Event|Protected|BlueprintEvent)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+- Logic:
+  ExecuteUbergraph_GA_Vayne19_TrickshotHandler(3384, <endparms>)
+  return nop
+
+### OnArrived_1B39C6F34B99C4149A1C5FA534AACD73
+- FunctionFlags: 0x0c000000 (BlueprintCallable|BlueprintEvent)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+  - ObjectProperty Projectile  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTProjectile.TFTProjectile
+  - ObjectProperty ProjectileChronoTask  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+- Logic:
+  LetPersistent[K2Node_CustomEvent_Projectile_4@2] = Local:Projectile@5
+  LetPersistent[K2Node_CustomEvent_ProjectileChronoTask_4@2] = Local:ProjectileChronoTask@5
+  ExecuteUbergraph_GA_Vayne19_TrickshotHandler(287, <endparms>)
+  return nop
+
+### OnChronoInvalid_87528D6E4383B984FFE10492C6727A3E
+- FunctionFlags: 0x0c000000 (BlueprintCallable|BlueprintEvent)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+  - ObjectProperty Target  PropertyFlags=0x96 [ConstParm|BlueprintVisible|BlueprintReadOnly|Parm] /Script/Engine.Actor
+  - ObjectProperty ChronoTask  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+- Logic:
+  LetPersistent[K2Node_CustomEvent_Target@2] = Local:Target@6
+  LetPersistent[K2Node_CustomEvent_ChronoTask@2] = Local:ChronoTask@6
+  ExecuteUbergraph_GA_Vayne19_TrickshotHandler(2221, <endparms>)
+  return nop
+
+### OnChronoStopped_F18EE59D45B8BB9F299689ACCDC9714E
+- FunctionFlags: 0x0c400000 (HasOutParms|BlueprintCallable|BlueprintEvent)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+  - NameProperty EventName  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] 
+  - StructProperty EventData  PropertyFlags=0x8008000196 [ConstParm|BlueprintVisible|BlueprintReadOnly|Parm|OutParm|ReferenceParm|ContainsInstancedReference] /Script/TFTChrono.TFTChronoEvent
+  - ObjectProperty EventChronoTask  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+- Logic:
+  LetPersistent[K2Node_CustomEvent_EventName_3@2] = Local:EventName@7
+  LetPersistent[K2Node_CustomEvent_EventData_3@2] = LocalOut:EventData@7
+  LetPersistent[K2Node_CustomEvent_EventChronoTask_3@2] = Local:EventChronoTask@7
+  ExecuteUbergraph_GA_Vayne19_TrickshotHandler(10, <endparms>)
+  return nop
+
+### OnEndOverlap_1B39C6F34B99C4149A1C5FA534AACD73
+- FunctionFlags: 0x0c000000 (BlueprintCallable|BlueprintEvent)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+  - ObjectProperty Projectile  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTProjectile.TFTProjectile
+  - ObjectProperty ProjectileChronoTask  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+- Logic:
+  LetPersistent[K2Node_CustomEvent_Projectile_3@2] = Local:Projectile@8
+  LetPersistent[K2Node_CustomEvent_ProjectileChronoTask_3@2] = Local:ProjectileChronoTask@8
+  ExecuteUbergraph_GA_Vayne19_TrickshotHandler(886, <endparms>)
+  return nop
+
+### OnEventBegin_F18EE59D45B8BB9F299689ACCDC9714E
+- FunctionFlags: 0x0c400000 (HasOutParms|BlueprintCallable|BlueprintEvent)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+  - NameProperty EventName  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] 
+  - StructProperty EventData  PropertyFlags=0x8008000196 [ConstParm|BlueprintVisible|BlueprintReadOnly|Parm|OutParm|ReferenceParm|ContainsInstancedReference] /Script/TFTChrono.TFTChronoEvent
+  - ObjectProperty EventChronoTask  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+- Logic:
+  LetPersistent[K2Node_CustomEvent_EventName@2] = Local:EventName@9
+  LetPersistent[K2Node_CustomEvent_EventData@2] = LocalOut:EventData@9
+  LetPersistent[K2Node_CustomEvent_EventChronoTask@2] = Local:EventChronoTask@9
+  ExecuteUbergraph_GA_Vayne19_TrickshotHandler(166, <endparms>)
+  return nop
+
+### OnEventEnd_F18EE59D45B8BB9F299689ACCDC9714E
+- FunctionFlags: 0x0c400000 (HasOutParms|BlueprintCallable|BlueprintEvent)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+  - NameProperty EventName  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] 
+  - StructProperty EventData  PropertyFlags=0x8008000196 [ConstParm|BlueprintVisible|BlueprintReadOnly|Parm|OutParm|ReferenceParm|ContainsInstancedReference] /Script/TFTChrono.TFTChronoEvent
+  - ObjectProperty EventChronoTask  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+- Logic:
+  LetPersistent[K2Node_CustomEvent_EventName_2@2] = Local:EventName@10
+  LetPersistent[K2Node_CustomEvent_EventData_2@2] = LocalOut:EventData@10
+  LetPersistent[K2Node_CustomEvent_EventChronoTask_2@2] = Local:EventChronoTask@10
+  ExecuteUbergraph_GA_Vayne19_TrickshotHandler(88, <endparms>)
+  return nop
+
+### OnFired_1B39C6F34B99C4149A1C5FA534AACD73
+- FunctionFlags: 0x0c000000 (BlueprintCallable|BlueprintEvent)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+  - ObjectProperty Projectile  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTProjectile.TFTProjectile
+  - ObjectProperty ProjectileChronoTask  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+- Logic:
+  LetPersistent[K2Node_CustomEvent_Projectile_5@2] = Local:Projectile@11
+  LetPersistent[K2Node_CustomEvent_ProjectileChronoTask_5@2] = Local:ProjectileChronoTask@11
+  ExecuteUbergraph_GA_Vayne19_TrickshotHandler(244, <endparms>)
+  return nop
+
+### OnOverlap_1B39C6F34B99C4149A1C5FA534AACD73
+- FunctionFlags: 0x0c000000 (BlueprintCallable|BlueprintEvent)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+  - ObjectProperty Projectile  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTProjectile.TFTProjectile
+  - ObjectProperty ProjectileChronoTask  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+- Logic:
+  LetPersistent[K2Node_CustomEvent_Projectile_2@2] = Local:Projectile@12
+  LetPersistent[K2Node_CustomEvent_ProjectileChronoTask_2@2] = Local:ProjectileChronoTask@12
+  ExecuteUbergraph_GA_Vayne19_TrickshotHandler(929, <endparms>)
+  return nop
+
+### OnSpawn_1B39C6F34B99C4149A1C5FA534AACD73
+- FunctionFlags: 0x0c000000 (BlueprintCallable|BlueprintEvent)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+  - ObjectProperty Projectile  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTProjectile.TFTProjectile
+  - ObjectProperty ProjectileChronoTask  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+- Logic:
+  LetPersistent[K2Node_CustomEvent_Projectile@2] = Local:Projectile@13
+  LetPersistent[K2Node_CustomEvent_ProjectileChronoTask@2] = Local:ProjectileChronoTask@13
+  ExecuteUbergraph_GA_Vayne19_TrickshotHandler(972, <endparms>)
+  return nop
+
+### OnTargetInvalid_87528D6E4383B984FFE10492C6727A3E
+- FunctionFlags: 0x0c000000 (BlueprintCallable|BlueprintEvent)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+  - ObjectProperty Target  PropertyFlags=0x96 [ConstParm|BlueprintVisible|BlueprintReadOnly|Parm] /Script/Engine.Actor
+  - ObjectProperty ChronoTask  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+- Logic:
+  LetPersistent[K2Node_CustomEvent_Target_3@2] = Local:Target@14
+  LetPersistent[K2Node_CustomEvent_ChronoTask_3@2] = Local:ChronoTask@14
+  ExecuteUbergraph_GA_Vayne19_TrickshotHandler(1015, <endparms>)
+  return nop
+
+### OnTargetValid_87528D6E4383B984FFE10492C6727A3E
+- FunctionFlags: 0x0c000000 (BlueprintCallable|BlueprintEvent)
+- Parameters/Locals (type, name, PropertyFlags, extra):
+  - ObjectProperty Target  PropertyFlags=0x96 [ConstParm|BlueprintVisible|BlueprintReadOnly|Parm] /Script/Engine.Actor
+  - ObjectProperty ChronoTask  PropertyFlags=0x94 [BlueprintVisible|BlueprintReadOnly|Parm] /Script/TFTChrono.TFTAbilityTask_PlayChrono
+- Logic:
+  LetPersistent[K2Node_CustomEvent_Target_2@2] = Local:Target@15
+  LetPersistent[K2Node_CustomEvent_ChronoTask_2@2] = Local:ChronoTask@15
+  ExecuteUbergraph_GA_Vayne19_TrickshotHandler(2178, <endparms>)
+  return nop

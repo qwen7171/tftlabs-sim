@@ -1,0 +1,51 @@
+# CD_Zeri19_UniqueTrait_Bat
+
+## Exports
+- 0: CD_Zeri19_UniqueTrait_Bat (56 bytes)
+  - hex: `0102040302000000000500000000010000000300000000000000905e00400100000080050101000000800502030000000000000000000000`
+- 1: root (46 bytes)
+  - hex: `020504000000090000000a0000000700000008000000040000000400000003000000050000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 6: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005efffffff00000000295c8f3f0200000080050201800702017224213e0500000000000000`
+  - ascii: `r$!>`
+- 7: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005eeffffff00000000905e004003000000800702017224213e800702010000803f0600000000000000`
+  - ascii: `r$!>`
+- 8: TFTChronoModuleProjectile (86 bytes)
+  - hex: `02040202150401030103020000000000000001030200000000000000010210020603010000000000000000000000000000000400000000000000000000000b00000080050201800702010000803f0400000000000000`
+- 9: TFTChronoModuleProjectile (133 bytes)
+  - hex: `06020c040704010301020e0201020603050000000000000000020103000000000000000000000000000000800000000000000000000000000000f03f9a9999999999d93f9a9999999999d93f9a9999999999d93f00000000000000000400000000000000000000000c000000010100000080050201800702010000803f0300000000000000`
+- 10: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000164400000000`
+- 11: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000c84300000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 8: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 9: /Script/RGIChronoAudioRuntime
+- 10: /Script/RGIChronoRuntime
+- 11: /Script/TFTMovement
+- 12: /Script/TFTProjectile
+- 13: Null
+- 14: Null
+- 15: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 16: PkgImport(pkg=1 -> /Set_19/Champions/Zeri/Chronos/Audio/A_sfx_Zeri19_Spell_BatCast_Cue)
+- 17: PkgImport(pkg=0 -> /Set_19/Champions/Zeri/Chronos/Audio/A_sfx_Zeri19_Spell_BatMissile_Cue)
+- 18: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 19: Default__TFTFixedSpeedMovement <- /Script/TFTMovement

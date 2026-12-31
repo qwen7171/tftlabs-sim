@@ -1,0 +1,55 @@
+# CD_Minion_Krug19_Attack
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eeffffff00000000`
+- 1: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003edffffff00000000`
+- 2: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eeffffff00000000`
+- 3: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003edffffff00000000`
+- 4: CD_Minion_Krug19_Attack (66 bytes)
+  - hex: `01020403060000000005000000000100000006000000000000001111d13f01000000000506000000000000000100000000050600000000000000ffffffff00000000`
+- 5: root (31 bytes)
+  - hex: `01020103010000008007010700000008000000010000000800000000000000`
+- 6: SequentialAttacks (45 bytes)
+  - hex: `0002010500030100000000050e00000001020000000b0000000c00000002000000090000000a00000000000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 10: TFTChronoModuleAnimation (119 bytes)
+  - hex: `0102050203041d02030401031111d13f000300000000000000000300000000000000000000000200000080070407000000000000000ad7233f8007040800000000000000cdccac3f0200000080090a010000000ad7233c80090a020000000ad7233f01800502018007020148e17a3f0900000000000000`
+- 11: TFTChronoModuleAnimation (125 bytes)
+  - hex: `01020502030419020302030401031111d13f000301000000000000000400000000000000000000000200000080070407000000000000000ad7233f8007040800000000000000cdccac3f0200000080090a030000000ad7233c80090a040000000ad7233f010000000180050201800702010000803f0a00000000000000`
+- 12: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000005000000000000000000000000000000`
+- 13: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: ChronoGroup <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTSequenceCondition <- /Script/TFTChrono
+- 12: /Script/Engine
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: Null
+- 16: Null
+- 17: PkgImport(pkg=0 -> /Set_19/Minions/Minion_Krug19/Audio/A_sfx_Minion_Krug19_Attack_Cast_Cue)
+- 18: PkgImport(pkg=1 -> /Set_19/Minions/Minion_Krug19/Audio/A_sfx_Minion_Krug19_Attack_Hit_Cue)
+- 19: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 20: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 21: Default__TFTSequenceCondition <- /Script/TFTChrono

@@ -1,0 +1,69 @@
+# DA_TheTower
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_TheTower (114 bytes)
+  - hex: `0206071001020105000000000000000009000000000000000000000000030700000000000000030000000400000000000000050000000000000006000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (309 bytes)
+  - hex: `00030000000000010000000021000000414239363134393734334644343742393338343639463931373630373738334400fc0000004761696e2061206769616e7420547261696e696e672044756d6d792e204576657279203c54465443757276655461626c6520726f773d22546f77657241747461636b496e74657276616c222f3e207365636f6e64732c206974207a61707320746865203c54465443757276655461626c6520726f773d22546f7765724e756d54617267657473222f3e206e65617265737420656e656d696573206465616c696e67203c54465443757276655461626c6520666f726d61743d2270657263656e742220726f773d224d61784865616c746844616d6167654d756c7469706c696572222f3e206d6178204865616c746820747275652064616d6167652e0000000000`
+  - ascii: `AB96149743FD47B938469F917607783D`, `Gain a giant Training Dummy. Every <TFTCurveTable row="TowerAttackInterval"/> seconds, it zaps the <TFTCurveTable row="TowerNumTargets"/> nearest enemies dealing <TFTCurveTable format="percent" row="MaxHealthDamageMultiplier"/> max Health true damage.`
+- 6: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010302000000000000000c00000000000000000000000100000001000000f9ffffff624677a24ada7b44b379da07511847c00b000000000000000d000000000016000000000301000000000000000a000000000000000000000001000000624677a24ada7b44b379da07511847c000000000`
+- 7: TagsComponent (18 bytes)
+  - hex: `000301000000080000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000303000000000000000e000000000000000000000000000000`
+- 9: IdentifierComponent (32 bytes)
+  - hex: `00050c00000044415f546865546f7765720000030d0000000000000000000000`
+  - ascii: `DA_TheTower`
+- 10: NameComponent (67 bytes)
+  - hex: `000300000000000100000000210000003532383542313541343332444136314541453436373541343745344237323736000a00000054686520546f7765720000000000`
+  - ascii: `5285B15A432DA61EAE4675A47E4B7276`, `The Tower`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTChampionData <- /Script/TFTChampion
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 14: /Script/GameplayTags
+- 15: /Script/TFTAbility
+- 16: /Script/TFTAugment
+- 17: /Script/TFTChampion
+- 18: /Script/TFTDamage
+- 19: /Script/TFTData
+- 20: /Script/TFTTooltip
+- 21: GameplayTag <- /Script/GameplayTags
+- 22: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 23: Default__TFTAugmentData <- /Script/TFTAugment
+- 24: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 25: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 26: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 29: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

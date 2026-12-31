@@ -1,0 +1,59 @@
+# DA_Taliyah19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (135 bytes)
+  - hex: `000300000000000100000000210000004645453634414644344141434535463343374431313341334144374338424232004e00000041206368616d70696f6e206f66206561636820636f73742073746172747320696e206120426561636820506f70203c696d672069643d2249636f6e2e4f6365616e536f6e67222f3e206865782e0000000000`
+  - ascii: `FEE64AFD4AACE5F3C7D113A3AD7C8BB2`, `A champion of each cost starts in a Beach Pop <img id="Icon.OceanSong"/> hex.`
+- 2: TFTGameplayAbilityRef (268 bytes)
+  - hex: `0004010302000000000000000500000000000000000000000100000004000000f8ffffff20fbc28ea006e24aa9a7d8534afff7190c000000000000000d0000000000fcffffff780f501256415d4db1f22029dbad5a8b09000000000000000d0000000000ebffffff886133a951c6664f9ea7d96037ad436d0a000000000000000b000000000000000000f5ea690f8d25824aa54ac1acbd7b68fa06000000000000000300000000003800000000090100000000000000040000000000000000000000070000000000000007000000000000000000000000030b00000000000000050000000200000020fbc28ea006e24aa9a7d8534afff719886133a951c6664f9ea7d96037ad436d00000000`
+  - ascii: `VA]M`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Taliyah19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (159 bytes)
+  - hex: `0005010300050000803f0005f4ffffff08000000000000000005020000000400000005000000080000000001000000002900000044415f54616c6979616831395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e003a0000007b56616c75657d2f7b526571756972656456616c75657d204368616d70696f6e20636f73747320696e206120426561636820506f70206865780000000000`
+  - ascii: `DA_Taliyah19_Unlock_MilestoneDescription`, `{Value}/{RequiredValue} Champion costs in a Beach Pop hex`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTArmy <- /Script/TFTArmy
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/Taliyah/CT_Taliyah19_UnlockCurve)
+- 12: /Script/GameplayTags
+- 13: /Script/TFTAbility
+- 14: /Script/TFTArmy
+- 15: /Script/TFTData
+- 16: /Script/TFTQuest
+- 17: /Script/TFTTooltip
+- 18: /Script/TFTView
+- 19: Null
+- 20: GameplayTag <- /Script/GameplayTags
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

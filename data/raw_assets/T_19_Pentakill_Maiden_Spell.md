@@ -1,0 +1,11 @@
+# T_19_Pentakill_Maiden_Spell
+
+## Exports
+- 0: T_19_Pentakill_Maiden_Spell (2977 bytes)
+  - hex(head): `040409034000000040000000ff426cad8fed0948b8629de50974495c2b000000000500050001000000010000000100000000000000640b000000000000000000000000000000000000000000004000000040000000010000000800000050465f4458543100000000000700000000000000090a4709d5d5b5354a0ae809f9fbfaff0a12080affababaacb0a290ad5b50d0beb0aaa0ad5f5fea8ca0a8c03aafafa7e382f4a03b58dc1a2ba2f0c0497250900992fcf0400c0786a9225e90254575fffee13aa02b50b02006d0b490a78f8e8e08a0a090a5ee8e0a0090ac809555e7878c8096709fae8e8e0870947097e7a7a7ab244c8015555575c090aa809a0bafa`
+  - ascii: `tI\+`, `PF_DXT1`, `~8/J`, `U^xx`, `~zzz`, `UUW\`, `W_zx`, `555%`, `mR\M+%`, `UW\p`, `55??`, `VTT\1`, `\Py.+`, `Zzz^X/`, `XXX\sM`, `S\VW`, `P\VWnC`, `UUTr`, `p`hh`, `sX+#`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

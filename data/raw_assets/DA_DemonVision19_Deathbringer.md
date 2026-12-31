@@ -1,0 +1,95 @@
+# DA_DemonVision19_Deathbringer
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000090000000a00000000000000`
+- 1: TFTAddAlliesIfSpecifiedChampionRule (11 bytes)
+  - hex: `010501d5ffffff00000000`
+- 2: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `010501caffffff00000000`
+- 3: DA_DemonVision19_Deathbringer (446 bytes)
+  - hex: `010c0510010201050000000000010000000021000000453133433843313134464134434437383736353142374244353330413131314300fd0000003c52756c65733e43757272656e742053746174733a203c2f3e3c544654417474726962757465207374796c653d2272756c6573222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6332222f3e203c52756c65733e4865616c74682c3c2f3e200d0a3c544654417474726962757465207374796c653d2272756c6573222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6331222f3e3c52756c65733e252041747461636b2044616d61676520616e64204162696c69747920506f7765723c2f3e200003000000000000000c000000000000000000000000030b00000000000000010000000a00000000000000010000008011c8020000000300000002000000feffffff0000000080070180050380030103000000caffffff0d0000000e0000000c00000010000000050000000b00000007000000080000000f000000010000000600000000000000`
+  - ascii: `E13C8C114FA4CD787651B7BD530A111C`, `<Rules>Current Stats: </><TFTAttribute style="rules" attributeID="TFTCalculationAttributes.GenericCalc2"/> <Rules>Health,</> `, `<TFTAttribute style="rules" attributeID="TFTCalculationAttributes.GenericCalc1"/><Rules>% Attack Damage and Ability Power</> `
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (369 bytes)
+  - hex: `00030000000000010000000021000000393435434130464234433430304333393939374234393843343444364339303900380100004576657279203c54465443757276655461626c6520726f773d2254616b65646f776e73506572537461636b2220707265636973696f6e3d2230222f3e2074616b65646f776e7320627920526f636b206368616d70696f6e73206f722074686520496e6665726e616c2049646f6c207065726d616e656e746c79206772616e74732068696d203c54465443757276655461626c6520726f773d224865616c7468506572537461636b2220707265636973696f6e3d2230222f3e204865616c746820616e64203c54465443757276655461626c6520726f773d2241747461636b44616d616765506572537461636b222f3e252041747461636b2044616d61676520616e64204162696c69747920506f7765722e204761696e20612056617275732c20616e204f6c61662c20616e6420612043616d696c6c652e0000000000`
+  - ascii: `945CA0FB4C400C39997B498C44D6C909`, `Every <TFTCurveTable row="TakedownsPerStack" precision="0"/> takedowns by Rock champions or the Infernal Idol permanently grants him <TFTCurveTable row="HealthPerStack" precision="0"/> Health and <TFTCurveTable row="AttackDamagePerStack"/>% Attack Damage and Ability Power. Gain a Varus, an Olaf, and a Camille.`
+- 8: TFTGameplayAbilityRef (184 bytes)
+  - hex: `000504000000000000001100000000000000000000000100000003000000ddffffffe4fe3e54c8d5d54abf8642dbb78bf28518000000000000000b0000000000ddffffffe12646cb82ed4142b644405ddff41d4e08000000000000000b0000000000ddffffff4ad7800019247e4cb9a2362b7c92950814000000000000000b00000000002c00000000070005edffffff17000000000000000005edffffff07000000000000000005edffffff130000000000000000000000`
+- 9: TFTGameplayAbilityRef_Bench (161 bytes)
+  - hex: `0004010306000000000000001200000000000000000000000100000001000000f5ffffff22928f9f48e19b46b7fb1d4ec399281710000000000000000d0101000000004200000000030300000002000000000000000f000000000000000000000001000000000000000e000000000000000000000000000000000000000d00000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 10: TagsComponent (18 bytes)
+  - hex: `000301000000090000000000000000000000`
+- 11: IconComponent (26 bytes)
+  - hex: `0003050000000000000016000000000000000000000000000000`
+- 12: IdentifierComponent (50 bytes)
+  - hex: `00051e00000044415f44656d6f6e566973696f6e31395f44656174686272696e676572000003150000000000000000000000`
+  - ascii: `DA_DemonVision19_Deathbringer`
+- 13: NameComponent (70 bytes)
+  - hex: `000300000000000100000000210000003145434537343634343130414237363541383136423839434334443138424631000d00000044656174686272696e6765720000000000`
+  - ascii: `1ECE7464410AB765A816B89CC4D18BF1`, `Deathbringer`
+- 14: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 15: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=4 -> /Set_19/Traits/DemonVision/Augment/Deathbringer/GA_DemonVision19_Deathbringer_Unit)
+- 1: PkgImport(pkg=1 -> /Set_19/Traits/DemonVision/Augment/Deathbringer/GE_DemonVision19_Deathbringer_Unit)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTData <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTAddAlliesIfSpecifiedChampionRule <- /Script/TFTTarget
+- 16: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: PkgImport(pkg=3 -> /Set_19/Traits/DemonVision/Augment/Deathbringer/CT_DemonVision19_Deathbringer)
+- 19: PkgImport(pkg=1 -> /Set_19/Traits/DemonVision/Augment/Deathbringer/GE_DemonVision19_Deathbringer_Unit)
+- 20: PkgImport(pkg=1 -> /Set_19/Traits/DemonVision/Augment/Deathbringer/GE_DemonVision19_Deathbringer_Unit)
+- 21: /Script/Engine
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTAugment
+- 25: /Script/TFTDamage
+- 26: /Script/TFTData
+- 27: /Script/TFTTarget
+- 28: /Script/TFTTooltip
+- 29: Null
+- 30: Null
+- 31: Null
+- 32: Null
+- 33: Null
+- 34: CurveTableRowHandle <- /Script/Engine
+- 35: GameplayTag <- /Script/GameplayTags
+- 36: PkgImport(pkg=1 -> /Set_19/Traits/DemonVision/Augment/Deathbringer/GE_DemonVision19_Deathbringer_Unit)
+- 37: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: Default__TFTAddAlliesIfSpecifiedChampionRule <- /Script/TFTTarget
+- 39: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 40: Default__TFTAugmentData <- /Script/TFTAugment
+- 41: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: PkgImport(pkg=0 -> /Set_19/Traits/DemonVision/Trait/Summon/DA_Demonvision19_InfernalIdol)
+- 43: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 47: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 52: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 53: PkgImport(pkg=2 -> /Set_19/Traits/DemonVision/Trait/DA_DemonVision19)

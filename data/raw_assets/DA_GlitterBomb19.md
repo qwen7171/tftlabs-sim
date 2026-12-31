@@ -1,0 +1,191 @@
+# DA_GlitterBomb19
+
+## Exports
+- 0: GA_Glitterbomb_Prop_C (6 bytes)
+  - hex: `350100000000`
+- 1: AbilityComponent (36 bytes)
+  - hex: `0202010301000000feffffff040000000a0000000b0000000c0000000d00000000000000`
+- 2: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 3: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 4: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 5: CalculationDataComponent (1163 bytes)
+  - hex(head): `0005060000008009020007110000004d6167696344616d61676543616c633100010000002a00000000000000f6fffffff6ffffff000b018007018005038003018013600000070000803f0005d7ffffff2c0000000000000080030180070180050380030100070000803f800503800301800706000706000000537461636b00010000003400000000000000e3ffffffe3ffffff8005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070c0000004865616c746843616c633100010000002600000000000000f6fffffff6ffffff000b01800701800503800301`
+  - ascii: `MagicDamageCalc1`, `Stack`, `HealthCalc1`, `MagicDamageCalc1`, `AttackSpeedCalc1`, `MagicDamageCalc1`, `GenericCalc1`, `GenericCalc2`, `GenericCalc3`
+- 6: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 7: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 8: DescriptionComponent (525 bytes)
+  - hex: `00030000000000010000000021000000303233454139433334364133313645343346463433324245373845363831453500d40100004879706572706f70206368616d70696f6e73206761696e204865616c746820616e642041747461636b2053706565642e20416674657220706c6179657220636f6d6261742c20746865792067656e6572617465203c54465443757276655461626c6520726f773d223153746172506f696e74732220636f6c756d6e3d2231222f3e2f3c54465443757276655461626c6520726f773d223253746172506f696e74732220636f6c756d6e3d2231222f3e2f3c54465443757276655461626c6520726f773d223353746172506f696e74732220636f6c756d6e3d2231222f3e2f3c54465443757276655461626c6520726f773d223453746172506f696e74732220636f6c756d6e3d2231222f3e2048797065206261736564206f6e2074686569722073746172206c6576656c202b203c54465443757276655461626c6520726f773d224b696c6c73506572506f696e742220636f6c756d6e3d2231222f3e2048797065207065722074616b65646f776e2e0d0a0d0a456163682074696d6520796f75206869742061206e65772048797065204c6576656c2c206761696e207370656369616c207265776172647321204174206869676865722074726169742074696572732c206761696e206d6f72652048797065210000000000`
+  - ascii: `023EA9C346A316E43FF432BE78E681E5`, `Hyperpop champions gain Health and Attack Speed. After player combat, they generate <TFTCurveTable row="1StarPoints" column="1"/>/<TFTCurveTable row="2StarPoints" column="1"/>/<TFTCurveTable row="3StarPoints" column="1"/>/<TFTCurveTable row="4StarPoints" column="1"/> Hype based on their star level + <TFTCurveTable row="KillsPerPoint" column="1"/> Hype per takedown.`, `Each time you hit a new Hype Level, gain special rewards! At higher trait tiers, gain more Hype!`
+- 9: TFTGameplayAbilityRef (328 bytes)
+  - hex: `000506000000000000001f00000000000000000000000100000006000000b4ffffff6ac48fbab0a5b04dae8baa0c1c574bd336000000000000000b0000000000b4ffffffffae7e5da109474e89a5f8fe9b4b76ad37000000000000000b0000000000b4ffffff22871e54553c3a4e816a33cacdbfd2d838000000000000000b0000000000b4ffffff53b2ec158a2f444da5f2c62177cf49cd39000000000000000b0000000000b4ffffff6357d45d5dc7864387e393ee882726902e000000000000000b0000000000b4fffffff0e6b15839bd4b4d9dcfc5a207a52ace29000000000000000b000000000056000000000d0005d5ffffff0d000000000000000005d5ffffff0e000000000000000005d5ffffff0f000000000000000005d5ffffff10000000000000000005d6ffffff2d000000000000000005d5ffffff280000000000000000000000`
+  - ascii: `TU<:N`
+- 10: TFTGameplayAbilityRef (88 bytes)
+  - hex: `000507000000000000002000000000000000000000000100000001000000b4ffffff2e6e3956998b5a469c73521740ba72fc2e000000000000000b00000000001000000000030005d6ffffff2d0000000000000000000000`
+  - ascii: `.n9V`
+- 11: TFTGameplayAbilityRef (543 bytes)
+  - hex: `000401030b000000000000002200000000000000000000000100000008000000e0ffffffc8594c0c7a2d8c4a838c8bab3a2553133c000000000000000d0000000000f2ffffff204d131328bf5846890dc5812cbdd3ac2f000000000000000d0000000000b5ffffffbea39a7d78610c489399db92141fd82c31000000000000000b0000000000f5ffffff1fe5443405b64e419fe52a2d1d96197630000000000000000c000000000000000000c62d23641e5cc94cad7960ade6a1618e3200000000000000010000000000b1ffffff9713277d88c3464bb3f526ae0abd2a4612000000000000000b0000000000f9ffffffbd5e4adc18484746976c5928f079314f33000000000000000d0000000000f9ffffff65c6925080b68244b7178b561eead6561e000000000000000d00000000007300000080111005000000000000001b00000000000000000000000a000000000000001c00000000000000000000000000000000007ec00000000000008940000000000000000001000000000000000900000000000000180000000000000000000000080000000000000017000000000000000000000007000000c8594c0c7a2d8c4a838c8bab3a255313bea39a7d78610c489399db92141fd82c9713277d88c3464bb3f526ae0abd2a46204d131328bf5846890dc5812cbdd3ac1fe5443405b64e419fe52a2d1d961976bd5e4adc18484746976c5928f079314f65c6925080b68244b7178b561eead65600000000`
+  - ascii: `y1O3`, `*F M`, `y1Oe`
+- 12: TFTGameplayAbilityRef (116 bytes)
+  - hex: `000401030c000000000000002100000000000000000000000100000001000000f9ffffff04f1568b1f0e034ab32124f6c48572cd11000000000000000d000000000016000000000302000000000000001600000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 13: IconComponent (26 bytes)
+  - hex: `000301000000000000003a000000000000000000000000000000`
+- 14: IdentifierComponent (37 bytes)
+  - hex: `00051100000044415f476c6974746572426f6d623139000003270000000000000000000000`
+  - ascii: `DA_GlitterBomb19`
+- 15: MusicGenreComponent (26 bytes)
+  - hex: `000300000000000000001d000000000000000000000000000000`
+- 16: NameComponent (66 bytes)
+  - hex: `00030000000000010000000021000000423941413236443834313735383934373543443238303943423641413642374400090000004879706572706f700000000000`
+  - ascii: `B9AA26D8417589475CD2809CB6AA6B7D`, `Hyperpop`
+- 17: TFTRemoveIfNotHasTraitTargetRule (10 bytes)
+  - hex: `00031b00000000000000`
+- 18: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 19: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 20: TFTRemoveNonmatchingActorDataTargetRule (14 bytes)
+  - hex: `000301000000abffffff00000000`
+- 21: RichTextCurveTableComponent (26 bytes)
+  - hex: `000304000000000000001a000000000000000000000000000000`
+- 22: TelemetryComponent (68 bytes)
+  - hex: `0103010000000005000707000000537461636b3200010000003500000000000000e3ffffffe3ffffff13000000476c6974746572626f6d6231395f487970650000000000`
+  - ascii: `Stack2`, `Glitterbomb19_Hype`
+- 23: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 24: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 25: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 26: DA_GlitterBomb19 (106 bytes)
+  - hex: `002603020105010000003b000000000000000f000000110000000e000000090000001c000000200000001f000000160000000600000022000000210000001d00000018000000190000001e0000001a000000080000001000000017000000020000000700000000000000`
+- 27: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 28: EffectDataComponent (49 bytes)
+  - hex: `00030100000000038011c0020000000300000015000000ffffffff00000000018007018005038003010300000000000000`
+- 29: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 30: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 31: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 32: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 33: TiersComponent (1261 bytes)
+  - hex(head): `0003040000008017e000012b000000000000002b0000000000000000000000000000000001000000002100000045393534394631433446364236363932343641464438394441453634383942460097000000283229203c54465443757276655461626c6520726f773d22426173654865616c74682220636f6c756d6e3d2231222069636f6e3d2269636f6e2e4865616c7468222f3e2c203c54465443757276655461626c6520726f773d224261736541747461636b53706565642220636f6c756d6e3d22312220666f726d61743d2270657263656e74222069636f6e3d2269636f6e2e4153222f3e0000000000ff00000000000000000000000002000000e803`
+  - ascii: `E9549F1C4F6B669246AFD89DAE6489BF`, `(2) <TFTCurveTable row="BaseHealth" column="1" icon="icon.Health"/>, <TFTCurveTable row="BaseAttackSpeed" column="1" format="percent" icon="icon.AS"/>`, `830F06E941A11FA57C27E6BB3538716B`, `(3) <TFTCurveTable row="BaseHealth" column="2" icon="icon.Health"/>, <TFTCurveTable row="BaseAttackSpeed" column="2" format="percent" icon="icon.AS"/>, <TFTCurveTable row="HypeMult" column="2"/>x Hype`, `017D30CE4DB307E9C30A50B8D290A8F9`, `(4) <TFTCurveTable row="BaseHealth" column="3" icon="icon.Health"/>, <TFTCurveTable row="BaseAttackSpeed" column="3" format="percent" icon="icon.AS"/>, <TFTCurveTable row="HypeMult" column="3"/>x Hype`, `0D2455FA41A6546A80706BB9E91D9927`, `(5) <TFTCurveTable row="BaseHealth" column="4" icon="icon.Health"/>, <TFTCurveTable row="BaseAttackSpeed" column="4" format="percent" icon="icon.AS"/>, <TFTCurveTable row="HypeMult" column="4"/>x Hype`
+
+## Imports
+- 0: PkgImport(pkg=3 -> /Set_19/Champions/Teemo/Champion/Effects/GE_Teemo19_GlitterHype)
+- 1: PkgImport(pkg=6 -> /Set_19/Traits/GlitterBomb/Trait/Effects/GE_GlitterBomb19_StackToHypeLevel)
+- 2: PkgImport(pkg=4 -> /Set_19/Traits/GlitterBomb/Trait/Effects/GE_GlitterBomb19_TakedownTracker)
+- 3: PkgImport(pkg=8 -> /Set_19/Traits/GlitterBomb/Trait/Effects/GE_Glitterbomb19_UnitStats)
+- 4: PkgImport(pkg=7 -> /Set_19/Traits/GlitterBomb/Trait/GA_GlitterBomb19_TakedownTracker)
+- 5: PkgImport(pkg=0 -> /Set_19/Traits/GlitterBomb/Trait/Prop/GA_Glitterbomb_Prop)
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: TFTAbilityDataComponent <- /Script/TFTAbility
+- 8: TFTCalcDataComponent <- /Script/TFTAbility
+- 9: TFTCalculationAttributes <- /Script/TFTAbility
+- 10: TFTGameplayAbility <- /Script/TFTAbility
+- 11: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 12: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 13: TFTActorData <- /Script/TFTActor
+- 14: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 15: TFTCommentDataComponent <- /Script/TFTData
+- 16: TFTDescriptionDataComponent <- /Script/TFTData
+- 17: TFTIconDataComponent <- /Script/TFTData
+- 18: TFTIdentifierDataComponent <- /Script/TFTData
+- 19: TFTNameDataComponent <- /Script/TFTData
+- 20: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 21: TFTStageMagnitude <- /Script/TFTRound
+- 22: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 23: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 24: TFTRemoveIfNotHasTraitTargetRule <- /Script/TFTTarget
+- 25: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 26: TFTRemoveNonmatchingActorDataTargetRule <- /Script/TFTTarget
+- 27: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 28: TFTTraitAttributes <- /Script/TFTTrait
+- 29: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 30: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 31: TFTTraitData <- /Script/TFTTrait
+- 32: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 33: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 34: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 35: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 36: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 37: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 38: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 39: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 40: PkgImport(pkg=1 -> /Set_19/Traits/GlitterBomb/Trait/CT_GlitterBomb19)
+- 41: PkgImport(pkg=9 -> /Set_19/Traits/GlitterBomb/Trait/CT_Glitterbomb19_Breakpoints)
+- 42: PkgImport(pkg=2 -> /Set_19/Traits/GlitterBomb/Trait/CT_Glitterbomb19_StageToPoints)
+- 43: PkgImport(pkg=4 -> /Set_19/Traits/GlitterBomb/Trait/Effects/GE_GlitterBomb19_TakedownTracker)
+- 44: PkgImport(pkg=0 -> /Set_19/Traits/GlitterBomb/Trait/Prop/GA_Glitterbomb_Prop)
+- 45: PkgImport(pkg=6 -> /Set_19/Traits/GlitterBomb/Trait/Effects/GE_GlitterBomb19_StackToHypeLevel)
+- 46: PkgImport(pkg=4 -> /Set_19/Traits/GlitterBomb/Trait/Effects/GE_GlitterBomb19_TakedownTracker)
+- 47: PkgImport(pkg=8 -> /Set_19/Traits/GlitterBomb/Trait/Effects/GE_Glitterbomb19_UnitStats)
+- 48: PkgImport(pkg=3 -> /Set_19/Champions/Teemo/Champion/Effects/GE_Teemo19_GlitterHype)
+- 49: /Script/CoreUObject
+- 50: /Script/Engine
+- 51: /Script/GameplayAbilities
+- 52: /Script/GameplayTags
+- 53: /Script/RGIChronoRuntime
+- 54: /Script/TFTAbility
+- 55: /Script/TFTActor
+- 56: /Script/TFTDamage
+- 57: /Script/TFTData
+- 58: /Script/TFTMusic
+- 59: /Script/TFTRound
+- 60: /Script/TFTTarget
+- 61: /Script/TFTTooltip
+- 62: /Script/TFTTrait
+- 63: /Script/TFTView
+- 64: Null
+- 65: Null
+- 66: Null
+- 67: Null
+- 68: Null
+- 69: Null
+- 70: Null
+- 71: Null
+- 72: Null
+- 73: Null
+- 74: Vector <- /Script/CoreUObject
+- 75: CurveTableRowHandle <- /Script/Engine
+- 76: GameplayAttribute <- /Script/GameplayAbilities
+- 77: GameplayTag <- /Script/GameplayTags
+- 78: GameplayTagContainer <- /Script/GameplayTags
+- 79: PkgImport(pkg=4 -> /Set_19/Traits/GlitterBomb/Trait/Effects/GE_GlitterBomb19_TakedownTracker)
+- 80: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 81: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 82: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 83: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 84: PkgImport(pkg=5 -> /Set_19/Champions/Teemo/Champion/DA_Teemo19)
+- 85: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 86: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 87: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 88: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 89: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 90: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 91: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 92: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 93: Default__TFTRemoveIfNotHasTraitTargetRule <- /Script/TFTTarget
+- 94: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 95: Default__TFTRemoveNonmatchingActorDataTargetRule <- /Script/TFTTarget
+- 96: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 97: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 98: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 99: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 100: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 101: Default__TFTTraitData <- /Script/TFTTrait
+- 102: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 103: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 104: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 105: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 106: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 107: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 108: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

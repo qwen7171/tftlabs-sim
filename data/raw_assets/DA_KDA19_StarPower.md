@@ -1,0 +1,83 @@
+# DA_KDA19_StarPower
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000080000000700000000000000`
+- 1: DA_KDA19_StarPower (125 bytes)
+  - hex: `020601020302011001020105020000000000000012000000000000000000000000030a00000000000000010000000900000000000000d3ffffff01000000000501010000000b000000000000000b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (144 bytes)
+  - hex: `00030000000000010000000021000000464238303134433834313432344233333032353342374244363039414243413900570000005768656e20796f7520322d737461722061204b2f4441206368616d70696f6e2c206761696e20612066726565204b2f4441206368616d70696f6e2e204761696e2061204c696c6c696120616e642061204e65656b6f2e0000000000`
+  - ascii: `FB8014C841424B330253B7BD609ABCA9`, `When you 2-star a K/DA champion, gain a free K/DA champion. Gain a Lillia and a Neeko.`
+- 6: TFTGameplayAbilityRef (176 bytes)
+  - hex: `0004010307000000000000001900000000000000000000000100000002000000f7ffffff22928f9f48e19b46b7fb1d4ec399281717000000000000000d010100000000d2ffffff23ed4574b19fef4b9f6c6e5772d33d3222000000000000000a00000000002f00000000050200000000000000000000001400000000000000000000000100000000000000150000000000000000000000010100000022928f9f48e19b46b7fb1d4ec399281700000000`
+  - ascii: `lnWr`
+- 7: TFTGameplayAbilityRef_BenchGrant (388 bytes)
+  - hex: `000503000000000000001a00000000000000000000000100000007000000f0ffffffab0ad3b97c0f08499daf12b76d8d66731c000000000000000d0000000000e2ffffff36b1421d9a42d14b996d2b054435bc3320000000000000000b0000000000e2ffffff7b9b7cf23fbd104594d76badbed111750f000000000000000b0000000000e2ffffff44299d454100a84d9046ea1fb7820b5911000000000000000b0000000000e2ffffffaf5460391eb94741b7865689790685d01e000000000000000b0000000000e2ffffff3662c3a005027d48bdb04424d55771820d000000000000000b0000000000f2ffffff39b97fe2a0317345b46594005d814cb518000000000000000d000000000070000000000f05000000000000001300000000000000000000000005efffffff1f000000000000000005efffffff0e000000000000000005efffffff10000000000000000005efffffff1d000000000000000005efffffff0c00000000000000060000000000000016000000000000000000000000000000`
+- 8: TagsComponent (18 bytes)
+  - hex: `000301000000080000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003040000000000000021000000000000000000000000000000`
+- 10: IdentifierComponent (39 bytes)
+  - hex: `00051300000044415f4b444131395f53746172506f7765720000031b0000000000000000000000`
+  - ascii: `DA_KDA19_StarPower`
+- 11: NameComponent (68 bytes)
+  - hex: `000300000000000100000000210000003031383542453931343745434443463134364234433342344331323939444533000b0000005374617220506f7765720000000000`
+  - ascii: `0185BE9147ECDCF146B4C3B4C1299DE3`, `Star Power`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTLootData <- /Script/TFTLoot
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: TFTTraitData <- /Script/TFTTrait
+- 16: PkgImport(pkg=2 -> /Set_19/Traits/KDA/Augment/StarPower/CT_KDA19_StarPower)
+- 17: /Script/Engine
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTAugment
+- 21: /Script/TFTDamage
+- 22: /Script/TFTData
+- 23: /Script/TFTLoot
+- 24: /Script/TFTTooltip
+- 25: /Script/TFTTrait
+- 26: Null
+- 27: Null
+- 28: Null
+- 29: CurveTableRowHandle <- /Script/Engine
+- 30: GameplayTag <- /Script/GameplayTags
+- 31: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: Default__TFTAugmentData <- /Script/TFTAugment
+- 33: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 38: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: PkgImport(pkg=0 -> /Set_19/Traits/KDA/Trait/DA_KDA19)
+- 45: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

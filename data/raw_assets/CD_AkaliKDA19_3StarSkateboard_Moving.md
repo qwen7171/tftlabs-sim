@@ -1,0 +1,51 @@
+# CD_AkaliKDA19_3StarSkateboard_Moving
+
+## Exports
+- 0: CD_AkaliKDA19_3StarSkateboard_Moving (59 bytes)
+  - hex: `01020403020000000005000000000100000004000000000000002a263942010000008005010100000000050400000000000000ffffffff00000000`
+  - ascii: `*&9B`
+- 1: root (38 bytes)
+  - hex: `0205030000000700000008000000060000000300000003000000040000000500000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: TFTChronoModuleFacing (44 bytes)
+  - hex: `01028206060207040103020a000000cdcccc3d010200000080050201800702010000803f0500000000000000`
+- 6: TFTChronoModuleGameplayTag (38 bytes)
+  - hex: `00021204010301000000020000000000000080050201800702010000803f0300000000000000`
+- 7: TFTChronoModuleMovement (63 bytes)
+  - hex: `030282020202030201040a0207040103010b0000000104000000000000000101000000000000000100000080050201800702010000803f0400000000000000`
+- 8: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 9: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 10: TFTFixedSpeedMovement (11 bytes)
+  - hex: `8005020000e14400000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: TFTChronoModuleFacing <- /Script/TFTChrono
+- 7: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 8: TFTChronoModuleMovement <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTFaceTargetMovement <- /Script/TFTMovement
+- 11: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 12: /Script/GameplayTags
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: /Script/TFTMovement
+- 16: GameplayTag <- /Script/GameplayTags
+- 17: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 18: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 19: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 20: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 21: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 22: Default__TFTFixedSpeedMovement <- /Script/TFTMovement

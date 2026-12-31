@@ -1,0 +1,61 @@
+# DA_LeeSin19_UnlockQuest
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (134 bytes)
+  - hex: `000300000000000100000000210000003237303243334646344433463736433145393144373941423737454441343732004d0000004465616c203c54465443757276655461626c6520726f773d22506c6179657244616d616765222f3e20706c617965722064616d616765207768696c65206669656c64696e672058617961682e0000000000`
+  - ascii: `2702C3FF4D3F76C1E91D79AB77EDA472`, `Deal <TFTCurveTable row="PlayerDamage"/> player damage while fielding Xayah.`
+- 2: TFTGameplayAbilityRef (294 bytes)
+  - hex: `0004010303000000000000000800000000000000000000000100000004000000e9ffffffe61e0a0a9854cc4a9566dd72fa71c5d207000000000000000b0000000000f5ffffffd83a5bf2cc58404b8d63e8790d0366100b000000000000000d010100000000fcffffff7fc86e547d46994ab32994347b6477920a000000000000000d010100000000f8ffffff6ef1f329ae1a1e45964177f8f5b33b180c000000000000000d00000000004000000000090005f3ffffff090000000000000000000000010000000200000000000000060000000000000000000000010000000000000005000000000000000000000003000000e61e0a0a9854cc4a9566dd72fa71c5d27fc86e547d46994ab32994347b6477926ef1f329ae1a1e45964177f8f5b33b1800000000`
+  - ascii: `nT}F`, `4{dw`, `nT}F`, `4{dw`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_LeeSin19_UnlockQuest (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (138 bytes)
+  - hex: `0005010300050000803f0005f3ffffff09000000000000000005020000000a0000001e00000000000000000100000000210000003342384136304631343436333446364446433446353239303241323333424333002d000000506c617965722044616d616765204465616c743a207b56616c75657d2f7b526571756972656456616c75657d0000000000`
+  - ascii: `3B8A60F144634F6DFC4F52902A233BC3`, `Player Damage Dealt: {Value}/{RequiredValue}`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTCharacterData <- /Script/TFTCharacter
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTTraitData <- /Script/TFTTrait
+- 11: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 12: PkgImport(pkg=0 -> /Set_19/Champions/LeeSin/CT_LeeSin19_Unlock)
+- 13: /Script/Engine
+- 14: /Script/TFTAbility
+- 15: /Script/TFTCharacter
+- 16: /Script/TFTData
+- 17: /Script/TFTQuest
+- 18: /Script/TFTTooltip
+- 19: /Script/TFTTrait
+- 20: /Script/TFTView
+- 21: Null
+- 22: CurveTableRowHandle <- /Script/Engine
+- 23: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 24: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 26: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: Default__TFTQuestData <- /Script/TFTQuest
+- 30: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 31: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 32: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

@@ -1,0 +1,72 @@
+# DA_TacticiansKitchen
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_TacticiansKitchen (135 bytes)
+  - hex: `0206050201100102010500000000000000000b00000000000000000000000003070000000000000001000000060000000000000001000000000501030000000a00000000000000080000000000000009000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (148 bytes)
+  - hex: `000300000000000100000000210000004631344538374532343444334545343438354641364441434646333134344241005b0000004761696e20612072616e646f6d20456d626c656d2e204166746572203c54465443757276655461626c6520726f773d22526f756e6473222f3e20726f756e64732c206761696e20612054616374696369616e277320436170652e0000000000`
+  - ascii: `F14E87E244D3EE4485FA6DACFF3144BA`, `Gain a random Emblem. After <TFTCurveTable row="Rounds"/> rounds, gain a Tactician's Cape.`
+- 6: TFTGameplayAbilityRef (180 bytes)
+  - hex: `0004010301000000000000000d00000000000000000000000100000002000000e8ffffffbfc6e1c43d42a84b9dbdb19feb52e73111000000000000000b0000000000f7ffffff81e1b508721a6e4b806693cd3ecea68a04000000000000000d00000000002400000000050005f1ffffff0f0000000000000003000000000000000c00000000000000000000000200000081e1b508721a6e4b806693cd3ecea68abfc6e1c43d42a84b9dbdb19feb52e73100000000`
+- 7: TagsComponent (18 bytes)
+  - hex: `000301000000050000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000010000000000000000000000000000000`
+- 9: IdentifierComponent (41 bytes)
+  - hex: `00051500000044415f54616374696369616e734b69746368656e0000030e0000000000000000000000`
+  - ascii: `DA_TacticiansKitchen`
+- 10: NameComponent (77 bytes)
+  - hex: `000300000000000100000000210000003434423641463732343239334237413643443344423342433943353731363935001400000054616374696369616e2773204b69746368656e0000000000`
+  - ascii: `44B6AF724293B7A6CD3DB3BC9C571695`, `Tactician's Kitchen`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 14: PkgImport(pkg=0 -> /Item_Shared/Augment/TacticiansKitchen/CT_TacticiansKitchen)
+- 15: Null
+- 16: /Script/Engine
+- 17: /Script/GameplayTags
+- 18: /Script/TFTAbility
+- 19: /Script/TFTAugment
+- 20: /Script/TFTDamage
+- 21: /Script/TFTData
+- 22: /Script/TFTTooltip
+- 23: CurveTableRowHandle <- /Script/Engine
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 26: Default__TFTAugmentData <- /Script/TFTAugment
+- 27: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 32: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

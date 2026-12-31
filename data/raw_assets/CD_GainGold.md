@@ -1,0 +1,61 @@
+# CD_GainGold
+
+## Exports
+- 0: CD_GainGold (56 bytes)
+  - hex: `01020403020000000005000000000100000003000000000000008486883f0100000080050101000000800502030000000000000000000000`
+- 1: root (41 bytes)
+  - hex: `0107010000008007010300000007000000010000000c00000002000000070000000600000000000000`
+- 2: FirstActive (59 bytes)
+  - hex: `0004010300030100000000050f00000001020000008007010400000009000000800701050000000800000002000000090000000800000000000000`
+- 3: FirstGold (37 bytes)
+  - hex: `0002010500030100000000050d000000010100000010000000010000000a00000000000000`
+- 4: Group (37 bytes)
+  - hex: `000201050003010000008005020e0000000100000011000000010000000b00000000000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 11: RGIChronoAudioModule (57 bytes)
+  - hex: `0202070203020602070401030003010000000005edffffff00000000008486883f0100000080050201800702010000803f0600000000000000`
+- 12: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000020000000000000000000000`
+- 13: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000020000000000000000000000`
+- 14: TFTFirstActiveGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 15: TFTNiagaraChronoModule (65 bytes)
+  - hex: `080203020f0401030003000000000000000004000000000000000000000000030102050306000000000000000180050201800702010000803f0a00000000000000`
+- 16: TFTNiagaraChronoModule (65 bytes)
+  - hex: `080203020f0401030003010000000000000005000000000000000000000000030102050306000000000000000180050201800702010000803f0b00000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoTagCondition <- /Script/TFTChrono
+- 9: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: /Script/GameplayTags
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: Null
+- 16: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 17: GameplayTag <- /Script/GameplayTags
+- 18: PkgImport(pkg=0 -> /Set_Shared/Loot/Audio/A_sfx_Loot_GainGold_Cue)
+- 19: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 20: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 21: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

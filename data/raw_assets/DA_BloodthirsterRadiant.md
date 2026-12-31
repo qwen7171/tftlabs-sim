@@ -1,0 +1,107 @@
+# DA_BloodthirsterRadiant
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: Set19Applied_BloodthirsterRadiant_ItemEffectsComponent_TargetRule_0 (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (401 bytes)
+  - hex: `00030000000000010000000021000000364431304445374434333341394331303631353946303837443435313432323000580100004f6e63652070657220636f6d626174206174203c54465443757276655461626c6520726f773d225468726573686f6c644d61784865616c7468526174696f2220666f726d61743d2270657263656e74222f3e204865616c74682c206761696e2061203c54465443757276655461626c6520726f773d22536869656c644d61784865616c7468526174696f2220666f726d61743d2270657263656e7422207374796c653d22636f6c6f7252616469616e74222f3e206d6178204865616c746820536869656c642e204166746572207468697320656666656374207472696767657273206761696e203c54465443757276655461626c6520726f773d224164646974696f6e616c4f6d6e6976616d702220666f726d61743d2270657263656e7422207374796c653d22636f6c6f7252616469616e74222f3e204f6d6e6976616d7020666f72207468652072657374206f6620636f6d6261742e0000000000`
+  - ascii: `6D10DE7D433A9C106159F087D4514220`, `Once per combat at <TFTCurveTable row="ThresholdMaxHealthRatio" format="percent"/> Health, gain a <TFTCurveTable row="ShieldMaxHealthRatio" format="percent" style="colorRadiant"/> max Health Shield. After this effect triggers gain <TFTCurveTable row="AdditionalOmnivamp" format="percent" style="colorRadiant"/> Omnivamp for the rest of combat.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (250 bytes)
+  - hex: `0004010301000000000000000700000000000000000000000100000003000000d9ffffffe5848cc4a69b2d42b2b067bb91f675740d000000000000000b0000000000faffffff5f7ee93e0ce4c149a7c2127b7539c7720e000000000000000f0000000000feffffff97f0b62e7687d747893db184ddedb3d005000000000000000f00000000003800000000070005e9ffffff10000000000000000300000000000000090000000000000000000000020000000000000008000000000000000000000003000000e5848cc4a69b2d42b2b067bb91f675745f7ee93e0ce4c149a7c2127b7539c77297f0b62e7687d747893db184ddedb3d000000000`
+  - ascii: `ut_~`
+- 8: IconComponent (26 bytes)
+  - hex: `000304000000000000000f000000000000000000000000000000`
+- 9: IdentifierComponent (44 bytes)
+  - hex: `00051800000044415f426c6f6f64746869727374657252616469616e740000030a0000000000000000000000`
+  - ascii: `DA_BloodthirsterRadiant`
+- 10: DA_BloodthirsterRadiant (96 bytes)
+  - hex: `0202071a01020105020000000c000000000000000b0000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (357 bytes)
+  - hex: `000300000000000100000000210000004631463934353246343834413839323044334635353038413141334246353932002c0100003c54465443757276655461626c6520726f773d22426173654144222069636f6e3d2269636f6e2e41442220747970653d22737461742220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d22426173654150222069636f6e3d2269636f6e2e41502220747970653d22737461742220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d22426173654d61676963526573697374222069636f6e3d2269636f6e2e4d522220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22426173654f6d6e6976616d70222069636f6e3d2269636f6e2e4f6d6e6976616d702220747970653d22737461742220666f726d61743d2270657263656e74222f3e0000000000`
+  - ascii: `F1F9452F484A8920D3F5508A1A3BF592`, `<TFTCurveTable row="BaseAD" icon="icon.AD" type="stat" format="percent"/> <TFTCurveTable row="BaseAP" icon="icon.AP" type="stat" format="percent"/> <TFTCurveTable row="BaseMagicResist" icon="icon.MR" type="stat"/> <TFTCurveTable row="BaseOmnivamp" icon="icon.Omnivamp" type="stat" format="percent"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (79 bytes)
+  - hex: `000300000000000100000000210000004336323438464534343639384539313731313844413741373338363646343332001600000052616469616e7420426c6f6f6474686972737465720000000000`
+  - ascii: `C6248FE44698E917118DA7A73866F432`, `Radiant Bloodthirster`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000006000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Bloodthirster/Radiant/AppliedOverrideAssets/GE_BloodthirsterRadiant_Stats)
+- 1: GameplayEffect <- /Script/GameplayAbilities
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayEffect <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTDragDataComponent <- /Script/TFTDrag
+- 14: TFTItemData <- /Script/TFTItem
+- 15: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 16: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 17: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 18: TFTShopDataComponent <- /Script/TFTShop
+- 19: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=1 -> /Item_Shared/Item/Bloodthirster/Radiant/AppliedOverrideAssets/CT_BloodthirsterRadiant)
+- 23: PkgImport(pkg=0 -> /Item_Shared/Item/Bloodthirster/Radiant/AppliedOverrideAssets/GE_BloodthirsterRadiant_Stats)
+- 24: Null
+- 25: Null
+- 26: /Script/Engine
+- 27: /Script/GameplayAbilities
+- 28: /Script/GameplayTags
+- 29: /Script/TFTAbility
+- 30: /Script/TFTDamage
+- 31: /Script/TFTData
+- 32: /Script/TFTDrag
+- 33: /Script/TFTItem
+- 34: /Script/TFTShop
+- 35: /Script/TFTTarget
+- 36: /Script/TFTTooltip
+- 37: /Script/TFTView
+- 38: CurveTableRowHandle <- /Script/Engine
+- 39: GameplayTag <- /Script/GameplayTags
+- 40: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 42: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 48: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTItemData <- /Script/TFTItem
+- 51: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

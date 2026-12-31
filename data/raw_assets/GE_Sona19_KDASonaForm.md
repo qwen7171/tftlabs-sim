@@ -1,0 +1,96 @@
+# GE_Sona19_KDASonaForm
+
+## Exports
+- 0: AssetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000040000000000000001000000040000000000000000000000`
+- 1: GE_Sona19_KDASonaForm_C (104 bytes)
+  - hex: `140100000000edffffff000000000000000000000000000000000000000000008400f3ffffff0100000000000000000000000000000000000000030000000000000001000000040000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 2: GA_Sona19_SwapForm_C (24 bytes)
+  - hex: `01020103c3ffffff01000000020000000000000000000000`
+- 3: Default__GE_Sona19_KDASonaForm_C (99 bytes)
+  - hex: `000213040702070301000501000000040000000000000001000000040000000000000000050100000004000000000000000100000004000000000000000703f6ffffff0600000006000000080000000100000005000000070000000900000000000000`
+- 4: RemoveOtherGameplayEffectComponent (450 bytes)
+  - hex: `000304000000801140000000000300000000000000800b0100000000000000000000000000000000800b0100000000000000000000000000000000800b0100000000000000000000000000000000800b0100000000000000000000000000000000800704000000000000000000000000f8ffffff801140000000000300000000000000800b0100000000000000000000000000000000800b0100000000000000000000000000000000800b0100000000000000000000000000000000800b0100000000000000000000000000000000800704000000000000000000000000f7ffffff801140000000000300000000000000800b0100000000000000000000000000000000800b0100000000000000000000000000000000800b0100000000000000000000000000000000800b0100000000000000000000000000000000800704000000000000000000000000f5ffffff801140000000000300000000000000800b0100000000000000000000000000000000800b0100000000000000000000000000000000800b0100000000000000000000000000000000800b0100000000000000000000000000000000800704000000000000000000000000f6ffffff00000000`
+- 5: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000040000000000000001000000040000000000000000000000`
+- 6: TFTAbilitiesEffectComponent (33 bytes)
+  - hex: `000301000000800b140300000000070000803f800503800301ffffffff00000000`
+- 7: TFTChronoEffectComponent (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 8: TFTCloneWhenActorClonedEffectComponent (6 bytes)
+  - hex: `000100000000`
+
+## Imports
+- 0: Default__AssetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 1: PkgImport(pkg=2 -> /Set_19/Champions/Sona/Trait/HeartsteelFeature/GE_Sona19_HeartsteelSonaForm)
+- 2: PkgImport(pkg=3 -> /Set_19/Champions/Sona/Trait/IonicSparkFeature/GE_Sona19_IonicSparkSonaForm)
+- 3: PkgImport(pkg=5 -> /Set_19/Champions/Sona/Trait/PentakillFeature/GE_Sona19_PentakillSonaForm)
+- 4: PkgImport(pkg=6 -> /Set_19/Champions/Sona/Trait/TrueDamageFeature/GE_Sona19_TrueDamageSonaForm)
+- 5: Default__BlueprintGeneratedClass <- /Script/Engine
+- 6: PkgImport(pkg=0 -> /Set_19/Champions/Sona/Trait/GA_Sona19_SwapForm)
+- 7: PkgImport(pkg=2 -> /Set_19/Champions/Sona/Trait/HeartsteelFeature/GE_Sona19_HeartsteelSonaForm)
+- 8: PkgImport(pkg=3 -> /Set_19/Champions/Sona/Trait/IonicSparkFeature/GE_Sona19_IonicSparkSonaForm)
+- 9: PkgImport(pkg=5 -> /Set_19/Champions/Sona/Trait/PentakillFeature/GE_Sona19_PentakillSonaForm)
+- 10: PkgImport(pkg=6 -> /Set_19/Champions/Sona/Trait/TrueDamageFeature/GE_Sona19_TrueDamageSonaForm)
+- 11: PkgImport(pkg=1 -> /Set_19/Champions/Sona/Trait/KDAFeature/CD_Sona19_KDASonaForm)
+- 12: Object <- /Script/CoreUObject
+- 13: BlueprintGeneratedClass <- /Script/Engine
+- 14: AssetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 15: RemoveOtherGameplayEffectComponent <- /Script/GameplayAbilities
+- 16: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 17: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 18: TFTGameplayEffect <- /Script/TFTAbility
+- 19: TFTCloneWhenActorClonedEffectComponent <- /Script/TFTArmy
+- 20: TFTChronoEffectComponent <- /Script/TFTChrono
+- 21: PkgImport(pkg=0 -> /Set_19/Champions/Sona/Trait/GA_Sona19_SwapForm)
+- 22: PkgImport(pkg=2 -> /Set_19/Champions/Sona/Trait/HeartsteelFeature/GE_Sona19_HeartsteelSonaForm)
+- 23: PkgImport(pkg=3 -> /Set_19/Champions/Sona/Trait/IonicSparkFeature/GE_Sona19_IonicSparkSonaForm)
+- 24: PkgImport(pkg=5 -> /Set_19/Champions/Sona/Trait/PentakillFeature/GE_Sona19_PentakillSonaForm)
+- 25: PkgImport(pkg=6 -> /Set_19/Champions/Sona/Trait/TrueDamageFeature/GE_Sona19_TrueDamageSonaForm)
+- 26: PkgImport(pkg=2 -> /Set_19/Champions/Sona/Trait/HeartsteelFeature/GE_Sona19_HeartsteelSonaForm)
+- 27: PkgImport(pkg=3 -> /Set_19/Champions/Sona/Trait/IonicSparkFeature/GE_Sona19_IonicSparkSonaForm)
+- 28: PkgImport(pkg=5 -> /Set_19/Champions/Sona/Trait/PentakillFeature/GE_Sona19_PentakillSonaForm)
+- 29: PkgImport(pkg=6 -> /Set_19/Champions/Sona/Trait/TrueDamageFeature/GE_Sona19_TrueDamageSonaForm)
+- 30: /Script/CoreUObject
+- 31: /Script/Engine
+- 32: /Script/GameplayAbilities
+- 33: /Script/GameplayTags
+- 34: /Script/TFTAbility
+- 35: /Script/TFTArmy
+- 36: /Script/TFTChrono
+- 37: Null
+- 38: Null
+- 39: Null
+- 40: Null
+- 41: Null
+- 42: Null
+- 43: Null
+- 44: Default__RemoveOtherGameplayEffectComponent <- /Script/GameplayAbilities
+- 45: PkgImport(pkg=2 -> /Set_19/Champions/Sona/Trait/HeartsteelFeature/GE_Sona19_HeartsteelSonaForm)
+- 46: PkgImport(pkg=3 -> /Set_19/Champions/Sona/Trait/IonicSparkFeature/GE_Sona19_IonicSparkSonaForm)
+- 47: PkgImport(pkg=5 -> /Set_19/Champions/Sona/Trait/PentakillFeature/GE_Sona19_PentakillSonaForm)
+- 48: PkgImport(pkg=6 -> /Set_19/Champions/Sona/Trait/TrueDamageFeature/GE_Sona19_TrueDamageSonaForm)
+- 49: GameplayTag <- /Script/GameplayTags
+- 50: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 51: PkgImport(pkg=2 -> /Set_19/Champions/Sona/Trait/HeartsteelFeature/GE_Sona19_HeartsteelSonaForm)
+- 52: PkgImport(pkg=3 -> /Set_19/Champions/Sona/Trait/IonicSparkFeature/GE_Sona19_IonicSparkSonaForm)
+- 53: PkgImport(pkg=5 -> /Set_19/Champions/Sona/Trait/PentakillFeature/GE_Sona19_PentakillSonaForm)
+- 54: PkgImport(pkg=6 -> /Set_19/Champions/Sona/Trait/TrueDamageFeature/GE_Sona19_TrueDamageSonaForm)
+- 55: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 56: PkgImport(pkg=2 -> /Set_19/Champions/Sona/Trait/HeartsteelFeature/GE_Sona19_HeartsteelSonaForm)
+- 57: PkgImport(pkg=3 -> /Set_19/Champions/Sona/Trait/IonicSparkFeature/GE_Sona19_IonicSparkSonaForm)
+- 58: PkgImport(pkg=5 -> /Set_19/Champions/Sona/Trait/PentakillFeature/GE_Sona19_PentakillSonaForm)
+- 59: PkgImport(pkg=6 -> /Set_19/Champions/Sona/Trait/TrueDamageFeature/GE_Sona19_TrueDamageSonaForm)
+- 60: PkgImport(pkg=4 -> /Set_19/Champions/Sona/Champion/DA_Sona19_KDA)
+- 61: Default__TFTChronoEffectComponent <- /Script/TFTChrono
+- 62: PkgImport(pkg=2 -> /Set_19/Champions/Sona/Trait/HeartsteelFeature/GE_Sona19_HeartsteelSonaForm)
+- 63: PkgImport(pkg=3 -> /Set_19/Champions/Sona/Trait/IonicSparkFeature/GE_Sona19_IonicSparkSonaForm)
+- 64: PkgImport(pkg=5 -> /Set_19/Champions/Sona/Trait/PentakillFeature/GE_Sona19_PentakillSonaForm)
+- 65: PkgImport(pkg=6 -> /Set_19/Champions/Sona/Trait/TrueDamageFeature/GE_Sona19_TrueDamageSonaForm)
+- 66: Default__TFTCloneWhenActorClonedEffectComponent <- /Script/TFTArmy
+- 67: PkgImport(pkg=2 -> /Set_19/Champions/Sona/Trait/HeartsteelFeature/GE_Sona19_HeartsteelSonaForm)
+- 68: PkgImport(pkg=3 -> /Set_19/Champions/Sona/Trait/IonicSparkFeature/GE_Sona19_IonicSparkSonaForm)
+- 69: PkgImport(pkg=5 -> /Set_19/Champions/Sona/Trait/PentakillFeature/GE_Sona19_PentakillSonaForm)
+- 70: PkgImport(pkg=6 -> /Set_19/Champions/Sona/Trait/TrueDamageFeature/GE_Sona19_TrueDamageSonaForm)
+- 71: Default__TFTGameplayEffect <- /Script/TFTAbility

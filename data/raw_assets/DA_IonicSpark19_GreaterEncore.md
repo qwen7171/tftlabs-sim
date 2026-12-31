@@ -1,0 +1,102 @@
+# DA_IonicSpark19_GreaterEncore
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (184 bytes)
+  - hex: `000300000000000100000000210000004138333931324536344337364536303531414439434341303330303542393442007f000000557365206f6e20616e20496f6e696320537061726b206368616d70696f6e20746f20637265617465206120312d7374617220636f7079206f6e20796f75722062656e63682e0d0a0d0a3c72756c65733e436f6e73756d61626c653a2054686973206974656d2064697361707065617273207768656e20757365642e3c2f3e0000000000`
+  - ascii: `A83912E64C76E6051AD9CCA03005B94B`, `Use on an Ionic Spark champion to create a 1-star copy on your bench.`, `<rules>Consumable: This item disappears when used.</>`
+- 5: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 6: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003000000000000000009000000000000000000000000000000`
+- 7: IconComponent (26 bytes)
+  - hex: `000302000000000000000c000000000000000000000000000000`
+- 8: IdentifierComponent (50 bytes)
+  - hex: `00051e00000044415f496f6e6963537061726b31395f47726561746572456e636f72650000030a0000000000000000000000`
+  - ascii: `DA_IonicSpark19_GreaterEncore`
+- 9: DA_IonicSpark19_GreaterEncore (140 bytes)
+  - hex: `02048402011a0102010501010000000b0000000000000001000000000902000000100000000f0000000200030d0000000000000001000000000000000300000000000000000000000500000011000000090000000e000000080000001200000006000000140000000d00000002000000040000000b0000000c00000013000000010000000300000000000000`
+- 10: ItemEffectsComponent (6 bytes)
+  - hex: `030100000000`
+- 11: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (64 bytes)
+  - hex: `0003000000000001000000002100000046334441453943443438434441344133414241423434393331423945454542390007000000456e636f72650000000000`
+  - ascii: `F3DAE9CD48CDA4A3ABAB44931B9EEEB9`, `Encore`
+- 14: TFTRemoveIfNotHasTraitTargetRule (10 bytes)
+  - hex: `0003cbffffff00000000`
+- 15: TFTRemoveIfNotInShopTiers (50 bytes)
+  - hex: `0003050000000600000000000000080000000000000007000000000000000500000000000000040000000000000000000000`
+- 16: RichTextCurveTableComponent (6 bytes)
+  - hex: `030100000000`
+- 17: ShopComponent (127 bytes)
+  - hex: `0003000000000001000000002100000046323332414437443437364232433031344631313144383041433146413945310046000000557365206f6e20616e20496f6e696320537061726b206368616d70696f6e20746f20637265617465206120312d7374617220636f7079206f6e20796f75722062656e63682e0000000000`
+  - ascii: `F232AD7D476B2C014F111D80AC1FA9E1`, `Use on an Ionic Spark champion to create a 1-star copy on your bench.`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 5: TFTCommentDataComponent <- /Script/TFTData
+- 6: TFTDescriptionDataComponent <- /Script/TFTData
+- 7: TFTIconDataComponent <- /Script/TFTData
+- 8: TFTIdentifierDataComponent <- /Script/TFTData
+- 9: TFTNameDataComponent <- /Script/TFTData
+- 10: TFTDragDataComponent <- /Script/TFTDrag
+- 11: TFTItemData <- /Script/TFTItem
+- 12: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 13: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 14: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 15: TFTShopDataComponent <- /Script/TFTShop
+- 16: TFTRemoveIfNotHasTraitTargetRule <- /Script/TFTTarget
+- 17: TFTRemoveIfNotInShopTiers <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: /Script/GameplayTags
+- 21: /Script/TFTAbility
+- 22: /Script/TFTDamage
+- 23: /Script/TFTData
+- 24: /Script/TFTDrag
+- 25: /Script/TFTItem
+- 26: /Script/TFTShop
+- 27: /Script/TFTTarget
+- 28: /Script/TFTTooltip
+- 29: /Script/TFTView
+- 30: Null
+- 31: GameplayTag <- /Script/GameplayTags
+- 32: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 33: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 39: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTItemData <- /Script/TFTItem
+- 42: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: Default__TFTRemoveIfNotHasTraitTargetRule <- /Script/TFTTarget
+- 47: Default__TFTRemoveIfNotInShopTiers <- /Script/TFTTarget
+- 48: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: PkgImport(pkg=0 -> /Set_19/Traits/IonicSpark/Trait/DA_IonicSpark19)

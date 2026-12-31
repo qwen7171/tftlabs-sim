@@ -1,0 +1,17 @@
+# DT_ExpectedUnexpectednessJackpotRewardStage3
+
+## Exports
+- 0: DT_ExpectedUnexpectednessJackpotRewardStage3 (49 bytes)
+  - hex: `030301000000800d1200000000000000000100000000000000000000000200000001000000010000000200000000000000`
+- 1: TFTItemTagDataTableFilter (102 bytes)
+  - hex: `00050100000005000000000000000a0000000200000000000000030000000000000006000000000000000700000000000000080000000000000009000000000000000a000000000000000b000000000000000c00000000000000040000000000000000000000`
+
+## Imports
+- 0: TFTDataTable <- /Script/TFTData
+- 1: TFTItemTagDataTableFilter <- /Script/TFTItem
+- 2: /Script/GameplayTags
+- 3: /Script/TFTData
+- 4: /Script/TFTItem
+- 5: GameplayTag <- /Script/GameplayTags
+- 6: Default__TFTDataTable <- /Script/TFTData
+- 7: Default__TFTItemTagDataTableFilter <- /Script/TFTItem

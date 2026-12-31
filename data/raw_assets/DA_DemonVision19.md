@@ -1,0 +1,152 @@
+# DA_DemonVision19
+
+## Exports
+- 0: AbilityComponent (73 bytes)
+  - hex: `00020303000300000000010000000007090000004c6576656c4d617800010000000f00000000000000f7fffffff7ffffff00002041030000000a000000080000000900000000000000`
+  - ascii: `LevelMax`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 3: CalculationDataComponent (26 bytes)
+  - hex: `0103050000000000000009000000000000000000000000000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000302000000000000000b000000000000000000000000000000`
+- 8: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010306000000000000000d00000000000000000000000100000001000000fcffffff04f1568b1f0e034ab32124f6c48572cd07000000000000000d000000000016000000000304000000000000000800000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 9: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000303000000000000000c000000000000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003010000000000000011000000000000000000000000000000`
+- 11: IdentifierComponent (37 bytes)
+  - hex: `00051100000044415f44656d6f6e566973696f6e31390000030e0000000000000000000000`
+  - ascii: `DA_DemonVision19`
+- 12: MusicGenreComponent (26 bytes)
+  - hex: `000300000000000000000a000000000000000000000000000000`
+- 13: NameComponent (62 bytes)
+  - hex: `0003000000000001000000002100000038423934333541313431424236454542393937464535414345353535453446380005000000526f636b0000000000`
+  - ascii: `8B9435A141BB6EEB997FE5ACE555E4F8`, `Rock`
+- 14: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 15: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 16: TFTRemoveIfNotSpecifiedChampionTargetRule (10 bytes)
+  - hex: `0003c5ffffff00000000`
+- 17: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003050000000000000009000000000000000000000000000000`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 20: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 21: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 22: DA_DemonVision19 (106 bytes)
+  - hex: `0026030201050100000012000000000000000c0000000e0000000b00000007000000180000001c0000001b00000012000000040000001e0000001d0000001900000014000000150000001a00000016000000060000000d00000013000000010000000500000000000000`
+- 23: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 24: EffectDataComponent (52 bytes)
+  - hex: `00030100000000038011c803000000020000000f00000011000000fdffffff000000008007018005038003010300000000000000`
+- 25: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 26: PostTierDescriptionComponent (148 bytes)
+  - hex: `000300000000000100000000210000003735314431434330343732304344423937434435374142324438333045443742005b0000003c72756c65733e54686520496e6665726e616c2049646f6c2067726f7773207374726f6e676572206261736564206f6e207468652073746172206c6576656c206f6620796f757220526f636b206368616d70696f6e732e3c2f3e0000000000`
+  - ascii: `751D1CC04720CDB97CD57AB2D830ED7B`, `<rules>The Infernal Idol grows stronger based on the star level of your Rock champions.</>`
+- 27: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 28: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 29: TiersComponent (920 bytes)
+  - hex: `0003040000008017e00001100000000000000010000000000000000000000000000000000100000000210000003434443534413043343242334639333636433336363641424530423239384443001f0000002833292053756d6d6f6e2074686520496e6665726e616c2049646f6c2e200000000000ff00000000000000000000000003000000e8030000000000008017e000021000000000000000100000000000000000000000000000000001000000002100000045334435304536423437303735444546423538374536393539413045413746320062000000283429204865206865616c7320666f72203c54465443757276655461626c6520666f726d61743d22702220726f773d224865616c50657263656e74222f3e206f662064616d616765206465616c7420627920526f636b206368616d70696f6e732e0000000000ff000000000000000000000000040000002c010000010000008011c8020000000300000010000000ffffffff00000000800701800503800301030000008017e000021000000000000000100000000000000000000000000000000001000000002100000045453346414343463430343332393130393335373935423136383335423741330040000000283529204f6e20636173742c2068652066697265732061206d61737369766520626c617374207468726f75676820746865206d6f737420656e656d696573210000000000ff000000000000000000000000050000002c010000000000008017e000041000000000000000100000000000000000000000000000000001000000002100000042374632354244353446413838313730434636303434413531443545374234300005010000283729204576657279203c54465443757276655461626c6520726f773d2244616d6167655265706561744475726174696f6e222f3e207365636f6e6473206865206c697665732c203c54465443757276655461626c6520726f773d2244616d6167655265706561744e756d54617267657473222f3e20626f6c747320626c617374206e656172627920656e656d6965732c20726570656174696e67203c54465443757276655461626c6520666f726d61743d22702220726f773d2244616d61676552657065617450657263656e74222f3e206f662064616d616765206465616c7420627920526f636b206368616d70696f6e73206173206d616769632064616d6167652e0000000000ff000000000000000000000000070000002c0100000000000000000000`
+  - ascii: `44D54A0C42B3F9366C3666ABE0B298DC`, `(3) Summon the Infernal Idol. `, `E3D50E6B47075DEFB587E6959A0EA7F2`, `(4) He heals for <TFTCurveTable format="p" row="HealPercent"/> of damage dealt by Rock champions.`, `EE3FACCF40432910935795B16835B7A3`, `(5) On cast, he fires a massive blast through the most enemies!`, `B7F25BD54FA88170CF6044A51D5E7B40`, `(7) Every <TFTCurveTable row="DamageRepeatDuration"/> seconds he lives, <TFTCurveTable row="DamageRepeatNumTargets"/> bolts blast nearby enemies, repeating <TFTCurveTable format="p" row="DamageRepeatPercent"/> of damage dealt by Rock champions as magic damage.`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Set_19/Traits/DemonVision/Trait/Effects/GE_Demonvison19_GrantHealingEffect)
+- 1: PkgImport(pkg=1 -> /Set_19/Traits/DemonVision/Trait/Summon/Abilities/TraitAbilities/GA_Demonvision19_TraitUnitsHealSummon)
+- 2: PkgImport(pkg=3 -> /Set_19/Traits/DemonVision/Trait/Summon/Effects/GE_Demonvision19_InfernalIdol_StarLevel)
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTLevelAttributes <- /Script/TFTActor
+- 9: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 10: TFTCommentDataComponent <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 16: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 17: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 18: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 19: TFTRemoveIfNotSpecifiedChampionTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 22: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 23: TFTTraitData <- /Script/TFTTrait
+- 24: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 25: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 26: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 27: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 28: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 29: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 30: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 31: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 32: PkgImport(pkg=2 -> /Set_19/Traits/DemonVision/Trait/Effects/GE_Demonvison19_GrantHealingEffect)
+- 33: PkgImport(pkg=3 -> /Set_19/Traits/DemonVision/Trait/Summon/Effects/GE_Demonvision19_InfernalIdol_StarLevel)
+- 34: PkgImport(pkg=2 -> /Set_19/Traits/DemonVision/Trait/Effects/GE_Demonvison19_GrantHealingEffect)
+- 35: /Script/GameplayAbilities
+- 36: /Script/GameplayTags
+- 37: /Script/RGIChronoRuntime
+- 38: /Script/TFTAbility
+- 39: /Script/TFTActor
+- 40: /Script/TFTDamage
+- 41: /Script/TFTData
+- 42: /Script/TFTMusic
+- 43: /Script/TFTTarget
+- 44: /Script/TFTTooltip
+- 45: /Script/TFTTrait
+- 46: /Script/TFTView
+- 47: Null
+- 48: Null
+- 49: Null
+- 50: Null
+- 51: GameplayAttribute <- /Script/GameplayAbilities
+- 52: GameplayTag <- /Script/GameplayTags
+- 53: PkgImport(pkg=2 -> /Set_19/Traits/DemonVision/Trait/Effects/GE_Demonvison19_GrantHealingEffect)
+- 54: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 56: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 57: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 58: PkgImport(pkg=0 -> /Set_19/Traits/DemonVision/Trait/Summon/DA_Demonvision19_InfernalIdol)
+- 59: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 63: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 68: Default__TFTRemoveIfNotSpecifiedChampionTargetRule <- /Script/TFTTarget
+- 69: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 73: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: Default__TFTTraitData <- /Script/TFTTrait
+- 75: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 76: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 77: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 78: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 79: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 80: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 81: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

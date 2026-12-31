@@ -1,0 +1,96 @@
+# DA_FlowingTears
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000080000000900000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: DA_FlowingTears (338 bytes)
+  - hex: `010a040201100102010500000000000100000000210000004438464332344631344636453835394642343734313942414343393343373636005d0000003c52756c65733e4d616e61205370656e743a3c2f3e203c544654417474726962757465207374796c653d2272756c6573222061747472696275746549643d225446544175676d656e74417474726962757465732e537461636b222f3e00000000000000000014000000000000000000000000030800000000000000010000000700000000000000010000008011c8020000000200000010000000feffffff0000000000070000803f80050380030103000000010000000005010500000009000000000000000a000000000000000d000000000000000b000000000000000c000000000000000c0000000d0000000b0000000f000000040000000a00000006000000070000000e000000010000000500000000000000`
+  - ascii: `D8FC24F14F6E859FB47419BACC93C766`, `<Rules>Mana Spent:</> <TFTAttribute style="rules" attributeId="TFTAugmentAttributes.Stack"/>`
+- 3: CalcComponent (26 bytes)
+  - hex: `0103000000000000000014000000000000000000000000000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (219 bytes)
+  - hex: `00030000000000010000000021000000333741353336303334433738374231343542393630323841304638343435364500a20000004761696e20612054656172204f662054686520476f64646573732e20416674657220796f7572206368616d70696f6e73207370656e64203c54465443757276655461626c6520726f773d22436f6d706c6574696f6e4d616e615265717569726564222f3e204d616e612c206761696e203c54465443757276655461626c6520726f773d22436f6d706c6574696f6e4e756d52657761726473222f3e206d6f72652e0000000000`
+  - ascii: `37A536034C787B145B96028A0F84456E`, `Gain a Tear Of The Goddess. After your champions spend <TFTCurveTable row="CompletionManaRequired"/> Mana, gain <TFTCurveTable row="CompletionNumRewards"/> more.`
+- 7: TFTGameplayAbilityRef (190 bytes)
+  - hex: `000501000000000000001800000000000000000000000100000003000000dbffffff4de91655c1feac4898af75224b97344b10000000000000000b0000000000dbffffff18e2b4bbed7ad0498ce3f234d58fd80c12000000000000000b0000000000f4ffffff08e3cfff79e8da4fa7a0ba182600c82513000000000000000d00000000003200000000070005ecffffff0f000000000000000005ecffffff1100000000000000030000000000000016000000000000000000000000000000`
+- 8: TFTGameplayAbilityRef (325 bytes)
+  - hex: `0004010305000000000000001900000000000000000000000100000005000000f4ffffff6b59d0aeda9d2d46bccf5eda722be37e17000000000000000d010100000000efffffffeb518e1659cd25418cb19899d59922971b000000000000000d0000000000dbffffff436325fd3c0f4147991f0dd9365f8ac21d000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41e00000000000000010000000000c9ffffff3624ad98a7ac8d449573279b84e34cef20000000000000000a00000000003e000000000b01000000030000000000000016000000000000000000000004000000000000001500000000000000000000000005ecffffff1c000000000000000101030000006b59d0aeda9d2d46bccf5eda722be37e061a20d81192754881d2536a4cf534a4436325fd3c0f4147991f0dd9365f8ac200000000`
+- 9: TagsComponent (26 bytes)
+  - hex: `0003020000000e00000000000000060000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `000302000000000000001f000000000000000000000000000000`
+- 11: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f466c6f77696e6754656172730000031a0000000000000000000000`
+  - ascii: `DA_FlowingTears`
+- 12: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000003834413331324237344338313434323632464542304639383734364536393038000e000000466c6f77696e672054656172730000000000`
+  - ascii: `84A312B74C8144262FEB0F98746E6908`, `Flowing Tears`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 15: TR_Remove_IfNotGameplayChampion_C (6 bytes)
+  - hex: `010100000000`
+
+## Imports
+- 0: PkgImport(pkg=4 -> /Item_Shared/Augment/FlowingTears/GA_FlowingTears_Unit)
+- 1: PkgImport(pkg=2 -> /Item_Shared/Augment/FlowingTears/GE_FlowingTears)
+- 2: PkgImport(pkg=3 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_IfNotGameplayChampion)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTAugmentData <- /Script/TFTAugment
+- 9: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 10: TFTCommentDataComponent <- /Script/TFTData
+- 11: TFTData <- /Script/TFTData
+- 12: TFTDescriptionDataComponent <- /Script/TFTData
+- 13: TFTIconDataComponent <- /Script/TFTData
+- 14: TFTIdentifierDataComponent <- /Script/TFTData
+- 15: TFTNameDataComponent <- /Script/TFTData
+- 16: TFTLootData <- /Script/TFTLoot
+- 17: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: PkgImport(pkg=0 -> /Item_Shared/Augment/FlowingTears/CT_FlowingTears)
+- 20: PkgImport(pkg=2 -> /Item_Shared/Augment/FlowingTears/GE_FlowingTears)
+- 21: PkgImport(pkg=2 -> /Item_Shared/Augment/FlowingTears/GE_FlowingTears)
+- 22: Null
+- 23: Null
+- 24: Null
+- 25: /Script/Engine
+- 26: /Script/GameplayTags
+- 27: /Script/TFTAbility
+- 28: /Script/TFTAugment
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTLoot
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: Null
+- 35: Null
+- 36: CurveTableRowHandle <- /Script/Engine
+- 37: GameplayTag <- /Script/GameplayTags
+- 38: PkgImport(pkg=2 -> /Item_Shared/Augment/FlowingTears/GE_FlowingTears)
+- 39: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 41: Default__TFTAugmentData <- /Script/TFTAugment
+- 42: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 47: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 52: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 53: PkgImport(pkg=3 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_IfNotGameplayChampion)
+- 54: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

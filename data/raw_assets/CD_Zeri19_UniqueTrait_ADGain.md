@@ -1,0 +1,55 @@
+# CD_Zeri19_UniqueTrait_ADGain
+
+## Exports
+- 0: CD_Zeri19_UniqueTrait_ADGain (56 bytes)
+  - hex: `0102040302000000000500000000010000000400000000000000a9346b3f0100000080050101000000800502040000000000000000000000`
+- 1: root (70 bytes)
+  - hex: `0205070000000b0000000c0000000d0000000e0000000f000000100000000a000000070000000400000005000000060000000700000008000000030000000900000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 9: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005f1ffffff00000000a9346b3f0600000080050201800702010000803f0900000000000000`
+- 10: TFTChronoModuleMaterialParam (44 bytes)
+  - hex: `020205021804010300000000000000000000803f80070201d134943c800702015c3b173f0400000000000000`
+- 11: TFTChronoModuleMaterialParam (50 bytes)
+  - hex: `0202050210020704010301000000000000000000803f0100000080070201d134943c800702015c3b173f0500000000000000`
+- 12: TFTChronoModuleMaterialParam (60 bytes)
+  - hex: `02020502050409020704010306000000000000000000803fcdcccc3d000000400200000080070201d134943c800702015c3b173f0600000000000000`
+- 13: TFTChronoModuleMaterialParam (63 bytes)
+  - hex: `010408020d02070401030107000000000000005055313f4ed3233f00000000e19bde3e0300000080070201d134943c800702015c3b173f0700000000000000`
+  - ascii: `PU1?N`
+- 14: TFTChronoModuleMaterialParam (63 bytes)
+  - hex: `010408020d02070401030108000000000000007618773f6399363fe7551d3c7190103e0400000080070201d134943c800702015c3b173f0800000000000000`
+- 15: TFTNiagaraChronoModule (74 bytes)
+  - hex: `05020202030207020704010301000302000000000000000500000000000000000000000003010205030300000000000000010500000080050201800702010000803f0300000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 8: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 9: /Script/RGIChronoAudioRuntime
+- 10: /Script/RGIChronoRuntime
+- 11: /Script/TFTChrono
+- 12: Null
+- 13: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 14: PkgImport(pkg=0 -> /Set_19/Champions/Zeri/Chronos/Audio/A_sfx_Zeri19_Spell_BatADGain_Cue)
+- 15: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 16: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

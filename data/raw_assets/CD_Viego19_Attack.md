@@ -1,0 +1,53 @@
+# CD_Viego19_Attack
+
+## Exports
+- 0: CD_Viego19_Attack (59 bytes)
+  - hex: `01020403020000000005000000000100000004000000000000009a993940010000008005010100000000050400000000000000ffffffff00000000`
+- 1: root (41 bytes)
+  - hex: `0107010000008007010300000009000000010000000a00000002000000090000000800000000000000`
+- 2: AttackGroup (44 bytes)
+  - hex: `0004010300030100000000050d00000001010000008007010400000005000000010000000500000000000000`
+- 3: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000050e00000001020000000c0000000b00000002000000060000000700000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 9: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005efffffff000000004ac5104001000000800502018007020105af473f0800000000000000`
+- 10: TFTChronoModuleAnimation (102 bytes)
+  - hex: `01020202020203021a02030203040103dedd1d4001000301000000000000000300000000000000000000000200000080070405000000000000009a99993e8007040600000000000000cdcc4c3f010000000180050201800702010000803f0700000000000000`
+- 11: TFTChronoModuleAnimation (96 bytes)
+  - hex: `01020202020203021e0203040103cdcc2c4001000300000000000000000200000000000000000000000200000080070405000000000000009a99993e8007040600000000000000cdcc4c3f0180050201800702010000803f0600000000000000`
+- 12: TFTFirstActiveGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 13: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 10: TFTSequenceCondition <- /Script/TFTChrono
+- 11: /Script/RGIChronoAudioRuntime
+- 12: /Script/RGIChronoRuntime
+- 13: /Script/TFTChrono
+- 14: Null
+- 15: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 16: PkgImport(pkg=0 -> /Set_19/Champions/Viego/AnimChronos/Audio/A_sfx_Viego19_Attack_Cast_Cue)
+- 17: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 18: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 19: Default__TFTSequenceCondition <- /Script/TFTChrono

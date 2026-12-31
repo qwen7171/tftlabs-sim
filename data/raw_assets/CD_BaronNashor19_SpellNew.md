@@ -1,0 +1,61 @@
+# CD_BaronNashor19_SpellNew
+
+## Exports
+- 0: CD_BaronNashor19_SpellNew (56 bytes)
+  - hex: `0102040302000000000500000000010000000300000000000000fa3cf63f0100000080050101000000800502030000000000000000000000`
+- 1: root (65 bytes)
+  - hex: `0107010000008007010300000004000000040000000a0000000d0000000b0000000c00000005000000070000000600000008000000050000000400000000000000`
+- 2: VO (22 bytes)
+  - hex: `0205010000000e000000010000000900000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 9: EventChronoModule (41 bytes)
+  - hex: `00020902830b0803040000000000000003800702011e95853e800702011e95853e0700000000000000`
+- 10: EventChronoModule (47 bytes)
+  - hex: `000206020202830b08030200000005000000000000000380070201780f7e3f80070201780f7e3f0800000000000000`
+- 11: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005eaffffff00000000fa3cf63f0300000080050201800702010000803f0500000000000000`
+- 12: TFTChronoModuleAnimation (66 bytes)
+  - hex: `000485061c0207040103020000003f2222224000030000000000000000010000000000000000000000010100000080050201800702010000803f0600000000000000`
+  - ascii: `?"""@`
+- 13: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b080003020000000000000000030100000000050f000000010380050201800502010900000000000000`
+- 14: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTProbabilityCondition <- /Script/TFTChrono
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: /Script/GameplayTags
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTAudio
+- 17: /Script/TFTChrono
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: GameplayTag <- /Script/GameplayTags
+- 21: PkgImport(pkg=0 -> /Set_19/Champions/BaronNashor/Audio/A_sfx_Instrument19_Spell_Cast_Cue)
+- 22: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 23: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 24: Default__TFTProbabilityCondition <- /Script/TFTChrono

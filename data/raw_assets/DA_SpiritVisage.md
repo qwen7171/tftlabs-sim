@@ -1,0 +1,104 @@
+# DA_SpiritVisage
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (142 bytes)
+  - hex: `0003000000000001000000002100000034454239434432443432423446453137313930354535423031464431434137310055000000526567656e6572617465203c54465443757276655461626c6520726f773d224d697373696e674865616c7468526567656e222f3e25206f66206d697373696e67204865616c74682065616368207365636f6e642e0000000000`
+  - ascii: `4EB9CD2D42B4FE171905E5B01FD1CA71`, `Regenerate <TFTCurveTable row="MissingHealthRegen"/>% of missing Health each second.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (180 bytes)
+  - hex: `0004010304000000000000000b00000000000000000000000100000002000000dbffffff6ee8c5346a06164486715196fd39831c13000000000000000b0000000000fbffffffa75f55ee812a55489cff393740bfe9eb0d000000000000000f00000000002400000000050005eaffffff140000000000000003000000000000000c0000000000000000000000020000006ee8c5346a06164486715196fd39831ca75f55ee812a55489cff393740bfe9eb00000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003060000000000000015000000000000000000000000000000`
+- 9: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f5370697269745669736167650000030e0000000000000000000000`
+  - ascii: `DA_SpiritVisage`
+- 10: DA_SpiritVisage (182 bytes)
+  - hex: `020201020102031a0102010504000000100000000000000011000000000000000f0000000000000012000000000000000100000000050000000000000000080000000000000000000000010000000000000009000000000000000000000005000000000000000a000000000000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (285 bytes)
+  - hex: `00030000000000010000000021000000433030333643323934383536374536343343333437353846313845334646373600e40000003c54465443757276655461626c6520726f773d22426173654865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22496e636f6d696e67446d674d6f64222069636f6e3d2269636f6e2e447572612220666f726d61743d22696e76657274656450657263656e742220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22426173654d616e61526567656e222069636f6e3d2269636f6e2e4d616e61526567656e2220747970653d2273746174222f3e0000000000`
+  - ascii: `C0036C2948567E643C34758F18E3FF76`, `<TFTCurveTable row="BaseHealth" icon="icon.Health" type="stat"/> <TFTCurveTable row="IncomingDmgMod" icon="icon.Dura" format="invertedPercent" type="stat"/> <TFTCurveTable row="BaseManaRegen" icon="icon.ManaRegen" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000004531333539344442343730413435464338464641363938433639314130364432000e000000537069726974205669736167650000000000`
+  - ascii: `E13594DB470A45FC8FFA698C691A06D2`, `Spirit Visage`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/SpiritVisage/Base/GE_SpiritVisage_Base)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayEffect <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=1 -> /Item_Shared/Item/SpiritVisage/Base/CT_SpiritVisage)
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/SpiritVisage/Base/GE_SpiritVisage_Base)
+- 23: Null
+- 24: Null
+- 25: /Script/Engine
+- 26: /Script/GameplayTags
+- 27: /Script/TFTAbility
+- 28: /Script/TFTDamage
+- 29: /Script/TFTData
+- 30: /Script/TFTDrag
+- 31: /Script/TFTItem
+- 32: /Script/TFTShop
+- 33: /Script/TFTTarget
+- 34: /Script/TFTTooltip
+- 35: /Script/TFTView
+- 36: CurveTableRowHandle <- /Script/Engine
+- 37: GameplayTag <- /Script/GameplayTags
+- 38: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 40: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 46: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: Default__TFTItemData <- /Script/TFTItem
+- 49: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

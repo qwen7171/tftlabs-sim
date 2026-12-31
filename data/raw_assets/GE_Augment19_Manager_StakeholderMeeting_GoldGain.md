@@ -1,0 +1,59 @@
+# GE_Augment19_Manager_StakeholderMeeting_GoldGain
+
+## Exports
+- 0: GE_Augment19_Manager_StakeholderMeeting_GoldGain_C (104 bytes)
+  - hex: `140100000000f6ffffff000000000000000000000000000000000000000000008400fbffffff0200000000000000000000000000000000000000060000000000000001000000030000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: GA_Manager19_CombatStats_C (20 bytes)
+  - hex: `07030005f3ffffff050000000000000000000000`
+- 2: Default__GE_Augment19_Manager_StakeholderMeeting_GoldGain_C (366 bytes)
+  - hex: `0002050203020a020102060405030101000000000d00070a0000004865616c74684d617800010000000300000000000000f5fffffff5ffffff01800b0100070000803f0005f3ffffff04000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b0100000000000000000000000000000000030000000005fdffffff00000000800501000000000005feffffff0000000000050200000007000000000000000800000000000000020000000700000000000000080000000000000001030100000001000000000000000201000000040000000600000004000000050000000700000000000000`
+  - ascii: `HealthMax`
+- 3: TargetTagRequirementsGameplayEffectComponent (20 bytes)
+  - hex: `0103010301000000010000000000000000000000`
+- 4: TargetTagsGameplayEffectComponent (48 bytes)
+  - hex: `000300050200000007000000000000000800000000000000020000000700000000000000080000000000000000000000`
+- 5: TFTAbilitiesEffectComponent (33 bytes)
+  - hex: `000301000000800b140200000000070000803f800503800301ffffffff00000000`
+- 6: TFTRestrictToPhaseGameplayEffectComponent (10 bytes)
+  - hex: `00030002000000000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ADAP)
+- 2: PkgImport(pkg=1 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_AddMana)
+- 3: PkgImport(pkg=2 -> /Set_19/Traits/Manager/Trait/GA_Manager19_CombatGainGold)
+- 4: Object <- /Script/CoreUObject
+- 5: BlueprintGeneratedClass <- /Script/Engine
+- 6: TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 7: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 8: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 9: TFTGameplayEffect <- /Script/TFTAbility
+- 10: TFTDamageAttributes <- /Script/TFTDamage
+- 11: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 12: PkgImport(pkg=0 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/CT_Augment19_Manager_StakeholderMeeting)
+- 13: PkgImport(pkg=2 -> /Set_19/Traits/Manager/Trait/GA_Manager19_CombatGainGold)
+- 14: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ADAP)
+- 15: PkgImport(pkg=1 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_AddMana)
+- 16: /Script/CoreUObject
+- 17: /Script/Engine
+- 18: /Script/GameplayAbilities
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTDamage
+- 22: /Script/TFTRound
+- 23: Null
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: GameplayAttribute <- /Script/GameplayAbilities
+- 28: GameplayTag <- /Script/GameplayTags
+- 29: Default__TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 30: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 31: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 32: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ADAP)
+- 33: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 34: PkgImport(pkg=1 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_AddMana)
+- 35: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 36: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_ADAP)
+- 37: PkgImport(pkg=1 -> /Set_19/Traits/Manager/Augment/StakeholderMeeting/GE_Augment19_Manager_AddMana)

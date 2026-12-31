@@ -1,0 +1,147 @@
+# DA_Arcanist19
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `0403020000000c0000000d00000000000000`
+- 1: TFTAddAlliesWithoutTraitRule (11 bytes)
+  - hex: `0105011a00000000000000`
+- 2: TFTAddAlliesWithoutTraitRule (11 bytes)
+  - hex: `0105011a00000000000000`
+- 3: TFTAddAlliesWithoutTraitRule (11 bytes)
+  - hex: `0105011a00000000000000`
+- 4: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 5: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 6: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 7: CalculationDataComponent (6 bytes)
+  - hex: `040100000000`
+- 8: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 9: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 10: DescriptionComponent (109 bytes)
+  - hex: `0003000000000001000000002100000034433036333435413442413246413931323046324530413942414243433134360034000000596f7572207465616d206761696e73204162696c69747920506f7765722c20417263616e69737473206761696e206d6f72652e0000000000`
+  - ascii: `4C06345A4BA2FA9120F2E0A9BABCC146`, `Your team gains Ability Power, Arcanists gain more.`
+- 11: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000001000000fdffffff04f1568b1f0e034ab32124f6c48572cd05000000000000000d000000000016000000000301000000000000000600000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 12: TFTGameplayAbilityRef (197 bytes)
+  - hex: `0004010303000000000000000800000000000000000000000100000003000000d3ffffffd8a311cd9d2c49409261e57641d9bdf60e000000000000000b0000000000000000000f2bdb84624d7d4fb74578f72f67b3020f0000000000000003000000000000000000c847edfd4289dd428aee33c39f3621c70c00000000000000010000000000130000008007040100000010000000000000000300000002000000d8a311cd9d2c49409261e57641d9bdf60f2bdb84624d7d4fb74578f72f67b30200000000`
+  - ascii: `bM}O`, `bM}O`
+- 13: IconComponent (26 bytes)
+  - hex: `000300000000000000000d000000000000000000000000000000`
+- 14: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f417263616e69737431390000030a0000000000000000000000`
+  - ascii: `DA_Arcanist19`
+- 15: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 16: NameComponent (66 bytes)
+  - hex: `0003000000000001000000002100000042463344454233353436384638393634443632354232414244423543443341450009000000417263616e6973740000000000`
+  - ascii: `BF3DEB35468F8964D625B2ABDB5CD3AE`, `Arcanist`
+- 17: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 18: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 19: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 20: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 21: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 22: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 23: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 24: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 25: DA_Arcanist19 (106 bytes)
+  - hex: `0026030201050100000011000000000000000f000000110000000e0000000b0000001b0000001f0000001e000000150000000800000021000000200000001c00000017000000180000001d000000190000000a0000001000000016000000010000000900000000000000`
+- 26: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 27: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 28: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 29: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 30: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 31: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 32: TiersComponent (1060 bytes)
+  - hex(head): `0003030000008017e000010b000000000000000b00000000000000000000000000000000010000000021000000343831454141324534423235413546353136323945423845424136343237433900b1000000283229203c54465443757276655461626c6520726f773d224e6f6e417263616e69737441502220636f6c756d6e3d22312220666f726d61743d2270657263656e74222069636f6e3d2249636f6e2e4150222f3e2c203c54465443757276655461626c6520726f773d22417263616e69737441502220636f6c756d6e3d22312220666f726d61743d2270657263656e74222069636f6e3d2249636f6e2e4150222f3e2020666f7220417263616e6973`
+  - ascii: `481EAA2E4B25A5F51629EB8EBA6427C9`, `(2) <TFTCurveTable row="NonArcanistAP" column="1" format="percent" icon="Icon.AP"/>, <TFTCurveTable row="ArcanistAP" column="1" format="percent" icon="Icon.AP"/>  for Arcanists`, `AC6BDAC84A65658414CDF39DE4209185`, `(4) <TFTCurveTable row="NonArcanistAP" column="2" format="percent" icon="Icon.AP"/>, <TFTCurveTable row="ArcanistAP" column="2" format="percent" icon="Icon.AP"/>  for Arcanists`, `60F546764B976ECA580C7B96A89AB699`, `(6) <TFTCurveTable row="NonArcanistAP" column="3" format="percent" icon="Icon.AP"/>, <TFTCurveTable row="ArcanistAP" column="3" format="percent" icon="Icon.AP"/>  for Arcanists`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Traits/Arcanist/Trait/GE_19_Arcanist_SelfishAP)
+- 1: PkgImport(pkg=0 -> /Set_19/Traits/Arcanist/Trait/GE_19_Arcanist_TeamAP)
+- 2: ChronoDef <- /Script/RGIChronoRuntime
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 14: TFTAddAlliesWithoutTraitRule <- /Script/TFTTarget
+- 15: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 16: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 19: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 20: TFTTraitData <- /Script/TFTTrait
+- 21: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 22: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 23: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 24: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 25: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 26: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 27: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 28: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 29: PkgImport(pkg=1 -> /Set_19/Traits/Arcanist/Trait/GE_19_Arcanist_SelfishAP)
+- 30: PkgImport(pkg=0 -> /Set_19/Traits/Arcanist/Trait/GE_19_Arcanist_TeamAP)
+- 31: /Script/GameplayTags
+- 32: /Script/RGIChronoRuntime
+- 33: /Script/TFTAbility
+- 34: /Script/TFTDamage
+- 35: /Script/TFTData
+- 36: /Script/TFTMusic
+- 37: /Script/TFTTarget
+- 38: /Script/TFTTooltip
+- 39: /Script/TFTTrait
+- 40: /Script/TFTView
+- 41: Null
+- 42: Null
+- 43: GameplayTag <- /Script/GameplayTags
+- 44: GameplayTagContainer <- /Script/GameplayTags
+- 45: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 46: Default__TFTAddAlliesWithoutTraitRule <- /Script/TFTTarget
+- 47: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 48: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 50: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 53: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 58: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 59: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: Default__TFTTraitData <- /Script/TFTTrait
+- 64: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

@@ -1,0 +1,24 @@
+# BP_Config_ModeMusic19
+
+## Exports
+- 0: BP_Config_ModeMusic19_C (104 bytes)
+  - hex: `140100000000fbffffff000000000000000000000000000000000000000000000400feffffff3e0000000000000000000000000000000000000051000000000000000100000002000000010000001f000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__BP_Config_ModeMusic19_C (1381 bytes)
+  - hex(head): `0004010d02000000000000004f00000000000000000000000100000000000000500000000000000000000000019a99193e0100000000090500000001000000011c00000000000000000702000000000000004f00000000000000000000004a0000000000000004000000800b0800000000ff0000000000070e000000436f6e747269627574696f6e3100010000002100000000000000fafffffffaffffff470000000000000002000000000700000000ff0000000049000000000000000007060000004c6576656c00010000004c00000000000000fcfffffffcffffff000700000000ff00000000480000000000000000070a000000496e74656e7369747900`
+  - ascii: `Contribution1`, `Level`, `Intensity`, `Contribution2`, `Level`, `Intensity`, `Contribution3`, `Level`, `Intensity`, `Contribution4`, `Variation1`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: Object <- /Script/CoreUObject
+- 2: BlueprintGeneratedClass <- /Script/Engine
+- 3: TFTLevelAttributes <- /Script/TFTActor
+- 4: TFTModeMusicConfig <- /Script/TFTMusic
+- 5: TFTMusicAttributes <- /Script/TFTMusic
+- 6: /Script/CoreUObject
+- 7: /Script/Engine
+- 8: /Script/GameplayAbilities
+- 9: /Script/TFTActor
+- 10: /Script/TFTMusic
+- 11: GameplayAttribute <- /Script/GameplayAbilities
+- 12: Default__TFTModeMusicConfig <- /Script/TFTMusic

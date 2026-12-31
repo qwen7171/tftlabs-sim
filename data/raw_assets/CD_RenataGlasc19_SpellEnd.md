@@ -1,0 +1,63 @@
+# CD_RenataGlasc19_SpellEnd
+
+## Exports
+- 0: CD_RenataGlasc19_SpellEnd (56 bytes)
+  - hex: `0102040302000000000500000000010000000700000000000000202c2e3f0100000080050101000000800502070000000000000000000000`
+  - ascii: ` ,.?`
+- 1: root (70 bytes)
+  - hex: `020507000000100000000f0000000e0000000b0000000c0000000a0000000d000000070000000300000006000000050000000800000009000000040000000700000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 9: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b080320896e3d050000000b000000000000000380070201e184773f80070201e184773f0400000000000000`
+- 10: TFTChronoModuleAnimation (77 bytes)
+  - hex: `010205021e020704010205038988083e000203030000000000000000040000000000000000000000010381030103000000800502018007020180ad483e08000000010000000400000000000000`
+- 11: TFTChronoModuleAnimation (83 bytes)
+  - hex: `010285061c0207040102040302cdcc8c3f000203030100000000000000050000000000000000000000010381030101040000008007020180ad483e800702010000803f09000000010000000300000000000000`
+- 12: TFTChronoModuleFacing (39 bytes)
+  - hex: `0102040206020704010312000000010600000080050201800702010000803f0700000000000000`
+- 13: TFTChronoModuleSubmeshVisibility (49 bytes)
+  - hex: `82040b0207040103020100000003000000000000000200000080070201aa22bc33800702013da2fb3e0500000000000000`
+- 14: TFTChronoModuleSubmeshVisibility (44 bytes)
+  - hex: `02020c02070401030100000009000000000000000100000080050201800702013da2fb3e0600000000000000`
+- 15: TFTChronoModuleSubmeshVisibility (50 bytes)
+  - hex: `020214040103020000000a00000000000000080000000000000080070201ae22bc33800702013da2fb3e0300000000000000`
+- 16: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 17: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: EventChronoModule <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoModuleFacing <- /Script/TFTChrono
+- 9: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTFaceTargetMovement <- /Script/TFTMovement
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: /Script/TFTMovement
+- 16: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 17: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 18: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 19: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 20: Default__TFTFaceTargetMovement <- /Script/TFTMovement

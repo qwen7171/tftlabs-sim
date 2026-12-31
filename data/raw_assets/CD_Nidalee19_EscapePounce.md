@@ -1,0 +1,83 @@
+# CD_Nidalee19_EscapePounce
+
+## Exports
+- 0: CD_Nidalee19_EscapePounce (56 bytes)
+  - hex: `0102040302000000000500000000010000000b00000000000000e78b193f01000000800501010000008005020b0000000000000000000000`
+- 1: root (70 bytes)
+  - hex: `020507000000130000000b0000000d0000000a0000000e000000140000000c000000070000000600000009000000050000000300000008000000040000000700000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f0ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 9: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d030000000500000000000000038007020172667a3f8007020172667a3f0300000000000000`
+  - ascii: `rfz?`, `rfz?`
+- 10: TFTChronoModuleAnimation (67 bytes)
+  - hex: `010205021e0207040103efeeee3e000203030000000000000000060000000000000000000000010381030101000000800502018007020172667a3f0900000000000000`
+  - ascii: `rfz?`
+- 11: TFTChronoModuleFacing (42 bytes)
+  - hex: `01020202080207040103110000008fc2f53d06000000800502018007020172667a3f0700000000000000`
+  - ascii: `rfz?`
+- 12: TFTChronoModuleGameplayTag (48 bytes)
+  - hex: `00020a0207040103010000000800000000000000020000008007020168f25f3e8007020172667a3f0500000000000000`
+  - ascii: `rfz?`
+- 13: TFTChronoModuleMovement (44 bytes)
+  - hex: `03020504100207040103120000000101040000008007020168f25f3e800702010d14733f0800000000000000`
+- 14: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `000302000000000000000a000000000000000000000000000000`
+- 15: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000009000000000000000000000000000000`
+- 16: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 17: TFTFixedTimeMovement (6 bytes)
+  - hex: `010100000000`
+- 18: TFTNiagaraChronoModule (68 bytes)
+  - hex: `0502020203020f04010301000303000000000000000d00000000000000000000000003010205030e000000000000000180050201800702010000803f0600000000000000`
+- 19: TFTNiagaraDataChannelChronoModule (122 bytes)
+  - hex: `000209020704010300060a0304000000000000000c0000000000000000000000eeffffff010100000000050f000000000000008013ec01000701018003010700000000000000000000000000f03f000000000000f03f000000000000f03f050000008007020196332e3e8007020154e8093f0400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: EventChronoModule <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoModuleFacing <- /Script/TFTChrono
+- 9: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 10: TFTChronoModuleMovement <- /Script/TFTChrono
+- 11: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 12: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 13: TFTFaceTargetMovement <- /Script/TFTMovement
+- 14: TFTFixedTimeMovement <- /Script/TFTMovement
+- 15: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 16: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 17: PkgImport(pkg=0 -> /Set_19/Champions/Nidalee/VFX/NS/NS_NDC_Nidalee_Set19_Transform_Tar)
+- 18: /Script/GameplayTags
+- 19: /Script/RGIChronoRuntime
+- 20: /Script/TFTChrono
+- 21: /Script/TFTMovement
+- 22: /Script/TFTNiagara
+- 23: Null
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 26: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 27: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 28: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 29: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 30: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 31: Default__TFTFixedTimeMovement <- /Script/TFTMovement
+- 32: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 33: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara

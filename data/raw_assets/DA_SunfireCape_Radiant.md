@@ -1,0 +1,103 @@
+# DA_SunfireCape_Radiant
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (1131 bytes)
+  - hex(head): `00030000000000010000000021000000414239443432394534383830304641423330453541364234434336304142383400e7fdffff4700610069006e0020003c00540046005400430075007200760065005400610062006c006500200072006f0077003d0022004d00610078004800650061006c00740068004d0075006c007400690070006c006900650072002200200066006f0072006d00610074003d002200700065007200630065006e0074004d0069006e00750073004f006e006500220020007300740079006c0065003d00220063006f006c006f007200520061006400690061006e00740022002f003e0020006d006100780020004800650061006c`
+  - ascii: `AB9D429E48800FAB30E5A6B4CC60AB84`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (366 bytes)
+  - hex: `0004010301000000000000000c00000000000000000000000100000005000000dcffffff7429050297e9a6449e1ce83b691fea6606000000000000000b0000000000dcffffff32eabeea1b00114fa1fd87f272ddd46a04000000000000000b0000000000dcffffff0e47dc46c4301241a26f03897bb60ab113000000000000000b0000000000dcfffffff6341d7317948749984e2e880489df5607000000000000000b0000000000dcffffff8b6a0d9f9600eb419e438f89bb4a38970a000000000000000b000000000048000000000b0005ebffffff05000000000000000005ebffffff03000000000000000005ebffffff12000000000000000005ebffffff08000000000000000005ebffffff0900000000000000050000007429050297e9a6449e1ce83b691fea6632eabeea1b00114fa1fd87f272ddd46a0e47dc46c4301241a26f03897bb60ab1f6341d7317948749984e2e880489df568b6a0d9f9600eb419e438f89bb4a389700000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000011000000000000000000000000000000`
+- 9: IdentifierComponent (43 bytes)
+  - hex: `00051700000044415f53756e66697265436170655f52616469616e740000030d0000000000000000000000`
+  - ascii: `DA_SunfireCape_Radiant`
+- 10: DA_SunfireCape_Radiant (104 bytes)
+  - hex: `0202071a010201050300000010000000000000000e000000000000000f0000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (180 bytes)
+  - hex: `000300000000000100000000210000003231354442453341344239423543374544313843464441303339414345414343007b0000003c54465443757276655461626c6520726f773d224d61784865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d2241726d6f72222069636f6e3d2269636f6e2e41726d6f722220747970653d2273746174222f3e0000000000`
+  - ascii: `215DBE3A4B9B5C7ED18CFDA039ACEACC`, `<TFTCurveTable row="MaxHealth" icon="icon.Health" type="stat"/> <TFTCurveTable row="Armor" icon="icon.Armor" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (78 bytes)
+  - hex: `000300000000000100000000210000004430354638343931343430334541303944303833364239413230364139413341001500000052616469616e742053756e6669726520436170650000000000`
+  - ascii: `D05F84914403EA09D0836B9A206A9A3A`, `Radiant Sunfire Cape`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `000300000000000000000b000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/SunfireCape/GE_SunfireCape_Stats_Radiant)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=1 -> /Item_Shared/Item/SunfireCape/CT_SunfireCape_Radiant)
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/SunfireCape/GE_SunfireCape_Stats_Radiant)
+- 22: Null
+- 23: Null
+- 24: /Script/Engine
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTDrag
+- 30: /Script/TFTItem
+- 31: /Script/TFTShop
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: /Script/TFTView
+- 35: CurveTableRowHandle <- /Script/Engine
+- 36: GameplayTag <- /Script/GameplayTags
+- 37: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 39: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 45: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: Default__TFTItemData <- /Script/TFTItem
+- 48: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

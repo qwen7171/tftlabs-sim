@@ -1,0 +1,31 @@
+# GE_Rell19_Heal
+
+## Exports
+- 0: GE_Rell19_Heal_C (104 bytes)
+  - hex: `140100000000fbffffff000000000000000000000000000000000000000000008400feffffff0100000000000000000000000000000000000000040000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__GE_Rell19_Heal_C (75 bytes)
+  - hex: `000401020e02120302010300050000803f0005f9ffffff050000000000000000030000803e0100000080090680070400000000000000000000000000000000010000000300000000000000`
+- 2: TFTHealEffectComponent (177 bytes)
+  - hex: `000301000000000701000000800702000b018007018005038003018013600000070000803f80050380030180070180050380030180070180050380030180070600070d00000047656e6572696343616c633100010000000200000000000000fcfffffffcffffff8005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301000000000003030000000000000000000000`
+  - ascii: `GenericCalc1`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: Object <- /Script/CoreUObject
+- 2: BlueprintGeneratedClass <- /Script/Engine
+- 3: TFTCalculationAttributes <- /Script/TFTAbility
+- 4: TFTGameplayEffect <- /Script/TFTAbility
+- 5: TFTHealEffectComponent <- /Script/TFTDamage
+- 6: PkgImport(pkg=0 -> /Set_19/Champions/Rell/CT_Rell19)
+- 7: /Script/CoreUObject
+- 8: /Script/Engine
+- 9: /Script/GameplayAbilities
+- 10: /Script/GameplayTags
+- 11: /Script/TFTAbility
+- 12: /Script/TFTDamage
+- 13: Null
+- 14: GameplayAttribute <- /Script/GameplayAbilities
+- 15: GameplayTag <- /Script/GameplayTags
+- 16: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 17: Default__TFTHealEffectComponent <- /Script/TFTDamage

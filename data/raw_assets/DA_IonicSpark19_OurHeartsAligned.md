@@ -1,0 +1,86 @@
+# DA_IonicSpark19_OurHeartsAligned
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000090000000a00000000000000`
+- 1: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007d3ffffff050100000000`
+- 2: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007d3ffffff050200000000`
+- 3: DA_IonicSpark19_OurHeartsAligned (198 bytes)
+  - hex: `02060102010203100102010503000000000000000d000000000000000000000000030c00000000000000020000000b000000000000000a00000000000000d3ffffff0200000000070000000000000000020000000005010000000b0000000000000001000000090000000000000000070000000000000000030000000005010000000a000000000000000100000009000000000000000d0000000e0000000c00000010000000050000000b00000007000000080000000f000000010000000600000000000000`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (355 bytes)
+  - hex: `000300000000000100000000210000004434383942314530343137393239313332324332384442314330424530423030002a01000045766572792074696d6520496f6e696320537061726b206368616d70696f6e7320636f6c6c6563746976656c79207370656e64203c54465443757276655461626c6520726f773d224d616e61506572536869656c642220707265636973696f6e3d2230222f3e204d616e612c207468657920616c6c206761696e2061203c54465443757276655461626c6520726f773d22536869656c6450657263656e744d61784865616c74682220666f726d61743d2270222f3e206d6178204865616c746820536869656c6420666f72203c54465443757276655461626c6520726f773d224475726174696f6e2220707265636973696f6e3d2230222f3e207365636f6e64732e204761696e20616e20456c6973652c20612059756e6172612c20616e6420616e20416e6e69652e0000000000`
+  - ascii: `D489B1E04179291322C28DB1C0BE0B00`, `Every time Ionic Spark champions collectively spend <TFTCurveTable row="ManaPerShield" precision="0"/> Mana, they all gain a <TFTCurveTable row="ShieldPercentMaxHealth" format="p"/> max Health Shield for <TFTCurveTable row="Duration" precision="0"/> seconds. Gain an Elise, a Yunara, and an Annie.`
+- 8: TFTGameplayAbilityRef (142 bytes)
+  - hex: `000504000000000000001400000000000000000000000100000002000000f0ffffffd32e517b158a834c96cfbbeb6c6f5c7516000000000000000d0000000000e3ffffff145f9d24327b714186c23f61c0cf766b18000000000000000b000000000024000000000506000000000000001000000000000000000000000005efffffff170000000000000000000000`
+  - ascii: `lo\u`, `$2{qA`
+- 9: TFTGameplayAbilityRef_BenchGrant (161 bytes)
+  - hex: `0004010307000000000000001300000000000000000000000100000001000000f6ffffff22928f9f48e19b46b7fb1d4ec399281712000000000000000d0101000000004200000000030300000001000000000000000f000000000000000000000000000000000000000e000000000000000000000002000000000000001100000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 10: TagsComponent (18 bytes)
+  - hex: `000301000000080000000000000000000000`
+- 11: IconComponent (26 bytes)
+  - hex: `0003050000000000000019000000000000000000000000000000`
+- 12: IdentifierComponent (53 bytes)
+  - hex: `00052100000044415f496f6e6963537061726b31395f4f7572486561727473416c69676e6564000003150000000000000000000000`
+  - ascii: `DA_IonicSpark19_OurHeartsAligned`
+- 13: NameComponent (76 bytes)
+  - hex: `00030000000000010000000021000000333346463536344134313645424439463545453236414230423645433430324400130000004f75722048656172747320416c69676e65640000000000`
+  - ascii: `33FF564A416EBD9F5EE26AB0B6EC402D`, `Our Hearts Aligned`
+- 14: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 15: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTData <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: TFTTraitData <- /Script/TFTTrait
+- 16: PkgImport(pkg=0 -> /Set_19/Traits/IonicSpark/Augment/OurHeartsAligned/CT_IonicSpark19_OurHeartsAligned)
+- 17: /Script/Engine
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTArmy
+- 21: /Script/TFTAugment
+- 22: /Script/TFTDamage
+- 23: /Script/TFTData
+- 24: /Script/TFTTooltip
+- 25: /Script/TFTTrait
+- 26: Null
+- 27: Null
+- 28: CurveTableRowHandle <- /Script/Engine
+- 29: GameplayTag <- /Script/GameplayTags
+- 30: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: Default__TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 32: Default__TFTAugmentData <- /Script/TFTAugment
+- 33: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 38: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: PkgImport(pkg=1 -> /Set_19/Traits/IonicSpark/Trait/DA_IonicSpark19)

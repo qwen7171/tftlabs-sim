@@ -1,0 +1,74 @@
+# DA_BuriedTreasuresIII
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_BuriedTreasuresIII (117 bytes)
+  - hex: `0206061201020105000000000000000009000000000000000000000000030600000000000000010000000500000000000000010000008005010100000008000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (165 bytes)
+  - hex: `000300000000000100000000210000003831414644343533344133393132393131314430354642393544423230423442006c0000004761696e20612072616e646f6d206974656d20636f6d706f6e656e74206e6f7720616e6420617420746865207374617274206f6620746865206e657874203c54465443757276655461626c6520726f773d22526f756e64734475726174696f6e222f3e20726f756e64732e0000000000`
+  - ascii: `81AFD4534A39129111D05FB95DB20B4B`, `Gain a random item component now and at the start of the next <TFTCurveTable row="RoundsDuration"/> rounds.`
+- 6: TFTGameplayAbilityRef (180 bytes)
+  - hex: `0004010301000000000000000b00000000000000000000000100000002000000e7fffffffce453c329536540925364e942cf03dd0e000000000000000b0000000000f3ffffff692687ce19d88f4abbf10f1f0aabccfe0d000000000000000d00000000002400000000050005f1ffffff0f0000000000000003000000000000000a000000000000000000000002000000692687ce19d88f4abbf10f1f0aabccfefce453c329536540925364e942cf03dd00000000`
+  - ascii: `)Se@`, `)Se@`
+- 7: TagsComponent (26 bytes)
+  - hex: `0003020000000700000000000000040000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000010000000000000000000000000000000`
+- 9: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f4275726965645472656173757265734949490000030c0000000000000000000000`
+  - ascii: `DA_BuriedTreasuresIII`
+- 10: NameComponent (78 bytes)
+  - hex: `000300000000000100000000210000003635363935384446344230334236413834363630453442463730333238343242001500000042757269656420547265617375726573204949490000000000`
+  - ascii: `656958DF4B03B6A84660E4BF7032842B`, `Buried Treasures III`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTLootData <- /Script/TFTLoot
+- 13: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 14: PkgImport(pkg=0 -> /Item_Shared/Augment/BuriedTreasures/BuriedTreasuresIII/CT_BuriedTreasuresIII)
+- 15: Null
+- 16: /Script/Engine
+- 17: /Script/GameplayTags
+- 18: /Script/TFTAbility
+- 19: /Script/TFTAugment
+- 20: /Script/TFTDamage
+- 21: /Script/TFTData
+- 22: /Script/TFTLoot
+- 23: /Script/TFTTooltip
+- 24: CurveTableRowHandle <- /Script/Engine
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: Default__TFTAugmentData <- /Script/TFTAugment
+- 28: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 33: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

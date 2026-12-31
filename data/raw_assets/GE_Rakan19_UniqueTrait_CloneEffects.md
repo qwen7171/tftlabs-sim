@@ -1,0 +1,55 @@
+# GE_Rakan19_UniqueTrait_CloneEffects
+
+## Exports
+- 0: GE_Rakan19_UniqueTrait_CloneEffects_C (104 bytes)
+  - hex: `140100000000f7ffffff000000000000000000000000000000000000000000008400fcffffff0400000000000000000000000000000000000000060000000000000001000000030000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: GA_Rakan19_UniqueTrait_CloneEffect_C (6 bytes)
+  - hex: `290100000000`
+- 2: Default__GE_Rakan19_UniqueTrait_CloneEffects_C (549 bytes)
+  - hex: `000205020e020f030102000000000d00070a0000004865616c74684d617800010000000500000000000000f4fffffff4ffffff06800b0100070000803f0005f3ffffff02000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030200070000000000000000800b010000000000000000000000000000000000070000000000000000800b0100000000000000000000000000000000000d00071000000054616374696369616e44616d61676500010000000800000000000000f5fffffff5ffffff03800b018007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b010000000000000000000000000000000000050300000009000000000000000100000000000000070000000000000003000000090000000000000001000000000000000700000000000000040000000400000005000000060000000700000000000000`
+  - ascii: `HealthMax`, `TacticianDamage`
+- 3: TargetTagsGameplayEffectComponent (64 bytes)
+  - hex: `00030005030000000900000000000000010000000000000007000000000000000300000009000000000000000100000000000000070000000000000000000000`
+- 4: TFTAbilitiesEffectComponent (33 bytes)
+  - hex: `000301000000800b140200000000070000803f800503800301ffffffff00000000`
+- 5: TFTChronoEffectComponent (10 bytes)
+  - hex: `0003fdffffff00000000`
+- 6: TFTDataModifierEffectComponent (22 bytes)
+  - hex: `0005e1ffffff01000000030000000000000000000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=1 -> /Set_19/Champions/Rakan/UniqueTrait/GA_Rakan19_UniqueTrait_CloneEffect)
+- 2: PkgImport(pkg=0 -> /Set_19/Champions/Rakan/UniqueTrait/CD_Rakan19_UniqueTrait_CloneVFX)
+- 3: Object <- /Script/CoreUObject
+- 4: BlueprintGeneratedClass <- /Script/Engine
+- 5: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 6: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 7: TFTDataModifierEffectComponent <- /Script/TFTAbility
+- 8: TFTGameplayEffect <- /Script/TFTAbility
+- 9: TFTChronoEffectComponent <- /Script/TFTChrono
+- 10: TFTCombatAttributes <- /Script/TFTCombat
+- 11: TFTDamageAttributes <- /Script/TFTDamage
+- 12: PkgImport(pkg=2 -> /Set_19/Champions/Rakan/CT_Rakan19)
+- 13: PkgImport(pkg=1 -> /Set_19/Champions/Rakan/UniqueTrait/GA_Rakan19_UniqueTrait_CloneEffect)
+- 14: /Script/CoreUObject
+- 15: /Script/Engine
+- 16: /Script/GameplayAbilities
+- 17: /Script/GameplayTags
+- 18: /Script/TFTAbility
+- 19: /Script/TFTChrono
+- 20: /Script/TFTCombat
+- 21: /Script/TFTDamage
+- 22: Null
+- 23: Null
+- 24: Null
+- 25: Null
+- 26: GameplayAttribute <- /Script/GameplayAbilities
+- 27: GameplayTag <- /Script/GameplayTags
+- 28: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 29: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 30: PkgImport(pkg=3 -> /Set_19/Champions/Rakan/UniqueTrait/DA_Rakan19_UniqueTraitHistoryOverride)
+- 31: Default__TFTChronoEffectComponent <- /Script/TFTChrono
+- 32: Default__TFTDataModifierEffectComponent <- /Script/TFTAbility
+- 33: Default__TFTGameplayEffect <- /Script/TFTAbility

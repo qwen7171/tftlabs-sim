@@ -1,0 +1,55 @@
+# GE_Wound
+
+## Exports
+- 0: AssetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000040000000000000001000000040000000000000000000000`
+- 1: GE_Wound_C (104 bytes)
+  - hex: `140100000000f7ffffff000000000000000000000000000000000000000000008400fcffffff0500000000000000000000000000000000000000070000000000000001000000030000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 2: Default__GE_Wound_C (380 bytes)
+  - hex: `000404020d0401020702050302000203030301030003030000000000000001000000800d02000717000000496e636f6d696e674865616c4d756c7469706c69657200010000000600000000000000f4fffffff4ffffff800b010007000080bf0005f2ffffff01000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030200070000000000000000800b010000000000000000000000000000000000070000000000000000800b0100000000000000000000000000000000000501000000040000000000000001000000040000000000000000050100000004000000000000000100000004000000000000000003010000000200000000000000010000000600000006000000070000000100000005000000080000000400000000000000`
+  - ascii: `IncomingHealMultiplier`
+- 3: TargetTagRequirementsGameplayEffectComponent (20 bytes)
+  - hex: `0103000301000000020000000000000000000000`
+- 4: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000040000000000000001000000040000000000000000000000`
+- 5: TFTChronoEffectComponent (10 bytes)
+  - hex: `0003fdffffff00000000`
+- 6: TFTLevelRestrictEffectComponent (6 bytes)
+  - hex: `010100000000`
+- 7: TFTRestrictToPhaseGameplayEffectComponent (13 bytes)
+  - hex: `00020103000200000900000000`
+
+## Imports
+- 0: Default__AssetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 1: Default__BlueprintGeneratedClass <- /Script/Engine
+- 2: PkgImport(pkg=1 -> /Set_Shared/Debuff/CD_Wound)
+- 3: Object <- /Script/CoreUObject
+- 4: BlueprintGeneratedClass <- /Script/Engine
+- 5: AssetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 6: TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 7: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 8: TFTGameplayEffect <- /Script/TFTAbility
+- 9: TFTLevelRestrictEffectComponent <- /Script/TFTAbility
+- 10: TFTChronoEffectComponent <- /Script/TFTChrono
+- 11: TFTDamageAttributes <- /Script/TFTDamage
+- 12: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 13: PkgImport(pkg=0 -> /Set_Shared/Debuff/CT_DebuffLevelToValue)
+- 14: /Script/CoreUObject
+- 15: /Script/Engine
+- 16: /Script/GameplayAbilities
+- 17: /Script/GameplayTags
+- 18: /Script/TFTAbility
+- 19: /Script/TFTChrono
+- 20: /Script/TFTDamage
+- 21: /Script/TFTRound
+- 22: Null
+- 23: Null
+- 24: GameplayAttribute <- /Script/GameplayAbilities
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: Default__TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 27: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 28: Default__TFTChronoEffectComponent <- /Script/TFTChrono
+- 29: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 30: Default__TFTLevelRestrictEffectComponent <- /Script/TFTAbility
+- 31: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound

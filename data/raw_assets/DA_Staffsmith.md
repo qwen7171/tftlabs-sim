@@ -1,0 +1,90 @@
+# DA_Staffsmith
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTArmyMatchesGameplayTagQueryDataTableFilter (86 bytes)
+  - hex: `000301040103010000000003130000000000000005000000000103010031000000204e4f4e45282054726169742e41726d79546167732e486173566572746963616c506879736963616c547261697420290000000000`
+  - ascii: ` NONE( Trait.ArmyTags.HasVerticalPhysicalTrait )`
+- 2: DA_Staffsmith (136 bytes)
+  - hex: `020603020310010201050100000000000000070000000000000000000000000306000000000000000100000005000000000000000100000000070000000000000000020000000005000000000100000004000000000000000b0000000e0000000a00000010000000040000000900000006000000070000000f000000010000000500000000000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (213 bytes)
+  - hex: `000300000000000100000000210000004542323744423444344644313731383341323846323738453738423343314544009c0000004761696e203c54465443757276655461626c6520726f773d224974656d5175616e74697479222f3e2072616e646f6d20636f6d706c65746564206974656d2074686174206275696c64732066726f6d204e6565646c6573736c79204c6172676520526f64206e6f7720616e6420616e6f7468657220696e203c54465443757276655461626c6520726f773d2244656c6179222f3e20726f756e642e0000000000`
+  - ascii: `EB27DB4D4FD17183A28F278E78B3C1ED`, `Gain <TFTCurveTable row="ItemQuantity"/> random completed item that builds from Needlessly Large Rod now and another in <TFTCurveTable row="Delay"/> round.`
+- 7: TFTGameplayAbilityRef (275 bytes)
+  - hex: `0004010300000000000000000b00000000000000000000000100000004000000f6ffffff3808380cc02c04439f652ec1cba5d8fa0f000000000000000c010100000000e2ffffffd16825c2f577a5418aa5cfc77a96dcfd11000000000000000b0000000000e0ffffffc647845fd1018c4b8c90eb9e9c0a2e1d0a000000000000000b0000000000e2ffffffefaaaa8b0c80454fa1a7ed28ad12bf2509000000000000000b00000000002e0000000009020000000d0000000c0000000005eeffffff1000000000000000000000000005eeffffff080000000000000003000000d16825c2f577a5418aa5cfc77a96dcfd3808380cc02c04439f652ec1cba5d8faefaaaa8b0c80454fa1a7ed28ad12bf2500000000`
+- 8: TagsComponent (18 bytes)
+  - hex: `000301000000030000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003020000000000000012000000000000000000000000000000`
+- 10: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f5374616666736d6974680000030c0000000000000000000000`
+  - ascii: `DA_Staffsmith`
+- 11: TFTItemBuiltFromComponentsDataTableFilter (14 bytes)
+  - hex: `000301000000d3ffffff00000000`
+- 12: TFTItemTagDataTableFilter (30 bytes)
+  - hex: `0005010000000d00000000000000010000000e0000000000000000000000`
+- 13: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000004336314541433036343344453236343331413031413442313734354542304642000e0000005374616666736d6974682049490000000000`
+  - ascii: `C61EAC0643DE26431A01A4B1745EB0FB`, `Staffsmith II`
+- 14: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 15: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTArmyMatchesGameplayTagQueryDataTableFilter <- /Script/TFTArmy
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDataTableFilter <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTItemBuiltFromComponentsDataTableFilter <- /Script/TFTItem
+- 15: TFTItemTagDataTableFilter <- /Script/TFTItem
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: PkgImport(pkg=0 -> /Item_Shared/Augment/Category_GrantItemsBasedOffComponent/Staffsmith/CT_Staffsmith)
+- 18: Null
+- 19: Null
+- 20: /Script/Engine
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTArmy
+- 24: /Script/TFTAugment
+- 25: /Script/TFTDamage
+- 26: /Script/TFTData
+- 27: /Script/TFTItem
+- 28: /Script/TFTTooltip
+- 29: CurveTableRowHandle <- /Script/Engine
+- 30: GameplayTag <- /Script/GameplayTags
+- 31: GameplayTagContainer <- /Script/GameplayTags
+- 32: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: Default__TFTArmyMatchesGameplayTagQueryDataTableFilter <- /Script/TFTArmy
+- 34: Default__TFTAugmentData <- /Script/TFTAugment
+- 35: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 40: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: Default__TFTItemBuiltFromComponentsDataTableFilter <- /Script/TFTItem
+- 44: PkgImport(pkg=1 -> /Item_Shared/Item/Component_NeedlesslyLargeRod/DA_Component_NeedlesslyLargeRod)
+- 45: Default__TFTItemTagDataTableFilter <- /Script/TFTItem
+- 46: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

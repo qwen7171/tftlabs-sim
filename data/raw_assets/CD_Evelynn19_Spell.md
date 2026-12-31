@@ -1,0 +1,79 @@
+# CD_Evelynn19_Spell
+
+## Exports
+- 0: CD_Evelynn19_Spell (56 bytes)
+  - hex: `01020403020000000005000000000100000008000000000000000678193f0100000080050101000000800502080000000000000000000000`
+- 1: root (85 bytes)
+  - hex: `010701000000800701030000000500000007000000140000000d0000000c000000100000000f000000110000000e0000000700000009000000080000000a0000000400000007000000060000000500000000000000`
+- 2: VO (22 bytes)
+  - hex: `02050100000012000000010000000b00000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 11: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d02000000070000000000000003800702018c62ae3e800702018c62ae3e0a00000000000000`
+- 12: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d010000000900000000000000038007020103fb993e8007020103fb993e0800000000000000`
+- 13: RGIChronoAudioModule (63 bytes)
+  - hex: `02020102010207020602070401030003010000000005e6ffffff0000000001cdcc4c3e0678193f0500000080050201800702010000803f0600000000000000`
+- 14: TFTChronoModuleAnimation (70 bytes)
+  - hex: `010205021e02070401020503cdcc4c3f0003000000000000000003000000000000000000000003000000800502018007020113b74c3f04000000010000000300000000000000`
+- 15: TFTChronoModuleAnimation (76 bytes)
+  - hex: `010285061c0207040102040302cdcc4c3e0003010000000000000004000000000000000000000001030000008007020113b74c3f800702010000803f04000000010000000400000000000000`
+- 16: TFTChronoModuleFacing (36 bytes)
+  - hex: `01020b0207040103130000000400000080050201800702010000803f0700000000000000`
+- 17: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030500000000000000000301000000000515000000010380050201800502010b00000000000000`
+- 18: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 19: TFTNiagaraChronoModule (70 bytes)
+  - hex: `080203020f0401030002070702000000000000000a000000000000000000000001010100030102050306000000000000000180050201800702015396193f0900000000000000`
+- 20: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoModuleFacing <- /Script/TFTChrono
+- 12: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 13: TFTProbabilityCondition <- /Script/TFTChrono
+- 14: TFTFaceTargetMovement <- /Script/TFTMovement
+- 15: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 16: /Script/GameplayTags
+- 17: /Script/RGIChronoAudioRuntime
+- 18: /Script/RGIChronoRuntime
+- 19: /Script/TFTAudio
+- 20: /Script/TFTChrono
+- 21: /Script/TFTMovement
+- 22: Null
+- 23: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: PkgImport(pkg=0 -> /Set_19/Champions/Evelynn/Chronos/Audio/A_sfx_Evelynn19_Spell_Cast_Cue)
+- 26: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 27: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 28: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 29: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 30: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 31: Default__TFTProbabilityCondition <- /Script/TFTChrono

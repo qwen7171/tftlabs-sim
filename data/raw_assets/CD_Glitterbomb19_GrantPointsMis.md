@@ -1,0 +1,61 @@
+# CD_Glitterbomb19_GrantPointsMis
+
+## Exports
+- 0: CD_Glitterbomb19_GrantPointsMis (56 bytes)
+  - hex: `01020403020000000005000000000100000005000000000000009e20803f0100000080050101000000800502050000000000000000000000`
+- 1: root (56 bytes)
+  - hex: `01070200000080070103000000050000008007010400000007000000010000000a0000000300000005000000070000000600000000000000`
+- 2: Default (37 bytes)
+  - hex: `0002010500030100000000050d00000001010000000b000000010000000800000000000000`
+- 3: TeemoSpecific (37 bytes)
+  - hex: `0002010500030100000000050e00000001010000000c000000010000000900000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 9: RGIChronoAudioModule (57 bytes)
+  - hex: `0202010209020602070401030003010000000005ebffffff00000000019e20803f0200000080050201800702010000803f0600000000000000`
+- 10: TFTChronoModuleProjectile (145 bytes)
+  - hex: `030202020202120401030103060000000000000001020f048102010202030107000000000000000101000000000000000a000000000000000000000000060503020000000000000008000000000000000000000001000000000000000a0000000000000000000000010b000000000000000f000000050000000000000080050201800702010000803f0800000000000000`
+- 11: TFTChronoModuleProjectile (89 bytes)
+  - hex: `03020202020212040103010306000000000000000102100281020403010700000000000000000000000000000009000000000000000000000010000000050000000000000080050201800702010000803f0900000000000000`
+- 12: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000030000000000000000000000`
+- 13: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000040000000000000000000000`
+- 14: TFTFixedTimeWithHeightMovement (11 bytes)
+  - hex: `8005020000e14300000000`
+- 15: TFTFixedTimeWithHeightMovement (11 bytes)
+  - hex: `8005020000e14300000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoTagCondition <- /Script/TFTChrono
+- 9: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 10: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 11: /Script/GameplayTags
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: /Script/TFTMovement
+- 16: /Script/TFTProjectile
+- 17: Null
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: GameplayTag <- /Script/GameplayTags
+- 20: PkgImport(pkg=0 -> /Set_19/Traits/GlitterBomb/Trait/Audio/A_sfx_GlitterBomb19_GrantPointMis_Cue)
+- 21: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 22: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 23: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement

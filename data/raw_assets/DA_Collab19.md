@@ -1,0 +1,154 @@
+# DA_Collab19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000a00000000000000`
+- 1: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 2: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 3: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 4: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 5: CalculationDataComponent (373 bytes)
+  - hex: `000302000000800902000714000000506879736963616c44616d61676543616c633100010000000900000000000000f9fffffff9ffffff800b0100070000803f0005e1ffffff03000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007110000004d6167696344616d61676543616c633100010000000700000000000000f9fffffff9ffffff800b0100070000803f0005e1ffffff03000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `PhysicalDamageCalc1`, `MagicDamageCalc1`
+- 6: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 7: DamageTrackingDataComponent (8 bytes)
+  - hex: `0005020100000000`
+- 8: DescriptionComponent (485 bytes)
+  - hex: `00030000000000010000000021000000313333413741453334463839393145383642463341413946443734324244413000ac010000436f6c6c6162206368616d70696f6e73206265636f6d6520696e7370697265642061667465722074616b696e67206f72206465616c696e672064616d616765203c54465443757276655461626c6520726f773d22436f6c6c616244616d616765496e7374616e636573546f54726967676572222f3e2074696d65732c206761696e696e672041747461636b2044616d61676520616e64204162696c69747920506f7765722e0d0a0d0a4576657279203c54465443757276655461626c6520726f773d22436f6c6c6162496e737069726174696f6e546f436173684e756d222f3e20696e737069726174696f6e7320647572696e6720706c6179657220636f6d6261742c206761696e20636f70696573206f6620436f6c6c6162206368616d70696f6e732e20283c5446544174747269627574652061747472696275746549443d225446545472616974417474726962757465732e537461636b2220707265636973696f6e3d2230222f3e2f3c54465443757276655461626c6520726f773d22436f6c6c6162496e737069726174696f6e546f436173684e756d2220707265636973696f6e3d2230222f3e290000000000`
+  - ascii: `133A7AE34F8991E86BF3AA9FD742BDA0`, `Collab champions become inspired after taking or dealing damage <TFTCurveTable row="CollabDamageInstancesToTrigger"/> times, gaining Attack Damage and Ability Power.`, `Every <TFTCurveTable row="CollabInspirationToCashNum"/> inspirations during player combat, gain copies of Collab champions. (<TFTAttribute attributeID="TFTTraitAttributes.Stack" precision="0"/>/<TFTCurveTable row="CollabInspirationToCashNum" precision="0"/>)`
+- 9: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003020000000000000005000000000000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `000300000000000000000a000000000000000000000000000000`
+- 11: IdentifierComponent (32 bytes)
+  - hex: `00050c00000044415f436f6c6c61623139000003060000000000000000000000`
+  - ascii: `DA_Collab19`
+- 12: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (64 bytes)
+  - hex: `0003000000000001000000002100000033373943314233353437393535444336464432333442414643303644453244410007000000436f6c6c61620000000000`
+  - ascii: `379C1B3547955DC6FD234BAFC06DE2DA`, `Collab`
+- 14: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 15: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 16: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 17: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 18: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 19: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 20: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 21: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 22: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 23: DA_Collab19 (122 bytes)
+  - hex: `002603020105030000000d000000000000000c000000000000000b000000000000000c0000000e0000000b00000009000000190000001d0000001c00000013000000060000001f0000001e0000001a00000015000000160000001b00000017000000080000000d00000014000000010000000700000000000000`
+- 24: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 25: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 26: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 27: PostTierDescriptionComponent (129 bytes)
+  - hex: `00030000000000010000000021000000423541423136333934314646324531454446323745354132314343393041433400480000003c72756c65733e456163682067616d65206120646966666572656e7420736574206f66206368616d70696f6e73206761696e2074686520436f6c6c6162207472616974213c2f3e0000000000`
+  - ascii: `B5AB163941FF2E1EDF27E5A21CC90AC4`, `<rules>Each game a different set of champions gain the Collab trait!</>`
+- 28: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 29: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 30: TiersComponent (549 bytes)
+  - hex: `0003020000008017e000010800000000000000080000000000000000000000000000000001000000002100000033353036383636423432333135453641313234364246424331434336423741390057000000283329203c54465443757276655461626c6520726f773d22436f6c6c6162496e737069726564414441502220666f726d61743d2270657263656e74222069636f6e3d2269636f6e2e41442c2069636f6e2e4150222f3e0000000000ff00000000000000000000000003000000e8030000030000008011c802000000050000000f000000feffffff00000000800701800503800301030000008011c8020000000400000010000000fdffffff00000000800701800503800301030000008011c8020000000300000011000000fcffffff00000000800701800503800301030000008017e000040800000000000000080000000000000000000000000000000001000000002100000045444434303232383439314639334341454241424134413044423741434442310062000000283529203c54465443757276655461626c6520726f773d22436f6c6c6162496e73706972656441444150222069636f6e3d2269636f6e2e41442c2069636f6e2e41502220666f726d61743d2270657263656e742220636f6c756d6e3d2232222f3e0000000000ff00000000000000000000000005000000e8030000010000008011c8020000000200000012000000feffffff000000008007018005038003010300000000000000`
+  - ascii: `3506866B42315E6A1246BFBC1CC6B7A9`, `(3) <TFTCurveTable row="CollabInspiredADAP" format="percent" icon="icon.AD, icon.AP"/>`, `EDD40228491F93CAEBABA4A0DB7ACDB1`, `(5) <TFTCurveTable row="CollabInspiredADAP" icon="icon.AD, icon.AP" format="percent" column="2"/>`
+
+## Imports
+- 0: PkgImport(pkg=4 -> /Set_19/Traits/Collab/Trait/GA_Collab19_ChampionAbility)
+- 1: PkgImport(pkg=3 -> /Set_19/Traits/Collab/Trait/GE_Collab19_Activate)
+- 2: PkgImport(pkg=2 -> /Set_19/Traits/Collab/Trait/GE_Collab19_ActivateChampionAbility)
+- 3: PkgImport(pkg=1 -> /Set_19/Traits/Collab/Trait/GE_Collab19_ApplyInspiredEffect)
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTCalculationAttributes <- /Script/TFTAbility
+- 7: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 8: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 9: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 10: TFTCommentDataComponent <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 16: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 17: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 20: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 21: TFTTraitData <- /Script/TFTTrait
+- 22: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 23: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 24: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 25: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 26: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 27: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 28: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 29: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 30: PkgImport(pkg=0 -> /Set_19/Traits/Collab/Trait/CT_Collab19)
+- 31: PkgImport(pkg=2 -> /Set_19/Traits/Collab/Trait/GE_Collab19_ActivateChampionAbility)
+- 32: PkgImport(pkg=3 -> /Set_19/Traits/Collab/Trait/GE_Collab19_Activate)
+- 33: PkgImport(pkg=2 -> /Set_19/Traits/Collab/Trait/GE_Collab19_ActivateChampionAbility)
+- 34: PkgImport(pkg=1 -> /Set_19/Traits/Collab/Trait/GE_Collab19_ApplyInspiredEffect)
+- 35: /Script/GameplayAbilities
+- 36: /Script/GameplayTags
+- 37: /Script/TFTAbility
+- 38: /Script/TFTDamage
+- 39: /Script/TFTData
+- 40: /Script/TFTMusic
+- 41: /Script/TFTTarget
+- 42: /Script/TFTTooltip
+- 43: /Script/TFTTrait
+- 44: /Script/TFTView
+- 45: Null
+- 46: Null
+- 47: Null
+- 48: Null
+- 49: Null
+- 50: GameplayAttribute <- /Script/GameplayAbilities
+- 51: GameplayTag <- /Script/GameplayTags
+- 52: PkgImport(pkg=1 -> /Set_19/Traits/Collab/Trait/GE_Collab19_ApplyInspiredEffect)
+- 53: PkgImport(pkg=2 -> /Set_19/Traits/Collab/Trait/GE_Collab19_ActivateChampionAbility)
+- 54: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 56: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: PkgImport(pkg=3 -> /Set_19/Traits/Collab/Trait/GE_Collab19_Activate)
+- 58: PkgImport(pkg=1 -> /Set_19/Traits/Collab/Trait/GE_Collab19_ApplyInspiredEffect)
+- 59: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 63: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 68: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 73: Default__TFTTraitData <- /Script/TFTTrait
+- 74: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 75: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 76: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 77: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 78: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 79: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 80: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

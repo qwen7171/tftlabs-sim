@@ -1,0 +1,28 @@
+# GE_DemonVision19_Deathbringer_TakedownTracker
+
+## Exports
+- 0: GE_DemonVision19_Deathbringer_TakedownTracker_C (104 bytes)
+  - hex: `140100000000fcffffff000000000000000000000000000000000000000000008400feffffff0100000000000000000000000000000000000000020000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__GE_DemonVision19_Deathbringer_TakedownTracker_C (243 bytes)
+  - hex: `00020502190403030101000000800d02000706000000537461636b00010000000300000000000000fafffffffaffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b01000000000000000000000000000000000101010000000300000000000000`
+  - ascii: `Stack`
+- 2: TFTCloneWhenActorClonedEffectComponent (6 bytes)
+  - hex: `000100000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: Object <- /Script/CoreUObject
+- 2: BlueprintGeneratedClass <- /Script/Engine
+- 3: TFTGameplayEffect <- /Script/TFTAbility
+- 4: TFTCloneWhenActorClonedEffectComponent <- /Script/TFTArmy
+- 5: TFTAugmentAttributes <- /Script/TFTAugment
+- 6: /Script/CoreUObject
+- 7: /Script/Engine
+- 8: /Script/GameplayAbilities
+- 9: /Script/TFTAbility
+- 10: /Script/TFTArmy
+- 11: /Script/TFTAugment
+- 12: GameplayAttribute <- /Script/GameplayAbilities
+- 13: Default__TFTCloneWhenActorClonedEffectComponent <- /Script/TFTArmy
+- 14: Default__TFTGameplayEffect <- /Script/TFTAbility

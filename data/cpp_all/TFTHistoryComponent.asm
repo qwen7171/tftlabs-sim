@@ -1,0 +1,97 @@
+# TFTHistoryComponent.OnRep_ReplicatedData
+UFunction VA=0x7ff49303d398  Func=0x7ff70a4d61d0 (rva 0x59f61d0)
+## FUNC 0x59f61d0 size=0x134
+  0x59f61d0 push   rsi
+  0x59f61d2 push   rdi
+  0x59f61d3 sub    rsp, 0x28
+  0x59f61d7 mov    r8, qword ptr [rdx + 0x20]
+  0x59f61db xor    esi, esi
+  0x59f61dd test   r8, r8
+  0x59f61e0 mov    byte ptr [rsp + 0x40], sil
+  0x59f61e5 mov    eax, esi
+  0x59f61e7 mov    qword ptr [rsp + 0x48], rcx
+  0x59f61ec setne  al
+  0x59f61ef mov    rdi, rcx
+  0x59f61f2 add    rax, r8
+  0x59f61f5 mov    qword ptr [rdx + 0x20], rax
+  0x59f61f9 cmp    byte ptr [rip + 0x4ef26b9], sil
+  0x59f6200 je     0x59f620c
+  0x59f6202 test   rcx, rcx
+  0x59f6205 je     0x59f620c
+  0x59f6207 call   0x133abd0
+  0x59f620c lea    rcx, [rsp + 0x48]
+  0x59f6211 call   0x57418e0  ; FN 0x57418e0 size=0x3d
+  0x59f6216 test   al, al
+  0x59f6218 jne    0x59f6229
+  0x59f621a lea    rdx, [rsp + 0x40]
+  0x59f621f lea    rcx, [rsp + 0x48]
+  0x59f6224 call   0x5741d00  ; FN 0x5741d00 size=0x4
+  0x59f6229 lea    rcx, [rsp + 0x48]
+  0x59f622e call   0x5740500  ; FN 0x5740500 size=0x4e
+  0x59f6233 test   rax, rax
+  0x59f6236 je     0x59f62c4
+  0x59f623c mov    qword ptr [rsp + 0x20], rbp
+  0x59f6241 mov    rbp, qword ptr [rax + 0x228]
+  0x59f6248 test   rbp, rbp
+  0x59f624b je     0x59f62bf
+  0x59f624d mov    qword ptr [rsp + 0x50], rbx
+  0x59f6252 call   0x59cb600  ; FN 0x59cb600 size=0xae
+  0x59f6257 cmp    byte ptr [rip + 0x4ef265b], sil
+  0x59f625e mov    rbx, rax
+  0x59f6261 je     0x59f6272
+  0x59f6263 test   rax, rax
+  0x59f6266 je     0x59f62a5
+  0x59f6268 mov    rcx, rax
+  0x59f626b call   0x133abd0
+  0x59f6270 jmp    0x59f6277
+  0x59f6272 test   rbx, rbx
+  0x59f6275 je     0x59f62a5
+  0x59f6277 call   0x59cb600  ; FN 0x59cb600 size=0xae
+  0x59f627c test   rax, rax
+  0x59f627f je     0x59f62a5
+  0x59f6281 lea    rdx, [rax + 0x30]
+  0x59f6285 movsxd rax, dword ptr [rax + 0x38]
+  0x59f6289 cmp    eax, dword ptr [rbx + 0x38]
+  0x59f628c jg     0x59f629f
+  0x59f628e mov    rcx, rax
+  0x59f6291 mov    rax, qword ptr [rbx + 0x30]
+  0x59f6295 cmp    qword ptr [rax + rcx*8], rdx
+  0x59f6299 jne    0x59f629f
+  0x59f629b mov    al, 1
+  0x59f629d jmp    0x59f62a1
+  0x59f629f xor    al, al
+  0x59f62a1 test   al, al
+  0x59f62a3 jne    0x59f62a8
+  0x59f62a5 mov    rbx, rsi
+  0x59f62a8 lea    rcx, [rbp + 0x110]
+  0x59f62af mov    rdx, rbx
+  0x59f62b2 call   0x3f6bb40  ; FN 0x3f6bb40 size=0x75
+  0x59f62b7 mov    rbx, qword ptr [rsp + 0x50]
+  0x59f62bc mov    rsi, rax
+  0x59f62bf mov    rbp, qword ptr [rsp + 0x20]
+  0x59f62c4 mov    rdx, rdi
+  0x59f62c7 mov    rcx, rsi
+  0x59f62ca call   0x59dd3e0  ; FN 0x59dd3e0 size=0x32
+  0x59f62cf add    rsp, 0x28
+  0x59f62d3 pop    rdi
+  0x59f62d4 pop    rsi
+  0x59f62d5 ret    
+  0x59f62d6 int3   
+  0x59f62d7 int3   
+  0x59f62d8 int3   
+  0x59f62d9 int3   
+  0x59f62da int3   
+  0x59f62db int3   
+  0x59f62dc int3   
+  0x59f62dd int3   
+  0x59f62de int3   
+  0x59f62df int3   
+  0x59f62e0 sub    rsp, 0x28
+  0x59f62e4 mov    rax, qword ptr [rdx + 0x20]
+  0x59f62e8 xor    r8d, r8d
+  0x59f62eb test   rax, rax
+  0x59f62ee setne  r8b
+  0x59f62f2 add    rcx, 0x278
+  0x59f62f9 add    r8, rax
+  0x59f62fc mov    qword ptr [rdx + 0x20], r8
+

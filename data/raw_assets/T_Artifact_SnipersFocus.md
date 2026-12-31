@@ -1,0 +1,11 @@
+# T_Artifact_SnipersFocus
+
+## Exports
+- 0: T_Artifact_SnipersFocus (8329 bytes)
+  - hex(head): `0404090380000000800000004e1f2b9736dd694ca7c632f8a9de3f01320000000005000500010000000100000001000000000000004c20000000000000000000000000000000000000000000008000000080000000010000000800000050465f445854310000000000010000000000000057ad00007f1f070936b51094a1a8aa001ef74108aaaaaa5616b54e6baaa8aaa133941284fede5ed6748cf27b52575754338cd273abfff5d5137cb27300282aa2378d917bffffff3fbc961484555555007b8e357c5555557cfa9d5363ffff3fbf198d7453fffffcfef663f75ba8a8b8febe7ef75b25d55555db751653fefcffff1864db53aaaaaaea3f8ff95b555555`
+  - ascii: `PF_DXT1`, `{RWWT3`, `5|UUU|`, `[UUU^`, `]U>T`, `KyC__^~yC7C~zzk`, `+UUU*J`, `~_WYd`, `\=\H`, ``X=\=T`, `CZ;~~`, `6CZ;`, `x})!`, `[UUuE[\`, `\=7-`, `T~TU`, `D>D_`, `;W_z`, `:zxKY;#`, `EyS\`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

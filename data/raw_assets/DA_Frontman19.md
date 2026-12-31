@@ -1,0 +1,164 @@
+# DA_Frontman19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000d00000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 3: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 4: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 5: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 6: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 7: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 8: CalculationDataComponent (883 bytes)
+  - hex: `00050500000080090200070c0000004865616c746843616c633100010000000800000000000000f8fffffff8ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070c0000004865616c746843616c633100010000000800000000000000f8fffffff8ffffff800b0100070000803f0005dfffffff0e000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070c0000004865616c746843616c633200010000000900000000000000f8fffffff8ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070c0000004865616c746843616c633200010000000900000000000000f8fffffff8ffffff800b010007000080bf0005dfffffff0e000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070c0000004865616c746843616c633200010000000900000000000000f8fffffff8ffffff800b0100070000803f0005dfffffff0d000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301020000000000000006000000000000000000000000000000`
+  - ascii: `HealthCalc1`, `HealthCalc1`, `HealthCalc2`, `HealthCalc2`, `HealthCalc2`
+- 9: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 10: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 11: DescriptionComponent (197 bytes)
+  - hex: `000300000000000100000000210000003344413133373031343344303043304634344143453139353132333342324643008c000000596f7572207465616d206761696e73203c54465443757276655461626c6520726f773d22416c6c794d61784865616c74682220636f6c756d6e3d2231222f3e204865616c74682e2046726f6e746d656e206761696e206d6f72652c20776869636820696e63726561736573206166746572207468652066697273742074696d65207468657920636173742e0000000000`
+  - ascii: `3DA1370143D00C0F44ACE1951233B2FC`, `Your team gains <TFTCurveTable row="AllyMaxHealth" column="1"/> Health. Frontmen gain more, which increases after the first time they cast.`
+- 12: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010303000000000000000700000000000000000000000100000001000000fbffffff04f1568b1f0e034ab32124f6c48572cd04000000000000000d000000000016000000000301000000000000000500000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 13: IconComponent (26 bytes)
+  - hex: `000300000000000000000c000000000000000000000000000000`
+- 14: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f46726f6e746d616e31390000030a0000000000000000000000`
+  - ascii: `DA_Frontman19`
+- 15: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 16: NameComponent (66 bytes)
+  - hex: `000300000000000100000000210000003146373737463039344144344231344242363231443338434234443931413836000900000046726f6e746d616e0000000000`
+  - ascii: `1F777F094AD4B14BB621D38CB4D91A86`, `Frontman`
+- 17: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 18: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 19: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 20: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 21: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 22: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 23: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 24: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 25: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 26: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 27: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 28: DA_Frontman19 (106 bytes)
+  - hex: `002603020105010000000f000000000000000f000000110000000e0000000c0000001e0000002200000021000000180000000900000024000000230000001f0000001a0000001b000000200000001c0000000b0000001000000019000000010000000a00000000000000`
+- 29: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 30: EffectDataComponent (44 bytes)
+  - hex: `00030100000000038011c80100000005000000fdffffff000000008007018005038003010300000000000000`
+- 31: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 32: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 33: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 34: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 35: TiersComponent (1096 bytes)
+  - hex(head): `0003030000008017e000010b000000000000000b00000000000000000000000000000000010000000021000000314232374330343434423336394239443435453230414235413134433638443700b9000000283229203c54465443757276655461626c6520726f773d22546974616e507265436173742220666f726d61743d2270657263656e742220636f6c756d6e3d2231222069636f6e3d2269636f6e2e4865616c7468222f3e2c20696e6372656173656420746f203c54465443757276655461626c6520726f773d22546974616e506f7374436173742220666f726d61743d2270657263656e742220636f6c756d6e3d2231222069636f6e3d2269636f6e`
+  - ascii: `1B27C0444B369B9D45E20AB5A14C68D7`, `(2) <TFTCurveTable row="TitanPreCast" format="percent" column="1" icon="icon.Health"/>, increased to <TFTCurveTable row="TitanPostCast" format="percent" column="1" icon="icon.Health"/>`, `FF752EF3466F3BB9D79D1F91746FB3F6`, `(4) <TFTCurveTable row="TitanPreCast" format="percent" column="2" icon="icon.Health"/>, increased to <TFTCurveTable row="TitanPostCast" format="percent" column="2" icon="icon.Health"/>`, `21C142B14D0A72E49277F98BE265A11B`, `(6) <TFTCurveTable row="TitanPreCast" format="percent" column="3" icon="icon.Health"/>, increased to <TFTCurveTable row="TitanPostCast" format="percent" column="3" icon="icon.Health"/>`
+
+## Imports
+- 0: PkgImport(pkg=3 -> /Set_19/Traits/Frontman/Trait/GA_Frontman19)
+- 1: PkgImport(pkg=1 -> /Set_19/Traits/Frontman/Trait/GE_Frontman19_Ally)
+- 2: PkgImport(pkg=2 -> /Set_19/Traits/Frontman/Trait/GE_Frontman19_GrantAbility)
+- 3: PkgImport(pkg=0 -> /Set_19/Traits/Frontman/Trait/GE_Frontman19_Selfish)
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: TFTAbilityDataComponent <- /Script/TFTAbility
+- 6: TFTCalcDataComponent <- /Script/TFTAbility
+- 7: TFTCalculationAttributes <- /Script/TFTAbility
+- 8: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 9: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 10: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 11: TFTCommentDataComponent <- /Script/TFTData
+- 12: TFTDescriptionDataComponent <- /Script/TFTData
+- 13: TFTIconDataComponent <- /Script/TFTData
+- 14: TFTIdentifierDataComponent <- /Script/TFTData
+- 15: TFTNameDataComponent <- /Script/TFTData
+- 16: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 17: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 18: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 19: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 22: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 23: TFTTraitData <- /Script/TFTTrait
+- 24: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 25: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 26: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 27: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 28: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 29: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 30: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 31: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 32: PkgImport(pkg=4 -> /Set_19/Traits/Frontman/Trait/CT_Frontman19)
+- 33: PkgImport(pkg=2 -> /Set_19/Traits/Frontman/Trait/GE_Frontman19_GrantAbility)
+- 34: PkgImport(pkg=1 -> /Set_19/Traits/Frontman/Trait/GE_Frontman19_Ally)
+- 35: PkgImport(pkg=2 -> /Set_19/Traits/Frontman/Trait/GE_Frontman19_GrantAbility)
+- 36: PkgImport(pkg=0 -> /Set_19/Traits/Frontman/Trait/GE_Frontman19_Selfish)
+- 37: /Script/GameplayAbilities
+- 38: /Script/GameplayTags
+- 39: /Script/RGIChronoRuntime
+- 40: /Script/TFTAbility
+- 41: /Script/TFTDamage
+- 42: /Script/TFTData
+- 43: /Script/TFTMusic
+- 44: /Script/TFTTarget
+- 45: /Script/TFTTooltip
+- 46: /Script/TFTTrait
+- 47: /Script/TFTView
+- 48: Null
+- 49: Null
+- 50: Null
+- 51: Null
+- 52: Null
+- 53: GameplayAttribute <- /Script/GameplayAbilities
+- 54: GameplayTag <- /Script/GameplayTags
+- 55: PkgImport(pkg=2 -> /Set_19/Traits/Frontman/Trait/GE_Frontman19_GrantAbility)
+- 56: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 58: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 59: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 64: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 69: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 73: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: Default__TFTTraitData <- /Script/TFTTrait
+- 75: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 76: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 77: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 78: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 79: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 80: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 81: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

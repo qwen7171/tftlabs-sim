@@ -1,0 +1,123 @@
+# DA_Hitmaker19_Emblem
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddCarouselUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (726 bytes)
+  - hex: `0005040000008009020007100000004475726162696c69747943616c633100010000000a00000000000000f9fffffff9ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000a00000000000000f9fffffff9ffffff800b010007000080bf0005e7ffffff0c000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000f9fffffff9ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000f9fffffff9ffffff800b0100070000803f0005e7ffffff0b000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301030000000000000006000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`, `AttackSpeedCalc1`, `AttackSpeedCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (128 bytes)
+  - hex: `000300000000000100000000210000003241303130304430344333383041463341464445303242333030333233433730004700000054686520686f6c646572206761696e7320746865204869746d616b65722074726169742e0d0a0d0a4265636f6d6520616e206164646974696f6e616c204269672053686f742e0000000000`
+  - ascii: `2A0100D04C380AF3AFDE02B300323C70`, `The holder gains the Hitmaker trait.`, `Become an additional Big Shot.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003020000000000000010000000000000000000000000000000`
+- 8: IdentifierComponent (41 bytes)
+  - hex: `00051500000044415f4869746d616b657231395f456d626c656d0000030d0000000000000000000000`
+  - ascii: `DA_Hitmaker19_Emblem`
+- 9: DA_Hitmaker19_Emblem (191 bytes)
+  - hex: `0206051a01020105020000000e000000000000000f00000000000000010000000009020000000f0000000200000002000311000000000000000400000000000000070000000000000000000000010000000005010000000000000009000000000000000000000000000000000000000800000000000000000000000600000010000000090000000e000000080000001100000007000000130000000d00000003000000050000000b0000000c00000012000000010000000400000000000000`
+- 10: ItemEffectsComponent (40 bytes)
+  - hex: `000302000000800704fdffffff0100000015000000800704feffffff010000001400000000000000`
+- 11: StatLineComponent (134 bytes)
+  - hex: `000300000000000100000000210000003345303645323331344632444646354634343838363239413636344533334346004d0000003c54465443757276655461626c6520726f773d22456d626c656d4144222069636f6e3d2269636f6e2e41442220747970653d22737461742220666f726d61743d2270657263656e74222f3e200000000000`
+  - ascii: `3E06E2314F2DFF5F4488629A664E33CF`, `<TFTCurveTable row="EmblemAD" icon="icon.AD" type="stat" format="percent"/> `
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (73 bytes)
+  - hex: `00030000000000010000000021000000414442363031454234413738313330323436443845443846464638393839444200100000004869746d616b657220456d626c656d0000000000`
+  - ascii: `ADB601EB4A78130246D8ED8FFF8989DB`, `Hitmaker Emblem`
+- 14: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `0003bbffffff00000000`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000006000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 19: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+- 20: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Set_19/Traits/Hitmaker/Emblem/GA_Hitmaker19_Emblem)
+- 1: PkgImport(pkg=1 -> /Set_19/Traits/Hitmaker/Emblem/GE_19_Hitmaker_Emblem_bonusAD)
+- 2: PkgImport(pkg=3 -> /Set_19/Traits/Hitmaker/Emblem/GE_Hitmaker19_Emblem)
+- 3: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTCalculationAttributes <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTDragDataComponent <- /Script/TFTDrag
+- 15: TFTItemData <- /Script/TFTItem
+- 16: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 17: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 18: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 19: TFTShopDataComponent <- /Script/TFTShop
+- 20: TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 21: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 22: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 23: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 24: PkgImport(pkg=5 -> /Set_19/Traits/Hitmaker/Emblem/CT_Hitmaker19_Emblem)
+- 25: PkgImport(pkg=1 -> /Set_19/Traits/Hitmaker/Emblem/GE_19_Hitmaker_Emblem_bonusAD)
+- 26: PkgImport(pkg=1 -> /Set_19/Traits/Hitmaker/Emblem/GE_19_Hitmaker_Emblem_bonusAD)
+- 27: PkgImport(pkg=3 -> /Set_19/Traits/Hitmaker/Emblem/GE_Hitmaker19_Emblem)
+- 28: /Script/GameplayAbilities
+- 29: /Script/GameplayTags
+- 30: /Script/TFTAbility
+- 31: /Script/TFTDamage
+- 32: /Script/TFTData
+- 33: /Script/TFTDrag
+- 34: /Script/TFTItem
+- 35: /Script/TFTShop
+- 36: /Script/TFTTarget
+- 37: /Script/TFTTooltip
+- 38: /Script/TFTView
+- 39: Null
+- 40: Null
+- 41: Null
+- 42: Null
+- 43: Null
+- 44: Null
+- 45: GameplayAttribute <- /Script/GameplayAbilities
+- 46: GameplayTag <- /Script/GameplayTags
+- 47: PkgImport(pkg=1 -> /Set_19/Traits/Hitmaker/Emblem/GE_19_Hitmaker_Emblem_bonusAD)
+- 48: PkgImport(pkg=1 -> /Set_19/Traits/Hitmaker/Emblem/GE_19_Hitmaker_Emblem_bonusAD)
+- 49: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 51: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: Default__TFTItemData <- /Script/TFTItem
+- 59: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 60: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 63: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 64: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 65: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 66: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 67: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 68: PkgImport(pkg=4 -> /Set_19/Traits/Hitmaker/Trait/DA_Hitmaker19)
+- 69: PkgImport(pkg=3 -> /Set_19/Traits/Hitmaker/Emblem/GE_Hitmaker19_Emblem)
+- 70: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)

@@ -1,0 +1,101 @@
+# CD_BaronNashor19_GenericSpawnVFX
+
+## Exports
+- 0: CD_BaronNashor19_GenericSpawnVFX (56 bytes)
+  - hex: `01020403020000000005000000000100000008000000000000003333d33f0100000080050101000000800502080000000000000000000000`
+- 1: root (109 bytes)
+  - hex: `010705000000800701050000000f000000800701030000000b000000800701040000000c000000800701070000000d000000800701060000000e000000020000002000000017000000070000000a000000100000000f0000000b0000000c0000000d0000000e00000000000000`
+- 2: Accordion (37 bytes)
+  - hex: `0002010500030100000000051b000000010100000014000000010000000800000000000000`
+- 3: Cello (37 bytes)
+  - hex: `0002010500030100000000051c000000010100000015000000010000000900000000000000`
+- 4: Drum (37 bytes)
+  - hex: `0002010500030100000000051d000000010100000016000000010000001100000000000000`
+- 5: RiffHerald (37 bytes)
+  - hex: `0002010500030100000000051e000000010100000018000000010000001200000000000000`
+- 6: Trumpet (37 bytes)
+  - hex: `0002010500030100000000051f000000010100000019000000010000001300000000000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 16: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 17: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 18: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 19: RGIChronoAudioModule (48 bytes)
+  - hex: `02020b020e0401030003010000000005e8ffffff000000003333d33f80050201800702010000803f0800000000000000`
+- 20: RGIChronoAudioModule (48 bytes)
+  - hex: `02020b020e0401030003010000000005e7ffffff000000003333d33f80050201800702010000803f0900000000000000`
+- 21: RGIChronoAudioModule (48 bytes)
+  - hex: `02020b020e0401030003010000000005e5ffffff000000003333d33f80050201800702010000803f1100000000000000`
+- 22: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e6ffffff000000003333d33f0100000080050201800702010000803f1000000000000000`
+- 23: RGIChronoAudioModule (48 bytes)
+  - hex: `02020b020e0401030003010000000005e4ffffff000000003333d33f80050201800702010000803f1200000000000000`
+- 24: RGIChronoAudioModule (48 bytes)
+  - hex: `02020b020e0401030003010000000005e3ffffff000000003333d33f80050201800702010000803f1300000000000000`
+- 25: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000007000000000000000000000000000000`
+- 26: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000020000000000000000000000`
+- 27: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000030000000000000000000000`
+- 28: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000040000000000000000000000`
+- 29: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000050000000000000000000000`
+- 30: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000060000000000000000000000`
+- 31: TFTNiagaraChronoModule (72 bytes)
+  - hex: `83020102020203020f0401030101000301000000000000000900000000000000000000000003010204050a00000000000000010180050201800702010000803f0a00000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 9: TFTChronoTagCondition <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: /Script/GameplayTags
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: Null
+- 16: Null
+- 17: Null
+- 18: Null
+- 19: Null
+- 20: Null
+- 21: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 22: GameplayTag <- /Script/GameplayTags
+- 23: PkgImport(pkg=2 -> /Set_19/Champions/BaronNashor/Audio/A_sfx_Instrument19_Spawn_Accordion_Cast_Cue)
+- 24: PkgImport(pkg=0 -> /Set_19/Champions/BaronNashor/Audio/A_sfx_Instrument19_Spawn_Banjo_Cast_Cue)
+- 25: PkgImport(pkg=4 -> /Set_19/Champions/BaronNashor/Audio/A_sfx_Instrument19_Spawn_Cast_Cue)
+- 26: PkgImport(pkg=5 -> /Set_19/Champions/BaronNashor/Audio/A_sfx_Instrument19_Spawn_Drum_Cast_Cue)
+- 27: PkgImport(pkg=3 -> /Set_19/Champions/BaronNashor/Audio/A_sfx_Instrument19_Spawn_RiftHerald_Cast_Cue)
+- 28: PkgImport(pkg=1 -> /Set_19/Champions/BaronNashor/Audio/A_sfx_Instrument19_Spawn_Trumpet_Cast_Cue)
+- 29: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 30: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 31: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

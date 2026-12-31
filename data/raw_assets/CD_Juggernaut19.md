@@ -1,0 +1,55 @@
+# CD_Juggernaut19
+
+## Exports
+- 0: CD_Juggernaut19 (56 bytes)
+  - hex: `0102040302000000000500000000010000000400000000000000000020400100000080050101000000800502040000000000000000000000`
+- 1: root (70 bytes)
+  - hex: `0205070000000b0000000c0000000d0000000e0000000f000000100000000a000000070000000300000004000000050000000600000007000000080000000900000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 9: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005f1ffffff00000000466fe13f0600000080050201800702010559343f0900000000000000`
+- 10: TFTChronoModuleMaterialParam (40 bytes)
+  - hex: `020205021804010300000000000000000000803f80050201800702019488083f0300000000000000`
+- 11: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `0202050210020704010301000000000000000000803f0100000080050201800702019488083f0400000000000000`
+- 12: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d0207040103010700000000000000000000002a8ec33d5e48873c0000803f0200000080050201800702019488083f0500000000000000`
+- 13: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d020704010301080000000000000027dac53e0000803f53cdac3d0000803f0300000080050201800702019488083f0600000000000000`
+- 14: TFTChronoModuleMaterialParam (56 bytes)
+  - hex: `02020502050409020704010306000000000000000000803fcdcccc3d3333333f0400000080050201800702019488083f0700000000000000`
+  - ascii: `=333?`
+- 15: TFTNiagaraChronoModule (72 bytes)
+  - hex: `0802030207020704010300030200000000000000050000000000000000000000000301020405030000000000000001010500000080050201800702010000803f0800000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 8: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 9: /Script/RGIChronoAudioRuntime
+- 10: /Script/RGIChronoRuntime
+- 11: /Script/TFTChrono
+- 12: Null
+- 13: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 14: PkgImport(pkg=0 -> /Set_19/Traits/Juggernaut/Trait/Audio/A_sfx_Juggernaut19_Celebration_Cue)
+- 15: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 16: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

@@ -1,0 +1,71 @@
+# DA_SalvageBinPlus
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_SalvageBinPlus (151 bytes)
+  - hex: `0206050201100102010500000000000000000b000000000000000000000000030600000000000000020000000400000000000000050000000000000001000000000501040000000a000000000000000700000000000000080000000000000009000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (263 bytes)
+  - hex: `00030000000000010000000021000000353630444537454534434146364238444335374534353944333031343442394600ce0000004761696e20312072616e646f6d20636f6d706c65746564206974656d206e6f772c20616e64203120636f6d706f6e656e74206166746572203c54465443757276655461626c6520726f773d22526f756e6473506c7573222f3e20706c6179657220636f6d626174732e2053656c6c696e67206368616d70696f6e7320627265616b7320636f6d706c65746564206974656d7320696e746f20636f6d706f6e656e747320286578636c7564696e672054616374696369616e2773206974656d7320616e6420456d626c656d73292e0000000000`
+  - ascii: `560DE7EE4CAF6B8DC57E459D30144B9F`, `Gain 1 random completed item now, and 1 component after <TFTCurveTable row="RoundsPlus"/> player combats. Selling champions breaks completed items into components (excluding Tactician's items and Emblems).`
+- 6: TFTGameplayAbilityRef (110 bytes)
+  - hex: `0004010301000000000000000c00000000000000000000000100000001000000e9ffffff694996daa87fac498ada0683239a5ace0e000000000000000b00000000001000000000030005f2ffffff0f0000000000000001000000694996daa87fac498ada0683239a5ace00000000`
+- 7: TagsComponent (26 bytes)
+  - hex: `0003020000000300000000000000090000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000010000000000000000000000000000000`
+- 9: IdentifierComponent (38 bytes)
+  - hex: `00051200000044415f53616c7661676542696e506c75730000030d0000000000000000000000`
+  - ascii: `DA_SalvageBinPlus`
+- 10: NameComponent (70 bytes)
+  - hex: `000300000000000100000000210000003441383135443842344136393939353532353846354441413434343631443635000d00000053616c766167652042696e2b0000000000`
+  - ascii: `4A815D8B4A699955258F5DAA44461D65`, `Salvage Bin+`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 13: PkgImport(pkg=0 -> /Item_Shared/Augment/SalvageBin/CT_SalvageBin)
+- 14: Null
+- 15: /Script/Engine
+- 16: /Script/GameplayTags
+- 17: /Script/TFTAbility
+- 18: /Script/TFTAugment
+- 19: /Script/TFTDamage
+- 20: /Script/TFTData
+- 21: /Script/TFTTooltip
+- 22: CurveTableRowHandle <- /Script/Engine
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 25: Default__TFTAugmentData <- /Script/TFTAugment
+- 26: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 31: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

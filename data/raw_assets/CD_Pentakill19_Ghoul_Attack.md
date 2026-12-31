@@ -1,0 +1,70 @@
+# CD_Pentakill19_Ghoul_Attack
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003ecffffff00000000`
+- 1: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003ecffffff00000000`
+- 2: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003ecffffff00000000`
+- 3: CD_Pentakill19_Ghoul_Attack (59 bytes)
+  - hex: `0102040305000000000500000000010000000600000000000000cdcc0c40010000008005010100000000050600000000000000ffffffff00000000`
+- 4: root (41 bytes)
+  - hex: `010701000000800701060000000c0000000100000011000000020000000c0000000d00000000000000`
+- 5: AttackGroup (44 bytes)
+  - hex: `0004010300030100000000051300000001010000008007010700000008000000010000000800000000000000`
+- 6: SequentialAttack (53 bytes)
+  - hex: `0002010500030100000000051400000001030000000e000000100000000f000000030000000b000000090000000a00000000000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 13: TFTChronoModuleAnimation (111 bytes)
+  - hex: `01020202020203041d0203040103cdcc0c4001000300000000000000000300000000000000000000000200000080070407000000000000006666e63e8007040800000000000000cdcc4c3f0100000080090a010000000000003f0180050201800702010000803f0b00000000000000`
+- 14: TFTChronoModuleAnimation (117 bytes)
+  - hex: `01020202020203041902030203040103cdcc0c4001000302000000000000000500000000000000000000000200000080070407000000000000000000003f8007040800000000000000cdcc8c3f0100000080090a020000000000003f020000000180050201800702010000803f0a00000000000000`
+- 15: TFTChronoModuleAnimation (117 bytes)
+  - hex: `01020202020203041902030203040103cdcc0c400100030100000000000000040000000000000000000000020000008007040700000000000000cdcc0c3f80070408000000000000009a99993f0100000080090a030000000000003f010000000180050201800702010000803f0900000000000000`
+- 16: TFTChronoModuleFacing (36 bytes)
+  - hex: `01020b0207040103120000000100000080050201800702010000803f0d00000000000000`
+- 17: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 18: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 19: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: ChronoGroup <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoModuleFacing <- /Script/TFTChrono
+- 11: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 12: TFTSequenceCondition <- /Script/TFTChrono
+- 13: TFTFaceTargetMovement <- /Script/TFTMovement
+- 14: /Script/Engine
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: /Script/TFTMovement
+- 18: Null
+- 19: PkgImport(pkg=0 -> /Set_19/Traits/Pentakill/Trait/Audio/A_sfx_Pentakill19_Ghoul_Attack_Hit_Cue)
+- 20: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 21: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 22: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 23: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 24: Default__TFTSequenceCondition <- /Script/TFTChrono

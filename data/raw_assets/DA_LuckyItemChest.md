@@ -1,0 +1,90 @@
+# DA_LuckyItemChest
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (202 bytes)
+  - hex: `0003000000000001000000002100000038373434303636453446453934303242303834453643393641313635333539450091000000557365206f6e2061206368616d70696f6e20746f206f70656e20616e2061726d6f7279206f66206974656d7320657370656369616c6c792073756974656420666f72207468656d2e0d0a0d0a3c52756c65733e5468657365206974656d7320617265206261736564206f6e20746865206368616d70696f6e2773207265636f6d6d656e646564206974656d732e3c2f3e0000000000`
+  - ascii: `8744066E4FE9402B084E6C96A165359E`, `Use on a champion to open an armory of items especially suited for them.`, `<Rules>These items are based on the champion's recommended items.</>`
+- 5: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 6: TFTGameplayAbilityRef (75 bytes)
+  - hex: `0005000000000000000002000000000000000000000001000000010000000000000053140740cd411d4bbcb585060a0bd2c003000000000000000100000000000300000080030100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003010000000000000006000000000000000000000000000000`
+- 8: IdentifierComponent (38 bytes)
+  - hex: `00051200000044415f4c75636b794974656d4368657374000003040000000000000000000000`
+  - ascii: `DA_LuckyItemChest`
+- 9: DA_LuckyItemChest (91 bytes)
+  - hex: `02028502011a0102010501010000000500000000000000050000000f000000090000000e000000080000001000000006000000120000000d00000002000000040000000b0000000c00000011000000010000000300000000000000`
+- 10: ItemEffectsComponent (6 bytes)
+  - hex: `030100000000`
+- 11: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (74 bytes)
+  - hex: `00030000000000010000000021000000373536384136433434314139363330424437354545444145444234454145423200110000004c75636b79204974656d2043686573740000000000`
+  - ascii: `7568A6C441A9630BD75EEDAEDB4EAEB2`, `Lucky Item Chest`
+- 14: RichTextCurveTableComponent (6 bytes)
+  - hex: `030100000000`
+- 15: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 5: TFTCommentDataComponent <- /Script/TFTData
+- 6: TFTDescriptionDataComponent <- /Script/TFTData
+- 7: TFTIconDataComponent <- /Script/TFTData
+- 8: TFTIdentifierDataComponent <- /Script/TFTData
+- 9: TFTNameDataComponent <- /Script/TFTData
+- 10: TFTDragDataComponent <- /Script/TFTDrag
+- 11: TFTItemData <- /Script/TFTItem
+- 12: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 13: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 14: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 15: TFTShopDataComponent <- /Script/TFTShop
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTDamage
+- 21: /Script/TFTData
+- 22: /Script/TFTDrag
+- 23: /Script/TFTItem
+- 24: /Script/TFTShop
+- 25: /Script/TFTTooltip
+- 26: /Script/TFTView
+- 27: GameplayTag <- /Script/GameplayTags
+- 28: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 29: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 30: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 31: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 32: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 33: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 35: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: Default__TFTItemData <- /Script/TFTItem
+- 38: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

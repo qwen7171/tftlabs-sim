@@ -1,0 +1,114 @@
+# DA_Artifact_ForbiddenIdol
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000900000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: CalcComponent (351 bytes)
+  - hex: `00030200000080090200070d00000047656e6572696343616c633100010000000500000000000000fafffffffaffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070d00000047656e6572696343616c633100010000000500000000000000fafffffffaffffff800b010007000080bf0005e8ffffff09000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `GenericCalc1`, `GenericCalc1`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (182 bytes)
+  - hex: `000300000000000100000000210000003642393942394332344636413441333937313032363142324138333437304334007d000000536869656c64732068617665203c54465443757276655461626c6520726f773d22536869656c64436f6e76657273696f6e50657263656e742220666f726d61743d2270657263656e74222f3e206f662074686569722076616c756520636f6e76657274656420746f206d6178204865616c746820696e73746561642e0000000000`
+  - ascii: `6B99B9C24F6A4A39710261B2A83470C4`, `Shields have <TFTCurveTable row="ShieldConversionPercent" format="percent"/> of their value converted to max Health instead.`
+- 7: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 8: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000302000000000000000a000000000000000000000000000000`
+- 10: IdentifierComponent (46 bytes)
+  - hex: `00051a00000044415f41727469666163745f466f7262696464656e49646f6c000003060000000000000000000000`
+  - ascii: `DA_Artifact_ForbiddenIdol`
+- 11: DA_Artifact_ForbiddenIdol (96 bytes)
+  - hex: `0202071a01020105020000000700000000000000080000000000000007000000110000000b000000100000000a0000001200000008000000140000000f00000004000000060000000d0000000e00000013000000010000000500000000000000`
+- 12: ItemEffectsComponent (40 bytes)
+  - hex: `000302000000800704feffffff0100000003000000800704fdffffff010000000200000000000000`
+- 13: StatLineComponent (185 bytes)
+  - hex: `00030000000000010000000021000000343838363730373734333038383531354130303142333937463736323633323700800000003c54465443757276655461626c6520726f773d224865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224d616e61526567656e222069636f6e3d2249636f6e2e4d616e61726567656e2220747970653d2273746174222f3e0000000000`
+  - ascii: `4886707743088515A001B397F7626327`, `<TFTCurveTable row="Health" icon="icon.Health" type="stat"/> <TFTCurveTable row="ManaRegen" icon="Icon.Manaregen" type="stat"/>`
+- 14: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 15: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000003745444237433934343031303639393435393236304341384438353842324246000f000000466f7262696464656e2049646f6c0000000000`
+  - ascii: `7EDB7C944010699459260CA8D858B2BF`, `Forbidden Idol`
+- 16: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 17: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_ForbiddenIdol/GA_Artifact_ForbiddenIdol)
+- 1: PkgImport(pkg=3 -> /Item_Shared/Item/Artifact_ForbiddenIdol/GE_Artifact_ForbiddenIdol)
+- 2: PkgImport(pkg=2 -> /Item_Shared/Item/Artifact_ForbiddenIdol/GE_Artifact_ForbiddenIdol_AbilityApplier)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTCalculationAttributes <- /Script/TFTAbility
+- 6: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTDragDataComponent <- /Script/TFTDrag
+- 15: TFTItemData <- /Script/TFTItem
+- 16: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 17: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 18: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 19: TFTShopDataComponent <- /Script/TFTShop
+- 20: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 21: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 22: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 23: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_ForbiddenIdol/CT_Artifact_ForbiddenIdol)
+- 24: PkgImport(pkg=2 -> /Item_Shared/Item/Artifact_ForbiddenIdol/GE_Artifact_ForbiddenIdol_AbilityApplier)
+- 25: PkgImport(pkg=2 -> /Item_Shared/Item/Artifact_ForbiddenIdol/GE_Artifact_ForbiddenIdol_AbilityApplier)
+- 26: PkgImport(pkg=3 -> /Item_Shared/Item/Artifact_ForbiddenIdol/GE_Artifact_ForbiddenIdol)
+- 27: Null
+- 28: Null
+- 29: Null
+- 30: Null
+- 31: /Script/GameplayAbilities
+- 32: /Script/GameplayTags
+- 33: /Script/TFTAbility
+- 34: /Script/TFTDamage
+- 35: /Script/TFTData
+- 36: /Script/TFTDrag
+- 37: /Script/TFTItem
+- 38: /Script/TFTShop
+- 39: /Script/TFTTarget
+- 40: /Script/TFTTooltip
+- 41: /Script/TFTView
+- 42: GameplayAttribute <- /Script/GameplayAbilities
+- 43: GameplayTag <- /Script/GameplayTags
+- 44: PkgImport(pkg=2 -> /Item_Shared/Item/Artifact_ForbiddenIdol/GE_Artifact_ForbiddenIdol_AbilityApplier)
+- 45: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 47: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 53: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: Default__TFTItemData <- /Script/TFTItem
+- 56: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 60: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 63: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

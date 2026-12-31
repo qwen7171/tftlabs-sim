@@ -1,0 +1,60 @@
+# GE_IonicSpark_ApplyGA
+
+## Exports
+- 0: GE_IonicSpark_ApplyGA_C (104 bytes)
+  - hex: `140100000000f4ffffff000000000000000000000000000000000000000000008400f8ffffff0300000000000000000000000000000000000000040000000000000001000000030000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: GA_IonicSpark_C (152 bytes)
+  - hex: `0403020000008011c00100000006000000f9ffffff010000000005000302000000000000000007000070428005038003010100070000c8420005f2ffffff0500000000000000800301030000008011c00100000007000000fdffffff010000000005000302000000000000000007000070428005038003010100070000803f0005f2ffffff05000000000000008003010300000000000000`
+- 2: Default__GE_IonicSpark_ApplyGA_C (37 bytes)
+  - hex: `000216020d0301010301000000010000000000000002000000050000000400000000000000`
+- 3: TargetTagRequirementsGameplayEffectComponent (20 bytes)
+  - hex: `0103010301000000010000000000000000000000`
+- 4: TFTAbilitiesEffectComponent (33 bytes)
+  - hex: `000301000000800b140200000000070000803f800503800301ffffffff00000000`
+- 5: TFTAddAllEnemiesTargetRule (6 bytes)
+  - hex: `030100000000`
+- 6: TFTAddAllEnemiesTargetRule (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Set_Shared/Debuff/GE_MRShred)
+- 1: PkgImport(pkg=2 -> /Set_Shared/Debuff/GE_MRShred)
+- 2: PkgImport(pkg=4 -> /Item_Shared/Item/IonicSpark/Base/GE_IonicSpark_DamageTracker)
+- 3: PkgImport(pkg=3 -> /Item_Shared/Item/IonicSpark/GA_IonicSpark)
+- 4: PkgImport(pkg=0 -> /Item_Shared/Item/IonicSpark/GA_IonicSpark_DamageTracker)
+- 5: Default__BlueprintGeneratedClass <- /Script/Engine
+- 6: PkgImport(pkg=2 -> /Set_Shared/Debuff/GE_MRShred)
+- 7: Object <- /Script/CoreUObject
+- 8: BlueprintGeneratedClass <- /Script/Engine
+- 9: TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 10: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 11: TFTGameplayEffect <- /Script/TFTAbility
+- 12: TFTAddAllEnemiesTargetRule <- /Script/TFTTarget
+- 13: PkgImport(pkg=1 -> /Item_Shared/Item/IonicSpark/Base/CT_IonicSpark)
+- 14: PkgImport(pkg=3 -> /Item_Shared/Item/IonicSpark/GA_IonicSpark)
+- 15: PkgImport(pkg=4 -> /Item_Shared/Item/IonicSpark/Base/GE_IonicSpark_DamageTracker)
+- 16: PkgImport(pkg=4 -> /Item_Shared/Item/IonicSpark/Base/GE_IonicSpark_DamageTracker)
+- 17: PkgImport(pkg=2 -> /Set_Shared/Debuff/GE_MRShred)
+- 18: Null
+- 19: Null
+- 20: Null
+- 21: Null
+- 22: /Script/CoreUObject
+- 23: /Script/Engine
+- 24: /Script/GameplayAbilities
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTTarget
+- 28: Null
+- 29: GameplayTag <- /Script/GameplayTags
+- 30: Default__TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 31: PkgImport(pkg=2 -> /Set_Shared/Debuff/GE_MRShred)
+- 32: PkgImport(pkg=2 -> /Set_Shared/Debuff/GE_MRShred)
+- 33: PkgImport(pkg=4 -> /Item_Shared/Item/IonicSpark/Base/GE_IonicSpark_DamageTracker)
+- 34: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 35: PkgImport(pkg=3 -> /Item_Shared/Item/IonicSpark/GA_IonicSpark)
+- 36: PkgImport(pkg=3 -> /Item_Shared/Item/IonicSpark/GA_IonicSpark)
+- 37: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 38: PkgImport(pkg=2 -> /Set_Shared/Debuff/GE_MRShred)
+- 39: PkgImport(pkg=2 -> /Set_Shared/Debuff/GE_MRShred)

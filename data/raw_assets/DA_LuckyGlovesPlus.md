@@ -1,0 +1,77 @@
+# DA_LuckyGlovesPlus
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_LuckyGlovesPlus (302 bytes)
+  - hex: `01080514010201050000000000010000000021000000384631393332334634383937454631333831343644443836313638393531324600630000003c72756c65733e526f756e64732072656d61696e696e673a3c2f3e203c544654417474726962757465207374796c653d2272756c6573222061747472696275746549443d225446544175676d656e74417474726962757465732e537461636b222f3e0000000000000000000d000000000000000000000000030800000000000000020000000700000000000000060000000000000001000000000501020000000a000000000000000b00000000000000010000000005010100000009000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+  - ascii: `8F19323F4897EF138146DD861689512F`, `<rules>Rounds remaining:</> <TFTAttribute style="rules" attributeID="TFTAugmentAttributes.Stack"/>`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (274 bytes)
+  - hex: `00030000000000010000000021000000383132413831364434343133354230383442303334454231463030434532414600d90000005468696566277320476c6f7665732077696c6c20616c77617973206769766520796f7572206368616d70696f6e7320696465616c206974656d732e204761696e203c54465443757276655461626c6520726f773d2253746172745370617272696e67476c6f766573416d6f756e74222f3e205370617272696e6720476c6f766573206e6f772c207468656e20616e6f74686572206166746572203c54465443757276655461626c6520726f773d22436f6d62617473556e74696c4e6578745265776172642b222f3e20706c6179657220636f6d626174732e0000000000`
+  - ascii: `812A816D44135B084B034EB1F00CE2AF`, `Thief's Gloves will always give your champions ideal items. Gain <TFTCurveTable row="StartSparringGlovesAmount"/> Sparring Gloves now, then another after <TFTCurveTable row="CombatsUntilNextReward+"/> player combats.`
+- 6: TFTGameplayAbilityRef (282 bytes)
+  - hex: `0004010301000000000000001000000000000000000000000100000004000000e5ffffff3f763fc57965a3499cbea833ead1159712000000000000000b0000000000e5ffffff47e5208dfb63114a95155b2f0980753c15000000000000000b0000000000f3ffffffc6206c3623517c47a48100c9629b736914000000000000000d0000000000f2ffffffed372698f6636a478ff6a948ed41bf1513000000000000000d00000000004600000000090005f0ffffff16000000000000000005f0ffffff0c0000000000000003000000000000000f000000000000000000000004000000000000000e00000000000000000000000200000047e5208dfb63114a95155b2f0980753c3f763fc57965a3499cbea833ead1159700000000`
+  - ascii: ` l6#Q|G`, `u<?v?`
+- 7: TagsComponent (26 bytes)
+  - hex: `0003020000000900000000000000050000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000017000000000000000000000000000000`
+- 9: IdentifierComponent (39 bytes)
+  - hex: `00051300000044415f4c75636b79476c6f766573506c7573000003110000000000000000000000`
+  - ascii: `DA_LuckyGlovesPlus`
+- 10: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000003233333334443835343246433037374339354141444538463332463937384430000e0000004c75636b7920476c6f7665732b0000000000`
+  - ascii: `23334D8542FC077C95AADE8F32F978D0`, `Lucky Gloves+`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTLootData <- /Script/TFTLoot
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: PkgImport(pkg=0 -> /Item_Shared/Augment/LuckyGloves/CT_LuckyGloves)
+- 16: Null
+- 17: /Script/Engine
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTAugment
+- 21: /Script/TFTDamage
+- 22: /Script/TFTData
+- 23: /Script/TFTItem
+- 24: /Script/TFTLoot
+- 25: /Script/TFTTooltip
+- 26: CurveTableRowHandle <- /Script/Engine
+- 27: GameplayTag <- /Script/GameplayTags
+- 28: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: Default__TFTAugmentData <- /Script/TFTAugment
+- 30: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 35: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

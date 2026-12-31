@@ -1,0 +1,19 @@
+# BP_Config_Unlocks19
+
+## Exports
+- 0: BP_Config_Unlocks19_C (104 bytes)
+  - hex: `140100000000fcffffff000000000000000000000000000000000000000000000400feffffff0100000000000000000000000000000000000000020000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__BP_Config_Unlocks19_C (92 bytes)
+  - hex: `01040103000502000000000040400005040000000000404001030000000003000000010000000007070000009a99193e9a99993e02000000000705000000cdcc4c3e9a99993e030000000007040000006666663f9a99193f00000000`
+  - ascii: `fff?`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: Object <- /Script/CoreUObject
+- 2: BlueprintGeneratedClass <- /Script/Engine
+- 3: TFTUnlockConfig <- /Script/TFTUnlock
+- 4: /Script/CoreUObject
+- 5: /Script/Engine
+- 6: /Script/TFTUnlock
+- 7: Default__TFTUnlockConfig <- /Script/TFTUnlock

@@ -1,0 +1,126 @@
+# DA_Manager19
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000060000000700000000000000`
+- 1: CalculationDataComponent (1103 bytes)
+  - hex(head): `00050600000080090200070d00000047656e6572696343616c633100010000000b00000000000000fbfffffffbffffff000b028007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000000bffffffff00070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070d00000047656e6572696343616c633200010000000c00000000000000fbfffffffbffffff800b0100070000803f0005e5ffffff0e000000000000008003018013600000070000803f80050380030180`
+  - ascii: `GenericCalc1`, `GenericCalc2`, `PhysicalDamageCalc1`, `PhysicalDamageCalc1`, `GenericCalc2`, `ManaCalc1`, `ManaCalc1`, `GenericCalc2`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (195 bytes)
+  - hex: `000300000000000100000000210000004132424333303034344544374638434431414532454242454446394138353038008a0000004761696e20612073706f746c69676874206865782e2054686520616c6c79207374616e64696e6720696e206974206761696e7320626f6e7573657320617420636f6d62617420737461727420616e64206576657279203c54465443757276655461626c6520726f773d22496e74657276616c2220636f6c756d6e3d2231222f3e207365636f6e64732e0000000000`
+  - ascii: `A2BC30044ED7F8CD1AE2EBBEDF9A8508`, `Gain a spotlight hex. The ally standing in it gains bonuses at combat start and every <TFTCurveTable row="Interval" column="1"/> seconds.`
+- 5: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000a00000000000000000000000100000001000000feffffff04f1568b1f0e034ab32124f6c48572cd05000000000000000d000000000016000000000301000000000000000700000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 6: TFTGameplayAbilityRef (108 bytes)
+  - hex: `0004010303000000000000000900000000000000000000000100000001000000d4ffffff597d6b30f8d2d245af1cec229334626a0d000000000000000b0101000000000d0000000003010000008005010600000001000000597d6b30f8d2d245af1cec229334626a00000000`
+  - ascii: `Y}k0`, `Y}k0`
+- 7: IconComponent (26 bytes)
+  - hex: `0003000000000000000014000000000000000000000000000000`
+- 8: IdentifierComponent (33 bytes)
+  - hex: `00050d00000044415f4d616e6167657231390000030f0000000000000000000000`
+  - ascii: `DA_Manager19`
+- 9: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 10: NameComponent (65 bytes)
+  - hex: `00030000000000010000000021000000353041383442394334434439314341363339344234354141324431453142363500080000004d616e616765720000000000`
+  - ascii: `50A84B9C4CD91CA6394B45AA2D1E1B65`, `Manager`
+- 11: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000008000000000000000000000000000000`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 14: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 15: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 16: DA_Manager19 (106 bytes)
+  - hex: `002603020105010000001500000000000000090000000b00000008000000050000001200000016000000150000000c000000020000001800000017000000130000000e0000000f0000001400000010000000040000000a0000000d000000010000000300000000000000`
+- 17: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 18: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 19: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 20: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 21: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 22: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 23: TiersComponent (696 bytes)
+  - hex: `0003030000008017e00001120000000000000012000000000000000000000000000000000100000000210000004546384438393446343541333137453041334442343141464531413846424131004e000000283229203c54465443757276655461626c6520726f773d2241444150222069636f6e3d2269636f6e2e41442c2069636f6e2e41502220636f6c756d6e3d22312220666f726d61743d2270222f3e0000000000ff00000000000000000000000002000000e8030000000000008017e00004120000000000000012000000000000000000000000000000000100000000210000003433324241343234344241443331304630373636333041434537343530424343003400000028332920414e44203c54465443757276655461626c6520726f773d224d616e612220636f6c756d6e3d2232222f3e204d616e610000000000ff00000000000000000000000003000000e8030000000000008017e0000412000000000000001200000000000000000000000000000000010000000021000000394338313434373434373931384232313545343431323833413533463036313600f100000028342920414e4420746865792064726f70203c54465443757276655461626c6520726f773d22476f6c642220636f6c756d6e3d2233222f3e20476f6c64213c544654436f6e646974696f6e616c5374796c652061747472696275746549643d225446545472616974417474726962757465732e537461636b222076616c75653d223022206163746976655374796c653d22686964652220696e6163746976655374796c653d2252756c6573223e2028546f74616c3a203c5446544174747269627574652061747472696275746549443d225446545472616974417474726962757465732e537461636b222f3e293c2f3e0000000000ff00000000000000000000000004000000e80300000000000000000000`
+  - ascii: `EF8D894F45A317E0A3DB41AFE1A8FBA1`, `(2) <TFTCurveTable row="ADAP" icon="icon.AD, icon.AP" column="1" format="p"/>`, `432BA4244BAD310F076630ACE7450BCC`, `(3) AND <TFTCurveTable row="Mana" column="2"/> Mana`, `9C81447447918B215E441283A53F0616`, `(4) AND they drop <TFTCurveTable row="Gold" column="3"/> Gold!<TFTConditionalStyle attributeId="TFTTraitAttributes.Stack" value="0" activeStyle="hide" inactiveStyle="Rules"> (Total: <TFTAttribute attributeID="TFTTraitAttributes.Stack"/>)</>`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/Manager/Trait/MMC_ManagerTooltipOnly)
+- 1: ChronoDef <- /Script/RGIChronoRuntime
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTCalculationAttributes <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 16: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 17: TFTTraitData <- /Script/TFTTrait
+- 18: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 19: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 20: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 21: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 22: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 23: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 24: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 25: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 26: PkgImport(pkg=1 -> /Set_19/Traits/Manager/Trait/CT_Manager19)
+- 27: PkgImport(pkg=0 -> /Set_19/Traits/Manager/Trait/MMC_ManagerTooltipOnly)
+- 28: /Script/GameplayAbilities
+- 29: /Script/GameplayTags
+- 30: /Script/RGIChronoRuntime
+- 31: /Script/TFTAbility
+- 32: /Script/TFTDamage
+- 33: /Script/TFTData
+- 34: /Script/TFTGrid
+- 35: /Script/TFTMusic
+- 36: /Script/TFTTooltip
+- 37: /Script/TFTTrait
+- 38: /Script/TFTView
+- 39: Null
+- 40: Null
+- 41: GameplayAttribute <- /Script/GameplayAbilities
+- 42: GameplayTag <- /Script/GameplayTags
+- 43: TFTGridCoord <- /Script/TFTGrid
+- 44: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 45: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 46: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 47: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 48: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 50: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 58: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 59: Default__TFTTraitData <- /Script/TFTTrait
+- 60: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

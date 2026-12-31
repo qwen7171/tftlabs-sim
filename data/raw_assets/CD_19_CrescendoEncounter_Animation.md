@@ -1,0 +1,29 @@
+# CD_19_CrescendoEncounter_Animation
+
+## Exports
+- 0: CD_19_CrescendoEncounter_Animation (56 bytes)
+  - hex: `0102040302000000000500000000010000000200000000000000f0ff5f410100000080050101000000800502020000000000000000000000`
+- 1: root (34 bytes)
+  - hex: `02050300000006000000050000000700000002000000030000000400000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: TFTChronoModuleAnimation (79 bytes)
+  - hex: `00040502260401034be1f440eede054100020302030300000000000000000100000000000000000000000103810301010301030000003f80070201be9d0a3e800702010000803f0300000000000000`
+- 5: TFTChronoModuleAnimation (70 bytes)
+  - hex: `010285061d020604010302ac01014000040603000000000000000001000000000000000000000001010301030000003f01018005020180070201798bcf3d0300000000000000`
+- 6: TFTChronoModuleAnimation (88 bytes)
+  - hex: `000405021e0207040103f4e0e6404be1f440000203020303000000000000000001000000000000000000000001030103cdcccc3d01030103cdcccc3d01000000800702014ad7ce3d80070201e1240b3e0400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 7: /Script/RGIChronoRuntime
+- 8: /Script/TFTChrono
+- 9: Default__TFTChronoModuleAnimation <- /Script/TFTChrono

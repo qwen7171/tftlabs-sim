@@ -1,0 +1,62 @@
+# CD_Minion_Melee_Attack
+
+## Exports
+- 0: AnimNotify_PlaySound (13 bytes)
+  - hex: `00020203ebffffff0100000000`
+- 1: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eaffffff00000000`
+- 2: AnimNotify_PlaySound (13 bytes)
+  - hex: `00020203ebffffff0100000000`
+- 3: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eaffffff00000000`
+- 4: CD_Minion_Melee_Attack (66 bytes)
+  - hex: `0102040306000000000500000000010000000600000000000000efee6e3f01000000000506000000000000000100000000050600000000000000ffffffff00000000`
+- 5: root (41 bytes)
+  - hex: `0107010000008007010700000009000000010000000c00000002000000090000000800000000000000`
+- 6: SequentialAttacks (45 bytes)
+  - hex: `0002010500030100000000051000000001020000000d0000000e000000020000000a0000000b00000000000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 11: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005eaffffff00000000d069033f01000000800702016666e63e800702010000803f0800000000000000`
+- 12: TFTChronoModuleAnimation (119 bytes)
+  - hex: `0102050203041d0203040103efee6e3f0003000000000000000003000000000000000000000002000000800704070000000000000085ebd13e8007040800000000000000b81e453f0200000080090a010000000ad7233c80090a0200000085ebd13e0180050201800702010000803f0a00000000000000`
+- 13: TFTChronoModuleAnimation (125 bytes)
+  - hex: `0102050203041902030203040103efee6e3f0003010000000000000004000000000000000000000002000000800704070000000000000085ebd13e8007040800000000000000b81e453f0200000080090a030000000ad7233c80090a0400000085ebd13e010000000180050201800702010000803f0b00000000000000`
+- 14: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000005000000000000000000000000000000`
+- 15: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: ChronoGroup <- /Script/RGIChronoRuntime
+- 9: ChronoTrack <- /Script/RGIChronoRuntime
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 12: TFTSequenceCondition <- /Script/TFTChrono
+- 13: /Script/Engine
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: Null
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: PkgImport(pkg=1 -> /Set_Shared/Minions/Minion_Melee/Audio/A_sfx_Minion_Melee_Attack_Cast_Cue)
+- 21: PkgImport(pkg=0 -> /Set_Shared/Minions/Minion_Melee/Audio/A_sfx_Minion_Melee_Attack_Hit_Cue)
+- 22: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 23: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 24: Default__TFTSequenceCondition <- /Script/TFTChrono

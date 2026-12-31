@@ -1,0 +1,61 @@
+# DA_19_BowFull
+
+## Exports
+- 0: DA_19_BowFull (521 bytes)
+  - hex: `03030d000000800d1200000000000000000100000000000000000000000100000001000000020000000a0000000f000000800d12000000000000000001000000000000000000000001000000010000000100000006000000800d12000000000000000001000000000000000000000001000000010000000100000007000000800d12000000000000000001000000000000000000000001000000010000000100000008000000800d12000000000000000001000000000000000000000001000000010000000100000009000000800d12000000000000000001000000000000000000000001000000010000000100000002000000800d12000000000000000001000000000000000000000001000000010000000100000003000000800d12000000000000000001000000000000000000000001000000010000000100000004000000800d12000000000000000001000000000000000000000001000000010000000100000005000000800d1200000000000000000100000000000000000000000100000001000000010000000b000000800d1200000000000000000100000000000000000000000100000001000000010000000c000000800d1200000000000000000100000000000000000000000100000001000000010000000d000000800d1200000000000000000100000000000000000000000100000001000000010000000e00000000000000`
+- 1: TFTItemBuiltFromComponentDataTableFilter (18 bytes)
+  - hex: `000302000000e9ffffffeaffffff00000000`
+- 2: TFTItemBuiltFromComponentDataTableFilter (18 bytes)
+  - hex: `000302000000e9ffffffe7ffffff00000000`
+- 3: TFTItemBuiltFromComponentDataTableFilter (18 bytes)
+  - hex: `000302000000e9ffffffe8ffffff00000000`
+- 4: TFTItemBuiltFromComponentDataTableFilter (18 bytes)
+  - hex: `000302000000e9ffffffebffffff00000000`
+- 5: TFTItemBuiltFromComponentDataTableFilter (18 bytes)
+  - hex: `000302000000e9ffffffeeffffff00000000`
+- 6: TFTItemBuiltFromComponentDataTableFilter (18 bytes)
+  - hex: `000302000000e9ffffffedffffff00000000`
+- 7: TFTItemBuiltFromComponentDataTableFilter (18 bytes)
+  - hex: `000302000000e9ffffffecffffff00000000`
+- 8: TFTItemBuiltFromComponentDataTableFilter (18 bytes)
+  - hex: `000302000000e9ffffffe9ffffff00000000`
+- 9: TFTItemBuiltFromComponentDataTableFilter (14 bytes)
+  - hex: `000301000000e9ffffff00000000`
+- 10: TFTItemBuiltFromComponentDataTableFilter (18 bytes)
+  - hex: `000302000000e9ffffffeeffffff00000000`
+- 11: TFTItemBuiltFromComponentDataTableFilter (18 bytes)
+  - hex: `000302000000e9ffffffedffffff00000000`
+- 12: TFTItemBuiltFromComponentDataTableFilter (18 bytes)
+  - hex: `000302000000e9ffffffecffffff00000000`
+- 13: TFTItemBuiltFromComponentDataTableFilter (18 bytes)
+  - hex: `000302000000e9ffffffe9ffffff00000000`
+- 14: TFTItemTagDataTableFilter (18 bytes)
+  - hex: `000301000000020000000000000000000000`
+
+## Imports
+- 0: TFTDataTable <- /Script/TFTData
+- 1: TFTItemBuiltFromComponentsDataTableFilter <- /Script/TFTItem
+- 2: TFTItemTagDataTableFilter <- /Script/TFTItem
+- 3: Null
+- 4: Null
+- 5: Null
+- 6: Null
+- 7: Null
+- 8: Null
+- 9: Null
+- 10: Null
+- 11: /Script/GameplayTags
+- 12: /Script/TFTData
+- 13: /Script/TFTItem
+- 14: GameplayTag <- /Script/GameplayTags
+- 15: Default__TFTDataTable <- /Script/TFTData
+- 16: Default__TFTItemBuiltFromComponentsDataTableFilter <- /Script/TFTItem
+- 17: PkgImport(pkg=6 -> /Item_Shared/Item/Component_BFSword/DA_Component_BFSword)
+- 18: PkgImport(pkg=3 -> /Item_Shared/Item/Component_ChainVest/DA_Component_ChainVest)
+- 19: PkgImport(pkg=4 -> /Item_Shared/Item/Component_GiantsBelt/DA_Component_GiantsBelt)
+- 20: PkgImport(pkg=0 -> /Item_Shared/Item/Component_NeedlesslyLargeRod/DA_Component_NeedlesslyLargeRod)
+- 21: PkgImport(pkg=5 -> /Item_Shared/Item/Component_NegatronCloak/DA_Component_NegatronCloak)
+- 22: PkgImport(pkg=1 -> /Item_Shared/Item/Component_RecurveBow/DA_Component_RecurveBow)
+- 23: PkgImport(pkg=7 -> /Item_Shared/Item/Component_SparringGloves/DA_Component_SparringGloves)
+- 24: PkgImport(pkg=2 -> /Item_Shared/Item/Component_TearOfTheGoddess/DA_Component_TearOfTheGoddess)
+- 25: Default__TFTItemTagDataTableFilter <- /Script/TFTItem

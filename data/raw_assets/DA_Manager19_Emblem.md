@@ -1,0 +1,111 @@
+# DA_Manager19_Emblem
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddCarouselUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (259 bytes)
+  - hex: `00030000000000010000000021000000334344373434313934393033384634313531414337434242333644304636454300ca00000054686520686f6c646572206761696e7320746865204d616e616765722074726169742e0d0a0d0a4f6e20636173742c206772616e742074686520616c6c7920696e207468652053706f746c6967687420486578203c54465443757276655461626c6520726f773d22456d626c656d4d61784d616e6150657263656e742220666f726d61743d2270657263656e74222f3e206f66204d616e61207370656e742e0d0a0d0a3c52756c65733e456c7573697665202d2043616e6e6f7420626520637261667465642e3c2f3e0000000000`
+  - ascii: `3CD7441949038F4151AC7CBB36D0F6EC`, `The holder gains the Manager trait.`, `On cast, grant the ally in the Spotlight Hex <TFTCurveTable row="EmblemMaxManaPercent" format="percent"/> of Mana spent.`, `<Rules>Elusive - Cannot be crafted.</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003000000000000000007000000000000000000000000000000`
+- 8: IdentifierComponent (40 bytes)
+  - hex: `00051400000044415f4d616e6167657231395f456d626c656d000003050000000000000000000000`
+  - ascii: `DA_Manager19_Emblem`
+- 9: DA_Manager19_Emblem (137 bytes)
+  - hex: `0204061a01020105010000000600000000000000010000000009020000000f00000002000000020003080000000000000002000000000000000400000000000000000000000600000010000000090000000e000000080000001100000007000000130000000d00000003000000050000000b0000000c00000012000000010000000400000000000000`
+- 10: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704feffffff010000001400000000000000`
+- 11: StatLineComponent (192 bytes)
+  - hex: `00030000000000010000000021000000364243414337333734364530354645463431303438314145394432344432423000870000003c54465443757276655461626c6520726f773d22456d626c656d4865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22456d626c656d4d616e61526567656e222069636f6e3d2269636f6e2e4d616e612220747970653d2273746174222f3e0000000000`
+  - ascii: `6BCAC73746E05FEF410481AE9D24D2B0`, `<TFTCurveTable row="EmblemHealth" icon="icon.Health" type="stat"/> <TFTCurveTable row="EmblemManaRegen" icon="icon.Mana" type="stat"/>`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000003241434431374135343834313645353230374332313242413139373130433436000f0000004d616e6167657220456d626c656d0000000000`
+  - ascii: `2ACD17A548416E5207C212BA19710C46`, `Manager Emblem`
+- 14: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `0003c4ffffff00000000`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000003000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 19: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/Manager/Emblem/GA_Manager19_Emblem)
+- 1: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Emblem/GE_Manager19_Emblem)
+- 2: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 19: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Emblem/GE_Manager19_Emblem)
+- 23: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Emblem/GE_Manager19_Emblem)
+- 24: /Script/GameplayTags
+- 25: /Script/TFTAbility
+- 26: /Script/TFTDamage
+- 27: /Script/TFTData
+- 28: /Script/TFTDrag
+- 29: /Script/TFTItem
+- 30: /Script/TFTShop
+- 31: /Script/TFTTarget
+- 32: /Script/TFTTooltip
+- 33: /Script/TFTView
+- 34: Null
+- 35: Null
+- 36: Null
+- 37: Null
+- 38: GameplayTag <- /Script/GameplayTags
+- 39: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Emblem/GE_Manager19_Emblem)
+- 40: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 42: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: Default__TFTItemData <- /Script/TFTItem
+- 50: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 55: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: PkgImport(pkg=2 -> /Set_19/Traits/Manager/Trait/DA_Manager19)
+- 60: PkgImport(pkg=3 -> /Set_19/Traits/Manager/Emblem/GE_Manager19_Emblem)
+- 61: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)

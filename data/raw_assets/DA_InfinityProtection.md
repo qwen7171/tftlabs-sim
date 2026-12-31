@@ -1,0 +1,84 @@
+# DA_InfinityProtection
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000080000000900000000000000`
+- 1: TFTArmyMatchesGameplayTagQueryDataTableFilter (81 bytes)
+  - hex: `00030104010301000000000318000000000000000500000000010301002c000000204e4f4e45282054726169742e41726d79546167732e486173506f736974696f6e696e67547261697420290000000000`
+  - ascii: ` NONE( Trait.ArmyTags.HasPositioningTrait )`
+- 2: DA_InfinityProtection (173 bytes)
+  - hex: `02060302010201100102010500000000000000000e000000000000000000000000030d00000000000000010000000c00000000000000010000000007000000000000000002000000000500000000010000000a0000000000000001000000000501030000000600000000000000090000000000000008000000000000000c0000000d0000000b0000000f000000040000000a00000006000000070000000e000000010000000500000000000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (373 bytes)
+  - hex: `000300000000000100000000210000003045334146423142344137454441383344314530383239433538313632303942003c0100004761696e203c54465443757276655461626c6520726f773d22476f6c64416d6f756e74222f3e20676f6c64206e6f772e204f6e205374616765203c54465443757276655461626c6520726f773d22556e6c6f636b5374616765222f3e2d3c54465443757276655461626c6520726f773d22556e6c6f636b526f756e64222f3e2c206761696e20616e20496e66696e69747920466f7263652e20496e66696e69747920466f72636520676976657320616c6c69657320696e207468652073616d6520726f772061203c54465443757276655461626c6520726f773d224865616c746850657263656e742220666f726d61743d2270657263656e74222f3e204865616c746820736869656c642e0d0a0d0a3c52756c65733e4d6f6e73746572732041747461636b204368616d70696f6e736869702c20323032333c2f3e0000000000`
+  - ascii: `0E3AFB1B4A7EDA83D1E0829C5816209B`, `Gain <TFTCurveTable row="GoldAmount"/> gold now. On Stage <TFTCurveTable row="UnlockStage"/>-<TFTCurveTable row="UnlockRound"/>, gain an Infinity Force. Infinity Force gives allies in the same row a <TFTCurveTable row="HealthPercent" format="percent"/> Health shield.`, `<Rules>Monsters Attack Championship, 2023</>`
+- 7: TFTGameplayAbilityRef (180 bytes)
+  - hex: `0004010304000000000000000f00000000000000000000000100000003000000e3ffffff0ca4d261515da744b180dd07af08df8114000000000000000b0000000000efffffff555a48909e7f584ca67d9eedca1244351d000000000000000a0000000000d3ffffffc24e09dae636514996c1699c785191d716000000000000000a00000000001200000000070005f0ffffff12000000000000000101010000000ca4d261515da744b180dd07af08df8100000000`
+- 8: TFTGameplayAbilityRef (190 bytes)
+  - hex: `000501000000000000001000000000000000000000000100000003000000e3ffffff848cea588e28e1499ef3745fcf6901791c000000000000000b0000000000e3ffffff2382ff9005bb96458c1a6cc830906afb1a000000000000000b0000000000fcffffff3c0c5af2f5f186438c7c515ba4f320c015000000000000000f00000000003200000000070005f0ffffff1b000000000000000005f0ffffff1900000000000000020000000000000011000000000000000000000000000000`
+- 9: TagsComponent (34 bytes)
+  - hex: `00030300000005000000000000000b00000000000000070000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003030000000000000017000000000000000000000000000000`
+- 11: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f496e66696e69747950726f74656374696f6e000003130000000000000000000000`
+  - ascii: `DA_InfinityProtection`
+- 12: NameComponent (77 bytes)
+  - hex: `0003000000000001000000002100000038363434413735353438434146463737353041354336413336433741384332390014000000496e66696e6974792050726f74656374696f6e0000000000`
+  - ascii: `8644A75548CAFF7750A5C6A36C7A8C29`, `Infinity Protection`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayEffect <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTArmyMatchesGameplayTagQueryDataTableFilter <- /Script/TFTArmy
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: PkgImport(pkg=1 -> /Item_Shared/Augment/InfinityProtection/CT_InfinityProtection)
+- 16: ETFTLootCollectionTiming <- /Script/TFTLoot
+- 17: Null
+- 18: /Script/Engine
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTArmy
+- 22: /Script/TFTAugment
+- 23: /Script/TFTDamage
+- 24: /Script/TFTData
+- 25: /Script/TFTLoot
+- 26: /Script/TFTTooltip
+- 27: Null
+- 28: CurveTableRowHandle <- /Script/Engine
+- 29: GameplayTag <- /Script/GameplayTags
+- 30: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: Default__TFTArmyMatchesGameplayTagQueryDataTableFilter <- /Script/TFTArmy
+- 32: Default__TFTAugmentData <- /Script/TFTAugment
+- 33: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 38: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: PkgImport(pkg=0 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

@@ -1,0 +1,113 @@
+# DA_Augment19_Manager_StakeholderMeetingLate
+
+## Exports
+- 0: DF_Army_HasUnitsSatisfyingTargetRules_C (22 bytes)
+  - hex: `00050200000017000000160000000200000000000000`
+- 1: DF_Army_HasUnitsSatisfyingTargetRules_C (22 bytes)
+  - hex: `00050200000019000000180000000200000000000000`
+- 2: DF_Army_HasUnitsSatisfyingTargetRules_C (22 bytes)
+  - hex: `0005020000001b0000001a0000000200000000000000`
+- 3: AbilityComponent (18 bytes)
+  - hex: `0403020000000c0000000b00000000000000`
+- 4: TFTAnyArmyDataTableFilter (22 bytes)
+  - hex: `00030300000011000000120000001300000000000000`
+- 5: DA_Augment19_Manager_StakeholderMeetingLate (182 bytes)
+  - hex: `0206030601100102010503000000000000000e000000000000000000000000030b00000000000000010000000a000000000000000100000000070000000000000000050000000005010000000a000000000000000100000009000000000000000100000000050101000000080000000000000001000000000501010000000c000000000000000f000000100000000e00000015000000070000000d000000090000000a00000014000000040000000800000000000000`
+- 6: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 7: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 8: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 9: DescriptionComponent (340 bytes)
+  - hex: `000300000000000100000000210000003536334139323438343442444542393234434236363338454630423033314538001b0100004761696e2032206164646974696f6e616c204d616e616765722068657865732e204d616e616765727320706c6163656420696e204d616e61676572206865786573206761696e203c54465443757276655461626c6520726f773d224865616c746850657263656e742220666f726d61743d2270657263656e744d696e75734f6e65222f3e206d6178204865616c746820616e6420616e206164646974696f6e616c203c54465443757276655461626c6520726f773d2248657850657263656e74496e6372656173652220666f726d61743d2270657263656e744d696e75734f6e65222f3e206f662068657820626f6e757365732e204761696e2061204c656f6e6120616e6420322050726f64696779206368616d70696f6e732e0000000000`
+  - ascii: `563A924844BDEB924CB6638EF0B031E8`, `Gain 2 additional Manager hexes. Managers placed in Manager hexes gain <TFTCurveTable row="HealthPercent" format="percentMinusOne"/> max Health and an additional <TFTCurveTable row="HexPercentIncrease" format="percentMinusOne"/> of hex bonuses. Gain a Leona and 2 Prodigy champions.`
+- 10: TFTGameplayAbilityRef (161 bytes)
+  - hex: `0004010306000000000000001400000000000000000000000100000001000000f3ffffff22928f9f48e19b46b7fb1d4ec399281712000000000000000d01010000000042000000000303000000010000000000000010000000000000000000000000000000000000000f000000000000000000000002000000000000001100000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 11: TFTGameplayAbilityRef (121 bytes)
+  - hex: `0004010304000000000000001300000000000000000000000100000001000000dfffffffc28007ac33f5e843b26d50953ea758a007000000000000000b0101000000001a000000000302000000000503000000020000000005030000000400000001000000c28007ac33f5e843b26d50953ea758a000000000`
+- 12: TagsComponent (18 bytes)
+  - hex: `0003010000000d0000000000000000000000`
+- 13: IconComponent (26 bytes)
+  - hex: `0003050000000000000016000000000000000000000000000000`
+- 14: IdentifierComponent (64 bytes)
+  - hex: `00052c00000044415f4175676d656e7431395f4d616e616765725f5374616b65686f6c6465724d656574696e674c617465000003150000000000000000000000`
+  - ascii: `DA_Augment19_Manager_StakeholderMeetingLate`
+- 15: NameComponent (81 bytes)
+  - hex: `00030000000000010000000021000000304636414133393834463646344641414641354141394236313541413843323300180000005374616b65686f6c646572204d616e6167656d656e742b0000000000`
+  - ascii: `0F6AA3984F6F4FAAFA5AA9B615AA8C23`, `Stakeholder Management+`
+- 16: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030200000000000000`
+- 17: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030300000000000000`
+- 18: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030100000000000000`
+- 19: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 20: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 21: TR_Add_AllAlliesOfSkinIncludingBenchAndShop_C (10 bytes)
+  - hex: `0003daffffff00000000`
+- 22: TR_Add_AllAlliesOfSkinIncludingBenchAndShop_C (10 bytes)
+  - hex: `0003d9ffffff00000000`
+- 23: TR_Add_AllAlliesOfSkinIncludingBenchAndShop_C (10 bytes)
+  - hex: `0003daffffff00000000`
+- 24: TR_Add_AllAlliesOfSkinIncludingBenchAndShop_C (10 bytes)
+  - hex: `0003d9ffffff00000000`
+- 25: TR_Add_AllAlliesOfSkinIncludingBenchAndShop_C (10 bytes)
+  - hex: `0003daffffff00000000`
+- 26: TR_Add_AllAlliesOfSkinIncludingBenchAndShop_C (10 bytes)
+  - hex: `0003d9ffffff00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_Shared/DataFilters/DF_Army_HasUnitsSatisfyingTargetRules)
+- 1: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_AllAlliesOfSkinIncludingBenchAndShop)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTAnyArmyDataTableFilter <- /Script/TFTArmy
+- 8: TFTScriptedArmyDataTableFilter <- /Script/TFTArmy
+- 9: TFTAugmentData <- /Script/TFTAugment
+- 10: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 11: TFTCommentDataComponent <- /Script/TFTData
+- 12: TFTData <- /Script/TFTData
+- 13: TFTDescriptionDataComponent <- /Script/TFTData
+- 14: TFTIconDataComponent <- /Script/TFTData
+- 15: TFTIdentifierDataComponent <- /Script/TFTData
+- 16: TFTNameDataComponent <- /Script/TFTData
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: PkgImport(pkg=0 -> /Set_Shared/DataFilters/DF_Army_HasUnitsSatisfyingTargetRules)
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTArmy
+- 22: /Script/TFTAugment
+- 23: /Script/TFTDamage
+- 24: /Script/TFTData
+- 25: /Script/TFTGrid
+- 26: /Script/TFTTooltip
+- 27: Null
+- 28: Null
+- 29: Null
+- 30: Null
+- 31: GameplayTag <- /Script/GameplayTags
+- 32: TFTGridCoord <- /Script/TFTGrid
+- 33: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: Default__TFTAnyArmyDataTableFilter <- /Script/TFTArmy
+- 35: Default__TFTAugmentData <- /Script/TFTAugment
+- 36: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: PkgImport(pkg=1 -> /Set_19/Champions/Alune/DA_Alune19)
+- 38: PkgImport(pkg=3 -> /Set_19/Champions/DrMundo/DA_DrMundo19)
+- 39: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 43: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: Default__TFTScriptedArmyDataTableFilter <- /Script/TFTArmy
+- 48: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_AllAlliesOfSkinIncludingBenchAndShop)

@@ -1,0 +1,99 @@
+# DA_Artifact_SnipersFocus
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (200 bytes)
+  - hex: `000300000000000100000000210000004632354339324339343445413137423741423845373638324330384438434532008f0000004761696e203c54465443757276655461626c6520726f773d2244616d616765416d7049664661722220666f726d61743d2270657263656e74222f3e2044616d61676520416d7020616761696e73742074617267657473203c54465443757276655461626c6520726f773d224865786573466f7242756666222f3e206f72206d6f726520686578657320617761792e0000000000`
+  - ascii: `F25C92C944EA17B7AB8E7682C08D8CE2`, `Gain <TFTCurveTable row="DamageAmpIfFar" format="percent"/> Damage Amp against targets <TFTCurveTable row="HexesForBuff"/> or more hexes away.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 9: IdentifierComponent (45 bytes)
+  - hex: `00051900000044415f41727469666163745f536e6970657273466f637573000003050000000000000000000000`
+  - ascii: `DA_Artifact_SnipersFocus`
+- 10: DA_Artifact_SnipersFocus (88 bytes)
+  - hex: `0202071a0102010501000000060000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (371 bytes)
+  - hex: `000300000000000100000000210000003136314346384141344233334634354430364443384241324535423833363544003a0100003c54465443757276655461626c6520726f773d2241747461636b44616d6167652220747970653d22737461742220666f726d61743d2270657263656e74222069636f6e3d2269636f6e2e4144222f3e203c54465443757276655461626c6520726f773d224162696c697479506f7765722220747970653d22737461742220666f726d61743d2270657263656e74222069636f6e3d2269636f6e2e4150222f3e203c54465443757276655461626c6520726f773d2241747461636b53706565642220747970653d22737461742220666f726d61743d2270657263656e744d696e75734f6e65222069636f6e3d2269636f6e2e4153222f3e203c54465443757276655461626c6520726f773d224d616e61526567656e2220747970653d2273746174222069636f6e3d2269636f6e2e4d616e61526567656e222f3e0000000000`
+  - ascii: `161CF8AA4B33F45D06DC8BA2E5B8365D`, `<TFTCurveTable row="AttackDamage" type="stat" format="percent" icon="icon.AD"/> <TFTCurveTable row="AbilityPower" type="stat" format="percent" icon="icon.AP"/> <TFTCurveTable row="AttackSpeed" type="stat" format="percentMinusOne" icon="icon.AS"/> <TFTCurveTable row="ManaRegen" type="stat" icon="icon.ManaRegen"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000004345453243443944344635373132323936333232334142443445373736454530000f000000536e69706572277320466f6375730000000000`
+  - ascii: `CEE2CD9D4F57122963223ABD4E776EE0`, `Sniper's Focus`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_SnipersFocus/GE_Artifact_SnipersFocus_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_SnipersFocus/GE_Artifact_SnipersFocus_Stats)
+- 21: Null
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTDrag
+- 27: /Script/TFTItem
+- 28: /Script/TFTShop
+- 29: /Script/TFTTarget
+- 30: /Script/TFTTooltip
+- 31: /Script/TFTView
+- 32: GameplayTag <- /Script/GameplayTags
+- 33: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 35: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 41: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: Default__TFTItemData <- /Script/TFTItem
+- 44: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

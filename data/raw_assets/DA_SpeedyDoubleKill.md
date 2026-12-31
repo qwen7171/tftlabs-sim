@@ -1,0 +1,79 @@
+# DA_SpeedyDoubleKill
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: DA_SpeedyDoubleKill (98 bytes)
+  - hex: `020607100102010500000000000000000c000000000000000000000000030a000000000000000100000009000000000000000b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (244 bytes)
+  - hex: `00030000000000010000000021000000303046413038464634384145414531324631413144354142374439343636434200bb0000004761696e2061204775696e736f6f27732052616765626c6164652e205768656e203c54465443757276655461626c6520726f773d224e756d456c696d696e6174696f6e735265717569726564222f3e20706c61796572732061726520656c696d696e617465642c206761696e203c54465443757276655461626c6520726f773d22476f6c64416d6f756e74222f3e20676f6c642e0d0a0d0a3c52756c65733e4661746573204368616d70696f6e736869702c20323032313c2f3e0000000000`
+  - ascii: `00FA08FF48AEAE12F1A1D5AB7D9466CB`, `Gain a Guinsoo's Rageblade. When <TFTCurveTable row="NumEliminationsRequired"/> players are eliminated, gain <TFTCurveTable row="GoldAmount"/> gold.`, `<Rules>Fates Championship, 2021</>`
+- 6: TFTGameplayAbilityRef (325 bytes)
+  - hex: `0004010305000000000000001100000000000000000000000100000005000000f7ffffff6b59d0aeda9d2d46bccf5eda722be37e0f000000000000000d010100000000f2ffffffeb518e1659cd25418cb19899d599229716000000000000000d0000000000e5ffffff436325fd3c0f4147991f0dd9365f8ac219000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41a00000000000000010000000000d6ffffff3624ad98a7ac8d449573279b84e34cef1c000000000000000a00000000003e000000000b0100000003000000000000000e000000000000000000000004000000000000000d00000000000000000000000005f0ffffff18000000000000000101030000006b59d0aeda9d2d46bccf5eda722be37e061a20d81192754881d2536a4cf534a4436325fd3c0f4147991f0dd9365f8ac200000000`
+- 7: TFTGameplayAbilityRef (136 bytes)
+  - hex: `000501000000000000001200000000000000000000000100000002000000e5ffffff90914d958ddc3a458032018d784c732710000000000000000b0000000000e5ffffffd6919a5baf63cb44ac307962c486da1514000000000000000b00000000001e00000000050005f0ffffff17000000000000000005f0ffffff130000000000000000000000`
+  - ascii: `xLs'`
+- 8: TagsComponent (42 bytes)
+  - hex: `0003040000000b0000000000000006000000000000000700000000000000080000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000302000000000000001b000000000000000000000000000000`
+- 10: IdentifierComponent (40 bytes)
+  - hex: `00051400000044415f537065656479446f75626c654b696c6c000003150000000000000000000000`
+  - ascii: `DA_SpeedyDoubleKill`
+- 11: NameComponent (76 bytes)
+  - hex: `000300000000000100000000210000004245394332324443344641313137423442303341384242413432314546393243001300000053706565647920446f75626c65204b696c6c0000000000`
+  - ascii: `BE9C22DC4FA117B4B03A8BBA421EF92C`, `Speedy Double Kill`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTLootData <- /Script/TFTLoot
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: PkgImport(pkg=1 -> /Item_Shared/Augment/SpeedyDoubleKill/CT_SpeedyDoubleKill)
+- 16: Null
+- 17: /Script/Engine
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTAugment
+- 21: /Script/TFTDamage
+- 22: /Script/TFTData
+- 23: /Script/TFTLoot
+- 24: /Script/TFTTooltip
+- 25: Null
+- 26: CurveTableRowHandle <- /Script/Engine
+- 27: GameplayTag <- /Script/GameplayTags
+- 28: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: Default__TFTAugmentData <- /Script/TFTAugment
+- 30: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 35: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: PkgImport(pkg=0 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

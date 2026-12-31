@@ -1,0 +1,52 @@
+# CD_Swain19_TransformCast
+
+## Exports
+- 0: CD_Swain19_TransformCast (56 bytes)
+  - hex: `01020403020000000005000000000100000006000000000000007530ae3f0100000080050101000000800502060000000000000000000000`
+- 1: root (62 bytes)
+  - hex: `0205060000000e0000000c000000090000000a0000000d0000000b0000000600000007000000040000000500000006000000030000000800000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 8: EventChronoModule (47 bytes)
+  - hex: `000206020202830b08030200000009000000000000000380070201398c7b3f80070201398c7b3f0500000000000000`
+- 9: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b08039858cd3d03000000080000000000000003800702012f65e83e800702012f65e83e0600000000000000`
+- 10: RGIChronoAudioModule (62 bytes)
+  - hex: `0202010607020602070401030003010000000005efffffff000000000101000000407530ae3f0500000080050201800702010000803f0800000000000000`
+- 11: TFTChronoModuleAnimation (88 bytes)
+  - hex: `000484081c02070401020403040a7bd53defeeee3e0100020303010000000000000003000000000000000000000001038103010101000000800702012f65e83e80070201398c7b3f04000000010000000400000000000000`
+- 12: TFTChronoModuleAnimation (71 bytes)
+  - hex: `010204041e0207040102050319c91e3f01000300000000000000000400000000000000000000000400000080050201800702012f65e83e03000000010000000100000000000000`
+- 13: TFTNiagaraChronoModule (70 bytes)
+  - hex: `080203020f04010300030200000000000000070000000000000000000000800502010205030500000000000000018007020196efdf3e80070201398c7b3f0700000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 10: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 11: /Script/RGIChronoAudioRuntime
+- 12: /Script/RGIChronoRuntime
+- 13: /Script/TFTChrono
+- 14: Null
+- 15: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 16: PkgImport(pkg=0 -> /Set_19/Champions/Swain/Chronos/Audio/A_sfx_Swain19_Spell_Transform_Cue)
+- 17: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 18: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

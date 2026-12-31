@@ -1,0 +1,11 @@
+# T_Artifact_AegisOfDusk
+
+## Exports
+- 0: T_Artifact_AegisOfDusk (8329 bytes)
+  - hex(head): `040409038000000080000000de766a53e2f31f4c84a36ae877eec652320000000005000500010000000100000001000000000000004c20000000000000000000000000000000000000000000008000000080000000010000000800000050465f445854310000000000010000000000000064204218bdbfafab85286320fdfdadaf85286320ffab2a0aa6306428d5ffaf2ac738853055f5bfabc7388530fdab0a00e840a638d5bfaa02e948c73855ffab0a0a49c740d5bf2b2a2b49e84055fefaa00a49e84055ffaa000a490841fdffaa000a49e84057ffaa000a49c638ffaaaa000a49c73857ffaaa00949c73855ffaa000a49c73855fffeaae940c73855ffaa`
+  - ascii: `PF_DXT1`, `+*+I`, `A{``p`, `8d(_`, `0d(_`, `0d(U`, `0d(UU`, `e(c `, `e(c `, `e(c U`, `d c `, `Q+Q_{`, `LQ*IU`, `IxX\\`, `0d(UU`, `*mY+Q`, `mYUU~`, `YUUUx`, `QUUU`, `W|mQU`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

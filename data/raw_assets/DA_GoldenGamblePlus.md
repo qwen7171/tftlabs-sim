@@ -1,0 +1,71 @@
+# DA_GoldenGamblePlus
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_GoldenGamblePlus (117 bytes)
+  - hex: `0206061201020105020000000000000007000000000000000000000000030500000000000000010000000400000000000000010000000005010100000006000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (226 bytes)
+  - hex: `00030000000000010000000021000000463034444335353234413239323231364333433645374135434636313339353600a90000004761696e203c54465443757276655461626c6520726f773d22476f6c64222f3e20676f6c6420616e6420666c6970206120636f696e2e2049662068656164732c206761696e20612052616469616e74204c75636b79204974656d2043686573742e204966207461696c732c206761696e203c54465443757276655461626c6520726f773d224e756d416e76696c73222f3e20436f6d706c65746564204974656d20616e76696c732e0000000000`
+  - ascii: `F04DC5524A292216C3C6E7A5CF613956`, `Gain <TFTCurveTable row="Gold"/> gold and flip a coin. If heads, gain a Radiant Lucky Item Chest. If tails, gain <TFTCurveTable row="NumAnvils"/> Completed Item anvils.`
+- 6: TFTGameplayAbilityRef (174 bytes)
+  - hex: `0004010300000000000000000800000000000000000000000100000002000000e9ffffff77d5def7e5b0874e8b2e88dbbb4b7b2c0a000000000000000b0000000000e9ffffffb8bde8ce3f94a0479e98f49653d7f9d30d000000000000000b00000000001e00000000050005f2ffffff09000000000000000005f2ffffff0c000000000000000200000077d5def7e5b0874e8b2e88dbbb4b7b2cb8bde8ce3f94a0479e98f49653d7f9d300000000`
+- 7: TagsComponent (26 bytes)
+  - hex: `0003020000000300000000000000060000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000301000000000000000e000000000000000000000000000000`
+- 9: IdentifierComponent (40 bytes)
+  - hex: `00051400000044415f476f6c64656e47616d626c65506c75730000030b0000000000000000000000`
+  - ascii: `DA_GoldenGamblePlus`
+- 10: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000003230444533333935343130384336363931303839394338433130363830373341000f000000476f6c64656e2047616d626c652b0000000000`
+  - ascii: `20DE33954108C66910899C8C1068073A`, `Golden Gamble+`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 13: PkgImport(pkg=0 -> /Item_Shared/Augment/GoldenGamble/GoldenGamblePlus/CT_GoldenGamblePlus)
+- 14: Null
+- 15: /Script/Engine
+- 16: /Script/GameplayTags
+- 17: /Script/TFTAbility
+- 18: /Script/TFTAugment
+- 19: /Script/TFTDamage
+- 20: /Script/TFTData
+- 21: /Script/TFTTooltip
+- 22: CurveTableRowHandle <- /Script/Engine
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 25: Default__TFTAugmentData <- /Script/TFTAugment
+- 26: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 31: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

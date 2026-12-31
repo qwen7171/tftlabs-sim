@@ -1,0 +1,55 @@
+# CD_GoldenGamble_Flip
+
+## Exports
+- 0: CD_GoldenGamble_Flip (56 bytes)
+  - hex: `0102040302000000000500000000010000000300000000000000a2094c3f0100000080050101000000800502030000000000000000000000`
+- 1: root (41 bytes)
+  - hex: `0107010000008007010300000004000000010000000800000002000000040000000500000000000000`
+- 2: CoinFlip (45 bytes)
+  - hex: `0002010500030100000000050c00000001020000000d0000000900000002000000070000000600000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 7: EventChronoModule (44 bytes)
+  - hex: `07020202040401030100000004000000000000008007020164e15f3f800702010000803f0500000000000000`
+- 8: RGIChronoAudioModule (64 bytes)
+  - hex: `02020502010203020602070401030003010000000005ecffffff00000000000300030200a2094c3f0100000080050201800702010000803f0600000000000000`
+- 9: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 10: TFTChronoScreenSpaceTransform (10 bytes)
+  - hex: `01030000484300000000`
+- 11: TFTLocallyOwnedCondition (6 bytes)
+  - hex: `010100000000`
+- 12: TFTNiagaraChronoModule (69 bytes)
+  - hex: `080203020f040103000301000000000000000500000000000000000000000003010205050600000000000000010b00000080050201800702010000803f0700000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTChronoScreenSpaceTransform <- /Script/TFTChrono
+- 11: TFTLocallyOwnedCondition <- /Script/TFTChrono
+- 12: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 13: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 14: Null
+- 15: /Script/RGIChronoAudioRuntime
+- 16: /Script/RGIChronoRuntime
+- 17: /Script/TFTChrono
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: PkgImport(pkg=0 -> /Item_Shared/Augment/GoldenGamble/Audio/A_sfx_CoinFlip_Flip_Cue)
+- 20: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 21: Default__TFTChronoScreenSpaceTransform <- /Script/TFTChrono
+- 22: Default__TFTLocallyOwnedCondition <- /Script/TFTChrono
+- 23: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

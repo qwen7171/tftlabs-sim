@@ -1,0 +1,79 @@
+# DA_Glitterbomb19_RerollExe
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: DA_Glitterbomb19_RerollExe (104 bytes)
+  - hex: `0206010205100102010501000000000000000b000000000000000000000000030800000000000000010000000700000000000000d6ffffff0b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (292 bytes)
+  - hex: `00030000000000010000000021000000313432313632413234373730414537343335394441434132313341464436324300eb000000417420746865207374617274206f662065766572792073746167652c20696e636c7564696e672074686973206f6e652c206761696e203c54465443757276655461626c6520726f773d22426173655265726f6c6c732220707265636973696f6e3d2230222f3e2066726565207265726f6c6c732c20706c7573203120666f72206576657279203c54465443757276655461626c6520726f773d2248797065506572426f6e75735265726f6c6c2220707265636973696f6e3d2230222f3e204879706572706f70204879706520796f7520686176652e204761696e206120322d73746172205a696767732e0000000000`
+  - ascii: `142162A24770AE74359DACA213AFD62C`, `At the start of every stage, including this one, gain <TFTCurveTable row="BaseRerolls" precision="0"/> free rerolls, plus 1 for every <TFTCurveTable row="HypePerBonusReroll" precision="0"/> Hyperpop Hype you have. Gain a 2-star Ziggs.`
+- 6: TFTGameplayAbilityRef (190 bytes)
+  - hex: `000502000000000000000f00000000000000000000000100000003000000f1ffffff999aa0580cbb434fbe20d593ce22fee613000000000000000d0000000000e5ffffff928cf0a70c732141b17cfb3b409d12dd0a000000000000000b0000000000e5ffffff1d4144679cc8874f9e5693756a47260312000000000000000b000000000032000000000704000000000000000c00000000000000000000000005f0ffffff09000000000000000005f0ffffff110000000000000000000000`
+  - ascii: `ujG&`
+- 7: TFTGameplayAbilityRef_Bench (161 bytes)
+  - hex: `0004010305000000000000001000000000000000000000000100000001000000f7ffffff22928f9f48e19b46b7fb1d4ec39928170e000000000000000d0101000000004200000000030300000000000000000000000d000000000000000000000000000000000000000d000000000000000000000000000000000000000d00000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 8: TagsComponent (18 bytes)
+  - hex: `000301000000060000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003030000000000000015000000000000000000000000000000`
+- 10: IdentifierComponent (47 bytes)
+  - hex: `00051b00000044415f476c6974746572626f6d6231395f5265726f6c6c457865000003140000000000000000000000`
+  - ascii: `DA_Glitterbomb19_RerollExe`
+- 11: NameComponent (68 bytes)
+  - hex: `000300000000000100000000210000003038353046393444343131353332463030303545343238364139333136393342000b0000007265726f6c6c2e6578650000000000`
+  - ascii: `0850F94D411532F0005E4286A931693B`, `reroll.exe`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 14: TFTTraitData <- /Script/TFTTrait
+- 15: PkgImport(pkg=1 -> /Set_19/Traits/GlitterBomb/Augment/RerollExe/CT_Glitterbomb19_RerollExe)
+- 16: /Script/Engine
+- 17: /Script/GameplayTags
+- 18: /Script/TFTAbility
+- 19: /Script/TFTAugment
+- 20: /Script/TFTDamage
+- 21: /Script/TFTData
+- 22: /Script/TFTTooltip
+- 23: /Script/TFTTrait
+- 24: Null
+- 25: Null
+- 26: CurveTableRowHandle <- /Script/Engine
+- 27: GameplayTag <- /Script/GameplayTags
+- 28: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: Default__TFTAugmentData <- /Script/TFTAugment
+- 30: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 35: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: PkgImport(pkg=0 -> /Set_19/Traits/GlitterBomb/Trait/DA_GlitterBomb19)

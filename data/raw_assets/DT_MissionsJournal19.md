@@ -1,0 +1,52 @@
+# DT_MissionsJournal19
+
+## Exports
+- 0: DT_MissionsJournal19 (34424 bytes)
+  - hex(head): `0003efffffff000000003d0000004700000000000000801f981500000000000100000000210000004130333134463043344645303733443532414444303438343446393134333538000e0000004368616d70696f6e20456173790001329132f7f663bb49bf5708b03744b11201000000801360001600000031395f4a6f75726e616c5f4368616d705f4561737900000000000001000000002100000042353639434132383741384334314343394638433734414541413832433937360038000000506c61792074686973206368616d70696f6e20696e203420636f6d62617473206f72206f6e20796f75722066696e616c20626f6172642e0001010100000002`
+  - ascii: `A0314F0C4FE073D52ADD04844F914358`, `Champion Easy`, `19_Journal_Champ_Easy`, `B569CA287A8C41CC9F8C74AEAA82C976`, `Play this champion in 4 combats or on your final board.`, `e84f7153-46fa-4c09-a959-d16cf5240e4d`, `career`, `journal_easy_mission_completed`, `set_id`, `set19`, `603DFC6D4C49E2922F725F9CE6CA6A41`, `Champion Hard`, `19_Journal_Champ_Hard`, `C5957F3874C3428CB9E1B0D45A55E6BB`, `Top 4 with this champion on your final board or fielded for 4 combats.`, `e84f7153-46fa-4c09-a959-d16cf5240e4d`, `career`, `journal_hard_mission_completed`, `set_id`, `set19`
+
+## Imports
+- 0: DataTable <- /Script/Engine
+- 1: TFTDamageAttributes <- /Script/TFTDamage
+- 2: TFTTraitAttributes <- /Script/TFTTrait
+- 3: Default__DataTable <- /Script/Engine
+- 4: /Script/Engine
+- 5: /Script/GameplayAbilities
+- 6: /Script/GameplayTags
+- 7: /Script/TFTDamage
+- 8: /Script/TFTMissions
+- 9: /Script/TFTTrait
+- 10: Null
+- 11: Null
+- 12: Null
+- 13: Null
+- 14: GameplayAttribute <- /Script/GameplayAbilities
+- 15: GameplayTag <- /Script/GameplayTags
+- 16: TFTMissionRow <- /Script/TFTMissions
+- 17: TFTMissionTrackerDefinitionAccumulateCombatAmount <- /Script/TFTMissions
+- 18: TFTMissionTrackerDefinitionAccumulateCombatPoints <- /Script/TFTMissions
+- 19: TFTMissionTrackerDefinitionAccumulateGrantedGoldValue <- /Script/TFTMissions
+- 20: TFTMissionTrackerDefinitionAccumulateTraitAttribute <- /Script/TFTMissions
+- 21: TFTMissionTrackerDefinitionBuildOrAcquireItems <- /Script/TFTMissions
+- 22: TFTMissionTrackerDefinitionChooseAugment <- /Script/TFTMissions
+- 23: TFTMissionTrackerDefinitionCountArmyAdditions <- /Script/TFTMissions
+- 24: TFTMissionTrackerDefinitionCountChampionPurchases <- /Script/TFTMissions
+- 25: TFTMissionTrackerDefinitionCountDistinctChampionsInCombats <- /Script/TFTMissions
+- 26: TFTMissionTrackerDefinitionCountProjectileLaunches <- /Script/TFTMissions
+- 27: TFTMissionTrackerDefinitionCountSpellCommits <- /Script/TFTMissions
+- 28: TFTMissionTrackerDefinitionDealDamage <- /Script/TFTMissions
+- 29: TFTMissionTrackerDefinitionDealDamageByChampion <- /Script/TFTMissions
+- 30: TFTMissionTrackerDefinitionFieldChampionsInCombats <- /Script/TFTMissions
+- 31: TFTMissionTrackerDefinitionFieldTraitInCombats <- /Script/TFTMissions
+- 32: TFTMissionTrackerDefinitionFinishWithChampionsOnBoard <- /Script/TFTMissions
+- 33: TFTMissionTrackerDefinitionFinishWithTraitOnBoard <- /Script/TFTMissions
+- 34: TFTMissionTrackerDefinitionGetKillsByChampion <- /Script/TFTMissions
+- 35: TFTMissionTrackerDefinitionReachBoardConditions <- /Script/TFTMissions
+- 36: TFTMissionTrackerDefinitionReachPlayerLevel <- /Script/TFTMissions
+- 37: TFTMissionTrackerDefinitionUnlockChampion <- /Script/TFTMissions
+- 38: TFTMissionTrackerDefinitionUpgradeChampions <- /Script/TFTMissions
+- 39: TFTMissionTrackerDefinitionWinCombats <- /Script/TFTMissions
+- 40: PkgImport(pkg=2 -> /Set_19/Traits/GlitterBomb/Trait/DA_GlitterBomb19)
+- 41: PkgImport(pkg=1 -> /Set_19/Traits/OceanSong/Trait/DA_OceanSong19)
+- 42: PkgImport(pkg=0 -> /Set_19/Traits/TrueDamage/Trait/DA_TrueDamage19)
+- 43: PkgImport(pkg=3 -> /Set_19/Traits/Virtuosos/Trait/DA_Virtuosos19)

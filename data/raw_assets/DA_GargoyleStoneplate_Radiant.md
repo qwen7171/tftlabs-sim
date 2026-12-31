@@ -1,0 +1,100 @@
+# DA_GargoyleStoneplate_Radiant
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (253 bytes)
+  - hex: `00030000000000010000000021000000424444433434423634424630354345324343414433413838413036333330434300c40000004761696e203c54465443757276655461626c6520726f773d2241726d6f72506572546172676574696e67456e656d7922207374796c653d22636f6c6f7252616469616e74222f3e2041726d6f7220616e64203c54465443757276655461626c6520726f773d224d52506572546172676574696e67456e656d7922207374796c653d22636f6c6f7252616469616e74222f3e204d616769632052657369737420666f72206561636820656e656d7920746172676574696e672074686520686f6c6465722e0000000000`
+  - ascii: `BDDC44B64BF05CE2CCAD3A88A06330CC`, `Gain <TFTCurveTable row="ArmorPerTargetingEnemy" style="colorRadiant"/> Armor and <TFTCurveTable row="MRPerTargetingEnemy" style="colorRadiant"/> Magic Resist for each enemy targeting the holder.`
+- 7: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003010000000000000006000000000000000000000000000000`
+- 9: IdentifierComponent (50 bytes)
+  - hex: `00051e00000044415f476172676f796c6553746f6e65706c6174655f52616469616e74000003030000000000000000000000`
+  - ascii: `DA_GargoyleStoneplate_Radiant`
+- 10: DA_GargoyleStoneplate_Radiant (96 bytes)
+  - hex: `0202071a01020105020000000500000000000000040000000000000007000000100000000a0000000f000000090000001100000008000000130000000e00000004000000060000000c0000000d00000012000000010000000500000000000000`
+- 11: ItemEffectsComponent (40 bytes)
+  - hex: `000302000000800704ffffffff0100000002000000800704feffffff010000000300000000000000`
+- 12: StatLineComponent (242 bytes)
+  - hex: `00030000000000010000000021000000373834463930443834304644393235373144364546324237413042434542463200b90000003c54465443757276655461626c6520726f773d224865616c74684d6178222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d2241726d6f72222069636f6e3d2269636f6e2e41726d6f722220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224d61676963526573697374222069636f6e3d2269636f6e2e4d522220747970653d2273746174222f3e0000000000`
+  - ascii: `784F90D840FD92571D6EF2B7A0BCEBF2`, `<TFTCurveTable row="HealthMax" icon="icon.Health" type="stat"/> <TFTCurveTable row="Armor" icon="icon.Armor" type="stat"/> <TFTCurveTable row="MagicResist" icon="icon.MR" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (85 bytes)
+  - hex: `000300000000000100000000210000003744333133423033343236303332303835343445444342423039363934353131001c00000052616469616e7420476172676f796c652053746f6e65706c6174650000000000`
+  - ascii: `7D313B0342603208544EDCBB09694511`, `Radiant Gargoyle Stoneplate`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Item_Shared/Item/GargoyleStoneplate/Radiant/GE_GargoyleStoneplate_Radiant_Stats)
+- 1: PkgImport(pkg=0 -> /Item_Shared/Item/GargoyleStoneplate/Radiant/GE_GargoyleStoneplate_Radiant_TargetedBuff)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=1 -> /Item_Shared/Item/GargoyleStoneplate/Radiant/GE_GargoyleStoneplate_Radiant_Stats)
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/GargoyleStoneplate/Radiant/GE_GargoyleStoneplate_Radiant_TargetedBuff)
+- 22: Null
+- 23: Null
+- 24: /Script/GameplayTags
+- 25: /Script/TFTAbility
+- 26: /Script/TFTDamage
+- 27: /Script/TFTData
+- 28: /Script/TFTDrag
+- 29: /Script/TFTItem
+- 30: /Script/TFTShop
+- 31: /Script/TFTTarget
+- 32: /Script/TFTTooltip
+- 33: /Script/TFTView
+- 34: GameplayTag <- /Script/GameplayTags
+- 35: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 37: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTItemData <- /Script/TFTItem
+- 45: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

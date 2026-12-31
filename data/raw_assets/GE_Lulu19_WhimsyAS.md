@@ -1,0 +1,52 @@
+# GE_Lulu19_WhimsyAS
+
+## Exports
+- 0: GE_Lulu19_WhimsyAS_C (104 bytes)
+  - hex: `140100000000f9ffffff000000000000000000000000000000000000000000008400fcffffff0300000000000000000000000000000000000000040000000000000001000000030000000100000001000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: GA_Lulu19_Whismy_C (6 bytes)
+  - hex: `2c0100000000`
+- 2: Default__GE_Lulu19_WhimsyAS_C (59 bytes)
+  - hex: `00040102210302010300050000803f0005f4ffffff050000000000000000030000803e040000000500000007000000060000000400000000000000`
+- 3: TFTAbilitiesEffectComponent (34 bytes)
+  - hex: `000301000000800b100200000000070000803f80050380030101ffffffff00000000`
+- 4: TFTChronoEffectComponent (10 bytes)
+  - hex: `0003fdffffff00000000`
+- 5: TFTModifierEffectComponent (316 bytes)
+  - hex: `0006040500070c00000041747461636b537065656400010000000000000000000000f6fffffff6ffffff01000301000000800702000b038007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005010003020000000000000000030101000301000000800702800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `AttackSpeed`
+- 6: TFTRestrictToPhaseGameplayEffectComponent (13 bytes)
+  - hex: `00020103001e00000c00000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=2 -> /Set_19/Champions/Lulu/GA_Lulu19_Whismy)
+- 2: PkgImport(pkg=1 -> /Set_19/Champions/Lulu/Chronos/CD_Lulu19_WhimsyTar)
+- 3: Object <- /Script/CoreUObject
+- 4: BlueprintGeneratedClass <- /Script/Engine
+- 5: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 6: TFTGameplayEffect <- /Script/TFTAbility
+- 7: TFTModifierEffectComponent <- /Script/TFTAbility
+- 8: TFTChronoEffectComponent <- /Script/TFTChrono
+- 9: TFTDamageAttributes <- /Script/TFTDamage
+- 10: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/Lulu/CT_Lulu19)
+- 12: PkgImport(pkg=2 -> /Set_19/Champions/Lulu/GA_Lulu19_Whismy)
+- 13: /Script/CoreUObject
+- 14: /Script/Engine
+- 15: /Script/GameplayAbilities
+- 16: /Script/GameplayTags
+- 17: /Script/TFTAbility
+- 18: /Script/TFTChrono
+- 19: /Script/TFTDamage
+- 20: /Script/TFTRound
+- 21: Null
+- 22: Null
+- 23: Null
+- 24: GameplayAttribute <- /Script/GameplayAbilities
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 27: Default__TFTChronoEffectComponent <- /Script/TFTChrono
+- 28: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 29: Default__TFTModifierEffectComponent <- /Script/TFTAbility
+- 30: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound

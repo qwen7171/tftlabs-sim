@@ -1,0 +1,107 @@
+# DA_TheGoldenDragon
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000a00000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddBenchUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `00033000000000000000`
+- 4: DA_TheGoldenDragon (175 bytes)
+  - hex: `0208040201100102010500000000000000000c000000000000000000000000030800000000000000010000000700000000000000010000008011400400000002000000030000000f00000010000000ffffffff000000000100070000803f8005038003010300000004000000010000000005010100000009000000000000000d0000000e0000000c00000012000000060000000b000000080000000900000011000000010000000700000000000000`
+- 5: CalcComponent (351 bytes)
+  - hex: `00030200000080090200070d00000047656e6572696343616c633100010000001100000000000000fcfffffffcffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070d00000047656e6572696343616c633100010000001100000000000000fcfffffffcffffff800b010007000080bf0005e9ffffff0b000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `GenericCalc1`, `GenericCalc1`
+- 6: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 7: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 8: DescriptionComponent (408 bytes)
+  - hex: `000300000000000100000000210000004143463536434343344436463045373838463539354241443631423942433343005f0100004761696e2061204d6f67756c2773204d61696c2e204368616d70696f6e7320686f6c64696e67204d6f67756c2773204d61696c2074616b65207570202b3c54465443757276655461626c6520726f773d22496e637265617365645465616d53697a65436f6e747269627574696f6e222f3e207465616d20736c6f7420627574206761696e203c54465443757276655461626c6520726f773d22426f6e75734865616c7468222f3e204865616c746820616e64203c54465443757276655461626c6520726f773d22426f6e75734475726162696c6974792220666f726d61743d2270657263656e74222f3e204475726162696c6974792e0d0a0d0a3c52756c65733e4d6f67756c2773204d61696c20676976657320676f6c642061732077656c6c20617320636f6d62617420706f7765722e3c2f3e0d0a3c52756c65733e447261676f6e6c616e6473204368616d70696f6e736869702c20323032323c2f3e0000000000`
+  - ascii: `ACF56CCC4D6F0E788F595BAD61B9BC3C`, `Gain a Mogul's Mail. Champions holding Mogul's Mail take up +<TFTCurveTable row="IncreasedTeamSizeContribution"/> team slot but gain <TFTCurveTable row="BonusHealth"/> Health and <TFTCurveTable row="BonusDurability" format="percent"/> Durability.`, `<Rules>Mogul's Mail gives gold as well as combat power.</>`, `<Rules>Dragonlands Championship, 2022</>`
+- 9: TFTGameplayAbilityRef (298 bytes)
+  - hex: `0004010304000000000000001000000000000000000000000100000005000000f5ffffff6b59d0aeda9d2d46bccf5eda722be37e0f000000000000000d010100000000f0ffffffeb518e1659cd25418cb19899d599229713000000000000000d0000000000d9ffffff436325fd3c0f4147991f0dd9365f8ac214000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41500000000000000010000000000c2ffffff3624ad98a7ac8d449573279b84e34cef17000000000000000a000000000033000000800b080100000002000000000000000d000000000000000000000003000000000000000e000000000000000000000080050301020000006b59d0aeda9d2d46bccf5eda722be37eeb518e1659cd25418cb19899d599229700000000`
+- 10: TagsComponent (34 bytes)
+  - hex: `0003030000000a000000000000000500000000000000060000000000000000000000`
+- 11: IconComponent (26 bytes)
+  - hex: `0003010000000000000016000000000000000000000000000000`
+- 12: IdentifierComponent (39 bytes)
+  - hex: `00051300000044415f546865476f6c64656e447261676f6e000003120000000000000000000000`
+  - ascii: `DA_TheGoldenDragon`
+- 13: NameComponent (75 bytes)
+  - hex: `000300000000000100000000210000004137384632414435344646413435373646313739463441463032434143374239001200000054686520476f6c64656e20447261676f6e0000000000`
+  - ascii: `A78F2AD54FFA4576F179F4AF02CAC7B9`, `The Golden Dragon`
+- 14: TFTRemoveIfNotHasSpecificItemsTargetRule (14 bytes)
+  - hex: `000301000000c8ffffff00000000`
+- 15: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=3 -> /Item_Shared/Augment/TheGoldenDragon/GE_TheGoldenDragon)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTCalculationAttributes <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTData <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTLootData <- /Script/TFTLoot
+- 16: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 17: TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 18: TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 19: TFTRemoveIfNotHasSpecificItemsTargetRule <- /Script/TFTTarget
+- 20: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 21: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 22: PkgImport(pkg=0 -> /Item_Shared/Augment/TheGoldenDragon/CT_TheGoldenDragon)
+- 23: PkgImport(pkg=3 -> /Item_Shared/Augment/TheGoldenDragon/GE_TheGoldenDragon)
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: /Script/Engine
+- 28: /Script/GameplayAbilities
+- 29: /Script/GameplayTags
+- 30: /Script/TFTAbility
+- 31: /Script/TFTAugment
+- 32: /Script/TFTDamage
+- 33: /Script/TFTData
+- 34: /Script/TFTLoot
+- 35: /Script/TFTTarget
+- 36: /Script/TFTTooltip
+- 37: Null
+- 38: CurveTableRowHandle <- /Script/Engine
+- 39: GameplayAttribute <- /Script/GameplayAbilities
+- 40: GameplayTag <- /Script/GameplayTags
+- 41: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 43: Default__TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 44: Default__TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 45: Default__TFTAugmentData <- /Script/TFTAugment
+- 46: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: PkgImport(pkg=3 -> /Item_Shared/Augment/TheGoldenDragon/GE_TheGoldenDragon)
+- 48: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 52: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 53: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 54: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 55: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_MogulsMail/DA_Artifact_MogulsMail)
+- 56: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 57: Default__TFTRemoveIfNotHasSpecificItemsTargetRule <- /Script/TFTTarget
+- 58: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 59: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 60: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 61: PkgImport(pkg=2 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

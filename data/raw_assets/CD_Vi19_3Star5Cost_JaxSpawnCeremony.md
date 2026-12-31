@@ -1,0 +1,77 @@
+# CD_Vi19_3Star5Cost_JaxSpawnCeremony
+
+## Exports
+- 0: CD_Vi19_3Star5Cost_JaxSpawnCeremony (56 bytes)
+  - hex: `01020403020000000005000000000100000006000000000000006e02133f0100000080050101000000800502060000000000000000000000`
+- 1: root (78 bytes)
+  - hex: `0205080000001400000015000000130000000f0000000c0000000b0000000d0000000e0000000800000007000000080000000900000003000000060000000a000000040000000500000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 10: EventChronoModule (47 bytes)
+  - hex: `000206020202830b0803050000000c000000000000000380070201daf6713f80070201daf6713f0a00000000000000`
+- 11: EventChronoModule (47 bytes)
+  - hex: `000206020202830b0803040000000b0000000000000003800702019ceb863e800702019ceb863e0600000000000000`
+- 12: TFTChronoModuleAnimation (60 bytes)
+  - hex: `010205021e02070401038988883f0003000000000000000003000000000000000000000006000000800502018007020190985f3f0400000000000000`
+- 13: TFTChronoModuleFacing (36 bytes)
+  - hex: `01020b02070401031100000007000000800502018007020190985f3f0500000000000000`
+- 14: TFTChronoModuleMovement (50 bytes)
+  - hex: `0302050205040a0207040103120000000101080000000000000003000000800502018007020190985f3f0300000000000000`
+- 15: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000005000000000000000000000000000000`
+- 16: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 17: TFTFixedTimeWithHeightMovement (11 bytes)
+  - hex: `8005020000964300000000`
+- 18: TFTNiagaraDataChannelChronoModule (164 bytes)
+  - hex: `000408020704010300060a0202030200000000000000090000000000000000000000efffffff010100000000050a000000000000008013ec01000701018003010400000000000000000000000000f03f000000000000f03f000000000000f03f01000000800b12070000000000000004000000800502000900000000ffff7f7f0404010304000000000000000200000080050201800702010000803f0900000000000000`
+- 19: TFTNiagaraDataChannelChronoModule (158 bytes)
+  - hex: `00041004010300060a0202030200000000000000090000000000000000000000efffffff010100000000050a000000000000008013ec01000701018003010400000000000000000000000000f03f000000000000f03f000000000000f03f01000000800b12070000000000000003000000800502000900000000ffff7f7f04040103040000000000000080050201800702010000803f0700000000000000`
+- 20: TFTNiagaraDataChannelSpawnRateChronoModule (148 bytes)
+  - hex: `010408020704010300060a0202030200000000000000090000000000000000000000efffffff010100000000050a000000000000008013ee0100070101800301000000000000f03f000000000000f03f000000000000f03f01000000800b12070000000000000005000000800502000900000000ffff7f7f040409010100000080050201800702010000803f0800000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: EventChronoModule <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoModuleFacing <- /Script/TFTChrono
+- 9: TFTChronoModuleMovement <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTFaceTargetMovement <- /Script/TFTMovement
+- 12: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 13: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 14: TFTNiagaraDataChannelSpawnRateChronoModule <- /Script/TFTNiagara
+- 15: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 16: PkgImport(pkg=0 -> /Set_19/Shared/VFX/Trait_Celebration/EDM/NDC_TFT19_Trait_EDM_Celebration)
+- 17: /Script/RGIChronoRuntime
+- 18: /Script/TFTChrono
+- 19: /Script/TFTMovement
+- 20: /Script/TFTNiagara
+- 21: Null
+- 22: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 23: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 24: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 25: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 26: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 27: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 28: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 29: Default__TFTNiagaraDataChannelSpawnRateChronoModule <- /Script/TFTNiagara

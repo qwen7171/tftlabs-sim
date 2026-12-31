@@ -1,0 +1,97 @@
+# CD_LeeSin19_Slam
+
+## Exports
+- 0: CD_LeeSin19_Slam (56 bytes)
+  - hex: `01020403020000000005000000000100000009000000000000000000803f0100000080050101000000800502090000000000000000000000`
+- 1: root (112 bytes)
+  - hex: `0107020000008007010300000005000000800701040000000600000009000000110000001200000013000000140000001b0000001a0000000f0000001000000015000000090000000d0000000c0000000a0000000b000000080000000900000007000000050000000600000000000000`
+- 2: SummonADragonWhichSlamsIntoTheGroundOnLeeSin (6 bytes)
+  - hex: `050100000000`
+- 3: VO (22 bytes)
+  - hex: `02050100000016000000010000000e00000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 14: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803f4a5f43d040000000d00000000000000038007020131ee863e8007020131ee863e0800000000000000`
+- 15: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b080396499c3e050000000a00000000000000038007020199642c3f8007020199642c3f0900000000000000`
+- 16: RGIChronoAudioModule (48 bytes)
+  - hex: `02020b020e0401030003010000000005e4ffffff00000000cdcccc3d8005020180070201cdcccc3d0d00000000000000`
+- 17: RGIChronoAudioModule (52 bytes)
+  - hex: `02020b020e0401030003010000000005e3ffffff00000000442ac43e80070201b8239c3e80070201fe26303f0d00000000000000`
+- 18: TFTChronoModuleAnimation (70 bytes)
+  - hex: `010205021e0207040102050314ae073f000300000000000000000500000000000000000000000100000080050201800702019e41f33e0c000000010000000300000000000000`
+- 19: TFTChronoModuleAnimation (80 bytes)
+  - hex: `000485061c0207040102040302e17a543fcdcc8c3f000300000000000000000500000000000000000000000101000000800702019e41f33e8007020199642c3f0c000000010000000200000000000000`
+- 20: TFTChronoModuleFacing (36 bytes)
+  - hex: `01020b02070401031900000006000000800502018007020199642c3f0700000000000000`
+- 21: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b080003060000000000000000030100000000051c000000010380050201800502010e00000000000000`
+- 22: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000008000000000000000000000000000000`
+- 23: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003040000000000000007000000000000000000000000000000`
+- 24: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 25: TFTNiagaraChronoModule (68 bytes)
+  - hex: `05020202030207020704010301000303000000000000000c000000000000000000000000030703010300000080070201b24a493e80070201d4f17b3f0b00000000000000`
+- 26: TFTNiagaraChronoModule (68 bytes)
+  - hex: `05020202030207020704010301000302000000000000000b00000000000000000000000003070301020000008007020131ee863e800702010000803f0a00000000000000`
+- 27: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoModuleFacing <- /Script/TFTChrono
+- 12: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 13: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 14: TFTProbabilityCondition <- /Script/TFTChrono
+- 15: TFTFaceTargetMovement <- /Script/TFTMovement
+- 16: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 17: /Script/GameplayTags
+- 18: /Script/RGIChronoAudioRuntime
+- 19: /Script/RGIChronoRuntime
+- 20: /Script/TFTAudio
+- 21: /Script/TFTChrono
+- 22: /Script/TFTMovement
+- 23: Null
+- 24: Null
+- 25: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 26: GameplayTag <- /Script/GameplayTags
+- 27: PkgImport(pkg=1 -> /Set_19/Champions/LeeSin/Audio/A_sfx_LeeSin19_Spell_Slam_Cast_Cue)
+- 28: PkgImport(pkg=0 -> /Set_19/Champions/LeeSin/Audio/A_sfx_LeeSin19_Spell_Slam_Location_Cue)
+- 29: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 30: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 31: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 32: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 33: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 34: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 35: Default__TFTProbabilityCondition <- /Script/TFTChrono

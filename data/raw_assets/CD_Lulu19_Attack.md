@@ -1,0 +1,62 @@
+# CD_Lulu19_Attack
+
+## Exports
+- 0: CD_Lulu19_Attack (59 bytes)
+  - hex: `0102040302000000000500000000010000000400000000000000e20f803f010000008005010100000000050400000000000000ffffffff00000000`
+- 1: root (49 bytes)
+  - hex: `0107010000008007010300000009000000020000000c0000000b0000000300000009000000080000000a00000000000000`
+- 2: AttackGroup (44 bytes)
+  - hex: `0004010300030100000000050f00000001010000008007010400000005000000010000000500000000000000`
+- 3: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000051000000001020000000d0000000e00000002000000060000000700000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 10: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005eeffffff000000006b3b713f02000000800702018e3b323d80070201801d713f0a00000000000000`
+  - ascii: `k;q?`
+- 11: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005edffffff00000000766c313f0100000080050201800702017556313f0800000000000000`
+  - ascii: `vl1?`, `uV1?`
+- 12: TFTChronoModuleAnimation (96 bytes)
+  - hex: `01020202020203021e0203040103cdcc8c3f01000300000000000000000200000000000000000000000200000080070405000000000000009a99993e80070406000000000000009a99193f0180050201800702010000803f0600000000000000`
+- 13: TFTChronoModuleAnimation (102 bytes)
+  - hex: `01020202020203021a020302030401030000803f01000301000000000000000300000000000000000000000200000080070405000000000000009a99993e80070406000000000000003333333f0100000001800502018007020140e07f3f0700000000000000`
+  - ascii: `333?`
+- 14: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 15: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 10: TFTSequenceCondition <- /Script/TFTChrono
+- 11: /Script/RGIChronoAudioRuntime
+- 12: /Script/RGIChronoRuntime
+- 13: /Script/TFTChrono
+- 14: Null
+- 15: Null
+- 16: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 17: PkgImport(pkg=0 -> /Set_19/Champions/Lulu/Chronos/Audio/A_sfx_Lulu19_Attack_Cast_Cue)
+- 18: PkgImport(pkg=1 -> /Set_19/Champions/Lulu/Chronos/Audio/A_sfx_Lulu19_Attack_Missile_Cue)
+- 19: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 20: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 21: Default__TFTSequenceCondition <- /Script/TFTChrono

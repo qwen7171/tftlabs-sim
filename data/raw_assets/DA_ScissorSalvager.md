@@ -1,0 +1,120 @@
+# DA_ScissorSalvager
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddBenchUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (311 bytes)
+  - hex: `00030000000000010000000021000000393034363135433134363231373839343033394535344130314632313341323400fe000000557365206f6e2061206368616d70696f6e20746f2072656d6f766520616c6c207468656972206974656d7320616e6420627265616b207468656d20646f776e20696e746f20636f6d706f6e656e74732e0d0a200d0a3c52756c65733e54616374696369616e2773206974656d7320616e6420456d626c656d732063616e6e6f742062652062726f6b656e2061706172742e3c2f3e0d0a3c52756c65733e43616e6e6f742062652075736564206f6e206368616d70696f6e7320696e20636f6d6261742e3c2f3e0d0a3c52756c65733e436f6e73756d61626c653a2054686973206974656d2064697361707065617273207768656e20757365642e3c2f3e0000000000`
+  - ascii: `904615C146217894039E54A01F213A24`, `Use on a champion to remove all their items and break them down into components.`, `<Rules>Tactician's items and Emblems cannot be broken apart.</>`, `<Rules>Cannot be used on champions in combat.</>`, `<Rules>Consumable: This item disappears when used.</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000302000000000000000e000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000303000000000000001a000000000000000000000000000000`
+- 9: IdentifierComponent (39 bytes)
+  - hex: `00051300000044415f53636973736f7253616c76616765720000030f0000000000000000000000`
+  - ascii: `DA_ScissorSalvager`
+- 10: DA_ScissorSalvager (237 bytes)
+  - hex: `0204841e01020105010002000000120000000000000017000000000000000300000000090200000017000000020000000200031b000000000000000400000000000000070000000000000000000000000901000000100000000200031b00000000000000000000000000000006000000000000000000000000090200000011000000160000000200031b0000000000000001000000000000000500000000000000000000006300000006000000120000000a0000000f000000090000001300000007000000150000000e00000003000000050000000c0000000d00000014000000010000000400000000000000`
+- 11: ItemEffectsComponent (21 bytes)
+  - hex: `000301000000800704fdffffff0000000000000000`
+- 12: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (66 bytes)
+  - hex: `000300000000000100000000210000003646304234344135343236443535423042384443343938424538323936393532000900000053616c76616765720000000000`
+  - ascii: `6F0B44A5426D55B0B8DC498BE8296952`, `Salvager`
+- 15: TFTRemoveIfNotHasItemsTargetRule (6 bytes)
+  - hex: `020100000000`
+- 16: TFTRemoveSourceTargetRule (6 bytes)
+  - hex: `010100000000`
+- 17: RichTextCurveTableComponent (6 bytes)
+  - hex: `030100000000`
+- 18: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 19: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 20: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 21: TR_Add_RemoverableAllies_C (84 bytes)
+  - hex: `000301030900000012000000000000001100000000000000190000000000000013000000000000001600000000000000150000000000000018000000000000001000000000000000140000000000000000000000`
+- 22: TR_Remove_ALLUnitsIfPhaseIs_C (58 bytes)
+  - hex: `0003060000000d00000000000000090000000000000008000000000000000a000000000000000b000000000000000c0000000000000000000000`
+
+## Imports
+- 0: PkgImport(pkg=3 -> /Item_Shared/Item/Consumable_ItemRemover/TR_Add_RemoverableAllies)
+- 1: PkgImport(pkg=0 -> /Item_Shared/Item/SalvagerItem/GA_ItemToSplit)
+- 2: PkgImport(pkg=1 -> /Item_Shared/Item/SalvagerItem/GE_SalvagerItem)
+- 3: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_ALLUnitsIfPhaseIs)
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTDragDataComponent <- /Script/TFTDrag
+- 15: TFTItemData <- /Script/TFTItem
+- 16: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 17: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 18: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 19: TFTShopDataComponent <- /Script/TFTShop
+- 20: TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 21: TFTRemoveIfNotHasItemsTargetRule <- /Script/TFTTarget
+- 22: TFTRemoveSourceTargetRule <- /Script/TFTTarget
+- 23: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 24: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 25: PkgImport(pkg=1 -> /Item_Shared/Item/SalvagerItem/GE_SalvagerItem)
+- 26: PkgImport(pkg=1 -> /Item_Shared/Item/SalvagerItem/GE_SalvagerItem)
+- 27: Null
+- 28: Null
+- 29: Null
+- 30: /Script/GameplayTags
+- 31: /Script/TFTAbility
+- 32: /Script/TFTDamage
+- 33: /Script/TFTData
+- 34: /Script/TFTDrag
+- 35: /Script/TFTItem
+- 36: /Script/TFTShop
+- 37: /Script/TFTTarget
+- 38: /Script/TFTTooltip
+- 39: /Script/TFTView
+- 40: Null
+- 41: GameplayTag <- /Script/GameplayTags
+- 42: PkgImport(pkg=1 -> /Item_Shared/Item/SalvagerItem/GE_SalvagerItem)
+- 43: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 45: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 51: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: Default__TFTItemData <- /Script/TFTItem
+- 54: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: Default__TFTRemoveIfNotHasItemsTargetRule <- /Script/TFTTarget
+- 59: Default__TFTRemoveSourceTargetRule <- /Script/TFTTarget
+- 60: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 63: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 64: PkgImport(pkg=3 -> /Item_Shared/Item/Consumable_ItemRemover/TR_Add_RemoverableAllies)
+- 65: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_ALLUnitsIfPhaseIs)

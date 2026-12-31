@@ -1,0 +1,76 @@
+# DA_RadiantRelic
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: DA_RadiantRelic (94 bytes)
+  - hex: `030407100102010500030900000000000000030000000600000000000000080000000000000007000000000000000b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (111 bytes)
+  - hex: `000300000000000100000000210000004135303135353339343141323036453233374339364138353139463335313546003600000043686f6f73652031206f6620352052616469616e74204974656d732e204761696e2061204d61676e657469632052656d6f7665722e0000000000`
+  - ascii: `A501553941A206E237C96A8519F3515F`, `Choose 1 of 5 Radiant Items. Gain a Magnetic Remover.`
+- 6: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000300000000000000000e000000000000000000000000000000`
+- 7: TFTGameplayAbilityRef (298 bytes)
+  - hex: `0004010304000000000000000d00000000000000000000000100000005000000f7ffffff6b59d0aeda9d2d46bccf5eda722be37e0c000000000000000d010100000000f2ffffffeb518e1659cd25418cb19899d599229710000000000000000d0000000000e7ffffff436325fd3c0f4147991f0dd9365f8ac211000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41200000000000000010000000000d8ffffff3624ad98a7ac8d449573279b84e34cef14000000000000000a000000000033000000800b080100000002000000000000000a000000000000000000000003000000000000000b000000000000000000000080050301020000006b59d0aeda9d2d46bccf5eda722be37eeb518e1659cd25418cb19899d599229700000000`
+- 8: TagsComponent (18 bytes)
+  - hex: `000301000000050000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003010000000000000013000000000000000000000000000000`
+- 10: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f52616469616e7452656c69630000030f0000000000000000000000`
+  - ascii: `DA_RadiantRelic`
+- 11: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000003738393537343944344544353841423037353738423242303238424244423541000f00000052616469616e742052656c6963730000000000`
+  - ascii: `7895749D4ED58AB07578B2B028BBDB5A`, `Radiant Relics`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTLootData <- /Script/TFTLoot
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: /Script/Engine
+- 16: /Script/GameplayTags
+- 17: /Script/TFTAbility
+- 18: /Script/TFTAugment
+- 19: /Script/TFTDamage
+- 20: /Script/TFTData
+- 21: /Script/TFTLoot
+- 22: /Script/TFTTooltip
+- 23: Null
+- 24: CurveTableRowHandle <- /Script/Engine
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: Default__TFTAugmentData <- /Script/TFTAugment
+- 28: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 33: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: PkgImport(pkg=0 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

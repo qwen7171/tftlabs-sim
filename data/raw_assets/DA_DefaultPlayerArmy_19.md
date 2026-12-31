@@ -1,0 +1,95 @@
+# DA_DefaultPlayerArmy_19
+
+## Exports
+- 0: AbilityComponent (1484 bytes)
+  - hex(head): `000201020103000500000000070000000007090000004c6576656c4d617800010000002d00000000000000f6fffffff6ffffff0000204100070a0000004865616c74684d617800010000002c00000000000000f5fffffff5ffffff0000c84200070b0000005265726f6c6c436f737400010000003100000000000000f5fffffff5ffffff00000040000708000000457870436f737400010000001500000000000000f5fffffff5ffffff0000804000070f000000457870506572507572636861736500010000001700000000000000f5fffffff5ffffff0000804000070c000000457870506572526f756e6400010000001800000000000000f5fffffff5ffff`
+  - ascii: `LevelMax`, `HealthMax`, `RerollCost`, `ExpCost`, `ExpPerPurchase`, `ExpPerRound`, `AlternateArmyResourceMax`, `ExpPerLevel`, `OneCostShopOddsWeight`, `TwoCostShopOddsWeight`, `ThreeCostShopOddsWeight`, `FourCostShopOddsWeight`, `FiveCostShopOddsWeight`
+- 1: DA_DefaultPlayerArmy (30 bytes)
+  - hex: `030402020105150000001300000014000000010000000300000000000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000300000000000000001d000000000000000000000000000000`
+- 4: TFTGameplayAbilityRef (26 bytes)
+  - hex: `00030f0000000000000023000000000000000000000000000000`
+- 5: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003030000000000000021000000000000000000000000000000`
+- 6: TFTGameplayAbilityRef (94 bytes)
+  - hex: `00050d000000000000002500000000000000000000000100000001000000faffffff9d125835ac9bc0469b0beb77bdbec9a730000000000000000d00000000001600000000030b0000000000000012000000000000000000000000000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003040000000000000022000000000000000000000000000000`
+- 8: TFTGameplayAbilityRef (94 bytes)
+  - hex: `00050c000000000000001f00000000000000000000000100000001000000faffffffe72bd0166be22245b9bf260764716a3432000000000000000d00000000001600000000030e0000000000000013000000000000000000000000000000`
+  - ascii: `dqj42`
+- 9: TFTGameplayAbilityRef (26 bytes)
+  - hex: `00030a000000000000002b000000000000000000000000000000`
+- 10: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003100000000000000029000000000000000000000000000000`
+- 11: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003050000000000000024000000000000000000000000000000`
+- 12: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000309000000000000002a000000000000000000000000000000`
+- 13: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003060000000000000026000000000000000000000000000000`
+- 14: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003070000000000000027000000000000000000000000000000`
+- 15: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003080000000000000028000000000000000000000000000000`
+- 16: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000301000000000000001e000000000000000000000000000000`
+- 17: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003020000000000000020000000000000000000000000000000`
+- 18: ItemHolderDataComponent (6 bytes)
+  - hex: `070100000000`
+- 19: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 20: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=6 -> /Set_Shared/ArmyInitialization/GE_Army_Invulnerable_Toggle)
+- 1: PkgImport(pkg=0 -> /Set_Shared/ArmyInitialization/GE_ArmyInitialization)
+- 2: PkgImport(pkg=3 -> /Set_Shared/ArmyInitialization/GE_CalculateArmyInterestIncome)
+- 3: PkgImport(pkg=4 -> /Set_Shared/ArmyInitialization/GE_CalculateArmyPassiveIncome)
+- 4: PkgImport(pkg=5 -> /Set_Shared/ArmyInitialization/GE_CalculateArmyStreakIncome)
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: TFTAbilityDataComponent <- /Script/TFTAbility
+- 7: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 8: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 9: TFTLevelAttributes <- /Script/TFTActor
+- 10: TFTArmyAttributes <- /Script/TFTArmy
+- 11: TFTArmyData <- /Script/TFTArmy
+- 12: TFTCommentDataComponent <- /Script/TFTData
+- 13: TFTItemHolderDataComponent <- /Script/TFTItem
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: PkgImport(pkg=1 -> /Set_Shared/Config/CT_ExpPerLevel)
+- 16: PkgImport(pkg=2 -> /Set_Shared/Config/CT_ShopOdds)
+- 17: PkgImport(pkg=6 -> /Set_Shared/ArmyInitialization/GE_Army_Invulnerable_Toggle)
+- 18: PkgImport(pkg=0 -> /Set_Shared/ArmyInitialization/GE_ArmyInitialization)
+- 19: PkgImport(pkg=3 -> /Set_Shared/ArmyInitialization/GE_CalculateArmyInterestIncome)
+- 20: PkgImport(pkg=4 -> /Set_Shared/ArmyInitialization/GE_CalculateArmyPassiveIncome)
+- 21: PkgImport(pkg=5 -> /Set_Shared/ArmyInitialization/GE_CalculateArmyStreakIncome)
+- 22: /Script/GameplayAbilities
+- 23: /Script/RGIChronoRuntime
+- 24: /Script/TFTAbility
+- 25: /Script/TFTActor
+- 26: /Script/TFTArmy
+- 27: /Script/TFTData
+- 28: /Script/TFTItem
+- 29: /Script/TFTTooltip
+- 30: Null
+- 31: Null
+- 32: Null
+- 33: Null
+- 34: Null
+- 35: Null
+- 36: Null
+- 37: GameplayAttribute <- /Script/GameplayAbilities
+- 38: PkgImport(pkg=6 -> /Set_Shared/ArmyInitialization/GE_Army_Invulnerable_Toggle)
+- 39: AbilityComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 40: Default__TFTArmyData <- /Script/TFTArmy
+- 41: CommentComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 42: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 43: ItemHolderDataComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 44: TelemetryComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 45: TooltipComponent <- Default__TFTArmyData <- /Script/TFTArmy

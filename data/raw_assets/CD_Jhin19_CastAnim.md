@@ -1,0 +1,58 @@
+# CD_Jhin19_CastAnim
+
+## Exports
+- 0: CD_Jhin19_CastAnim (56 bytes)
+  - hex: `010204030200000000050000000001000000030000000000000023b3563f0100000080050101000000800502030000000000000000000000`
+- 1: root (57 bytes)
+  - hex: `010701000000800701030000000400000003000000090000000a0000000b000000040000000500000006000000070000000400000000000000`
+- 2: VO (22 bytes)
+  - hex: `0205010000000c000000010000000800000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: EventChronoModule (41 bytes)
+  - hex: `00020902830b080304000000000000000380070201b61c7f3f80070201b61c7f3f0500000000000000`
+- 9: TFTChronoModuleAnimation (62 bytes)
+  - hex: `010285061c0207040103026666a63f00030000000000000000010000000000000000000000010100000080050201800702010000803f0600000000000000`
+- 10: TFTChronoModuleFacing (39 bytes)
+  - hex: `010204020602070401030d00000001020000008005020180070201b61c7f3f0700000000000000`
+- 11: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b080003020000000000000000030100000000050e000000010380050201800502010800000000000000`
+- 12: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 13: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoModuleFacing <- /Script/TFTChrono
+- 11: TFTProbabilityCondition <- /Script/TFTChrono
+- 12: TFTFaceTargetMovement <- /Script/TFTMovement
+- 13: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 14: /Script/GameplayTags
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTAudio
+- 17: /Script/TFTChrono
+- 18: /Script/TFTMovement
+- 19: GameplayTag <- /Script/GameplayTags
+- 20: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 21: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 22: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 23: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 24: Default__TFTProbabilityCondition <- /Script/TFTChrono

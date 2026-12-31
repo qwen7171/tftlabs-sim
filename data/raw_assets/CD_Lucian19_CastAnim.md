@@ -1,0 +1,73 @@
+# CD_Lucian19_CastAnim
+
+## Exports
+- 0: CD_Lucian19_CastAnim (56 bytes)
+  - hex: `0102040302000000000500000000010000000b000000000000006163733f01000000800501010000008005020b0000000000000000000000`
+  - ascii: `acs?`
+- 1: root (62 bytes)
+  - hex: `0205060000000e00000009000000100000000a0000000f0000000b0000000600000004000000070000000300000005000000080000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 8: EventChronoModule (47 bytes)
+  - hex: `000206020202830b08030100000010000000000000000380070201a65b7a3f80070201a65b7a3f0700000000000000`
+- 9: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005e8ffffff00000000b3214d3f0300000080070201a8f4203e800702010000803f0500000000000000`
+- 10: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005e8ffffff000000007a5e1f3f0500000080070201e2beb03e800702010000803f0600000000000000`
+- 11: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030103010000000a0000000000000000000000`
+- 12: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030103010000000a0000000000000000000000`
+- 13: TFTChronoModuleAnimation (66 bytes)
+  - hex: `0102850624040103020d1ab23f00020303000000000000000005000000000000000000000001030103cdcc4c3d018005020180070201f94e7a3f0400000000000000`
+- 14: TFTChronoModuleProjectile (169 bytes)
+  - hex: `0204020201040702020406040103010307000000000000000103080000000000000001020f04030202030f000000000000000103000000000000000e0000000000000000000000000704000000000000000c000000000000000000000002000000000000000d00000000000000000000000112000000010b0000000000000000030100000000050c00000001040000000180070201e2beb03e800702010000803f0800000000000000`
+- 15: TFTChronoModuleProjectile (169 bytes)
+  - hex: `0204020201040702020406040103010306000000000000000103080000000000000001020f04030202030f000000000000000103000000000000000e0000000000000000000000000704000000000000000c000000000000000000000002000000000000000d00000000000000000000000113000000010b0000000000000000030100000000050d00000001020000000180070201a8f4203e800702010000803f0300000000000000`
+- 16: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000009000000000000000000000000000000`
+- 17: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000e14400000000`
+- 18: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000e14400000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 12: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 13: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 14: /Script/GameplayTags
+- 15: /Script/RGIChronoAudioRuntime
+- 16: /Script/RGIChronoRuntime
+- 17: /Script/TFTChrono
+- 18: /Script/TFTMovement
+- 19: /Script/TFTProjectile
+- 20: Null
+- 21: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 22: GameplayTag <- /Script/GameplayTags
+- 23: PkgImport(pkg=0 -> /Set_19/Champions/Lucian/Chronos/Audio/A_sfx_Lucian19_Attack_Cast_Cue)
+- 24: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 25: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 26: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 27: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 28: Default__TFTFixedSpeedMovement <- /Script/TFTMovement

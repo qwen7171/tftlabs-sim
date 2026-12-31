@@ -1,0 +1,94 @@
+# CD_Sona19_Death
+
+## Exports
+- 0: CD_Sona19_Death (56 bytes)
+  - hex: `0102040302000000000500000000010000000a00000000000000bcbbfb3f01000000800501010000008005020a0000000000000000000000`
+- 1: root (41 bytes)
+  - hex: `010701000000800701030000000a0000000100000021000000020000000a0000000b00000000000000`
+- 2: Group (119 bytes)
+  - hex: `000401030003010000000005230000000106000000800701080000000c000000800701070000000d000000800701060000000e000000800701050000000f00000080070109000000100000008007010400000011000000060000000c0000000d0000000e0000000f000000100000001100000000000000`
+- 3: Default (6 bytes)
+  - hex: `050100000000`
+- 4: Heartsteel (37 bytes)
+  - hex: `0002010500030100000000051700000001010000001c000000010000001200000000000000`
+- 5: IonicSpark (37 bytes)
+  - hex: `0002010500030100000000051800000001010000001d000000010000001300000000000000`
+- 6: KDA (37 bytes)
+  - hex: `0002010500030100000000051900000001010000001e000000010000001400000000000000`
+- 7: Pentakill (37 bytes)
+  - hex: `0002010500030100000000051a00000001010000001f000000010000001500000000000000`
+- 8: TrueDamage (37 bytes)
+  - hex: `0002010500030100000000051b000000010100000020000000010000001600000000000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 16: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 17: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 18: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 19: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 20: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 21: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 22: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000b0000000000000000000000`
+- 23: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000c0000000000000000000000`
+- 24: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000d0000000000000000000000`
+- 25: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000e0000000000000000000000`
+- 26: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000f0000000000000000000000`
+- 27: TFTChronoModuleAnimation (54 bytes)
+  - hex: `0102050226040103e3a5fb3f0003010000000000000005000000000000000000000080050201800702010000803f1200000000000000`
+- 28: TFTChronoModuleAnimation (54 bytes)
+  - hex: `0102050226040103bfbbfb3f0003020000000000000006000000000000000000000080050201800702010000803f1300000000000000`
+- 29: TFTChronoModuleAnimation (54 bytes)
+  - hex: `01020502260401038cb9fb3f0003010000000000000005000000000000000000000080050201800702010000803f1400000000000000`
+- 30: TFTChronoModuleAnimation (54 bytes)
+  - hex: `0102050226040103bfbbfb3f0003030000000000000007000000000000000000000080050201800702010000803f1500000000000000`
+- 31: TFTChronoModuleAnimation (54 bytes)
+  - hex: `01020502260401038cb9fb3f0003010000000000000005000000000000000000000080050201800702010000803f1600000000000000`
+- 32: TFTChronoModuleAnimation (60 bytes)
+  - hex: `010205021e0207040103bcbbfb3f000300000000000000000800000000000000000000000100000080050201800702010000803f0b00000000000000`
+- 33: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003040000000000000009000000000000000000000000000000`
+- 34: TFTFirstActiveGroupCondition (6 bytes)
+  - hex: `010100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 11: /Script/GameplayTags
+- 12: /Script/RGIChronoRuntime
+- 13: /Script/TFTChrono
+- 14: GameplayTag <- /Script/GameplayTags
+- 15: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 16: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 17: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 18: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono

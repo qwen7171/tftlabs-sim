@@ -1,0 +1,57 @@
+# DA_Alune19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (186 bytes)
+  - hex: `00030000000000010000000021000000354338413044463634414533364442364431433246444238414333363036383500810000003c54465443757276655461626c6520726f773d224e756d4368616d70696f6e73222f3e20756e69717565203c696d672069643d2249636f6e2e4865617274737465656c222f3e204865617274737465656c206f72203c696d672069643d2249636f6e2e50726f64696779222f3e2050726f64696779206368616d70696f6e732e0000000000`
+  - ascii: `5C8A0DF64AE36DB6D1C2FDB8AC360685`, `<TFTCurveTable row="NumChampions"/> unique <img id="Icon.Heartsteel"/> Heartsteel or <img id="Icon.Prodigy"/> Prodigy champions.`
+- 2: TFTGameplayAbilityRef (211 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000002000000f6ffffff768193aaaecbd247a40fef5e1de496900c000000000000000d010100000000f9ffffffcbb8c76893fbc244b476462f684f0e2a0b000000000000000d00000000004200000000050200000002000000000000000700000000000000000000000300000000000000080000000000000000000000010000000000000006000000000000000000000002000000768193aaaecbd247a40fef5e1de49690cbb8c76893fbc244b476462f684f0e2a00000000`
+  - ascii: `vF/hO`, `vF/hO`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Alune19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (162 bytes)
+  - hex: `0005010300050000803f0005f4ffffff0a000000000000000005020000000300000004000000080000000001000000002700000044415f416c756e6531395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e003f0000007b56616c75657d2f7b526571756972656456616c75657d20756e69717565204865617274737465656c206f722050726f64696779204368616d70696f6e730000000000`
+  - ascii: `DA_Alune19_Unlock_MilestoneDescription`, `{Value}/{RequiredValue} unique Heartsteel or Prodigy Champions`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTTraitData <- /Script/TFTTrait
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/Alune/CT_Alune19_UnlockCurve)
+- 12: /Script/TFTAbility
+- 13: /Script/TFTData
+- 14: /Script/TFTQuest
+- 15: /Script/TFTTooltip
+- 16: /Script/TFTTrait
+- 17: /Script/TFTView
+- 18: Null
+- 19: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 20: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 22: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 24: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: Default__TFTQuestData <- /Script/TFTQuest
+- 26: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

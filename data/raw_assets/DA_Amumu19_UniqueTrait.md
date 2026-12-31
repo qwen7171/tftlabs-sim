@@ -1,0 +1,128 @@
+# DA_Amumu19_UniqueTrait
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003ff01000000000000`
+- 2: CalculationDataComponent (26 bytes)
+  - hex: `0103010000000000000007000000000000000000000000000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (278 bytes)
+  - hex: `00030000000000010000000021000000334346344245393834393033444335334132394535374232353833314643353400dd000000416d756d75206761696e73203c54465443757276655461626c6520726f773d22426f6e757341726d6f724d522220636f6c756d6e3d2231222f3e2f3c54465443757276655461626c6520726f773d22426f6e757341726d6f724d522220636f6c756d6e3d2232222f3e2f3c54465443757276655461626c6520726f773d22426f6e757341726d6f724d522220636f6c756d6e3d2233222f3e2041726d6f7220616e64204d61676963205265736973742069662068652073746172747320636f6d6261742077697468206e6f2061646a6163656e7420616c6c6965732e0000000000`
+  - ascii: `3CF4BE984903DC53A29E57B25831FC54`, `Amumu gains <TFTCurveTable row="BonusArmorMR" column="1"/>/<TFTCurveTable row="BonusArmorMR" column="2"/>/<TFTCurveTable row="BonusArmorMR" column="3"/> Armor and Magic Resist if he starts combat with no adjacent allies.`
+- 6: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000001000000fcffffff04f1568b1f0e034ab32124f6c48572cd05000000000000000d000000000016000000000302000000000000000600000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 7: IconComponent (26 bytes)
+  - hex: `000303000000000000000c000000000000000000000000000000`
+- 8: IdentifierComponent (43 bytes)
+  - hex: `00051700000044415f416d756d7531395f556e6971756554726169740000030a0000000000000000000000`
+  - ascii: `DA_Amumu19_UniqueTrait`
+- 9: MusicGenreComponent (26 bytes)
+  - hex: `0003000000000000000008000000000000000000000000000000`
+- 10: NameComponent (61 bytes)
+  - hex: `0003000000000001000000002100000042333133463633433433353031343036423143334539394639373934334439460004000000456d6f0000000000`
+  - ascii: `B313F63C43501406B1C3E99F97943D9F`
+- 11: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 14: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 15: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 16: DA_Amumu19_UniqueTrait (106 bytes)
+  - hex: `002603020105010000000d00000000000000090000000b00000008000000060000001200000016000000150000000c000000030000001800000017000000130000000e0000000f0000001400000010000000050000000a0000000d000000010000000400000000000000`
+- 17: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 18: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 19: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 20: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 21: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 22: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 23: TiersComponent (109 bytes)
+  - hex: `0003010000008017e000030b000000000000000b000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c010000010000008011480100000019000000feffffff00000000800701800503800301030000000200000000000000`
+- 24: TR_AddAmumusWithNoFriends_C (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Champions/Amumu/UniqueTrait/GA_Amumu19_UniqueTrait_ArmorMR)
+- 1: PkgImport(pkg=0 -> /Set_19/Champions/Amumu/UniqueTrait/GE_Amumu19_UniqueTrait_ApplyGA)
+- 2: PkgImport(pkg=2 -> /Set_19/Champions/Amumu/UniqueTrait/TR_AddAmumusWithNoFriends)
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 15: TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 18: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 19: TFTTraitData <- /Script/TFTTrait
+- 20: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 21: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 22: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 23: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 24: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 25: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 26: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 27: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 28: PkgImport(pkg=0 -> /Set_19/Champions/Amumu/UniqueTrait/GE_Amumu19_UniqueTrait_ApplyGA)
+- 29: PkgImport(pkg=0 -> /Set_19/Champions/Amumu/UniqueTrait/GE_Amumu19_UniqueTrait_ApplyGA)
+- 30: /Script/GameplayTags
+- 31: /Script/RGIChronoRuntime
+- 32: /Script/TFTAbility
+- 33: /Script/TFTDamage
+- 34: /Script/TFTData
+- 35: /Script/TFTMusic
+- 36: /Script/TFTTarget
+- 37: /Script/TFTTooltip
+- 38: /Script/TFTTrait
+- 39: /Script/TFTView
+- 40: Null
+- 41: Null
+- 42: Null
+- 43: GameplayTag <- /Script/GameplayTags
+- 44: PkgImport(pkg=0 -> /Set_19/Champions/Amumu/UniqueTrait/GE_Amumu19_UniqueTrait_ApplyGA)
+- 45: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 46: Default__TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 47: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 48: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 50: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 52: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 58: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 59: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: Default__TFTTraitData <- /Script/TFTTrait
+- 62: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: PkgImport(pkg=2 -> /Set_19/Champions/Amumu/UniqueTrait/TR_AddAmumusWithNoFriends)

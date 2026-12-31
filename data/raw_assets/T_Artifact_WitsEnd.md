@@ -1,0 +1,11 @@
+# T_Artifact_WitsEnd
+
+## Exports
+- 0: T_Artifact_WitsEnd (16521 bytes)
+  - hex(head): `040409038000000080000000234a6f80af724b418c1a5d4d660d8f92320000000005000500010000000100000001000000000000004c40000000000000000000000000000000000000000000008000000080000000010000000800000050465f4458543500000000000100000000000000e5f248f2fff99fff072806200c080808f1f249f2ffffffff283007285555d5f5f1f249f2ffffffff08300728d5f5bfaff1f249f2ffffffff08302728afab2a0af1f249f2ffffffff2838083055d5f5fdf1f249f2ffffffff28380830ffffbfabf1f249f2ffffffff29400830fffffffff1f249f2ffffffff2a400830ffffafabf1f249f2ffffffff29400938d5fdbf`
+  - ascii: `PF_DXT5`, `8UUU`, `)8UU`, `+HU_`, `+HUU^`, `HUUU`, `@UUU`, `8UUU`, `0UU-`, `+UUU`, `0_~xx`, `)8UU`, `xUUW`, `0x\^W`, `xUUU`, `zxXV`, `UUU5`, `-`UU`, `8x_WU`, `pVUU`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

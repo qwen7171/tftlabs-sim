@@ -1,0 +1,28 @@
+# CD_TrueDamage19_GiantHeal
+
+## Exports
+- 0: CD_TrueDamage19_GiantHeal (64 bytes)
+  - hex: `0102040502000000000500000000010000000200000000000000ea1a803f01000000800501010000008005020200000000000000010000000300000000000000`
+- 1: root (22 bytes)
+  - hex: `02050100000005000000010000000400000000000000`
+- 2: ChronoParameterDefComponent (86 bytes)
+  - hex: `000301000000801124050000000000000001000000000000f03f000000000000f03f000000000000f03f0000803f0000803f0000803f0000803f03000000000000000300000000000000000000000000000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: TFTNiagaraChronoModule (172 bytes)
+  - hex: `080203020502090401030002070700000000000000000400000000000000000000000101010003010603030100000000000000000000000000008084640113b8c547c0a6d0798d5da2ce3f000000000000008000000000000000801842cefbff7f5640010100000080090c2100000044656661756c745472616e73666f726d2e5472616e73666f726d2e5363616c6500050000000000000080050201800702010000803f0400000000000000`
+  - ascii: `DefaultTransform.Transform.Scale`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 9: /Script/RGIChronoRuntime
+- 10: /Script/TFTChrono
+- 11: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

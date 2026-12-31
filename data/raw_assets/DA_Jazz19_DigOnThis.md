@@ -1,0 +1,84 @@
+# DA_Jazz19_DigOnThis
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000900000000000000`
+- 1: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `010501d2ffffff00000000`
+- 2: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007d2ffffff050100000000`
+- 3: DA_Jazz19_DigOnThis (192 bytes)
+  - hex: `020a010203100102010502000000000000000a0000000000000000000000000309000000000000000200000007000000000000000800000000000000010000008011c80100000002000000ffffffff0000000080070180050380030103000000d2ffffff01000000000700000000000000000300000000050100000008000000000000000100000006000000000000000c0000000d0000000b0000000f000000050000000a00000007000000080000000e000000010000000600000000000000`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (223 bytes)
+  - hex: `00030000000000010000000021000000433546333333463634343631313935463346433738424139334431363530304500a6000000596f7572204a617a7a206368616d70696f6e73206761696e203c54465443757276655461626c6520666f726d61743d22702220726f773d22426f6e757350657263656e742220707265636973696f6e3d2230222f3e20696e63726561736564204865616c746820616e642044616d61676520416d702066726f6d20746865204a617a7a2074726169742e204761696e2061204c756369616e20616e6420612047616c696f2e0000000000`
+  - ascii: `C5F333F64461195F3FC78BA93D16500E`, `Your Jazz champions gain <TFTCurveTable format="p" row="BonusPercent" precision="0"/> increased Health and Damage Amp from the Jazz trait. Gain a Lucian and a Galio.`
+- 8: TFTGameplayAbilityRef_BenchGrant (141 bytes)
+  - hex: `0004010304000000000000000e00000000000000000000000100000001000000f5ffffff22928f9f48e19b46b7fb1d4ec39928170d000000000000000d0101000000002e00000000030200000001000000000000000c000000000000000000000000000000000000000b00000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 9: TagsComponent (18 bytes)
+  - hex: `000301000000050000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003030000000000000010000000000000000000000000000000`
+- 11: IdentifierComponent (40 bytes)
+  - hex: `00051400000044415f4a617a7a31395f4469674f6e546869730000030f0000000000000000000000`
+  - ascii: `DA_Jazz19_DigOnThis`
+- 12: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000003142393537464339343844463736463743433043394438343334394139384137000c000000446967206f6e20546869730000000000`
+  - ascii: `1B957FC948DF76F7CC0C9D84349A98A7`, `Dig on This`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Traits/Jazz/Augment/DigOnThis/GE_Jazz19_DigOnThis)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTData <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: PkgImport(pkg=1 -> /Set_19/Traits/Jazz/Augment/DigOnThis/GE_Jazz19_DigOnThis)
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTArmy
+- 21: /Script/TFTAugment
+- 22: /Script/TFTDamage
+- 23: /Script/TFTData
+- 24: /Script/TFTTarget
+- 25: /Script/TFTTooltip
+- 26: Null
+- 27: Null
+- 28: GameplayTag <- /Script/GameplayTags
+- 29: PkgImport(pkg=1 -> /Set_19/Traits/Jazz/Augment/DigOnThis/GE_Jazz19_DigOnThis)
+- 30: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 32: Default__TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 33: Default__TFTAugmentData <- /Script/TFTAugment
+- 34: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 39: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: PkgImport(pkg=0 -> /Set_19/Traits/Jazz/DA_Jazz19)

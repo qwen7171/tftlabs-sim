@@ -1,0 +1,117 @@
+# CD_Rell19_Attack
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e5ffffff00000000`
+- 1: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e4ffffff00000000`
+- 2: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e5ffffff00000000`
+- 3: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e4ffffff00000000`
+- 4: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e5ffffff00000000`
+- 5: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e4ffffff00000000`
+- 6: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e5ffffff00000000`
+- 7: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e4ffffff00000000`
+- 8: AnimNotifyState_TimedNiagaraEffect (21 bytes)
+  - hex: `00040403efffffff09000000020000000100000000`
+- 9: CD_Rell19_Attack (59 bytes)
+  - hex: `010204030b000000000500000000010000000c00000000000000cdcc8c3f010000008005010100000000050c00000000000000ffffffff00000000`
+- 10: root (31 bytes)
+  - hex: `01020103010000008007010c0000001d000000010000001d00000000000000`
+- 11: AttackGroup (59 bytes)
+  - hex: `00040103000301000000000526000000010200000080070111000000130000008007010d0000001400000002000000130000001400000000000000`
+- 12: Mounted (31 bytes)
+  - hex: `01020103010000008007010e00000015000000010000001500000000000000`
+- 13: EmpoweredOrNot (59 bytes)
+  - hex: `0004010300030100000000052500000001020000008007010f00000016000000800701100000001700000002000000160000001700000000000000`
+- 14: Empowered (37 bytes)
+  - hex: `0002010500030100000000051e000000010100000020000000010000001800000000000000`
+- 15: NotEmpowered (22 bytes)
+  - hex: `02050100000021000000010000001900000000000000`
+- 16: Unmounted (44 bytes)
+  - hex: `0004010300030100000000051f0000000101000000800701120000001a000000010000001a00000000000000`
+- 17: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000052700000001020000002300000022000000020000001b0000001c00000000000000`
+- 18: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 19: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 20: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 21: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 22: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 23: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 24: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 25: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 26: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 27: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 28: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 29: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000a0000000000000000000000`
+- 30: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030103010000000e0000000000000000000000`
+- 31: TFTChronoModuleAnimation (138 bytes)
+  - hex: `01020204010202061d0203040103cdcc8c3f014260253f0003030000000000000008000000000000000000000001020000008007040d00000000000000babeef3e8007040f00000000000000f9f7353f03000000800909090000004417f43e80090a01000000babeef3e80090a02000000ad899d3e0180050201800702010000803f1800000000000000`
+  - ascii: `B`%?`
+- 32: TFTChronoModuleAnimation (115 bytes)
+  - hex: `01020202020202061d020304010311118140010003020000000000000007000000000000000000000001020000008007040d0000000000000054a8ae3e800705567dce3f0200000080090a030000000ad7233c80090a0400000054a8ae3e0180050201800702010000803f1900000000000000`
+- 33: TFTChronoModuleAnimation (117 bytes)
+  - hex: `01020502030419020302030401035555d53f00030100000000000000060000000000000000000000020000008007040d00000000000000ad899d3e8007051e162a3f0200000080090a050000000ad7233c80090a06000000ad899d3e010000000180050201800702010000803f1c00000000000000`
+- 34: TFTChronoModuleAnimation (122 bytes)
+  - hex: `01020202020203041d02030401035555d53f0100030000000000000000050000000000000000000000020000008007040d00000000000000ad899d3e8007040f000000000000001e162a3f0200000080090a070000000ad7233c80090a08000000ad899d3e0180050201800702010000803f1b00000000000000`
+- 35: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `000304000000000000000b000000000000000000000000000000`
+- 36: TFTFirstActiveGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 37: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 38: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__AnimNotifyState_TimedNiagaraEffect <- /Script/NiagaraAnimNotifies
+- 2: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 4: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 5: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 6: AnimNotify_PlaySound <- /Script/Engine
+- 7: AnimNotifyState_TimedNiagaraEffect <- /Script/NiagaraAnimNotifies
+- 8: ChronoDef <- /Script/RGIChronoRuntime
+- 9: ChronoGroup <- /Script/RGIChronoRuntime
+- 10: ChronoTrack <- /Script/RGIChronoRuntime
+- 11: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 12: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 13: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 14: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 15: TFTSequenceCondition <- /Script/TFTChrono
+- 16: PkgImport(pkg=2 -> /Proto_VFX/TFT_Renderer_Conversions/NSL_TFT_GenericSpells_AoEBurst_CosmicMagic)
+- 17: Null
+- 18: /Script/Engine
+- 19: /Script/GameplayTags
+- 20: /Script/NiagaraAnimNotifies
+- 21: /Script/RGIChronoRuntime
+- 22: /Script/TFTChrono
+- 23: Null
+- 24: Null
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: PkgImport(pkg=1 -> /Set_19/Champions/Rell/Chronos/Audio/A_sfx_Rell19_Attack_Cast_Cue)
+- 27: PkgImport(pkg=0 -> /Set_19/Champions/Rell/Chronos/Audio/A_sfx_Rell19_Attack_Hit_Cue)
+- 28: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 29: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 30: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 31: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 32: Default__TFTSequenceCondition <- /Script/TFTChrono

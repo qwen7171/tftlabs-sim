@@ -1,0 +1,52 @@
+# GE_Sona19_StunDance
+
+## Exports
+- 0: AdditionalEffectsGameplayEffectComponent (21 bytes)
+  - hex: `000501010000000005faffffff0000000000000000`
+- 1: GE_Sona19_StunDance_C (104 bytes)
+  - hex: `140100000000f3ffffff000000000000000000000000000000000000000000008400f9ffffff0400000000000000000000000000000000000000050000000000000001000000040000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 2: GA_Sona19_ForceDance_C (6 bytes)
+  - hex: `290100000000`
+- 3: Default__GE_Sona19_StunDance_C (134 bytes)
+  - hex: `000408020a0201060b03020002030303010300030300000000000000010000000005faffffff000000000005010000000600000000000000010000000600000000000000000301000000020000000000000001030100000001000000000000000003010000000100000000000000040000000100000005000000070000000600000000000000`
+- 4: TargetTagRequirementsGameplayEffectComponent (48 bytes)
+  - hex: `000701030100000001000000000000000003010000000200000000000000000301000000010000000000000000000000`
+- 5: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000060000000000000001000000060000000000000000000000`
+- 6: TFTAbilitiesEffectComponent (33 bytes)
+  - hex: `000301000000800b140300000000070000803f800503800301ffffffff00000000`
+
+## Imports
+- 0: Default__AdditionalEffectsGameplayEffectComponent <- /Script/GameplayAbilities
+- 1: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 2: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 3: Default__BlueprintGeneratedClass <- /Script/Engine
+- 4: PkgImport(pkg=0 -> /Set_19/Champions/Sona/Champion/Abilities/GA_Sona19_ForceDance)
+- 5: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 6: Object <- /Script/CoreUObject
+- 7: BlueprintGeneratedClass <- /Script/Engine
+- 8: AdditionalEffectsGameplayEffectComponent <- /Script/GameplayAbilities
+- 9: TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 10: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 11: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 12: TFTGameplayEffect <- /Script/TFTAbility
+- 13: PkgImport(pkg=0 -> /Set_19/Champions/Sona/Champion/Abilities/GA_Sona19_ForceDance)
+- 14: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 15: /Script/CoreUObject
+- 16: /Script/Engine
+- 17: /Script/GameplayAbilities
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: Null
+- 21: Null
+- 22: GameplayTag <- /Script/GameplayTags
+- 23: Default__TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 24: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 25: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 26: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 27: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 28: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 29: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)
+- 30: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 31: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Stun)

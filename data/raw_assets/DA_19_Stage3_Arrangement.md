@@ -1,0 +1,18 @@
+# DA_19_Stage3_Arrangement
+
+## Exports
+- 0: DA_19_Stage3_Arrangement (127 bytes)
+  - hex: `030303000000000d0100000000000000040000000000000000000000010d000000010000000200000000000000000d0000000000000000030000000000000000000000010d000000010000000300000000000000000d0200000000000000050000000000000000000000010d00000001000000040000000000000000000000`
+- 1: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000080564000000000`
+- 2: TFTDefaultWeightCalculation (6 bytes)
+  - hex: `020100000000`
+- 3: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+
+## Imports
+- 0: TFTDataTable <- /Script/TFTData
+- 1: TFTDefaultWeightCalculation <- /Script/TFTData
+- 2: /Script/TFTData
+- 3: Default__TFTDataTable <- /Script/TFTData
+- 4: Default__TFTDefaultWeightCalculation <- /Script/TFTData

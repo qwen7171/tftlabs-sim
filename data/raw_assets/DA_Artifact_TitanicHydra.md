@@ -1,0 +1,99 @@
+# DA_Artifact_TitanicHydra
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (312 bytes)
+  - hex: `00030000000000010000000021000000383337353439413644463135374537314445393039443330444631353745373100ff00000041747461636b73206465616c203c54465443757276655461626c6520726f773d2250657263656e744865616c7468426f6e757344616d6167652220666f726d61743d2270657263656e74222f3e206f662074686520686f6c6465722773206d6178204865616c746820706c7573203c54465443757276655461626c6520726f773d2250657263656e744144426f6e757344616d6167652220666f726d61743d2270657263656e74222f3e206f662074686569722041747461636b2044616d61676520617320626f6e757320706879736963616c2064616d61676520746f207468652074617267657420616e642061646a6163656e7420656e656d6965732e0000000000`
+  - ascii: `837549A6DF157E71DE909D30DF157E71`, `Attacks deal <TFTCurveTable row="PercentHealthBonusDamage" format="percent"/> of the holder's max Health plus <TFTCurveTable row="PercentADBonusDamage" format="percent"/> of their Attack Damage as bonus physical damage to the target and adjacent enemies.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 9: IdentifierComponent (45 bytes)
+  - hex: `00051900000044415f41727469666163745f546974616e69634879647261000003050000000000000000000000`
+  - ascii: `DA_Artifact_TitanicHydra`
+- 10: DA_Artifact_TitanicHydra (88 bytes)
+  - hex: `0202071a0102010501000000060000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (288 bytes)
+  - hex: `00030000000000010000000021000000373042453641344334384333313031383831324135413843303041373933344200e70000003c54465443757276655461626c6520726f773d224865616c74684d61782220747970653d2273746174222069636f6e3d2249636f6e2e4865616c7468222f3e203c54465443757276655461626c6520726f773d2241747461636b44616d6167652220747970653d2273746174222069636f6e3d2249636f6e2e41442220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d2241747461636b53706565642220747970653d2273746174222069636f6e3d2249636f6e2e41532220666f726d61743d2270657263656e744d696e75734f6e65222f3e0000000000`
+  - ascii: `70BE6A4C48C31018812A5A8C00A7934B`, `<TFTCurveTable row="HealthMax" type="stat" icon="Icon.Health"/> <TFTCurveTable row="AttackDamage" type="stat" icon="Icon.AD" format="percent"/> <TFTCurveTable row="AttackSpeed" type="stat" icon="Icon.AS" format="percentMinusOne"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000003646313046304436343641303632323441394641353739354342463031323839000e000000546974616e69632048796472610000000000`
+  - ascii: `6F10F0D646A06224A9FA5795CBF01289`, `Titanic Hydra`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_TitanicHydra/GE_Artifact_TitanicHydra_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_TitanicHydra/GE_Artifact_TitanicHydra_Stats)
+- 21: Null
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTDrag
+- 27: /Script/TFTItem
+- 28: /Script/TFTShop
+- 29: /Script/TFTTarget
+- 30: /Script/TFTTooltip
+- 31: /Script/TFTView
+- 32: GameplayTag <- /Script/GameplayTags
+- 33: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 35: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 41: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: Default__TFTItemData <- /Script/TFTItem
+- 44: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

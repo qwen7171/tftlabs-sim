@@ -1,0 +1,100 @@
+# DA_Item_Artifact_TalismanOfAscension
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (324 bytes)
+  - hex: `000300000000000100000000210000004536464341313930343942393636323130393932333841433232423838343539000b0100004166746572203c54465443757276655461626c6520726f773d2244656c61794265666f726542756666222f3e207365636f6e6473206761696e203c54465443757276655461626c6520726f773d224865616c74684d756c7469706c696572427566662220666f726d61743d2270657263656e74222f3e206d6178204865616c74682c203c54465443757276655461626c6520726f773d224d616e6147656e222f3e204d616e6120526567656e2c20616e64203c54465443757276655461626c6520726f773d2244616d616765416d70427566662220666f726d61743d2270657263656e74222f3e2044616d61676520416d7020666f72207468652072657374206f6620636f6d6261742e0000000000`
+  - ascii: `E6FCA19049B96621099238AC22B88459`, `After <TFTCurveTable row="DelayBeforeBuff"/> seconds gain <TFTCurveTable row="HealthMultiplierBuff" format="percent"/> max Health, <TFTCurveTable row="ManaGen"/> Mana Regen, and <TFTCurveTable row="DamageAmpBuff" format="percent"/> Damage Amp for the rest of combat.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003020000000000000004000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 9: IdentifierComponent (57 bytes)
+  - hex: `00052500000044415f4974656d5f41727469666163745f54616c69736d616e4f66417363656e73696f6e000003050000000000000000000000`
+  - ascii: `DA_Item_Artifact_TalismanOfAscension`
+- 10: DA_Item_Artifact_TalismanOfAscension (88 bytes)
+  - hex: `0202071a0102010501000000060000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (270 bytes)
+  - hex: `00030000000000010000000021000000374539384145313734423241373646373245303946314242414341443235343900d50000003c54465443757276655461626c6520726f773d224865616c7468426173652220747970653d2273746174222069636f6e3d2249636f6e2e4865616c7468222f3e203c54465443757276655461626c6520726f773d224144426173652220747970653d22737461742220666f726d61743d2270657263656e74222069636f6e3d2249636f6e2e4144222f3e203c54465443757276655461626c6520726f773d224150426173652220747970653d22737461742220666f726d61743d2270657263656e74222069636f6e3d2249636f6e2e4150222f3e0000000000`
+  - ascii: `7E98AE174B2A76F72E09F1BBACAD2549`, `<TFTCurveTable row="HealthBase" type="stat" icon="Icon.Health"/> <TFTCurveTable row="ADBase" type="stat" format="percent" icon="Icon.AD"/> <TFTCurveTable row="APBase" type="stat" format="percent" icon="Icon.AP"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (79 bytes)
+  - hex: `000300000000000100000000210000004239363044423032343131343234333238383430413638304335343732424234001600000054616c69736d616e206f6620417363656e73696f6e0000000000`
+  - ascii: `B960DB02411424328840A680C5472BB4`, `Talisman of Ascension`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 16: ShopComponent (106 bytes)
+  - hex: `000500000000000100000000210000003138453436363634343930394345463030344538383341434334433638363633001d000000456e74657220746865204e617363656e7420536f756c205265616c6d00010000000000000007000000000000000000000000000000`
+  - ascii: `18E466644909CEF004E883ACC4C68663`, `Enter the Nascent Soul Realm`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_TalismanOfAscension/GE_Item_Artifact_TalismanOfAscension_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_TalismanOfAscension/GE_Item_Artifact_TalismanOfAscension_Stats)
+- 21: Null
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTDrag
+- 27: /Script/TFTItem
+- 28: /Script/TFTShop
+- 29: /Script/TFTTarget
+- 30: /Script/TFTTooltip
+- 31: /Script/TFTView
+- 32: GameplayTag <- /Script/GameplayTags
+- 33: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 35: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 41: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: Default__TFTItemData <- /Script/TFTItem
+- 44: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

@@ -1,0 +1,11 @@
+# DA_Heartsteel19_SelectorToast_ThatChampionIsAlreadyBiased
+
+## Exports
+- 0: DA_Heartsteel19_SelectorToast_ThatChampionIsAlreadyBiased (96 bytes)
+  - hex: `800202030100000000000100000000210000004343313644454443344130393334363442444344333641353841443338443430002400000054686973206368616d70696f6e20697320616c726561647920796f757220426961732e0000000000`
+  - ascii: `CC16DEDC4A093464BDCD36A58AD38D40`, `This champion is already your Bias.`
+
+## Imports
+- 0: TFTToastData <- /Script/TFTToast
+- 1: /Script/TFTToast
+- 2: Default__TFTToastData <- /Script/TFTToast

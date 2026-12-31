@@ -1,0 +1,60 @@
+# CD_Nasus19_Field
+
+## Exports
+- 0: CD_Nasus19_Field (59 bytes)
+  - hex: `0102040302000000000500000000010000000300000000000000f0deff40010000008005010100000000050300000000000000ffffffff00000000`
+- 1: root (70 bytes)
+  - hex: `0205070000000b0000000f0000000d0000000c0000000e000000110000000a000000070000000700000008000000090000000400000005000000030000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 9: RGIChronoAudioModule (77 bytes)
+  - hex: `02020204070203020204060401030003010000000005f0ffffff00000000010000803e0e72514000030100000000051000000001060000000180050201800702011e8dd13e0600000000000000`
+- 10: TFTChronoModuleMaterialParam (40 bytes)
+  - hex: `020205021804010300000000000000000000803f800502018007020149f5193f0700000000000000`
+- 11: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d0207040103010600000000000000c11b6e3fa4712c3f6c5c1f3e0000803f03000000800502018007020149f5193f0400000000000000`
+  - ascii: `q,?l\`
+- 12: TFTChronoModuleMaterialParam (56 bytes)
+  - hex: `02020502050409020704010305000000000000000000803fcdcccc3d3333333f02000000800502018007020149f5193f0900000000000000`
+  - ascii: `=333?`
+- 13: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d02070401030107000000000000003b8e773f51bd453f9278d93e7190103e04000000800502018007020149f5193f0500000000000000`
+- 14: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `0202050210020704010301000000000000000000803f01000000800502018007020149f5193f0800000000000000`
+- 15: TFTCooldownCondition (6 bytes)
+  - hex: `040100000000`
+- 16: TFTNiagaraChronoModule (70 bytes)
+  - hex: `050202020302070207040103010002070702000000000000000400000000000000000000000101010003060501010500000080050201800702010000803f0300000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 8: TFTCooldownCondition <- /Script/TFTChrono
+- 9: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 10: /Script/RGIChronoAudioRuntime
+- 11: /Script/RGIChronoRuntime
+- 12: /Script/TFTChrono
+- 13: Null
+- 14: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 15: PkgImport(pkg=0 -> /Set_19/Champions/Nasus/Chronos/Audio/A_sfx_Nasus19_Spell_Loop_Cue)
+- 16: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 17: Default__TFTCooldownCondition <- /Script/TFTChrono
+- 18: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

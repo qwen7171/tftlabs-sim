@@ -1,0 +1,78 @@
+# DA_RadiantRascal
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_RadiantRascal (249 bytes)
+  - hex: `010805020110010201050000000000010000000021000000303641433036434634413745463139443132383438303942343845453346444500470000003c52756c65733e52616469616e74206974656d7320617265207665727920706f77657266756c2076657273696f6e73206f6620636f6d706c65746564206974656d732e3c2f3e0000000000000000000a0000000000000000000000000308000000000000000200000006000000000000000700000000000000010000000005010100000009000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+  - ascii: `06AC06CF4A7EF19D1284809B48EE3FDE`, `<Rules>Radiant items are very powerful versions of completed items.</>`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (141 bytes)
+  - hex: `00030000000000010000000021000000444430333838453134393146433838314235313736343838323733434444363400540000004761696e20612052616469616e74205468696566277320476c6f766573206974656d2e20546869732065717569707320322072616e646f6d2052616469616e74206974656d7320657665727920726f756e642e0000000000`
+  - ascii: `DD0388E1491FC881B5176488273CDD64`, `Gain a Radiant Thief's Gloves item. This equips 2 random Radiant items every round.`
+- 6: TFTGameplayAbilityRef (309 bytes)
+  - hex: `0004010304000000000000000e00000000000000000000000100000005000000f7ffffff6b59d0aeda9d2d46bccf5eda722be37e0d000000000000000d010100000000f2ffffffeb518e1659cd25418cb19899d599229710000000000000000d0000000000e5ffffff436325fd3c0f4147991f0dd9365f8ac212000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41300000000000000010000000000d6ffffff3624ad98a7ac8d449573279b84e34cef15000000000000000a00000000003e000000800b080100000002000000000000000c000000000000000000000003000000000000000b00000000000000000000000005f0ffffff110000000000000001020000006b59d0aeda9d2d46bccf5eda722be37e436325fd3c0f4147991f0dd9365f8ac200000000`
+  - ascii: `~Cc%`
+- 7: TagsComponent (26 bytes)
+  - hex: `0003020000000900000000000000050000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003010000000000000014000000000000000000000000000000`
+- 9: IdentifierComponent (37 bytes)
+  - hex: `00051100000044415f52616469616e7452617363616c0000030f0000000000000000000000`
+  - ascii: `DA_RadiantRascal`
+- 10: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000003233443242444638344630343943423844314645443642434235443343313831000f00000052616469616e742052617363616c0000000000`
+  - ascii: `23D2BDF84F049CB8D1FED6BCB5D3C181`, `Radiant Rascal`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTLootData <- /Script/TFTLoot
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: PkgImport(pkg=0 -> /Item_Shared/Augment/RadiantRascal/CT_RadiantRascal)
+- 16: Null
+- 17: /Script/Engine
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTAugment
+- 21: /Script/TFTDamage
+- 22: /Script/TFTData
+- 23: /Script/TFTLoot
+- 24: /Script/TFTTooltip
+- 25: Null
+- 26: CurveTableRowHandle <- /Script/Engine
+- 27: GameplayTag <- /Script/GameplayTags
+- 28: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: Default__TFTAugmentData <- /Script/TFTAugment
+- 30: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 35: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

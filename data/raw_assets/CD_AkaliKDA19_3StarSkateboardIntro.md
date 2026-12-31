@@ -1,0 +1,60 @@
+# CD_AkaliKDA19_3StarSkateboardIntro
+
+## Exports
+- 0: CD_AkaliKDA19_3StarSkateboardIntro (56 bytes)
+  - hex: `0102040302000000000500000000010000000500000000000000d5bb763f0100000080050101000000800502050000000000000000000000`
+- 1: root (57 bytes)
+  - hex: `010701000000800701030000000600000003000000090000000a0000000c000000040000000500000007000000040000000600000000000000`
+- 2: VO (22 bytes)
+  - hex: `0205010000000b000000010000000800000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: RGIChronoAudioModule (48 bytes)
+  - hex: `02020b020e0401030003010000000005eaffffff00000000c79a863e8005020180070201e7a88b3e0500000000000000`
+- 9: TFTChronoModuleAnimation (60 bytes)
+  - hex: `010205021e0207040103d5bb763f000300000000000000000200000000000000000000000100000080050201800702010000803f0700000000000000`
+- 10: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b080003030000000000000000030100000000050e000000010380050201800502010800000000000000`
+- 11: TFTChronoModuleSubmeshVisibility (44 bytes)
+  - hex: `02020c02070401030100000006000000000000000200000080050201800702010000803f0400000000000000`
+- 12: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 13: TFTProbabilityCondition (10 bytes)
+  - hex: `00033200000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 11: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 12: TFTProbabilityCondition <- /Script/TFTChrono
+- 13: /Script/GameplayTags
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTAudio
+- 17: /Script/TFTChrono
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: GameplayTag <- /Script/GameplayTags
+- 21: PkgImport(pkg=0 -> /Set_19/Champions/Akali_KDA/Chronos/Audio/A_sfx_Akali_KDA19_Spell_3Star_Cast_Cue)
+- 22: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 23: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 24: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 25: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 26: Default__TFTProbabilityCondition <- /Script/TFTChrono

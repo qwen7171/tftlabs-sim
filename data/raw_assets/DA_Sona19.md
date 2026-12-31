@@ -1,0 +1,226 @@
+# DA_Sona19
+
+## Exports
+- 0: AbilityComponent (476 bytes)
+  - hex: `0002010201030005000000000500000000070600000041726d6f7200010000003000000000000000e3ffffffe3ffffff0000484200070c00000041747461636b537065656400010000003300000000000000e3ffffffe3ffffffcdcc4c3f00070c0000004d6167696352657369737400010000005000000000000000e3ffffffe3ffffff000048420007080000004d616e614d617800010000005200000000000000e6ffffffe6ffffff0000704300070c00000041747461636b52616e676500010000003200000000000000e5ffffffe5ffffff000020410000000001000000000712000000426173696341747461636b44616d61676500010000003a00000000000000e3ffffffe3ffffff000b018007018005038003018013600000070000803f0005d0ffffff390000000000000080030180070180050380030180070180050380030180070600070d00000041747461636b44616d61676500010000003100000000000000e3ffffffe3ffffff8005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030103000000fcfffffffefffffffdffffff08000000160000001700000019000000120000001300000014000000150000001800000000000000`
+  - ascii: `Armor`, `AttackSpeed`, `MagicResist`, `ManaMax`, `AttackRange`, `BasicAttackDamage`, `AttackDamage`
+- 1: RoleDataComponent (46 bytes)
+  - hex: `00050500000000000000410000000000000000000000020000005e000000000000005d0000000000000000000000`
+- 2: ArmyActorComponent (6 bytes)
+  - hex: `040100000000`
+- 3: AudioEventDataComponent (218 bytes)
+  - hex: `0003040000000007000335000000000000000a0000000000000026000000000000000000000002000000000000002c0000000000000000000000000700033700000000000000080000000000000024000000000000000000000000000000000000002a0000000000000000000000000700033600000000000000070000000000000023000000000000000000000001000000000000002b0000000000000000000000000700033800000000000000090000000000000025000000000000000000000006000000000000002d000000000000000000000000000000`
+- 4: TFTAutoAttackTargetRule (6 bytes)
+  - hex: `040100000000`
+- 5: CalcComponent (1551 bytes)
+  - hex(head): `000508000000000900070c000000536869656c6443616c633100010000006000000000000000f6fffffff6ffffff03000b018007018005038003018013600000070000803f0005d0ffffff5c0000000000000080030180070180050380030180070180050380030180070600070d0000004162696c697479506f77657200010000002800000000000000e3ffffffe3ffffff8005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100090007110000004d6167696344616d61676543616c633200010000004f00000000000000f6fffffff6ffffff03000b018007018005`
+  - ascii: `ShieldCalc1`, `AbilityPower`, `MagicDamageCalc2`, `AbilityPower`, `AttackSpeedCalc1`, `AttackSpeedCalc1`, `AbilityPower`, `MagicDamageCalc1`, `AbilityPower`, `ShieldCalc2`, `AbilityPower`, `ManaCalc1`, `ManaCalc1`, `ManaPerAttack`
+- 6: DA_Sona19 (140 bytes)
+  - hex: `012e010c010201051d0000002100000002000000230000001e00000024000000250000000600000029000000260000001c000000090000000a00000003000000100000001a0000000d0000000b0000002a0000000400000020000000080000001f0000000f0000001b000000110000000c000000280000002200000027000000010000000e00000000000000`
+- 7: HistoryDataComponent (6 bytes)
+  - hex: `030100000000`
+- 8: ChampionIconComponent (26 bytes)
+  - hex: `0003160000000000000066000000000000000000000000000000`
+- 9: ChampionPlacementComponent (6 bytes)
+  - hex: `030100000000`
+- 10: TeamPlannerComponent (52 bytes)
+  - hex: `00040103160000000000000066000000000000000000000013000000000000006300000000000000000000002c04000000000000`
+- 11: MeshComponent (80 bytes)
+  - hex: `0002010401030300000000000000290000000000000000000000c3f5a83e04000000000000006200000000000000000000000203000000000000ec3f000000000000ec3f000000000000ec3f00000000`
+- 12: CombatScoreDataComponent (6 bytes)
+  - hex: `020100000000`
+- 13: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 14: CustomSpatialWidgetComponent (6 bytes)
+  - hex: `030100000000`
+- 15: DamageTrackingDataComponent (7 bytes)
+  - hex: `01030100000000`
+- 16: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 17: TFTGameplayAbilityRef (94 bytes)
+  - hex: `00050c000000000000004b00000000000000000000000100000001000000faffffff70063e6f5c922f4c819f11b70061319d6a000000000000000f0000000000160000000003590000000000000059000000000000000000000000000000`
+- 18: TFTGameplayAbilityRef (129 bytes)
+  - hex: `000401031d0000000000000047000000000000000000000001000000010000007fffffff0360daee063ddc458e120b37705552484d000000000000000b0101000000002200000000030200000000050300000001000000fbffffff00050400000001000000fbffffff010000000360daee063ddc458e120b377055524800000000`
+  - ascii: `7pURHM`, `7pURH`
+- 19: TFTGameplayAbilityRef (26 bytes)
+  - hex: `00030b000000000000004a000000000000000000000000000000`
+- 20: TFTGameplayAbilityRef (26 bytes)
+  - hex: `00031c0000000000000046000000000000000000000000000000`
+- 21: TFTGameplayAbilityRef (116 bytes)
+  - hex: `000401031a000000000000004400000000000000000000000100000001000000f9ffffff3dfd9f848b5e4b428077073ff6ac1aff3f000000000000000d00000000001600000000030d000000000000003d0000000000000000000000010000003dfd9f848b5e4b428077073ff6ac1aff00000000`
+- 22: TFTGameplayAbilityRef (170 bytes)
+  - hex: `000401031b000000000000004500000000000000000000000100000002000000f9ffffff66e043a43d1e434e8fa313d91309f7573f000000000000000d0000000000f9ffffff312506059e8f3a4d96400104a4ee876d43000000000000000d00000000002a00000000050e000000000000003e000000000000000000000019000000000000003c00000000000000000000000100000066e043a43d1e434e8fa313d91309f75700000000`
+- 23: TFTGameplayAbilityRef (105 bytes)
+  - hex: `0004010318000000000000004800000000000000000000000100000001000000d4ffffff9bbe13786a45d348ade6dd6dd00b0aa127000000000000000c0101000000000a00000000030100000005000000010000009bbe13786a45d348ade6dd6dd00b0aa100000000`
+- 24: TFTGameplayAbilityRef (26 bytes)
+  - hex: `00031e0000000000000049000000000000000000000000000000`
+- 25: GameplayTagsComponent (6 bytes)
+  - hex: `030100000000`
+- 26: TFTHealthBarDataComponent (14 bytes)
+  - hex: `04033b0000000000000000000000`
+- 27: IconComponent (26 bytes)
+  - hex: `0003160000000000000066000000000000000000000000000000`
+- 28: IdentifierComponent (30 bytes)
+  - hex: `00050a00000044415f536f6e6131390000034c0000000000000000000000`
+  - ascii: `DA_Sona19`
+- 29: ItemHolderDataComponent (6 bytes)
+  - hex: `070100000000`
+- 30: MergeAttributeRulesComponent (6 bytes)
+  - hex: `030100000000`
+- 31: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 32: NameComponent (62 bytes)
+  - hex: `0003000000000001000000002100000030334538343430413441464634364536314132393442414642463945313137370005000000536f6e610000000000`
+  - ascii: `03E8440A4AFF46E61A294BAFBF9E1177`, `Sona`
+- 33: NiagaraDataComponent (6 bytes)
+  - hex: `030100000000`
+- 34: RecommendedItemsComponent (26 bytes)
+  - hex: `0003100000000000000042000000000000000000000000000000`
+- 35: ShopComponent (163 bytes)
+  - hex: `010b15000000000000006500000000000000000000001400000000000000640000000000000000000000050200000000070100000022000000000000005800000000000000000000001f000000000000005500000000000000000000000007060000002100000000000000570000000000000000000000200000000000000056000000000000000000000000050000803f0005cfffffff5f0000000000000000000000`
+- 36: ChampionSpellDataComponent (866 bytes)
+  - hex: `0009120000000000000069000000000000000000000000000000000100000000210000003046464441454134343143373244323138304434464239304439303844444135000b000000666561742e20536f6e61000400000000090005d0ffffff5c000000000000000000000000010000000021000000394643343536373637324143343033414231343142343533344539383945344500740000005061737369766520536869656c643a203c544654417474726962757465207374796c653d22636f6c6f7253746174222069636f6e3d2269636f6e2e4150222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e536869656c6443616c6331222f3e008007070100090005d0ffffff5b0000000000000000000000000100000000210000004331324239433836344237344430334142324538383542353743434432333135007a000000506173736976652044616d6167653a203c544654417474726962757465207374796c653d22636f6c6f724d61676963222069636f6e3d2269636f6e2e4150222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e4d6167696344616d61676543616c6332222f3e008007070100090005d0ffffff2f000000000000000000000000010000000021000000354545353035304338344235343830384130463237463742453442433042303400710000005761766520536869656c643a203c544654417474726962757465207374796c653d22636f6c6f7253746174222069636f6e3d2269636f6e2e4150222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e536869656c6443616c6332222f3e008007070100090005d0ffffff2e00000000000000000000000001000000002100000035304232334541304139334634343435383639323945323532304531444143380077000000576176652044616d6167653a203c544654417474726962757465207374796c653d22636f6c6f724d61676963222069636f6e3d2269636f6e2e4150222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e4d6167696344616d61676543616c6331222f3e00800707010f0000000000000040000000000000000000000000000000`
+  - ascii: `0FFDAEA441C72D2180D4FB90D908DDA5`, `feat. Sona`, `9FC4567672AC403AB141B4534E989E4E`, `Passive Shield: <TFTAttribute style="colorStat" icon="icon.AP" attributeID="TFTCalculationAttributes.ShieldCalc1"/>`, `C12B9C864B74D03AB2E885B57CCD2315`, `Passive Damage: <TFTAttribute style="colorMagic" icon="icon.AP" attributeID="TFTCalculationAttributes.MagicDamageCalc2"/>`, `5EE5050C84B54808A0F27F7BE4BC0B04`, `Wave Shield: <TFTAttribute style="colorStat" icon="icon.AP" attributeID="TFTCalculationAttributes.ShieldCalc2"/>`, `50B23EA0A93F444586929E2520E1DAC8`, `Wave Damage: <TFTAttribute style="colorMagic" icon="icon.AP" attributeID="TFTCalculationAttributes.MagicDamageCalc1"/>`
+- 37: SpellDescriptionComponent (1162 bytes)
+  - hex(head): `00030000000000010000000021000000433646354443343334324638304633464239314541363841453435424242393900510400003c6272696768743e506173736976653a3c2f3e2043616e6e6f742061747461636b2c20696e7374656164206576657279203c54465443757276655461626c6520726f773d2250617373697665436164656e6365222f3e207365636f6e64732c206761696e203c544654417474726962757465207374796c653d22636f6c6f7253746174222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e4d616e6143616c6331222f3e204d616e612c206465616c203c54465441747472`
+  - ascii: `C6F5DC4342F80F3FB91EA68AE45BBB99`, `<bright>Passive:</> Cannot attack, instead every <TFTCurveTable row="PassiveCadence"/> seconds, gain <TFTAttribute style="colorStat" attributeID="TFTCalculationAttributes.ManaCalc1"/> Mana, deal <TFTAttribute style="colorMagic" icon="icon.AP" attributeID="TFTCalculationAttributes.MagicDamageCalc2"/> magic damage to the <TFTCurveTable row="PassiveNumEnemies"/> nearest enemies, and <TFTCurveTable row="PassiveNumAllies"/> allies gain <TFTAttribute style="colorStat" icon="icon.AP" attributeID="TFTCalculationAttributes.ShieldCalc1"/> Shield for <TFTCurveTable row="PassiveDuration"/> seconds. Sona is Unstoppable.`, `<bright>Active:</> Unleash a sonic wave across the battlefield, dealing <TFTAttribute style="colorMagic" icon="icon.AP" attributeID="TFTCalculationAttributes.MagicDamageCalc1"/> magic damage split between all enemies and Stunning them for <TFTCurveTable row="ActiveStunDuration"/> seconds. Allies gain <TFTAttribute style="colorStat" icon="icon.AP" attributeID="TFTCalculationAttributes.ShieldCalc2"/> Shield split amongst allies for <TFTCurveTable row="ActiveShieldDuration"/> seconds.`
+- 38: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 39: TooltipDataComponent (6 bytes)
+  - hex: `080100000000`
+- 40: TraitDataComponent (32 bytes)
+  - hex: `00030200000080070483ffffff0100000080070482ffffff0100000000000000`
+- 41: UnlockDataComponent (185 bytes)
+  - hex: `00050100040105010000008bffffff0a0000000005000000000001000000002100000043333433363131353431454646303043304139303730413841433143394143440005000000536f6e6100170000000000000067000000000000000000000000040103000000000001000000002100000041443745353330463436304345324342324236374145384433463434463841420005000000536f6e610011000000000000006800000000000000000000000a00000000000000`
+  - ascii: `C343611541EFF00C0A9070A8AC1C9ACD`, `Sona`, `AD7E530F460CE2CB2B67AE8D3F44F8AB`, `Sona`
+
+## Imports
+- 0: PkgImport(pkg=8 -> /Set_Shared/UnitInitialization/GE_GlobalChampion)
+- 1: PkgImport(pkg=4 -> /Set_19/Champions/Sona/Champion/Effects/GE_Sona19_AmbientCombatRings)
+- 2: PkgImport(pkg=2 -> /Set_19/Champions/Sona/Champion/Effects/GE_Sona19_CCImmune)
+- 3: PkgImport(pkg=8 -> /Set_Shared/UnitInitialization/GE_GlobalChampion)
+- 4: PkgImport(pkg=7 -> /Set_19/Champions/Sona/Champion/Chronos/CD_Sona19_3StarCeremony)
+- 5: GameplayEffect <- /Script/GameplayAbilities
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: TFTAbilityDataComponent <- /Script/TFTAbility
+- 8: TFTCalcDataComponent <- /Script/TFTAbility
+- 9: TFTCalculationAttributes <- /Script/TFTAbility
+- 10: TFTCustomSpatialWidgetDataComponent <- /Script/TFTAbility
+- 11: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 12: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 13: TFTMergeAttributeRulesDataComponent <- /Script/TFTAbility
+- 14: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 15: TFTArmyActorDataComponent <- /Script/TFTArmy
+- 16: TFTAudioEventDataComponent <- /Script/TFTAudio
+- 17: TFTChampionData <- /Script/TFTChampion
+- 18: TFTChampionHistoryDataComponent <- /Script/TFTChampion
+- 19: TFTChampionIconDataComponent <- /Script/TFTChampion
+- 20: TFTChampionTeamPlannerDataComponent <- /Script/TFTChampion
+- 21: TFTSpellDataComponent <- /Script/TFTChampion
+- 22: TFTSpellDescriptionDataComponent <- /Script/TFTChampion
+- 23: TFTCharacterDataComponent <- /Script/TFTCharacter
+- 24: TFTHealthBarDataComponent <- /Script/TFTCharacter
+- 25: TFTSpellAttributes <- /Script/TFTCharacter
+- 26: TFTCombatAttributes <- /Script/TFTCombat
+- 27: TFTCombatScoreDataComponent <- /Script/TFTCombat
+- 28: TFTDamageAttributes <- /Script/TFTDamage
+- 29: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 30: TFTChampionPlacementDataComponent <- /Script/TFTData
+- 31: TFTCommentDataComponent <- /Script/TFTData
+- 32: TFTIconDataComponent <- /Script/TFTData
+- 33: TFTIdentifierDataComponent <- /Script/TFTData
+- 34: TFTNameDataComponent <- /Script/TFTData
+- 35: TFTDragDataComponent <- /Script/TFTDrag
+- 36: TFTItemHolderDataComponent <- /Script/TFTItem
+- 37: TFTRecommendedItemsDataComponent <- /Script/TFTItem
+- 38: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 39: TFTNiagaraDataComponent <- /Script/TFTNiagara
+- 40: TFTActorRoleDataComponent <- /Script/TFTRole
+- 41: TFTShopDataComponent <- /Script/TFTShop
+- 42: TFTAutoAttackTargetRule <- /Script/TFTTarget
+- 43: TFTTargetRule <- /Script/TFTTarget
+- 44: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 45: TFTTraitDataComponent <- /Script/TFTTrait
+- 46: TFTUnlockDataComponent <- /Script/TFTUnlock
+- 47: PkgImport(pkg=0 -> /Set_19/Champions/Sona/Champion/CT_Sona19)
+- 48: PkgImport(pkg=5 -> /Set_Shared/UnitLevelUp/CT_UnitCost)
+- 49: PkgImport(pkg=8 -> /Set_Shared/UnitInitialization/GE_GlobalChampion)
+- 50: PkgImport(pkg=4 -> /Set_19/Champions/Sona/Champion/Effects/GE_Sona19_AmbientCombatRings)
+- 51: PkgImport(pkg=2 -> /Set_19/Champions/Sona/Champion/Effects/GE_Sona19_CCImmune)
+- 52: /Script/GameplayAbilities
+- 53: /Script/GameplayTags
+- 54: /Script/RGIChronoRuntime
+- 55: /Script/TFTAbility
+- 56: /Script/TFTArmy
+- 57: /Script/TFTAudio
+- 58: /Script/TFTChampion
+- 59: /Script/TFTCharacter
+- 60: /Script/TFTCombat
+- 61: /Script/TFTDamage
+- 62: /Script/TFTData
+- 63: /Script/TFTDrag
+- 64: /Script/TFTItem
+- 65: /Script/TFTMusic
+- 66: /Script/TFTNiagara
+- 67: /Script/TFTRole
+- 68: /Script/TFTShop
+- 69: /Script/TFTTarget
+- 70: /Script/TFTTooltip
+- 71: /Script/TFTTrait
+- 72: /Script/TFTUnlock
+- 73: Null
+- 74: Null
+- 75: Null
+- 76: Null
+- 77: Null
+- 78: Null
+- 79: Null
+- 80: Null
+- 81: Null
+- 82: Null
+- 83: GameplayAttribute <- /Script/GameplayAbilities
+- 84: GameplayTag <- /Script/GameplayTags
+- 85: PkgImport(pkg=4 -> /Set_19/Champions/Sona/Champion/Effects/GE_Sona19_AmbientCombatRings)
+- 86: PkgImport(pkg=2 -> /Set_19/Champions/Sona/Champion/Effects/GE_Sona19_CCImmune)
+- 87: AbilityComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 88: RoleDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 89: ArmyActorComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 90: AudioEventDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 91: Default__TFTAutoAttackTargetRule <- /Script/TFTTarget
+- 92: CalcComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 93: Default__TFTChampionData <- /Script/TFTChampion
+- 94: HistoryDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 95: ChampionIconComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 96: ChampionPlacementComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 97: TeamPlannerComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 98: MeshComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 99: PkgImport(pkg=4 -> /Set_19/Champions/Sona/Champion/Effects/GE_Sona19_AmbientCombatRings)
+- 100: CombatScoreDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 101: CommentComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 102: CustomSpatialWidgetComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 103: DamageTrackingDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 104: DragComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 105: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 106: GameplayTagsComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 107: TFTHealthBarDataComponent_0 <- Default__TFTChampionData <- /Script/TFTChampion
+- 108: IconComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 109: IdentifierComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 110: ItemHolderDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 111: PkgImport(pkg=4 -> /Set_19/Champions/Sona/Champion/Effects/GE_Sona19_AmbientCombatRings)
+- 112: MergeAttributeRulesComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 113: MusicGenreComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 114: NameComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 115: NiagaraDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 116: PkgImport(pkg=3 -> /Set_19/Champions/Sona/Champion/DA_Sona19_Unlock)
+- 117: RecommendedItemsComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 118: PkgImport(pkg=4 -> /Set_19/Champions/Sona/Champion/Effects/GE_Sona19_AmbientCombatRings)
+- 119: ShopComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 120: ChampionSpellDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 121: SpellDescriptionComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 122: TelemetryComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 123: TooltipDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 124: PkgImport(pkg=6 -> /Set_19/Champions/Sona/Trait/DA_Sona19_UniqueTrait)
+- 125: PkgImport(pkg=9 -> /Set_19/Traits/Collab/Trait/DA_Collab19)
+- 126: TraitDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 127: UnlockDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 128: PkgImport(pkg=1 -> /Set_Shared/UnitCeremony/Struct_ChronoArray)

@@ -1,0 +1,60 @@
+# CD_MissFortune19_CastAnim
+
+## Exports
+- 0: CD_MissFortune19_CastAnim (56 bytes)
+  - hex: `01020403020000000005000000000100000004000000000000001eea883f0100000080050101000000800502040000000000000000000000`
+- 1: root (65 bytes)
+  - hex: `0107010000008007010300000005000000040000000a0000000b0000000c0000000e00000005000000060000000700000004000000080000000500000000000000`
+- 2: VO (22 bytes)
+  - hex: `0205010000000d000000010000000900000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: EventChronoModule (47 bytes)
+  - hex: `000201020702830b080368972f3d050000000000000003800702018bfe883e800702018bfe883e0600000000000000`
+- 10: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b080300c9633d010000000800000000000000038007020199de7a3f8007020199de7a3f0700000000000000`
+- 11: TFTChronoModuleAnimation (62 bytes)
+  - hex: `010285061c0207040103029faf873f0003000000000000000002000000000000000000000001020000008005020180070201f6b37d3f0400000000000000`
+- 12: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b080003030000000000000000030100000000050f000000010380050201800502010900000000000000`
+- 13: TFTNiagaraDataChannelChronoModule (147 bytes)
+  - hex: `000209020704010300060a030100000000000000060000000000000000000000f2ffffff01010000000005070000000000000080136801000701018003010900000000000000000000000000000000000000000059c000000000000059c0000000000000f83f000000000000f83f000000000000f83f010300000080070201caf36e3e8007020146d3da3e0800000000000000`
+- 14: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTProbabilityCondition <- /Script/TFTChrono
+- 11: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: PkgImport(pkg=0 -> /Set_19/Champions/MissFortune/VFX/NS_MissFortune_Skin07_BA_mis2)
+- 14: /Script/GameplayTags
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTAudio
+- 17: /Script/TFTChrono
+- 18: /Script/TFTNiagara
+- 19: Null
+- 20: GameplayTag <- /Script/GameplayTags
+- 21: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 22: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 23: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 24: Default__TFTProbabilityCondition <- /Script/TFTChrono

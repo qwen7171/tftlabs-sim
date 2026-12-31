@@ -1,0 +1,57 @@
+# GE_Nidalee19_Transform
+
+## Exports
+- 0: AssetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000020000000000000001000000020000000000000000000000`
+- 1: GE_Nidalee19_Transform_C (104 bytes)
+  - hex: `140100000000f6ffffff000000000000000000000000000000000000000000008400fbffffff0600000000000000000000000000000000000000080000000000000001000000030000000100000001000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 2: Default__GE_Nidalee19_Transform_C (564 bytes)
+  - hex: `00040402030209040f030101030003cdcc4c3e02000000800d0200070c00000041747461636b52616e676500010000000000000000000000f4fffffff4ffffff800b0100070000a0c08005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b0100000000000000000000000000000000800d020007080000004d616e614d617800010000000700000000000000f5fffffff5ffffff800b010007000080bf0005f2ffffff03000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b0100000000000000000000000000000000010000000005fcffffff0000000000050100000002000000000000000100000002000000000000000005010000000200000000000000010000000200000000000000040000000400000006000000050000000100000000000000`
+  - ascii: `AttackRange`, `ManaMax`
+- 3: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000020000000000000001000000020000000000000000000000`
+- 4: TFTDataModifierEffectComponent (30 bytes)
+  - hex: `0005ddffffff020000000400000000000000050000000000000000000000`
+- 5: TFTRestrictToPhaseGameplayEffectComponent (13 bytes)
+  - hex: `00020103001e00000c00000000`
+
+## Imports
+- 0: Default__AssetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 1: Default__BlueprintGeneratedClass <- /Script/Engine
+- 2: PkgImport(pkg=0 -> /Set_Shared/Shapeshifting/GA_Shapeshift_InCombat)
+- 3: PkgImport(pkg=1 -> /Set_Shared/Shapeshifting/GE_Shapeshift_InCombat_OnlyReference)
+- 4: Object <- /Script/CoreUObject
+- 5: BlueprintGeneratedClass <- /Script/Engine
+- 6: AssetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 7: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 8: TFTDataModifierEffectComponent <- /Script/TFTAbility
+- 9: TFTGameplayEffect <- /Script/TFTAbility
+- 10: TFTSpellAttributes <- /Script/TFTCharacter
+- 11: TFTCombatAttributes <- /Script/TFTCombat
+- 12: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 13: PkgImport(pkg=3 -> /Set_19/Champions/Nidalee/CT_Nidalee19)
+- 14: PkgImport(pkg=1 -> /Set_Shared/Shapeshifting/GE_Shapeshift_InCombat_OnlyReference)
+- 15: PkgImport(pkg=1 -> /Set_Shared/Shapeshifting/GE_Shapeshift_InCombat_OnlyReference)
+- 16: /Script/CoreUObject
+- 17: /Script/Engine
+- 18: /Script/GameplayAbilities
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTCharacter
+- 22: /Script/TFTCombat
+- 23: /Script/TFTRound
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: Null
+- 28: GameplayAttribute <- /Script/GameplayAbilities
+- 29: GameplayTag <- /Script/GameplayTags
+- 30: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 31: PkgImport(pkg=1 -> /Set_Shared/Shapeshifting/GE_Shapeshift_InCombat_OnlyReference)
+- 32: PkgImport(pkg=1 -> /Set_Shared/Shapeshifting/GE_Shapeshift_InCombat_OnlyReference)
+- 33: Default__TFTDataModifierEffectComponent <- /Script/TFTAbility
+- 34: PkgImport(pkg=2 -> /Set_19/Champions/Nidalee/DA_Nidalee19_TranformedOverride)
+- 35: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 36: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 37: PkgImport(pkg=1 -> /Set_Shared/Shapeshifting/GE_Shapeshift_InCombat_OnlyReference)

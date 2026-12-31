@@ -1,0 +1,172 @@
+# DA_19_AugmentsTable
+
+## Exports
+- 0: DF_NeverSelect_C (6 bytes)
+  - hex: `000100000000`
+- 1: DF_NeverSelect_C (6 bytes)
+  - hex: `000100000000`
+- 2: DF_NeverSelect_C (6 bytes)
+  - hex: `000100000000`
+- 3: DF_NeverSelect_C (6 bytes)
+  - hex: `000100000000`
+- 4: DF_NeverSelect_C (6 bytes)
+  - hex: `000100000000`
+- 5: DF_NeverSelect_C (6 bytes)
+  - hex: `000100000000`
+- 6: DF_NeverSelect_C (6 bytes)
+  - hex: `000100000000`
+- 7: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 8: TFTAugmentExclusiveDataFilter (18 bytes)
+  - hex: `000301000000640100000000000000000000`
+- 9: TFTAugmentExclusiveDataFilter (18 bytes)
+  - hex: `000301000000680100000000000000000000`
+- 10: TFTAugmentExclusiveDataFilter (18 bytes)
+  - hex: `000301000000670100000000000000000000`
+- 11: TFTAugmentExclusiveDataFilter (18 bytes)
+  - hex: `000301000000670100000000000000000000`
+- 12: TFTAugmentExclusiveDataFilter (18 bytes)
+  - hex: `000301000000660100000000000000000000`
+- 13: TFTAugmentExclusiveDataFilter (18 bytes)
+  - hex: `000301000000670100000000000000000000`
+- 14: TFTAugmentExclusiveDataFilter (18 bytes)
+  - hex: `000301000000650100000000000000000000`
+- 15: TFTAugmentExclusiveDataFilter (18 bytes)
+  - hex: `000301000000650100000000000000000000`
+- 16: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 17: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 18: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 19: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 20: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 21: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 22: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 23: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 24: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 25: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 26: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 27: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 28: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 29: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 30: TFTAugmentExclusiveDataFilter (18 bytes)
+  - hex: `000301000000610100000000000000000000`
+- 31: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 32: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 33: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 34: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 35: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 36: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 37: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 38: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 39: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 40: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 41: TFTAugmentExclusiveDataFilter (18 bytes)
+  - hex: `000301000000620100000000000000000000`
+- 42: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 43: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 44: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 45: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 46: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 47: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 48: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 49: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 50: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 51: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 52: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 53: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 54: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 55: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 56: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 57: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 58: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 59: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 60: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 61: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 62: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 63: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 64: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 65: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 66: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 67: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 68: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 69: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 70: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 71: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 72: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 73: TFTAugmentExclusiveDataFilter (6 bytes)
+  - hex: `010100000000`
+- 74: TFTAugmentExclusiveDataFilter (18 bytes)
+  - hex: `000301000000690100000000000000000000`
+- 75: TFTAugmentExclusiveDataFilter (18 bytes)
+  - hex: `000301000000630100000000000000000000`
+- 76: TFTAugmentExclusiveDataFilter (18 bytes)
+  - hex: `000301000000680100000000000000000000`
+- 77: DA_19_AugmentsTable (12673 bytes)
+  - hex(head): `030361010000800d1278000000000000004d0200000000000000000000010000000100000000000000800d1269000000000000002d0200000000000000000000010000000100000000000000800d12ba00000000000000c70200000000000000000000010000000100000000000000800d12bb00000000000000c80200000000000000000000010000000100000000000000800d128700000000000000700200000000000000000000010000000100000000000000800d12c500000000000000cf0100000000000000000000010000000100000000000000800d1261000000000000001b0200000000000000000000010000000100000000000000800d12e700`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_Shared/DataFilters/DF_NeverSelect)
+- 1: TFTAugmentExclusiveDataFilter <- /Script/TFTAugment
+- 2: TFTDataTable <- /Script/TFTData
+- 3: PkgImport(pkg=0 -> /Set_Shared/DataFilters/DF_NeverSelect)
+- 4: /Script/GameplayTags
+- 5: /Script/TFTAugment
+- 6: /Script/TFTData
+- 7: Null
+- 8: GameplayTag <- /Script/GameplayTags
+- 9: Default__TFTAugmentExclusiveDataFilter <- /Script/TFTAugment
+- 10: Default__TFTDataTable <- /Script/TFTData

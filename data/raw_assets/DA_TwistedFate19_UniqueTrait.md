@@ -1,0 +1,159 @@
+# DA_TwistedFate19_UniqueTrait
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddAlliesIfSpecifiedChampionRule (10 bytes)
+  - hex: `0203bcffffff00000000`
+- 2: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003ff01000000000000`
+- 3: CalculationDataComponent (379 bytes)
+  - hex: `00050200000080090200071100000041747461636b537065656443616c633100010000000600000000000000f5fffffff5ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000600000000000000f5fffffff5ffffff800b0100070000803f0005ddffffff0f000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301010000000000000008000000000000000000000000000000`
+  - ascii: `AttackSpeedCalc1`, `AttackSpeedCalc1`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (394 bytes)
+  - hex: `0003000000000001000000002100000038424538354636353432314233423933344443343732384132303338324436380051010000547769737465642046617465206d61726b7320746865206e65617265737420616c6c79206173206869732054616e676f20506172746e65722e20546865792069676e69746520776974682070617373696f6e2c206761696e696e67203c54465443757276655461626c6520726f773d22547261697441747461636b53706565642220666f726d61743d2270222f3e2041747461636b2053706565642e2054686569722064616d616765203c54465443757276655461626c6520726f773d224275726e50657263656e74222f3e25203c6b6579776f72643e4275726e733c2f3e20616e64203c54465443757276655461626c6520726f773d22576f756e6450657263656e74222f3e25203c6b6579776f72643e576f756e64733c2f3e20656e656d69657320666f72203c54465443757276655461626c6520726f773d224475726174696f6e222f3e207365636f6e64732e0000000000`
+  - ascii: `8BE85F65421B3B934DC4728A20382D68`, `Twisted Fate marks the nearest ally as his Tango Partner. They ignite with passion, gaining <TFTCurveTable row="TraitAttackSpeed" format="p"/> Attack Speed. Their damage <TFTCurveTable row="BurnPercent"/>% <keyword>Burns</> and <TFTCurveTable row="WoundPercent"/>% <keyword>Wounds</> enemies for <TFTCurveTable row="Duration"/> seconds.`
+- 7: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000a00000000000000000000000100000001000000f8ffffff04f1568b1f0e034ab32124f6c48572cd05000000000000000d000000000016000000000302000000000000000700000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000303000000000000000d000000000000000000000000000000`
+- 9: IdentifierComponent (49 bytes)
+  - hex: `00051d00000044415f547769737465644661746531395f556e6971756554726169740000030b0000000000000000000000`
+  - ascii: `DA_TwistedFate19_UniqueTrait`
+- 10: MusicGenreComponent (26 bytes)
+  - hex: `0003000000000000000009000000000000000000000000000000`
+- 11: NameComponent (63 bytes)
+  - hex: `000300000000000100000000210000004231463045424130344242303039343739353231363238353633393446324237000600000054616e676f0000000000`
+  - ascii: `B1F0EBA04BB00947952162856394F2B7`, `Tango`
+- 12: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000008000000000000000000000000000000`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 15: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 16: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 17: DA_TwistedFate19_UniqueTrait (106 bytes)
+  - hex: `002603020105010000000e000000000000000a0000000c00000009000000070000001300000017000000160000000d000000040000001900000018000000140000000f000000100000001500000011000000060000000b0000000e000000010000000500000000000000`
+- 18: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 19: EffectDataComponent (48 bytes)
+  - hex: `00030100000000038011c8020000001a00000002000000fdffffff000000008007018005038003010300000000000000`
+- 20: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 21: PostTierDescriptionComponent (321 bytes)
+  - hex: `000300000000000100000000210000003736454143393341344234453333353542464245443541354533433239314445007cffffff3c00720075006c00650073003e004200750072006e003a0020004400650061006c007300200061002000700065007200630065006e00740020006f006600200074006800650020007400610072006700650074001920730020006d006100780020004800650061006c0074006800200061007300200074007200750065002000640061006d0061006700650020006500760065007200790020007300650063006f006e0064002e003c002f003e000d000a003c00720075006c00650073003e0057006f0075006e0064003a002000520065006400750063006500730020006800650061006c0069006e0067002000720065006300650069007600650064002e003c002f003e00000000000000`
+  - ascii: `76EAC93A4B4E3355BFBED5A5E3C291DE`
+- 22: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 23: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 24: TiersComponent (113 bytes)
+  - hex: `0003010000008017e000030c000000000000000c000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c01000001000000801148020000001c0000001b000000fcffffff00000000800701800503800301030000000300000000000000`
+- 25: TR_Add_AllAlliesOfSkinOnBench_C (10 bytes)
+  - hex: `0003bcffffff00000000`
+- 26: TR_Add_N_NearestUnitsToClump_C (10 bytes)
+  - hex: `00020403010100000000`
+- 27: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103bcffffff0100000000`
+
+## Imports
+- 0: PkgImport(pkg=4 -> /Set_19/Champions/Twisted_Fate/GA_TwistedFate19_Passive)
+- 1: PkgImport(pkg=1 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GA_TwistedFate19_UniqueTrait)
+- 2: PkgImport(pkg=6 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_GrantPassive)
+- 3: PkgImport(pkg=3 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_UniqueTrait)
+- 4: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_AllAlliesOfSkinOnBench)
+- 5: PkgImport(pkg=8 -> /Set_Shared/TargetRule/TR_Add/TR_Add_N_NearestUnitsToClump)
+- 6: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: TFTAbilityDataComponent <- /Script/TFTAbility
+- 9: TFTCalcDataComponent <- /Script/TFTAbility
+- 10: TFTCalculationAttributes <- /Script/TFTAbility
+- 11: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 12: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 13: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 14: TFTCommentDataComponent <- /Script/TFTData
+- 15: TFTDescriptionDataComponent <- /Script/TFTData
+- 16: TFTIconDataComponent <- /Script/TFTData
+- 17: TFTIdentifierDataComponent <- /Script/TFTData
+- 18: TFTNameDataComponent <- /Script/TFTData
+- 19: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 20: TFTAddAlliesIfSpecifiedChampionRule <- /Script/TFTTarget
+- 21: TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 22: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 23: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 24: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 25: TFTTraitData <- /Script/TFTTrait
+- 26: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 27: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 28: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 29: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 30: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 31: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 32: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 33: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 34: PkgImport(pkg=7 -> /Set_19/Champions/Twisted_Fate/CT_TwistedFate19)
+- 35: PkgImport(pkg=6 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_GrantPassive)
+- 36: PkgImport(pkg=3 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_UniqueTrait)
+- 37: PkgImport(pkg=6 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_GrantPassive)
+- 38: PkgImport(pkg=3 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_UniqueTrait)
+- 39: /Script/GameplayAbilities
+- 40: /Script/GameplayTags
+- 41: /Script/RGIChronoRuntime
+- 42: /Script/TFTAbility
+- 43: /Script/TFTDamage
+- 44: /Script/TFTData
+- 45: /Script/TFTMusic
+- 46: /Script/TFTTarget
+- 47: /Script/TFTTooltip
+- 48: /Script/TFTTrait
+- 49: /Script/TFTView
+- 50: Null
+- 51: Null
+- 52: Null
+- 53: Null
+- 54: Null
+- 55: Null
+- 56: Null
+- 57: Null
+- 58: Null
+- 59: GameplayAttribute <- /Script/GameplayAbilities
+- 60: GameplayTag <- /Script/GameplayTags
+- 61: PkgImport(pkg=6 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_GrantPassive)
+- 62: PkgImport(pkg=3 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_UniqueTrait)
+- 63: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: Default__TFTAddAlliesIfSpecifiedChampionRule <- /Script/TFTTarget
+- 65: Default__TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 66: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: PkgImport(pkg=5 -> /Set_19/Champions/Twisted_Fate/DA_TwistedFate19)
+- 68: PkgImport(pkg=3 -> /Set_19/Champions/Twisted_Fate/UniqueTrait/GE_TwistedFate19_UniqueTrait)
+- 69: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 73: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 75: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 76: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 77: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 78: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 79: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 80: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 81: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 82: Default__TFTTraitData <- /Script/TFTTrait
+- 83: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 84: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 85: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 86: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 87: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 88: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 89: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 90: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_AllAlliesOfSkinOnBench)
+- 91: PkgImport(pkg=8 -> /Set_Shared/TargetRule/TR_Add/TR_Add_N_NearestUnitsToClump)
+- 92: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)

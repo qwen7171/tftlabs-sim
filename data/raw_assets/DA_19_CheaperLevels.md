@@ -1,0 +1,59 @@
+# DA_19_CheaperLevels
+
+## Exports
+- 0: AbilityComponent (28 bytes)
+  - hex: `0202010301000000ffffffff02000000050000000600000000000000`
+- 1: TFTAugmentExcludedTagsDataFilter (50 bytes)
+  - hex: `000305000000080000000000000009000000000000000b0000000000000007000000000000000a0000000000000000000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DA_19_CheaperLevels (279 bytes)
+  - hex: `000c0102010500000000000100000000210000003845353632353830343543373737313341444543414238463142384343394536000f00000043686561706572204c6576656c730000000000000100000000210000003034383742393345343436353530363033453533343839333639363639353146002d0000004a616e6e61206d6f6469666965732065616368206c6576656c20746f20636f73742032205850206c6573732e0000000000000100000000210000003538324342333843344139434330463336383238343239383634354439304636001c00000045616368206c6576656c20636f7374732032205850206c6573732e000700000008000000010000000200000009000000010000000300000000000000`
+  - ascii: `8E56258045C77713ADECAB8F1B8CC9E6`, `Cheaper Levels`, `0487B93E446550603E5348936966951F`, `Janna modifies each level to cost 2 XP less.`, `582CB38C4A9CC0F368284298645D90F6`, `Each level costs 2 XP less.`
+- 4: TFTGameplayAbilityRef (307 bytes)
+  - hex: `0004010305000000000000001300000000000000000000000100000004000000f9ffffffbb77128035ac354cab1848493736ea3011000000000000000d0000000000feffffff305c60cc7411cf4ca51ece230595949d16000000000000000d0000000000feffffff4ac1a7248d0a9747a7f3a6a109eea8e306000000000000000d0000000000e9ffffff2a3ca9775facbd4690c22cd2584243d212000000000000000b00000000003f00000080090800000000000000000f000000000000000000000003000000000000000e000000000000000000000001000000000000000c000000000000000000000004000000bb77128035ac354cab1848493736ea30305c60cc7411cf4ca51ece230595949d4ac1a7248d0a9747a7f3a6a109eea8e32a3ca9775facbd4690c22cd2584243d200000000`
+  - ascii: `HI76`, `HI76`, `00\``
+- 5: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000001400000000000000000000000100000001000000feffffff0828590d97104242954160da97e0312015000000000000000d000000000016000000000302000000000000000d0000000000000000000000010000000828590d97104242954160da97e0312000000000`
+- 6: TagsComponent (18 bytes)
+  - hex: `000301000000100000000000000000000000`
+- 7: RichTextCurveTableComponent (6 bytes)
+  - hex: `030100000000`
+- 8: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_Shared/Encounters/CheaperLevels/GE_Encounter_CheaperLevels)
+- 1: ChronoDef <- /Script/RGIChronoRuntime
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTActorData <- /Script/TFTActor
+- 7: TFTAugmentExcludedTagsDataFilter <- /Script/TFTAugment
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTEncounterData <- /Script/TFTEncounter
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_Shared/Encounters/CheaperLevels/GE_Encounter_CheaperLevels)
+- 12: /Script/CoreUObject
+- 13: /Script/GameplayTags
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTAbility
+- 16: /Script/TFTActor
+- 17: /Script/TFTAugment
+- 18: /Script/TFTData
+- 19: /Script/TFTEncounter
+- 20: /Script/TFTView
+- 21: Null
+- 22: Vector <- /Script/CoreUObject
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: AbilityComponent <- Default__TFTEncounterData <- /Script/TFTEncounter
+- 25: PkgImport(pkg=0 -> /Set_Shared/Encounters/CheaperLevels/GE_Encounter_CheaperLevels)
+- 26: Default__TFTAugmentExcludedTagsDataFilter <- /Script/TFTAugment
+- 27: CommentComponent <- Default__TFTEncounterData <- /Script/TFTEncounter
+- 28: Default__TFTEncounterData <- /Script/TFTEncounter
+- 29: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 30: TagsComponent <- Default__TFTEncounterData <- /Script/TFTEncounter
+- 31: RichTextCurveTableComponent <- Default__TFTEncounterData <- /Script/TFTEncounter
+- 32: PkgImport(pkg=0 -> /Set_Shared/Encounters/CheaperLevels/GE_Encounter_CheaperLevels)
+- 33: TelemetryComponent <- Default__TFTEncounterData <- /Script/TFTEncounter

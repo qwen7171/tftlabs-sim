@@ -1,0 +1,58 @@
+# CD_Vladimir19_CastNormal
+
+## Exports
+- 0: CD_Vladimir19_CastNormal (56 bytes)
+  - hex: `01020403020000000005000000000100000006000000000000004c07763f0100000080050101000000800502060000000000000000000000`
+- 1: root (50 bytes)
+  - hex: `02050500000007000000080000000a000000090000000b000000040000000300000006000000050000000400000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 6: EventChronoModule (38 bytes)
+  - hex: `80060702830481052901cecccc3d04000000000000008007020187da173e0300000000000000`
+- 7: EventChronoModule (38 bytes)
+  - hex: `80060702830481052901c8cccc3d070000000000000080070201bb207d3f0300000000000000`
+- 8: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005eaffffff000000004c07763f0200000080050201800702010000803f0500000000000000`
+- 9: TFTChronoModuleAnimation (66 bytes)
+  - hex: `000485061c0207040103023333333e9362913f00030000000000000000020000000000000000000000010100000080050201800702012b687f3f0600000000000000`
+  - ascii: `333>`
+- 10: TFTChronoModulePlayAudioFromTag (53 bytes)
+  - hex: `000205020202860b080003030000000000000000030100000000050d00000001030000000380050201800502010400000000000000`
+- 11: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000005000000000000000000000000000000`
+- 12: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTProbabilityCondition <- /Script/TFTChrono
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: /Script/GameplayTags
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTAudio
+- 17: /Script/TFTChrono
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: GameplayTag <- /Script/GameplayTags
+- 21: PkgImport(pkg=0 -> /Set_19/Champions/Vladimir/Chronos/Audio/A_Vladimir19_Spell_Cast_Cue)
+- 22: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 23: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 24: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 25: Default__TFTProbabilityCondition <- /Script/TFTChrono

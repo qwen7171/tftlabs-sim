@@ -1,0 +1,95 @@
+# CD_Graves19_Dash
+
+## Exports
+- 0: CD_Graves19_Dash (56 bytes)
+  - hex: `010204030200000000050000000001000000080000000000000044e252400100000080050101000000800502080000000000000000000000`
+- 1: root (85 bytes)
+  - hex: `0107010000008007010300000006000000070000001100000012000000100000000e0000000f000000170000000d00000007000000050000000a0000000b0000000900000007000000080000000600000000000000`
+- 2: VO (22 bytes)
+  - hex: `02050100000013000000010000000c00000000000000`
+- 3: ChronoPreviewActorProviderClassPath (93 bytes)
+  - hex: `0003530000002f4368726f6e6f5f5368617265642f44756d6d792f42505f54465444656275675f4368726f6e6f44756d6d795f536b696e302e42505f54465444656275675f4368726f6e6f44756d6d795f536b696e305f430000000000`
+  - ascii: `/Chrono_Shared/Dummy/BP_TFTDebug_ChronoDummy_Skin0.BP_TFTDebug_ChronoDummy_Skin0_C`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003efffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 12: RGIChronoAudioModule (57 bytes)
+  - hex: `0202020208020602070401030003010000000005e2ffffff0000000001e9de803f050000008005020180070201ef709c3e0800000000000000`
+- 13: TFTChronoModuleAnimation (81 bytes)
+  - hex: `010285041d0207040102050302e1b57f3e00020303000000000000000004000000000000000000000001030103cdcc4c3d030000008005020180070201905bf53d09000000010000000400000000000000`
+- 14: TFTChronoModuleAnimation (96 bytes)
+  - hex: `000485041d0207040102040302e1b57f3e7777773f0002030201030000000000000000040000000000000000000000010381030101030103cdcccc3d0300000080070201905bf53d800702010000803f09000000010000000300000000000000`
+  - ascii: `>www?`
+- 15: TFTChronoModuleFacing (47 bytes)
+  - hex: `0102020606020704010315000000cdcccc3dcdcccc3d010200000080050201800702010000803f0b00000000000000`
+- 16: TFTChronoModuleGameplayTag (38 bytes)
+  - hex: `00021204010301000000060000000000000080050201800702010000803f0500000000000000`
+- 17: TFTChronoModuleMovement (61 bytes)
+  - hex: `03020502020401040a02070401031600000001010800000000000000010300000000000000010000008005020180070201c862f63d0a00000000000000`
+- 18: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030500000000000000000301000000000518000000010380050201800502010c00000000000000`
+- 19: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 20: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 21: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000e14400000000`
+- 22: TFTNiagaraChronoModule (91 bytes)
+  - hex: `050202020302870406040103020100030200000000000000090000000000000000000000000303020303000000000000000000000000008066400000000000000000010400000080050201800702017c55d73e0700000000000000`
+- 23: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoPreviewActorProviderClassPath <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: ChronoGroup <- /Script/RGIChronoRuntime
+- 8: ChronoPreviewActorProviderClassPath <- /Script/RGIChronoRuntime
+- 9: ChronoTrack <- /Script/RGIChronoRuntime
+- 10: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 11: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 12: TFTChronoModuleFacing <- /Script/TFTChrono
+- 13: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 14: TFTChronoModuleMovement <- /Script/TFTChrono
+- 15: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 16: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 17: TFTProbabilityCondition <- /Script/TFTChrono
+- 18: TFTFaceTargetMovement <- /Script/TFTMovement
+- 19: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 20: /Script/GameplayTags
+- 21: /Script/RGIChronoAudioRuntime
+- 22: /Script/RGIChronoRuntime
+- 23: /Script/TFTAudio
+- 24: /Script/TFTChrono
+- 25: /Script/TFTMovement
+- 26: Null
+- 27: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 28: GameplayTag <- /Script/GameplayTags
+- 29: PkgImport(pkg=0 -> /Set_19/Champions/Graves/Chronos/Audio/A_sfx_Graves19_Dash_Cast_Cue)
+- 30: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 31: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 32: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 33: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 34: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 35: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 36: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 37: Default__TFTFixedSpeedMovement <- /Script/TFTMovement
+- 38: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 39: Default__TFTProbabilityCondition <- /Script/TFTChrono

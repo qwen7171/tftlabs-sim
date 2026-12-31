@@ -1,0 +1,92 @@
+# CD_AkaliKDA19_SkateboardingLoop
+
+## Exports
+- 0: CD_AkaliKDA19_SkateboardingLoop (59 bytes)
+  - hex: `01020403020000000005000000000100000008000000000000000000803f010000008005010100000000050800000000000000ffffffff00000000`
+- 1: root (102 bytes)
+  - hex: `02050b000000110000001700000019000000180000001a0000001b000000120000001000000013000000140000000e0000000b000000060000000300000005000000090000000b0000000700000008000000040000000d0000000a0000000c00000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 13: RGIChronoAudioModule (59 bytes)
+  - hex: `0202010408020604060401030003010000000005e9ffffff0000000001010000803f0a0000000180050201800702010000803f0c00000000000000`
+- 14: TFTAttachedMovement (7 bytes)
+  - hex: `00030100000000`
+- 15: TFTChronoModuleAnimation (70 bytes)
+  - hex: `0102050202021b02070401038988883f0002030300000000000000000500000000000000000000000103810301010700000080050201800702010000803f0400000000000000`
+- 16: TFTChronoModuleFacing (33 bytes)
+  - hex: `010204020e040103160000000180050201800702010000803f0600000000000000`
+- 17: TFTChronoModuleProjectile (81 bytes)
+  - hex: `030202020d02070401030003000301010216050900000000000000010300000000000069400000000000c067400000000000408f400f0000000600000080050201800702010000803f0800000000000000`
+- 18: TFTChronoModuleSubmeshVisibility (44 bytes)
+  - hex: `02020c02070401030100000010000000000000000800000080050201800702010000803f0d00000000000000`
+- 19: TFTChronoModuleSubmeshVisibility (44 bytes)
+  - hex: `02020c0207040103010000000f000000000000000900000080050201800702010000803f0a00000000000000`
+- 20: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 21: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 22: TFTNiagaraChronoModule (100 bytes)
+  - hex: `05020202030207020704010301000303000000000000000c00000000000000000000000003010201020303120000000000000071694a6694bf41405069852bd79247c0bcb9d35570b04d40010100000080050201800702019dce7e3f0300000000000000`
+  - ascii: `qiJf`, `A@Pi`
+- 23: TFTNiagaraChronoModule (74 bytes)
+  - hex: `05020202030207020704010301000304000000000000000d00000000000000000000000003010205030a00000000000000010300000080050201800702019dce7e3f0900000000000000`
+- 24: TFTNiagaraChronoModule (100 bytes)
+  - hex: `05020202030207020704010301000303000000000000000c0000000000000000000000000301020102030311000000000000006ca5ad18f3254740b96a933712f24fc0899dbea0bbb44fc0010200000080050201800702019dce7e3f0500000000000000`
+- 25: TFTNiagaraChronoModule (74 bytes)
+  - hex: `05020202030207020704010301000304000000000000000d00000000000000000000000003010205030e00000000000000010400000080050201800702019dce7e3f0b00000000000000`
+- 26: TFTNiagaraChronoModule (102 bytes)
+  - hex: `05020202030207020704010301000302000000000000000b000000000000000000000000030104040306000000000000003d0e582959442440b869f7cf26fb42406badb55660948c3e0105000000800702012cc9cf3c800702019dce7e3f0700000000000000`
+  - ascii: `X)YD$@`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoModuleFacing <- /Script/TFTChrono
+- 9: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 12: TFTAttachedMovement <- /Script/TFTMovement
+- 13: TFTFaceTargetMovement <- /Script/TFTMovement
+- 14: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 15: /Script/RGIChronoAudioRuntime
+- 16: /Script/RGIChronoRuntime
+- 17: /Script/TFTChrono
+- 18: /Script/TFTMovement
+- 19: /Script/TFTProjectile
+- 20: Null
+- 21: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 22: PkgImport(pkg=0 -> /Set_19/Champions/Akali_KDA/Chronos/Audio/A_sfx_Akali_KDA19_Spell_Skateboarding_Loop_Cue)
+- 23: Default__TFTAttachedMovement <- /Script/TFTMovement
+- 24: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 25: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 26: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 27: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 28: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 29: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 30: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

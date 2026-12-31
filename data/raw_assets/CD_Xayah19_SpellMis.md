@@ -1,0 +1,98 @@
+# CD_Xayah19_SpellMis
+
+## Exports
+- 0: CD_Xayah19_SpellMis (64 bytes)
+  - hex: `0102040502000000000500000000010000000800000000000000f47b004001000000800501010000008005020800000000000000010000000800000000000000`
+- 1: root (31 bytes)
+  - hex: `01020103010000008007010300000009000000010000000900000000000000`
+- 2: FirstActiveGroup (89 bytes)
+  - hex: `0004010300030100000000051b0000000104000000800701070000000d000000800701040000000c000000800701060000000b000000800701050000000a000000040000000d0000000c0000000b0000000a00000000000000`
+- 3: MissileThatRetracts (37 bytes)
+  - hex: `00020105000301000000000518000000010100000012000000010000000e00000000000000`
+- 4: MissileWithDelay - Wave 1 (22 bytes)
+  - hex: `02050100000013000000010000000f00000000000000`
+- 5: MissileWithLessDelay - Wave 2 (37 bytes)
+  - hex: `00020105000301000000000519000000010100000014000000010000001000000000000000`
+- 6: MissileWithNoDelay (37 bytes)
+  - hex: `0002010500030100000000051a000000010100000015000000010000001100000000000000`
+- 7: ChronoParameterDefComponent (6 bytes)
+  - hex: `010100000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 16: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 17: TFTChronoModuleProjectile (86 bytes)
+  - hex: `0302020215040103010302000000000000000102020213050900000000000000e3ffffff01030000000000805640000000000080564000000000008056401f00000080050201800702010000803f0e00000000000000`
+- 18: TFTChronoModuleProjectile (172 bytes)
+  - hex: `020402021504010302020103000000000000000000000000000000000000000000806b40333333333333e33f333333333333e33f333333333333e33f01030200000000000000010202020b02070401030900000000000000e3ffffff0203333333333333e33f333333333333e33f333333333333e33f01030000000000805640000000000080564000000000008056401c000000ae47613f80050201800702010000003f0f00000000000000`
+  - ascii: `k@333333`, `?333333`, `?333333`, `333333`, `?333333`, `?333333`
+- 19: TFTChronoModuleProjectile (172 bytes)
+  - hex: `020402021504010302020103000000000000000000000000000000000000000000806b40333333333333e33f333333333333e33f333333333333e33f01030200000000000000010202020b02070401030900000000000000e3ffffff0203333333333333e33f333333333333e33f333333333333e33f01030000000000805640000000000080564000000000008056401d000000cdcccc3e80050201800702010000003f1000000000000000`
+  - ascii: `k@333333`, `?333333`, `?333333`, `333333`, `?333333`, `?333333`
+- 20: TFTChronoModuleProjectile (96 bytes)
+  - hex: `020402021504010301030200000000000000010302000000000000000102020213050900000000000000e3ffffff01030000000000805640000000000080564000000000008056401e00000080050201800702010000003f1100000000000000`
+- 21: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000006000000000000000000000000000000`
+- 22: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000007000000000000000000000000000000`
+- 23: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000050000000000000000000000`
+- 24: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000030000000000000000000000`
+- 25: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000040000000000000000000000`
+- 26: TFTFirstActiveGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 27: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000484500000000`
+- 28: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000484500000000`
+- 29: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000484500000000`
+- 30: TFTFixedTimeMovement (6 bytes)
+  - hex: `010100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTChronoTagCondition <- /Script/TFTChrono
+- 11: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 12: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 13: TFTFixedTimeMovement <- /Script/TFTMovement
+- 14: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 15: /Script/GameplayTags
+- 16: /Script/RGIChronoRuntime
+- 17: /Script/TFTChrono
+- 18: /Script/TFTMovement
+- 19: /Script/TFTProjectile
+- 20: Null
+- 21: GameplayTag <- /Script/GameplayTags
+- 22: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 23: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 24: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 25: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 26: Default__TFTFixedSpeedMovement <- /Script/TFTMovement
+- 27: Default__TFTFixedTimeMovement <- /Script/TFTMovement
+- 28: PkgImport(pkg=0 -> /Set_19/Champions/Xayah/DA_Xayah19_SpellMissile)

@@ -1,0 +1,141 @@
+# DA_Janna19_UniqueTrait
+
+## Exports
+- 0: AbilityComponent (24 bytes)
+  - hex: `0202010301000000fdffffff010000000600000000000000`
+- 1: CalculationDataComponent (26 bytes)
+  - hex: `0103000000000000000006000000000000000000000000000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (346 bytes)
+  - hex: `0003000000000001000000002100000036443332324142393436433036433235353239413133424441374535303246340021010000436f6d6261742053746172743a20596f7572207374726f6e67657374204a616e6e612072656c6561736573206120746f726e61646f20746861742074726176656c7320666f72776172642c206b6e6f636b696e6720757020656e656d69657320696e20697473207061746820666f72203c54465443757276655461626c6520726f773d22556e697175654b6e6f636b75704475726174696f6e2220636f6c756d6e3d2231222f3e2f3c54465443757276655461626c6520726f773d22556e697175654b6e6f636b75704475726174696f6e2220636f6c756d6e3d2232222f3e2f3c54465443757276655461626c6520726f773d22556e697175654b6e6f636b75704475726174696f6e2220636f6c756d6e3d2233222f3e207365636f6e64732e0000000000`
+  - ascii: `6D322AB946C06C25529A13BDA7E502F4`, `Combat Start: Your strongest Janna releases a tornado that travels forward, knocking up enemies in its path for <TFTCurveTable row="UniqueKnockupDuration" column="1"/>/<TFTCurveTable row="UniqueKnockupDuration" column="2"/>/<TFTCurveTable row="UniqueKnockupDuration" column="3"/> seconds.`
+- 5: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010303000000000000000700000000000000000000000100000001000000f9ffffff04f1568b1f0e034ab32124f6c48572cd04000000000000000d000000000016000000000301000000000000000500000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 6: IconComponent (26 bytes)
+  - hex: `000302000000000000000a000000000000000000000000000000`
+- 7: IdentifierComponent (43 bytes)
+  - hex: `00051700000044415f4a616e6e6131395f556e697175655472616974000003080000000000000000000000`
+  - ascii: `DA_Janna19_UniqueTrait`
+- 8: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 9: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000003333423734313241344644413335464432384137343438324339304436303746000c00000057696e64626c65737365640000000000`
+  - ascii: `33B7412A4FDA35FD28A74482C90D607F`, `Windblessed`
+- 10: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000006000000000000000000000000000000`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 13: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 14: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 15: DA_Janna19_UniqueTrait (106 bytes)
+  - hex: `002603020105010000000b00000000000000080000000a00000007000000050000001100000015000000140000000b000000020000001700000016000000120000000d0000000e000000130000000f00000004000000090000000c000000010000000300000000000000`
+- 16: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 17: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 18: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 19: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 20: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 21: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 22: TiersComponent (138 bytes)
+  - hex: `0003010000008017e00003090000000000000009000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c010000020000008011c00100000019000000fcffffff0000000001800701800503800301030000008011c80100000018000000fbffffff000000008007018005038003010300000000000000`
+- 23: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103c6ffffff0100000000`
+- 24: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103c6ffffff0100000000`
+
+## Imports
+- 0: PkgImport(pkg=4 -> /Set_19/Champions/Janna/UniqueTrait/GA_Janna19_TornadoIndicator)
+- 1: PkgImport(pkg=2 -> /Set_19/Champions/Janna/UniqueTrait/GA_Janna19_UniqueTrait_SpawnTornado)
+- 2: PkgImport(pkg=6 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_ShowTornadoIndicatorPlanningOnly)
+- 3: PkgImport(pkg=5 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_UniqueTrait_ApplyGA)
+- 4: PkgImport(pkg=1 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_UniqueTrait_MiniTornadoIndicator)
+- 5: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: TFTAbilityDataComponent <- /Script/TFTAbility
+- 8: TFTCalcDataComponent <- /Script/TFTAbility
+- 9: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 10: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 11: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 12: TFTCommentDataComponent <- /Script/TFTData
+- 13: TFTDescriptionDataComponent <- /Script/TFTData
+- 14: TFTIconDataComponent <- /Script/TFTData
+- 15: TFTIdentifierDataComponent <- /Script/TFTData
+- 16: TFTNameDataComponent <- /Script/TFTData
+- 17: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 20: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 21: TFTTraitData <- /Script/TFTTrait
+- 22: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 23: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 24: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 25: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 26: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 27: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 28: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 29: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 30: PkgImport(pkg=6 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_ShowTornadoIndicatorPlanningOnly)
+- 31: PkgImport(pkg=5 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_UniqueTrait_ApplyGA)
+- 32: PkgImport(pkg=6 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_ShowTornadoIndicatorPlanningOnly)
+- 33: PkgImport(pkg=5 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_UniqueTrait_ApplyGA)
+- 34: PkgImport(pkg=1 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_UniqueTrait_MiniTornadoIndicator)
+- 35: /Script/GameplayTags
+- 36: /Script/RGIChronoRuntime
+- 37: /Script/TFTAbility
+- 38: /Script/TFTDamage
+- 39: /Script/TFTData
+- 40: /Script/TFTMusic
+- 41: /Script/TFTTooltip
+- 42: /Script/TFTTrait
+- 43: /Script/TFTView
+- 44: Null
+- 45: Null
+- 46: Null
+- 47: Null
+- 48: Null
+- 49: Null
+- 50: Null
+- 51: GameplayTag <- /Script/GameplayTags
+- 52: PkgImport(pkg=6 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_ShowTornadoIndicatorPlanningOnly)
+- 53: PkgImport(pkg=5 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_UniqueTrait_ApplyGA)
+- 54: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: PkgImport(pkg=5 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_UniqueTrait_ApplyGA)
+- 56: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: PkgImport(pkg=3 -> /Set_19/Champions/Janna/DA_Janna19)
+- 58: PkgImport(pkg=1 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_UniqueTrait_MiniTornadoIndicator)
+- 59: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 63: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: PkgImport(pkg=6 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_ShowTornadoIndicatorPlanningOnly)
+- 68: PkgImport(pkg=1 -> /Set_19/Champions/Janna/UniqueTrait/GE_Janna19_UniqueTrait_MiniTornadoIndicator)
+- 69: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 73: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: Default__TFTTraitData <- /Script/TFTTrait
+- 75: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 76: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 77: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 78: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 79: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 80: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 81: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 82: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)

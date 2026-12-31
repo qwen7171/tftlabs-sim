@@ -1,0 +1,66 @@
+# CD_Zoe19_Attack
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eaffffff00000000`
+- 1: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003eaffffff00000000`
+- 2: CD_Zoe19_Attack (59 bytes)
+  - hex: `010204030400000000050000000001000000040000000000000089880840010000008005010100000000050400000000000000f401000000000000`
+- 3: root (56 bytes)
+  - hex: `010702000000800701050000000c000000800701070000000d000000010000000e000000030000000c0000000d0000000b00000000000000`
+- 4: AttackGroup (44 bytes)
+  - hex: `0004010300030100000000051100000001010000008007010600000008000000010000000800000000000000`
+- 5: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000051200000001020000000f0000001000000002000000090000000a00000000000000`
+- 6: SFX (6 bytes)
+  - hex: `050100000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 13: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ebffffff000000006257f03e020000008005020180070201eb51613e0b00000000000000`
+- 14: TFTChronoModuleAnimation (111 bytes)
+  - hex: `01020202020203041d02030401038988084001000300000000000000000200000000000000000000000200000080070405000000000000003064ad3e800704070000000000000008745a3f0100000080090a0100000052b89e3e0180050201800702010000803f0900000000000000`
+- 15: TFTChronoModuleAnimation (117 bytes)
+  - hex: `010202020202030419020302030401038988084001000301000000000000000300000000000000000000000200000080070406000000000000003064ad3e800704070000000000000008745a3f0100000080090a0200000052b89e3e010000000180050201800702010000803f0a00000000000000`
+- 16: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 17: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: ChronoGroup <- /Script/RGIChronoRuntime
+- 9: ChronoTrack <- /Script/RGIChronoRuntime
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 12: TFTSequenceCondition <- /Script/TFTChrono
+- 13: /Script/Engine
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: Null
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: PkgImport(pkg=1 -> /Set_19/Champions/Zoe/Chronos/Audio/A_sfx_Zoe19_Attack_Cast_Cue)
+- 21: PkgImport(pkg=0 -> /Set_19/Champions/Zoe/Chronos/Audio/A_sfx_Zoe19_Attack_Missile_Cue)
+- 22: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 23: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 24: Default__TFTSequenceCondition <- /Script/TFTChrono

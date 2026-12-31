@@ -1,0 +1,82 @@
+# CD_Ezreal19_Spell2_Tar_Encore
+
+## Exports
+- 0: CD_Ezreal19_Spell2_Tar_Encore (56 bytes)
+  - hex: `0102040302000000000500000000010000000a00000000000000cadbbf3f01000000800501010000008005020a0000000000000000000000`
+- 1: root (87 bytes)
+  - hex: `0107030000008007010300000009000000800701040000000b000000800701050000000800000003000000170000000f00000010000000060000000d000000090000000b0000000a0000000c0000000800000000000000`
+- 2: 1HexAoe (37 bytes)
+  - hex: `00020105000301000000000513000000010100000015000000010000000600000000000000`
+- 3: 2HexAoE (37 bytes)
+  - hex: `00020105000301000000000514000000010100000016000000010000000700000000000000`
+- 4: VO (22 bytes)
+  - hex: `02050100000011000000010000000e00000000000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 14: RGIChronoAudioModule (57 bytes)
+  - hex: `0202070203020602070401030003010000000005e8ffffff0000000000cadbbf3f0300000080050201800702010000803f0a00000000000000`
+- 15: RGIChronoAudioModule (57 bytes)
+  - hex: `0202070203020602070401030003010000000005e9ffffff00000000000681a13f040000008005020180070201577f573f0c00000000000000`
+- 16: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030400000000000000000301000000000518000000010380050201800502010e00000000000000`
+- 17: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000009000000000000000000000000000000`
+- 18: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000070000000000000000000000`
+- 19: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000080000000000000000000000`
+- 20: TFTNiagaraChronoModule (119 bytes)
+  - hex: `08020302060208040103000301000000000000000b00000000000000000000000003000803030003020500000000000000000000000a15a03e00000000000039c0000000000080943df8c1631adca56c39d4df596dd241c43cffffffffff7f56c0010180050201800702010000803f0600000000000000`
+- 21: TFTNiagaraChronoModule (68 bytes)
+  - hex: `080203020f040103000303000000000000000d000000000000000000000000030004050300030206000000000000000180050201800702010000803f0700000000000000`
+- 22: TFTNiagaraChronoModule (68 bytes)
+  - hex: `080203020f040103000302000000000000000c00000000000000000000000003000405030003020600000000000000018005020180070201d4df883e0d00000000000000`
+- 23: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTChronoTagCondition <- /Script/TFTChrono
+- 11: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 12: TFTProbabilityCondition <- /Script/TFTChrono
+- 13: /Script/GameplayTags
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTAudio
+- 17: /Script/TFTChrono
+- 18: Null
+- 19: Null
+- 20: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 21: GameplayTag <- /Script/GameplayTags
+- 22: PkgImport(pkg=0 -> /Set_19/Champions/Ezreal/Chrono/Audio/A_sfx_Ezreal19_Spell_BiteTheBullet_Hit_Cue)
+- 23: PkgImport(pkg=1 -> /Set_19/Champions/Ezreal/Chrono/Audio/A_sfx_Ezreal19_Spell_Detonate_Hit_Cue)
+- 24: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 25: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 26: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 27: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 28: Default__TFTProbabilityCondition <- /Script/TFTChrono

@@ -1,0 +1,92 @@
+# DA_Swiftstriker19_DeathByAThousandCuts
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000080000000900000000000000`
+- 1: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `010501cdffffff00000000`
+- 2: DA_Swiftstriker19_DeathByAThousandCuts (286 bytes)
+  - hex: `010c0510010201050000000000010000000021000000464232453944364634433145364331424232413941444237343343443941343600610000003c52756c65733e41747461636b7320736f204661723a3c2f3e203c5446544174747269627574652061747472696275746549443d225446544175676d656e74417474726962757465732e537461636b22207374796c653d2272756c6573222f3e00020000000000000009000000000000000000000000030800000000000000010000000700000000000000010000008011c80100000002000000feffffff0000000080070180050380030103000000cdffffff0c0000000d0000000b0000000f000000040000000a00000006000000070000000e000000010000000500000000000000`
+  - ascii: `FB2E9D6F4C1E6C1BB2A9ADB743CD9A46`, `<Rules>Attacks so Far:</> <TFTAttribute attributeID="TFTAugmentAttributes.Stack" style="rules"/>`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (260 bytes)
+  - hex: `00030000000000010000000021000000434643363939433334333438314338373438413845413833453435344530433300cb0000004166746572203c54465443757276655461626c6520726f773d225468726573686f6c6431222f3e20616e64203c54465443757276655461626c6520726f773d225468726573686f6c6432222f3e205377696674737472696b65722061747461636b732c206761696e206120436f6d706c65746564204974656d20416e76696c20616e64203c54465443757276655461626c6520726f773d22476f6c64506572436173686f7574222f3e20476f6c642e204761696e2061205a6967677320616e6420612059756e6172612e0000000000`
+  - ascii: `CFC699C343481C8748A8EA83E454E0C3`, `After <TFTCurveTable row="Threshold1"/> and <TFTCurveTable row="Threshold2"/> Swiftstriker attacks, gain a Completed Item Anvil and <TFTCurveTable row="GoldPerCashout"/> Gold. Gain a Ziggs and a Yunara.`
+- 7: TFTGameplayAbilityRef (176 bytes)
+  - hex: `0004010305000000000000000d00000000000000000000000100000002000000f5ffffff22928f9f48e19b46b7fb1d4ec39928170c000000000000000d010100000000ccffffff23ed4574b19fef4b9f6c6e5772d33d3217000000000000000a00000000002f00000000050200000001000000000000000b000000000000000000000000000000000000000a0000000000000000000000010100000022928f9f48e19b46b7fb1d4ec399281700000000`
+  - ascii: `lnWr`
+- 8: TFTGameplayAbilityRef (184 bytes)
+  - hex: `000503000000000000000e00000000000000000000000100000003000000deffffff4e7c173131eb724e9553c27f451ba16f12000000000000000b0000000000deffffff1a7c7a72d7dbee43b391e19b5b7b669614000000000000000b0000000000deffffff6622fc89f9c6e14f8ae18ec0c0b20f3f16000000000000000b00000000002c00000000070005eeffffff11000000000000000005eeffffff13000000000000000005eeffffff150000000000000000000000`
+- 9: TagsComponent (18 bytes)
+  - hex: `000301000000060000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003040000000000000010000000000000000000000000000000`
+- 11: IdentifierComponent (59 bytes)
+  - hex: `00052700000044415f5377696674737472696b657231395f446561746842794154686f7573616e64437574730000030f0000000000000000000000`
+  - ascii: `DA_Swiftstriker19_DeathByAThousandCuts`
+- 12: NameComponent (82 bytes)
+  - hex: `0003000000000001000000002100000039323731304538443438314430363637364245433945393341383337313437340019000000446561746820627920612054686f7573616e6420437574730000000000`
+  - ascii: `92710E8D481D06676BEC9E93A8371474`, `Death by a Thousand Cuts`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=3 -> /Set_19/Traits/Swiftstriker/Augment/DeathByAThousandCuts/GA_Swiftstriker19_DeathByAThousandCuts_Unit)
+- 1: PkgImport(pkg=4 -> /Set_19/Traits/Swiftstriker/Augment/DeathByAThousandCuts/GE_Swiftstriker19_DeathByAThousandCuts_Unit)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTData <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: PkgImport(pkg=2 -> /Set_19/Traits/Swiftstriker/Augment/DeathByAThousandCuts/CT_Swiftstriker19_DeathByAThousandCuts)
+- 18: PkgImport(pkg=4 -> /Set_19/Traits/Swiftstriker/Augment/DeathByAThousandCuts/GE_Swiftstriker19_DeathByAThousandCuts_Unit)
+- 19: PkgImport(pkg=4 -> /Set_19/Traits/Swiftstriker/Augment/DeathByAThousandCuts/GE_Swiftstriker19_DeathByAThousandCuts_Unit)
+- 20: /Script/Engine
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTAugment
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTTarget
+- 27: /Script/TFTTooltip
+- 28: Null
+- 29: Null
+- 30: Null
+- 31: Null
+- 32: Null
+- 33: CurveTableRowHandle <- /Script/Engine
+- 34: GameplayTag <- /Script/GameplayTags
+- 35: PkgImport(pkg=4 -> /Set_19/Traits/Swiftstriker/Augment/DeathByAThousandCuts/GE_Swiftstriker19_DeathByAThousandCuts_Unit)
+- 36: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 38: Default__TFTAugmentData <- /Script/TFTAugment
+- 39: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 44: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: PkgImport(pkg=0 -> /Set_19/Traits/Swiftstriker/Trait/DA_Swiftstriker19)
+- 51: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

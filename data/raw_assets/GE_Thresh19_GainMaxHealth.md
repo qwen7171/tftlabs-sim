@@ -1,0 +1,29 @@
+# GE_Thresh19_GainMaxHealth
+
+## Exports
+- 0: GE_Thresh19_GainMaxHealth_C (104 bytes)
+  - hex: `140100000000fbffffff000000000000000000000000000000000000000000008400feffffff0100000000000000000000000000000000000000040000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__GE_Thresh19_GainMaxHealth_C (265 bytes)
+  - hex: `000205021e030101000000800d0200070a0000004865616c74684d617800010000000300000000000000fafffffffaffffff000b018007018005038003018013600000070000803f80050380030180070180050380030180070180050380030180070200070d00000047656e6572696343616c633100010000000200000000000000fcfffffffcffffff018005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b0100000000000000000000000000000000010000000300000000000000`
+  - ascii: `HealthMax`, `GenericCalc1`
+- 2: TFTRestrictToPhaseGameplayEffectComponent (13 bytes)
+  - hex: `00020103000200000900000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: Object <- /Script/CoreUObject
+- 2: BlueprintGeneratedClass <- /Script/Engine
+- 3: TFTCalculationAttributes <- /Script/TFTAbility
+- 4: TFTGameplayEffect <- /Script/TFTAbility
+- 5: TFTDamageAttributes <- /Script/TFTDamage
+- 6: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 7: /Script/CoreUObject
+- 8: /Script/Engine
+- 9: /Script/GameplayAbilities
+- 10: /Script/TFTAbility
+- 11: /Script/TFTDamage
+- 12: /Script/TFTRound
+- 13: GameplayAttribute <- /Script/GameplayAbilities
+- 14: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 15: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound

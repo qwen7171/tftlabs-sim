@@ -1,0 +1,158 @@
+# DA_Juggernaut19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000c00000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 3: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 4: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 5: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 6: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 7: CalculationDataComponent (26 bytes)
+  - hex: `0103020000000000000006000000000000000000000000000000`
+- 8: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 9: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 10: DescriptionComponent (128 bytes)
+  - hex: `00030000000000010000000021000000463030383143324434373642323241354139373942443833454232343236394400470000004a75676765726e61757473206761696e204475726162696c6974792c20696e6372656173696e67206261736564206f6e207468656972206d697373696e67204865616c74682e0000000000`
+  - ascii: `F0081C2D476B22A5A979BD83EB24269D`, `Juggernauts gain Durability, increasing based on their missing Health.`
+- 11: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010303000000000000000700000000000000000000000100000001000000fdffffff04f1568b1f0e034ab32124f6c48572cd04000000000000000d000000000016000000000301000000000000000500000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 12: IconComponent (26 bytes)
+  - hex: `000300000000000000000a000000000000000000000000000000`
+- 13: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f4a75676765726e6175743139000003080000000000000000000000`
+  - ascii: `DA_Juggernaut19`
+- 14: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 15: NameComponent (68 bytes)
+  - hex: `000300000000000100000000210000003632333734363333343639333241394132453036353239384631414644333041000b0000004a75676765726e6175740000000000`
+  - ascii: `6237463346932A9A2E065298F1AFD30A`, `Juggernaut`
+- 16: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `00031f00000000000000`
+- 17: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `00031f00000000000000`
+- 18: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `00031f00000000000000`
+- 19: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 20: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 21: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 22: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 23: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 24: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 25: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 26: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 27: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 28: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 29: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 30: DA_Juggernaut19 (106 bytes)
+  - hex: `002603020105010000000b000000000000000e000000100000000d0000000b0000002000000024000000230000001a000000080000002600000025000000210000001c0000001d000000220000001e0000000a0000000f0000001b000000010000000900000000000000`
+- 31: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 32: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 33: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 34: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 35: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 36: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 37: TiersComponent (1138 bytes)
+  - hex(head): `0003030000008017e0000109000000000000000900000000000000000000000000000000010000000021000000373646303539303034443037423639323631443732434143363435453938353100bb000000283229203c54465443757276655461626c6520726f773d224d696e46726f6e746d616e4475726162696c6974792220666f726d61743d2270657263656e742220636f6c756d6e3d2231222069636f6e3d2269636f6e2e44757261222f3e20746f203c54465443757276655461626c6520726f773d224d617846726f6e746d616e4475726162696c6974792220666f726d61743d2270657263656e742220636f6c756d6e3d2231222069636f6e3d22`
+  - ascii: `76F059004D07B69261D72CAC645E9851`, `(2) <TFTCurveTable row="MinFrontmanDurability" format="percent" column="1" icon="icon.Dura"/> to <TFTCurveTable row="MaxFrontmanDurability" format="percent" column="1" icon="icon.Dura"/>`, `8C7F1802438ABC1DA38662950473D17C`, `(4) <TFTCurveTable row="MinFrontmanDurability" format="percent" column="2" icon="icon.Dura"/> to <TFTCurveTable row="MaxFrontmanDurability" format="percent" column="2" icon="icon.Dura"/>`, `C0883EFE441B6B7BF887AEB8077EB69E`, `(6) <TFTCurveTable row="MinFrontmanDurability" format="percent" column="3" icon="icon.Dura"/> to <TFTCurveTable row="MaxFrontmanDurability" format="percent" column="3" icon="icon.Dura"/>`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Traits/Juggernaut/Trait/GE_Juggernaut19_AllyDurability)
+- 1: PkgImport(pkg=0 -> /Set_19/Traits/Juggernaut/Trait/GE_Juggernaut19_JuggernautDurability)
+- 2: ChronoDef <- /Script/RGIChronoRuntime
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 14: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 15: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 16: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 17: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 20: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 21: TFTTraitData <- /Script/TFTTrait
+- 22: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 23: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 24: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 25: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 26: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 27: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 28: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 29: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 30: PkgImport(pkg=1 -> /Set_19/Traits/Juggernaut/Trait/GE_Juggernaut19_AllyDurability)
+- 31: PkgImport(pkg=0 -> /Set_19/Traits/Juggernaut/Trait/GE_Juggernaut19_JuggernautDurability)
+- 32: /Script/GameplayTags
+- 33: /Script/RGIChronoRuntime
+- 34: /Script/TFTAbility
+- 35: /Script/TFTDamage
+- 36: /Script/TFTData
+- 37: /Script/TFTMusic
+- 38: /Script/TFTTarget
+- 39: /Script/TFTTooltip
+- 40: /Script/TFTTrait
+- 41: /Script/TFTView
+- 42: Null
+- 43: Null
+- 44: GameplayTag <- /Script/GameplayTags
+- 45: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 46: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 47: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 48: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 50: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 53: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: PkgImport(pkg=1 -> /Set_19/Traits/Juggernaut/Trait/GE_Juggernaut19_AllyDurability)
+- 56: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 58: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 59: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 60: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: Default__TFTTraitData <- /Script/TFTTrait
+- 66: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

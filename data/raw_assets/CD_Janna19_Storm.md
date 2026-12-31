@@ -1,0 +1,57 @@
+# CD_Janna19_Storm
+
+## Exports
+- 0: CD_Janna19_Storm (59 bytes)
+  - hex: `0102040302000000000500000000010000000400000000000000fe430040010000008005010100000000050400000000000000ffffffff00000000`
+- 1: root (46 bytes)
+  - hex: `0205040000000d000000070000000800000009000000040000000600000004000000030000000500000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 6: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803c0cccc3d0100000002000000000000000380070201485f913d80070201485f913d0400000000000000`
+- 7: RGIChronoAudioModule (73 bytes)
+  - hex: `02020202080203020204060401030003010000000005ebffffff0000000001fe43004000030100000000050b00000001020000000180050201800702010000803f0300000000000000`
+- 8: TFTChronoModuleMovement (39 bytes)
+  - hex: `03028102150207040103010c0000000300000080050201800702010000803f0500000000000000`
+- 9: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 10: TFTCooldownCondition (6 bytes)
+  - hex: `040100000000`
+- 11: TFTFaceCameraMovement (6 bytes)
+  - hex: `000100000000`
+- 12: TFTNiagaraChronoModule (108 bytes)
+  - hex: `080203020f04010300030100000000000000050000000000000000000000000302040102010300000000000000000000000000000000f4de180200006940000000000000000000000000008066400000000000000000010180050201800702010000803f0600000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleMovement <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTCooldownCondition <- /Script/TFTChrono
+- 11: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 12: TFTFaceCameraMovement <- /Script/TFTMatch
+- 13: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: /Script/TFTMatch
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: PkgImport(pkg=0 -> /Set_19/Champions/Janna/Chronos/Audio/A_sfx_Janna19_Spell_Storm_Cue)
+- 21: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 22: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 23: Default__TFTCooldownCondition <- /Script/TFTChrono
+- 24: Default__TFTFaceCameraMovement <- /Script/TFTMatch
+- 25: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

@@ -1,0 +1,132 @@
+# DA_Trickshot19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 2: CalculationDataComponent (26 bytes)
+  - hex: `0103020000000000000006000000000000000000000000000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (167 bytes)
+  - hex: `000300000000000100000000210000004444424530313044343330433436353842354338423742413834373135313646006e000000547269636b73686f7473272061747461636b7320616e64204162696c6974696573207269636f636865742e2045616368207269636f63686574206465616c7320612070657263656e74616765206f66207468652070726576696f757320626f756e636527732064616d6167652e0000000000`
+  - ascii: `DDBE010D430C4658B5C8B7BA8471516F`, `Trickshots' attacks and Abilities ricochet. Each ricochet deals a percentage of the previous bounce's damage.`
+- 6: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010303000000000000000700000000000000000000000100000001000000fcffffff04f1568b1f0e034ab32124f6c48572cd04000000000000000d000000000016000000000301000000000000000500000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 7: IconComponent (26 bytes)
+  - hex: `000300000000000000000a000000000000000000000000000000`
+- 8: IdentifierComponent (35 bytes)
+  - hex: `00050f00000044415f547269636b73686f743139000003080000000000000000000000`
+  - ascii: `DA_Trickshot19`
+- 9: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 10: NameComponent (67 bytes)
+  - hex: `000300000000000100000000210000004644414435443345344135353833303833333534453239333033393136323942000a000000547269636b73686f740000000000`
+  - ascii: `FDAD5D3E4A5583083354E2930391629B`, `Trickshot`
+- 11: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 12: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 15: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 16: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 17: DA_Trickshot19 (106 bytes)
+  - hex: `002603020105010000000b00000000000000090000000b00000008000000060000001300000017000000160000000d000000030000001900000018000000140000000f000000100000001500000011000000050000000a0000000e000000010000000400000000000000`
+- 18: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 19: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 20: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 21: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 22: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 23: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 24: TiersComponent (809 bytes)
+  - hex: `0003030000008017e000010900000000000000090000000000000000000000000000000001000000002100000044464331314142303437453046453833304337413135393845454136383831410095000000283229203c54465443757276655461626c6520726f773d224e756d526963686f63686574732220636f6c756d6e3d2231222f3e20726963686f636865743b203c54465443757276655461626c6520726f773d22526963686f6368657444616d6167652220666f726d61743d2270657263656e742220636f6c756d6e3d2231222f3e206f662070726576696f75732064616d6167650000000000ff00000000000000000000000002000000e8030000010000008011c802000000020000000c000000fdffffff00000000800701800503800301030000008017e000020900000000000000090000000000000000000000000000000001000000002100000032423544304443343434343733454535324344384533383844364339303341410095000000283329203c54465443757276655461626c6520726f773d224e756d526963686f63686574732220636f6c756d6e3d2232222f3e20726963686f636865743b203c54465443757276655461626c6520726f773d22526963686f6368657444616d6167652220666f726d61743d2270657263656e742220636f6c756d6e3d2232222f3e206f662070726576696f75732064616d6167650000000000ff000000000000000000000000030000002c010000000000008017e000040900000000000000090000000000000000000000000000000001000000002100000044363637373739373446414642444341364541354337414533303542373739370096000000283429203c54465443757276655461626c6520726f773d224e756d526963686f63686574732220636f6c756d6e3d2233222f3e20726963686f63686574733b203c54465443757276655461626c6520726f773d22526963686f6368657444616d6167652220666f726d61743d2270657263656e742220636f6c756d6e3d2233222f3e206f662070726576696f75732064616d6167650000000000ff000000000000000000000000040000002c0100000000000000000000`
+  - ascii: `DFC11AB047E0FE830C7A1598EEA6881A`, `(2) <TFTCurveTable row="NumRichochets" column="1"/> richochet; <TFTCurveTable row="RichochetDamage" format="percent" column="1"/> of previous damage`, `2B5D0DC444473EE52CD8E388D6C903AA`, `(3) <TFTCurveTable row="NumRichochets" column="2"/> richochet; <TFTCurveTable row="RichochetDamage" format="percent" column="2"/> of previous damage`, `D66777974FAFBDCA6EA5C7AE305B7797`, `(4) <TFTCurveTable row="NumRichochets" column="3"/> richochets; <TFTCurveTable row="RichochetDamage" format="percent" column="3"/> of previous damage`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Set_19/Traits/Trickshot/Trait/GA_Trickshot19_BounceComputer)
+- 1: PkgImport(pkg=1 -> /Set_19/Traits/Trickshot/Trait/GA_Trickshot19_BounceComputer_Autoattacks)
+- 2: PkgImport(pkg=0 -> /Set_19/Traits/Trickshot/Trait/GE_Trickshot19_ApplyTrickshotTag)
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 15: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 16: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 19: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 20: TFTTraitData <- /Script/TFTTrait
+- 21: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 22: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 23: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 24: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 25: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 26: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 27: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 28: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 29: PkgImport(pkg=0 -> /Set_19/Traits/Trickshot/Trait/GE_Trickshot19_ApplyTrickshotTag)
+- 30: PkgImport(pkg=0 -> /Set_19/Traits/Trickshot/Trait/GE_Trickshot19_ApplyTrickshotTag)
+- 31: PkgImport(pkg=0 -> /Set_19/Traits/Trickshot/Trait/GE_Trickshot19_ApplyTrickshotTag)
+- 32: /Script/GameplayTags
+- 33: /Script/RGIChronoRuntime
+- 34: /Script/TFTAbility
+- 35: /Script/TFTDamage
+- 36: /Script/TFTData
+- 37: /Script/TFTMusic
+- 38: /Script/TFTTarget
+- 39: /Script/TFTTooltip
+- 40: /Script/TFTTrait
+- 41: /Script/TFTView
+- 42: Null
+- 43: Null
+- 44: Null
+- 45: GameplayTag <- /Script/GameplayTags
+- 46: PkgImport(pkg=0 -> /Set_19/Traits/Trickshot/Trait/GE_Trickshot19_ApplyTrickshotTag)
+- 47: PkgImport(pkg=0 -> /Set_19/Traits/Trickshot/Trait/GE_Trickshot19_ApplyTrickshotTag)
+- 48: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 50: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 55: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 58: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 59: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 60: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: Default__TFTTraitData <- /Script/TFTTrait
+- 66: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

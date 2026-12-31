@@ -1,0 +1,96 @@
+# DA_SweetTreats
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: DA_SweetTreats (378 bytes)
+  - hex: `010a04020110010201050000000000010000000021000000443931433935334134434332464631463746323343453833433942323541343200a00000003c52756c65733e4865616c7468204761696e65643a3c2f3e203c544654417474726962757465207374796c653d2272756c6573222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6331222f3e0d0a0d0a3c52756c65733e4d61676963204e27204d617968656d2054616374696369616e27732043726f776e2c20323032343c2f3e0000000000000000000c0000000000000000000000000309000000000000000200000007000000000000000800000000000000010000008011c802000000020000000d000000ffffffff0000000080070180050380030103000000010000000005010100000006000000000000000b0000000c0000000a0000000f000000040000000900000006000000070000000e000000010000000500000000000000`
+  - ascii: `D91C953A4CC2FF1F7F23CE83C9B25A42`, `<Rules>Health Gained:</> <TFTAttribute style="rules" attributeID="TFTCalculationAttributes.GenericCalc1"/>`, `<Rules>Magic N' Mayhem Tactician's Crown, 2024</>`
+- 3: CalcComponent (186 bytes)
+  - hex: `000301000000000900070d00000047656e6572696343616c633100010000001100000000000000fbfffffffbffffff03000b028007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000000bfeffffff00070000803f0005ebffffff0b0000000000000080030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `GenericCalc1`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (176 bytes)
+  - hex: `00030000000000010000000021000000393243423636424334323231353741393936343832423946353331343243323900770000004761696e20616e20417274696661637420616e76696c2e20596f7572207465616d206761696e73203c54465443757276655461626c6520726f773d22426f6e75734865616c7468222f3e204865616c746820666f722065616368206974656d206571756970706564206f6e206368616d70696f6e732e0000000000`
+  - ascii: `92CB66BC422157A996482B9F53142C29`, `Gain an Artifact anvil. Your team gains <TFTCurveTable row="BonusHealth"/> Health for each item equipped on champions.`
+- 7: TFTGameplayAbilityRef (298 bytes)
+  - hex: `0004010304000000000000001000000000000000000000000100000005000000f4ffffff6b59d0aeda9d2d46bccf5eda722be37e0f000000000000000d010100000000efffffffeb518e1659cd25418cb19899d599229713000000000000000d0000000000daffffff436325fd3c0f4147991f0dd9365f8ac214000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41500000000000000010000000000c8ffffff3624ad98a7ac8d449573279b84e34cef17000000000000000a000000000033000000800b080100000002000000000000000d000000000000000000000003000000000000000e000000000000000000000080050301020000006b59d0aeda9d2d46bccf5eda722be37eeb518e1659cd25418cb19899d599229700000000`
+- 8: TagsComponent (34 bytes)
+  - hex: `0003030000000a000000000000000600000000000000050000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003010000000000000016000000000000000000000000000000`
+- 10: IdentifierComponent (35 bytes)
+  - hex: `00050f00000044415f5377656574547265617473000003120000000000000000000000`
+  - ascii: `DA_SweetTreats`
+- 11: NameComponent (70 bytes)
+  - hex: `000300000000000100000000210000003532313145324337343441354345324332444233453042313143453139423044000d0000005377656574205472656174730000000000`
+  - ascii: `5211E2C744A5CE2C2DB3E0B11CE19B0D`, `Sweet Treats`
+- 12: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Augment/SweetTreats/GE_SweetTreats_BonusHealth)
+- 1: PkgImport(pkg=2 -> /Set_Shared/MMC/MMC_NumItemsEquippedOnBoard)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTCalculationAttributes <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTAugmentData <- /Script/TFTAugment
+- 9: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 10: TFTCommentDataComponent <- /Script/TFTData
+- 11: TFTData <- /Script/TFTData
+- 12: TFTDescriptionDataComponent <- /Script/TFTData
+- 13: TFTIconDataComponent <- /Script/TFTData
+- 14: TFTIdentifierDataComponent <- /Script/TFTData
+- 15: TFTNameDataComponent <- /Script/TFTData
+- 16: TFTLootData <- /Script/TFTLoot
+- 17: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 18: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: PkgImport(pkg=3 -> /Item_Shared/Augment/SweetTreats/CT_SweetTreats)
+- 21: PkgImport(pkg=0 -> /Item_Shared/Augment/SweetTreats/GE_SweetTreats_BonusHealth)
+- 22: PkgImport(pkg=2 -> /Set_Shared/MMC/MMC_NumItemsEquippedOnBoard)
+- 23: Null
+- 24: Null
+- 25: /Script/Engine
+- 26: /Script/GameplayAbilities
+- 27: /Script/GameplayTags
+- 28: /Script/TFTAbility
+- 29: /Script/TFTAugment
+- 30: /Script/TFTDamage
+- 31: /Script/TFTData
+- 32: /Script/TFTLoot
+- 33: /Script/TFTTarget
+- 34: /Script/TFTTooltip
+- 35: Null
+- 36: Null
+- 37: CurveTableRowHandle <- /Script/Engine
+- 38: GameplayAttribute <- /Script/GameplayAbilities
+- 39: GameplayTag <- /Script/GameplayTags
+- 40: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 42: Default__TFTAugmentData <- /Script/TFTAugment
+- 43: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 48: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 52: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 53: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 54: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 55: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

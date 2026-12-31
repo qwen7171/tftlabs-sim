@@ -1,0 +1,64 @@
+# CD_Lulu19_WildGrowth
+
+## Exports
+- 0: CD_Lulu19_WildGrowth (56 bytes)
+  - hex: `01020403020000000005000000000100000006000000000000000000803f0100000080050101000000800502060000000000000000000000`
+- 1: root (65 bytes)
+  - hex: `010701000000800701030000000800000004000000110000000c0000000e0000000d00000005000000080000000500000006000000040000000700000000000000`
+- 2: EncoreCast (45 bytes)
+  - hex: `0002010500030100000000050f0000000102000000100000000b000000020000000a0000000900000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 10: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d010000000700000000000000038007020155ce073f8007020155ce073f0900000000000000`
+- 11: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d020000000a00000000000000038007020182ea9b3e8007020182ea9b3e0600000000000000`
+- 12: RGIChronoAudioModule (62 bytes)
+  - hex: `0202010607020602070401030003010000000005ebffffff0000000001010000403f0000803f0400000080050201800702010000803f0700000000000000`
+- 13: TFTChronoModuleAnimation (62 bytes)
+  - hex: `010285061c0207040103020000803f00030000000000000000030000000000000000000000010300000080050201800702010000803f0400000000000000`
+- 14: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000050000000000000000000000`
+- 15: TFTNiagaraChronoModule (70 bytes)
+  - hex: `080203020f040103000302000000000000000900000000000000000000000003010204050400000000000000010180070201a6aa073f800702013f44213f0a00000000000000`
+  - ascii: `?D!?`
+- 16: TFTNiagaraChronoModule (66 bytes)
+  - hex: `0802030207020704010300030100000000000000080000000000000000000000000306050101010000008007020182ea9b3e80070201b51dcf3e0500000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoTagCondition <- /Script/TFTChrono
+- 11: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: /Script/GameplayTags
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: Null
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: GameplayTag <- /Script/GameplayTags
+- 20: PkgImport(pkg=0 -> /Set_19/Champions/Lulu/Chronos/Audio/A_sfx_Lulu19_WildGrowth_Cast_Cue)
+- 21: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 22: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 23: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

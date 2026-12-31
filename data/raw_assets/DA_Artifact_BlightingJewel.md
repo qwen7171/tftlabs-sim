@@ -1,0 +1,107 @@
+# DA_Artifact_BlightingJewel
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (735 bytes)
+  - hex: `00030000000000010000000021000000423742304241414534393038373043424533333943354142363337393534343800adfeffff4400650061006c0069006e00670020006d0061006700690063002000640061006d0061006700650020007200650064007500630065007300200074006800650020007400610072006700650074001920730020004d006100670069006300200052006500730069007300740020006200790020003c00540046005400430075007200760065005400610062006c006500200072006f0077003d0022004d0061006700690063005200650073006900730074005300680072006500640022002f003e002e0020004900660020007400680065006900720020004d0061006700690063002000520065007300690073007400200069007300200030002c0020006700720061006e0074002000740068006500200068006f006c0064006500720020003c00540046005400430075007200760065005400610062006c006500200072006f0077003d0022004d0061006e0061004700610069006e0022002f003e0020004d0061006e006100200069006e00730074006500610064002e0020000d000a000d000a003c00720075006c00650073003e00440061006d0061006700650020006f007600650072002000740069006d006500200065006600660065006300740073002000630061006e0020006f006e006c0079002000740072006900670067006500720020006f006e0020006500610063006800200065006e0065006d00790020006f006e00630065002000650076006500720079003c002f003e0020003c00540046005400430075007200760065005400610062006c006500200072006f0077003d00220044004f00540043006f006f006c0064006f0077006e00220020007300740079006c0065003d002200720075006c006500730022002f003e0020003c00720075006c00650073003e007300650063006f006e00640073002e003c002f003e00000000000000`
+  - ascii: `B7B0BAAE490870CBE339C5AB63795448`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (110 bytes)
+  - hex: `0004010301000000000000000600000000000000000000000100000001000000daffffff1603120edadd9a47a8621777e202c4d304000000000000000b00000000001000000000030005eaffffff0900000000000000010000001603120edadd9a47a8621777e202c4d300000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000302000000000000000a000000000000000000000000000000`
+- 9: IdentifierComponent (47 bytes)
+  - hex: `00051b00000044415f41727469666163745f426c69676874696e674a6577656c000003070000000000000000000000`
+  - ascii: `DA_Artifact_BlightingJewel`
+- 10: DA_Artifact_BlightingJewel (129 bytes)
+  - hex: `02020402021a0102010501000000080000000000000000070d0000004162696c697479506f77657200010000000300000000000000fafffffffaffffff06000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+  - ascii: `AbilityPower`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (219 bytes)
+  - hex: `00030000000000010000000021000000323543333342423234423244393838343741363439414142384442354444313100a20000003c54465443757276655461626c6520726f773d224162696c697479506f7765724d756c7469706c696572222069636f6e3d2269636f6e2e41502220666f726d61743d2270657263656e742220747970653d2273746174222f3e20203c54465443757276655461626c6520726f773d224d616e61526567656e42617365222069636f6e3d2269636f6e2e4d616e61526567656e2220747970653d2273746174222f3e0000000000`
+  - ascii: `25C33BB24B2D98847A649AAB8DB5DD11`, `<TFTCurveTable row="AbilityPowerMultiplier" icon="icon.AP" format="percent" type="stat"/>  <TFTCurveTable row="ManaRegenBase" icon="icon.ManaRegen" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (73 bytes)
+  - hex: `0003000000000001000000002100000038324443413835383443443243363937443639323345423844424539383143410010000000426c69676874696e67204a6577656c0000000000`
+  - ascii: `82DCA8584CD2C697D6923EB8DBE981CA`, `Blighting Jewel`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_BlightingJewel/GE_BlightingJewelStats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageAttributes <- /Script/TFTDamage
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_BlightingJewel/AppliedOverrideAssets/CT_BlightingJewel)
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_BlightingJewel/GE_BlightingJewelStats)
+- 23: Null
+- 24: Null
+- 25: /Script/Engine
+- 26: /Script/GameplayAbilities
+- 27: /Script/GameplayTags
+- 28: /Script/TFTAbility
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTDrag
+- 32: /Script/TFTItem
+- 33: /Script/TFTShop
+- 34: /Script/TFTTarget
+- 35: /Script/TFTTooltip
+- 36: /Script/TFTView
+- 37: CurveTableRowHandle <- /Script/Engine
+- 38: GameplayAttribute <- /Script/GameplayAbilities
+- 39: GameplayTag <- /Script/GameplayTags
+- 40: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 42: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 48: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTItemData <- /Script/TFTItem
+- 51: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

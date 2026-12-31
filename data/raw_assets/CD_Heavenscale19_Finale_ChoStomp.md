@@ -1,0 +1,61 @@
+# CD_Heavenscale19_Finale_ChoStomp
+
+## Exports
+- 0: CD_Heavenscale19_Finale_ChoStomp (56 bytes)
+  - hex: `0102040302000000000500000000010000000200000000000000e429e13f0100000080050101000000800502020000000000000000000000`
+- 1: root (66 bytes)
+  - hex: `0205070000000e0000000d0000000f0000000b0000000a000000090000000c0000000600000005000000060000000800000004000000070000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 8: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d0400000005000000000000000380070201b0177f3e80070201b0177f3e0700000000000000`
+- 9: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d030000000400000000000000038007020143214c3f8007020143214c3f0400000000000000`
+  - ascii: `C!L?`, `C!L?`
+- 10: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d02000000030000000000000003800702010b937a3f800702010b937a3f0800000000000000`
+- 11: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005edffffff00000000e429e13f0500000080050201800702010000803f0300000000000000`
+- 12: TFTChronoModuleAnimation (79 bytes)
+  - hex: `000405022604010204039d33583fa4c7e33f00020303000000000000000001000000000000000000000001038103018007020169cacb3e8007020143214c3f05000000010000000000000000000000`
+  - ascii: `C!L?`
+- 13: TFTChronoModuleAnimation (68 bytes)
+  - hex: `000405022604010205037588e33e9d33583f00030000000000000000010000000000000000000000800502018007020169cacb3e05000000010000000100000000000000`
+- 14: TFTChronoModuleCameraShake (40 bytes)
+  - hex: `00020f020704010310000000010000008007020130d8623e8007020169cacb3e0600000000000000`
+- 15: ShakePattern (6 bytes)
+  - hex: `110100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTWiggleCameraShakePattern <- /Script/TFTCamera
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoModuleCameraShake <- /Script/TFTChrono
+- 11: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTCamera
+- 15: /Script/TFTChrono
+- 16: Null
+- 17: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 18: PkgImport(pkg=0 -> /Set_19/Traits/Heavenscale/Trait/Chronos/Finale/Audio/A_sfx_Gufeng19_Finale_ChoGath_Stomp_Cue)
+- 19: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 20: Default__TFTChronoModuleCameraShake <- /Script/TFTChrono
+- 21: ShakePattern <- Default__TFTChronoModuleCameraShake <- /Script/TFTChrono

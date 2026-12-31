@@ -1,0 +1,65 @@
+# CD_MissFortune19_Attack
+
+## Exports
+- 0: CD_MissFortune19_Attack (59 bytes)
+  - hex: `0102040302000000000500000000010000000400000000000000abaa2a40010000008005010100000000050400000000000000f401000000000000`
+- 1: root (41 bytes)
+  - hex: `010701000000800701030000000f0000000100000010000000020000000f0000000e00000000000000`
+- 2: AttackGroup (44 bytes)
+  - hex: `0004010300030100000000051300000001010000008007010400000008000000010000000800000000000000`
+- 3: RegularGroup (31 bytes)
+  - hex: `01020103010000008007010500000009000000010000000900000000000000`
+- 4: SequentialAttack (59 bytes)
+  - hex: `000401030003010000000005140000000102000000800701060000000a000000800701070000000b000000020000000a0000000b00000000000000`
+- 5: Variant 1 (22 bytes)
+  - hex: `02050100000011000000010000000c00000000000000`
+- 6: Variant 2 (22 bytes)
+  - hex: `02050100000012000000010000000d00000000000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 15: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005efffffff00000000a4b9753f0100000080050201800702013b4bb83e0e00000000000000`
+- 16: TFTChronoModuleAnimation (96 bytes)
+  - hex: `01020202020203021e0203040103abaa2a400100030000000000000000020000000000000000000000020000008007040500000000000000dd60883e80070407000000000000008b88883f0180050201800702010000803f0c00000000000000`
+- 17: TFTChronoModuleAnimation (96 bytes)
+  - hex: `01020202020203021e0203040103abaa2a400100030100000000000000030000000000000000000000020000008007040600000000000000dd60883e80070407000000000000008b88883f0180050201800702010000803f0d00000000000000`
+- 18: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 19: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 10: TFTSequenceCondition <- /Script/TFTChrono
+- 11: /Script/RGIChronoAudioRuntime
+- 12: /Script/RGIChronoRuntime
+- 13: /Script/TFTChrono
+- 14: Null
+- 15: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 16: PkgImport(pkg=0 -> /Set_19/Champions/MissFortune/Chronos/Audio/A_sfx_MissFortune19_Attack_Cast_Cue)
+- 17: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 18: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 19: Default__TFTSequenceCondition <- /Script/TFTChrono

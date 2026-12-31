@@ -1,0 +1,103 @@
+# DA_RabadonsDeathcap_Radiant
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: DA_RabadonsDeathcap_Radiant:TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: CalcComponent (210 bytes)
+  - hex: `0005010000008009020007110000004d6167696344616d61676543616c633100010000000800000000000000fcfffffffcffffff800b0100070000803f0005ebffffff03000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301010000000000000004000000000000000000000000000000`
+  - ascii: `MagicDamageCalc1`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (233 bytes)
+  - hex: `00030000000000010000000021000000424231354234343234413636363233414241463144413843343842424138343800b00000004761696e203c54465443757276655461626c6520726f773d2241504d756c7469706c6965722220666f726d61743d2270657263656e744d696e75734f6e6522207374796c653d22636f6c6f7252616469616e74222f3e206164646974696f6e616c204162696c69747920506f7765722066726f6d20616c6c20736f75726365732e7b4974656d546167732e52616261646f6e7344656174686361702e446561646c69657243617073537461636b737d0000000000`
+  - ascii: `BB15B4424A66623ABAF1DA8C48BBA848`, `Gain <TFTCurveTable row="APMultiplier" format="percentMinusOne" style="colorRadiant"/> additional Ability Power from all sources.{ItemTags.RabadonsDeathcap.DeadlierCapsStacks}`
+- 7: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000009000000000000000000000000000000`
+- 9: IdentifierComponent (48 bytes)
+  - hex: `00051c00000044415f52616261646f6e7344656174686361705f52616469616e74000003050000000000000000000000`
+  - ascii: `DA_RabadonsDeathcap_Radiant`
+- 10: DA_RabadonsDeathcap_Radiant (96 bytes)
+  - hex: `0202071a01020105020000000700000000000000060000000000000007000000100000000a0000000f000000090000001100000008000000130000000e00000004000000060000000c0000000d00000012000000010000000500000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (164 bytes)
+  - hex: `000300000000000100000000210000004337333437423944343244383436323136443244333339333831453245324242006b0000003c54465443757276655461626c6520726f773d224162696c697479506f776572222069636f6e3d2269636f6e2e41502220666f726d61743d2270657263656e742220747970653d2273746174222066616c6c6261636b526f773d224162696c697479506f776572222f3e0000000000`
+  - ascii: `C7347B9D42D846216D2D339381E2E2BB`, `<TFTCurveTable row="AbilityPower" icon="icon.AP" format="percent" type="stat" fallbackRow="AbilityPower"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (84 bytes)
+  - hex: `000300000000000100000000210000003343394639393339343333364337323245354538413441413143413342464137001b00000052616469616e742052616261646f6e27732044656174686361700000000000`
+  - ascii: `3C9F99394336C722E5E8A4AA1CA3BFA7`, `Radiant Rabadon's Deathcap`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/RabadonsDeathcap/Radiant/AppliedOverrideAssets/GE_RabadonsDeathcap_Radiant_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTCalculationAttributes <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=1 -> /Item_Shared/Item/RabadonsDeathcap/Radiant/CT_RabadonsDeathcap_Radiant)
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/RabadonsDeathcap/Radiant/AppliedOverrideAssets/GE_RabadonsDeathcap_Radiant_Stats)
+- 22: Null
+- 23: Null
+- 24: /Script/GameplayAbilities
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTDrag
+- 30: /Script/TFTItem
+- 31: /Script/TFTShop
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: /Script/TFTView
+- 35: GameplayAttribute <- /Script/GameplayAbilities
+- 36: GameplayTag <- /Script/GameplayTags
+- 37: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 39: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: Default__TFTItemData <- /Script/TFTItem
+- 47: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

@@ -1,0 +1,83 @@
+# DA_Recombobulator
+
+## Exports
+- 0: AbilityComponent (22 bytes)
+  - hex: `04030300000007000000080000000900000000000000`
+- 1: DA_Recombobulator (119 bytes)
+  - hex: `0206050201100102010500000000000000000c00000000000000000000000003090000000000000001000000080000000000000001000000000501010000000a000000000000000c0000000d0000000b0000000f000000030000000a00000005000000060000000e000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (261 bytes)
+  - hex: `00030000000000010000000021000000323146353645383034314638344346463236453930464134423033464637453500cc0000004368616d70696f6e73206f6e20796f757220626f617264207065726d616e656e746c79207472616e73666f726d20696e746f2072616e646f6d206368616d70696f6e73203120636f737420746965722068696768657220286d61782035292e204761696e203c54465443757276655461626c6520726f773d224e756d52656d6f76657273222f3e204d61676e657469632052656d6f7665727320616e64203c54465443757276655461626c6520726f773d224e756d526f6c6c73222f3e2066726565207265726f6c6c732e0000000000`
+  - ascii: `21F56E8041F84CFF26E90FA4B03FF7E5`, `Champions on your board permanently transform into random champions 1 cost tier higher (max 5). Gain <TFTCurveTable row="NumRemovers"/> Magnetic Removers and <TFTCurveTable row="NumRolls"/> free rerolls.`
+- 6: TFTGameplayAbilityRef (341 bytes)
+  - hex: `0004010305000000000000001000000000000000000000000100000005000000f7ffffff6b59d0aeda9d2d46bccf5eda722be37e0f000000000000000d010100000000f2ffffffeb518e1659cd25418cb19899d599229714000000000000000d0000000000e4ffffff436325fd3c0f4147991f0dd9365f8ac218000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41900000000000000010000000000d4ffffff3624ad98a7ac8d449573279b84e34cef1b000000000000000a00000000003e000000000b0100000003000000000000000d000000000000000000000004000000000000000e00000000000000000000000005f0ffffff16000000000000000101040000006b59d0aeda9d2d46bccf5eda722be37e436325fd3c0f4147991f0dd9365f8ac2061a20d81192754881d2536a4cf534a4eb518e1659cd25418cb19899d599229700000000`
+  - ascii: `~Cc%`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000012000000000000000000000000000000`
+- 8: TFTGameplayAbilityRef (119 bytes)
+  - hex: `0004010306000000000000001100000000000000000000000100000001000000e3ffffffaaa8edbda917c648a0f8df1d284dc44c15000000000000000b000000000019000000000300070000803f0005f0ffffff170000000000000080030101000000aaa8edbda917c648a0f8df1d284dc44c00000000`
+- 9: TagsComponent (26 bytes)
+  - hex: `0003020000000b00000000000000070000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `000302000000000000001a000000000000000000000000000000`
+- 11: IdentifierComponent (38 bytes)
+  - hex: `00051200000044415f5265636f6d626f62756c61746f72000003130000000000000000000000`
+  - ascii: `DA_Recombobulator`
+- 12: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000003842364131373845343134373132384635423544463639353735353033434644000f0000005265636f6d626f62756c61746f720000000000`
+  - ascii: `8B6A178E4147128F5B5DF69575503CFD`, `Recombobulator`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTLootData <- /Script/TFTLoot
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: PkgImport(pkg=0 -> /Item_Shared/Augment/Recombobulator/CT_Recombobulator)
+- 16: Null
+- 17: /Script/Engine
+- 18: /Script/GameplayAbilities
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTAugment
+- 22: /Script/TFTDamage
+- 23: /Script/TFTData
+- 24: /Script/TFTLoot
+- 25: /Script/TFTTooltip
+- 26: Null
+- 27: CurveTableRowHandle <- /Script/Engine
+- 28: ScalableFloat <- /Script/GameplayAbilities
+- 29: GameplayTag <- /Script/GameplayTags
+- 30: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: Default__TFTAugmentData <- /Script/TFTAugment
+- 32: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 37: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

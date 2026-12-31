@@ -1,0 +1,79 @@
+# CD_Minion_ElderDragon19_Spell
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e4ffffff00000000`
+- 1: CD_Minion_ElderDragon19_Spell (56 bytes)
+  - hex: `0102040303000000000500000000010000000500000000000000708de93f0100000080050101000000800502050000000000000000000000`
+- 2: root (74 bytes)
+  - hex: `0205080000000f0000000e0000000b0000000c0000000d000000100000001400000013000000070000000900000008000000070000000a00000004000000050000000600000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f0ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 10: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b08030ad7233c020000000b000000000000000380070201af8c753f80070201af8c753f0700000000000000`
+- 11: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d0200000006000000000000000380070201528cce3e80070201528cce3e0700000000000000`
+- 12: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e5ffffff00000000708de93f0300000080050201800702010000803f0a00000000000000`
+- 13: TFTChronoModuleAnimation (88 bytes)
+  - hex: `010285040302190207040103029a99b93f00020503000000000000000004000000000000000000000001030103cdcccc3d0100000080090a010000004b02e43e010000008005020180070201e9fc7f3f0800000000000000`
+- 14: TFTChronoModuleFacing (30 bytes)
+  - hex: `0102130401031100000080050201800702010000803f0900000000000000`
+- 15: TFTChronoModuleProjectile (140 bytes)
+  - hex: `020203020d02070401030103070000000000000001020e02010205050600000000000000020300000000000010400000000000001040000000000000144003000000000000000a0000000000000000000000010300000000000049400000000000c072400000000000407f40120000000400000080070201528cce3e800702010000803f0400000000000000`
+- 16: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 17: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000fa4400000000`
+- 18: TFTNiagaraChronoModule (101 bytes)
+  - hex: `08020302070207040103000301000000000000000800000000000000000000000003010201020303070000000000000000000000000000000000000000003ec000000000008056c0010600000080070201528cce3e80070201e9fc7f3f0600000000000000`
+- 19: TFTNiagaraChronoModule (123 bytes)
+  - hex: `0802030207020704010300030200000000000000090000000000000000000000000301060303070000000000000046669ffe2adf2a40d0b1740659e31440ef509a58c7cd26c080893f8a3a930cc03bd4efc2d69a45c0a9531edd08b053c0010500000080070201528cce3e80070201e9fc7f3f0500000000000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: AnimNotify_PlaySound <- /Script/Engine
+- 5: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: ChronoGroup <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: EventChronoModule <- /Script/RGIChronoRuntime
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoModuleFacing <- /Script/TFTChrono
+- 12: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 13: TFTFaceTargetMovement <- /Script/TFTMovement
+- 14: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 15: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 16: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 17: /Script/Engine
+- 18: /Script/RGIChronoAudioRuntime
+- 19: /Script/RGIChronoRuntime
+- 20: /Script/TFTChrono
+- 21: /Script/TFTMovement
+- 22: /Script/TFTProjectile
+- 23: Null
+- 24: Null
+- 25: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 26: PkgImport(pkg=1 -> /Set_19/Minions/Minion_ElderDragon19/Audio/A_sfx_Minion_ElderDragon19_Spell_Breath_Cast_Cue)
+- 27: PkgImport(pkg=0 -> /Set_19/Minions/Minion_ElderDragon19/Audio/A_sfx_Minion_ElderDragon19_Spell_Breath_Missile_Cue)
+- 28: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 29: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 30: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 31: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 32: Default__TFTFixedSpeedMovement <- /Script/TFTMovement
+- 33: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

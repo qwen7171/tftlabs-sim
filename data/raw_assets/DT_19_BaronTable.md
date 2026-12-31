@@ -1,0 +1,58 @@
+# DT_19_BaronTable
+
+## Exports
+- 0: DF_BaronNashor19_EnsembleFilter_C (10 bytes)
+  - hex: `0003f0ffffff00000000`
+- 1: DF_BaronNashor19_EnsembleFilter_C (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 2: DF_BaronNashor19_EnsembleFilter_C (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 3: DF_BaronNashor19_EnsembleFilter_C (10 bytes)
+  - hex: `0003eeffffff00000000`
+- 4: DF_BaronNashor19_EnsembleFilter_C (10 bytes)
+  - hex: `0003efffffff00000000`
+- 5: DT_19_BaronTable (420 bytes)
+  - hex: `03030a000000800d02070000000000000011000000000000000000000001000000010000000c0000000100000001000000800d0200000000000000000f000000000000000000000001000000010000000e0000000100000003000000800d02010000000000000010000000000000000000000001000000010000000d0000000100000002000000800d02090000000000000013000000000000000000000001000000010000000f0000000100000004000000800d0208000000000000001200000000000000000000000100000001000000100000000100000005000000800d0204000000000000000c000000000000000000000001000000010000000700000000000000800d0202000000000000000a000000000000000000000001000000010000000800000000000000800d0203000000000000000b000000000000000000000001000000010000000a00000000000000800d0206000000000000000e000000000000000000000001000000010000000900000000000000800d0205000000000000000d000000000000000000000001000000010000000b0000000000000000000000`
+- 6: TFTDefaultWeightCalculation (6 bytes)
+  - hex: `020100000000`
+- 7: TFTDefaultWeightCalculation (6 bytes)
+  - hex: `020100000000`
+- 8: TFTDefaultWeightCalculation (6 bytes)
+  - hex: `020100000000`
+- 9: TFTDefaultWeightCalculation (6 bytes)
+  - hex: `020100000000`
+- 10: TFTDefaultWeightCalculation (6 bytes)
+  - hex: `020100000000`
+- 11: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `00030000000000003e4000000000`
+- 12: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000324000000000`
+- 13: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000394000000000`
+- 14: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000244000000000`
+- 15: TFTShopPoolTableWeightCalculation (14 bytes)
+  - hex: `0003000000000000224000000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Champions/BaronNashor/DF_BaronNashor19_EnsembleFilter)
+- 1: TFTDataTable <- /Script/TFTData
+- 2: TFTDefaultWeightCalculation <- /Script/TFTData
+- 3: TFTShopPoolTableWeightCalculation <- /Script/TFTShop
+- 4: PkgImport(pkg=0 -> /Set_19/Champions/BaronNashor/DF_BaronNashor19_EnsembleFilter)
+- 5: /Script/TFTData
+- 6: /Script/TFTShop
+- 7: Null
+- 8: Null
+- 9: Null
+- 10: Null
+- 11: Null
+- 12: Null
+- 13: PkgImport(pkg=3 -> /Set_19/Champions/BaronNashor/Accordian/DA_BaronNashor19_Accordian)
+- 14: PkgImport(pkg=4 -> /Set_19/Champions/BaronNashor/Banjo/DA_BaronNashor19_Banjo)
+- 15: PkgImport(pkg=1 -> /Set_19/Champions/BaronNashor/Drum/DA_BaronNashor19_Drum)
+- 16: PkgImport(pkg=5 -> /Set_19/Champions/BaronNashor/RiftHerald/DA_BaronNashor19_RiftHerald)
+- 17: PkgImport(pkg=2 -> /Set_19/Champions/BaronNashor/Trumpet/DA_BaronNashor19_Trumpet)
+- 18: Default__TFTDataTable <- /Script/TFTData
+- 19: Default__TFTDefaultWeightCalculation <- /Script/TFTData
+- 20: Default__TFTShopPoolTableWeightCalculation <- /Script/TFTShop

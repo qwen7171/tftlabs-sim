@@ -1,0 +1,86 @@
+# DA_Component_FryingPan
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (97 bytes)
+  - hex: `00030000000000010000000021000000353744424544443334334637324633423239384646313939304332334244324400280000003c72756c65733e2e2e2e77687920656c736520776f756c6420697420626520686572653f3c2f3e0000000000`
+  - ascii: `57DBEDD343F72F3B298FF1990C23BD2D`, `<rules>...why else would it be here?</>`
+- 5: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 6: IconComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 7: IdentifierComponent (43 bytes)
+  - hex: `00051700000044415f436f6d706f6e656e745f467279696e6750616e000003010000000000000000000000`
+  - ascii: `DA_Component_FryingPan`
+- 8: DA_Component_FryingPan (96 bytes)
+  - hex: `0202071a010201050200000003000000000000000200000000000000050000000e000000080000000d000000070000000f00000006000000110000000c00000002000000040000000a0000000b00000010000000010000000300000000000000`
+- 9: ItemEffectsComponent (6 bytes)
+  - hex: `030100000000`
+- 10: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 11: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 12: NameComponent (68 bytes)
+  - hex: `000300000000000100000000210000003944414441393230343234393342304241343537443839353639374435384534000b000000467279696e672050616e0000000000`
+  - ascii: `9DADA92042493B0BA457D895697D58E4`, `Frying Pan`
+- 13: RichTextCurveTableComponent (6 bytes)
+  - hex: `030100000000`
+- 14: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 15: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 16: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 3: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 4: TFTCommentDataComponent <- /Script/TFTData
+- 5: TFTDescriptionDataComponent <- /Script/TFTData
+- 6: TFTIconDataComponent <- /Script/TFTData
+- 7: TFTIdentifierDataComponent <- /Script/TFTData
+- 8: TFTNameDataComponent <- /Script/TFTData
+- 9: TFTDragDataComponent <- /Script/TFTDrag
+- 10: TFTItemData <- /Script/TFTItem
+- 11: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 12: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 13: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 14: TFTShopDataComponent <- /Script/TFTShop
+- 15: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 16: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 17: /Script/GameplayTags
+- 18: /Script/TFTAbility
+- 19: /Script/TFTDamage
+- 20: /Script/TFTData
+- 21: /Script/TFTDrag
+- 22: /Script/TFTItem
+- 23: /Script/TFTShop
+- 24: /Script/TFTTooltip
+- 25: /Script/TFTView
+- 26: GameplayTag <- /Script/GameplayTags
+- 27: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 28: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 29: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 30: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 31: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 32: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 33: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: Default__TFTItemData <- /Script/TFTItem
+- 36: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

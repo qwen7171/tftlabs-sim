@@ -1,0 +1,161 @@
+# DA_DrMundo19_UniqueTrait
+
+## Exports
+- 0: AbilityComponent (28 bytes)
+  - hex: `0202010301000000fcffffff02000000080000000900000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddBenchUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: CalculationDataComponent (406 bytes)
+  - hex: `000502000000000900070d00000047656e6572696343616c633200010000000b00000000000000f5fffffff5ffffff03000b018007018005038003018013600000070000803f0005dbffffff0e00000000000000800301800701800503800301800701800503800301800706000706000000537461636b00010000000f00000000000000e7ffffffe7ffffff8005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070d00000047656e6572696343616c633100010000000a00000000000000f5fffffff5ffffff000b018007018005038003018013600000070000803f80050380030180070180050380030180070180050380030180070600070d00000047656e6572696343616c633200010000000b00000000000000f5fffffff5ffffff8005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301020000000000000007000000000000000000000000000000`
+  - ascii: `GenericCalc2`, `Stack`, `GenericCalc1`, `GenericCalc2`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (677 bytes)
+  - hex: `000300000000000100000000210000003531343931304537344644433043313142323731433739423743343843384535006c0200004761696e2061205265636f726420436f6e7472616374206e6f7720616e64206576657279203c54465443757276655461626c6520726f773d224e756d526f756e6473222f3e20726f756e64732e20436f6e74726163746564206368616d70696f6e73206761696e203c54465443757276655461626c6520726f773d22486561646c696e657244412220666f726d61743d2270657263656e74222f3e2044616d61676520416d7020616e64207468656972206b696c6c73206772616e742044722e204d756e646f203c54465443757276655461626c6520726f773d225065726d616e656e744865616c7468222f3e207065726d616e656e74204865616c74682e200d0a0d0a3c72756c65733e546f74616c204865616c74683a3c2f3e203c544654417474726962757465207374796c653d2272756c6573222061747472696275746549643d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6331222f3e3c72756c65733e3c2f3e0d0a3c72756c65733e4e65787420436f6e74726163743a3c2f3e203c544654417474726962757465207374796c653d2272756c6573222061747472696275746549643d225446545472616974417474726962757465732e537461636b32222f3e3c72756c65733e2f3c2f3e3c54465443757276655461626c65207374796c653d2272756c65732220726f773d224e756d526f756e6473222f3e0d0a0d0a3c52756c65733e546865205265636f726420436f6e74726163742069732072657475726e6564207768656e20746865205265636f7264696e672041727469737420697320736f6c64206f722062656e636865642e3c2f3e0000000000`
+  - ascii: `514910E74FDC0C11B271C79B7C48C8E5`, `Gain a Record Contract now and every <TFTCurveTable row="NumRounds"/> rounds. Contracted champions gain <TFTCurveTable row="HeadlinerDA" format="percent"/> Damage Amp and their kills grant Dr. Mundo <TFTCurveTable row="PermanentHealth"/> permanent Health. `, `<rules>Total Health:</> <TFTAttribute style="rules" attributeId="TFTCalculationAttributes.GenericCalc1"/><rules></>`, `<rules>Next Contract:</> <TFTAttribute style="rules" attributeId="TFTTraitAttributes.Stack2"/><rules>/</><TFTCurveTable style="rules" row="NumRounds"/>`, `<Rules>The Record Contract is returned when the Recording Artist is sold or benched.</>`
+- 7: TFTGameplayAbilityRef (94 bytes)
+  - hex: `000500000000000000000800000000000000000000000100000001000000f9ffffff8165c4698b761b46ad24c3d52e19367912000000000000000d00000000001600000000030d000000000000000d000000000000000000000000000000`
+- 8: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000001000000f8ffffff04f1568b1f0e034ab32124f6c48572cd05000000000000000d000000000016000000000301000000000000000600000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003030000000000000010000000000000000000000000000000`
+- 10: IdentifierComponent (45 bytes)
+  - hex: `00051900000044415f44724d756e646f31395f556e6971756554726169740000030c0000000000000000000000`
+  - ascii: `DA_DrMundo19_UniqueTrait`
+- 11: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 12: NameComponent (70 bytes)
+  - hex: `000300000000000100000000210000003043424633314137343331454341353842314433384139334541454135354345000d0000005265636f7264204d6f67756c0000000000`
+  - ascii: `0CBF31A7431ECA58B1D38A93EAEA55CE`, `Record Mogul`
+- 13: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 14: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 15: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 16: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 17: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 18: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 19: DA_DrMundo19_UniqueTrait (106 bytes)
+  - hex: `0026030201050100000011000000000000000b0000000d0000000a000000070000001500000019000000180000000f000000040000001b0000001a0000001600000011000000120000001700000013000000060000000c00000010000000010000000500000000000000`
+- 20: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 21: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 22: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 23: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 24: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 25: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 26: TiersComponent (181 bytes)
+  - hex: `0003010000008017e000030d000000000000000d000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c010000030000008011c00300000002000000030000000e000000fbffffff0000000001800701800503800301030000008011c8010000001c000000feffffff0000000000070000803f800503800301030000008011c8010000001d000000fdffffff000000008007018005038003010300000000000000`
+- 27: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103b9ffffff0100000000`
+- 28: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103b9ffffff0100000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Set_19/Champions/DrMundo/UniqueTrait/Abilities/GA_DrMundo19_UniqueTrait_AnimationManager)
+- 1: PkgImport(pkg=6 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_GrantAnimationManager)
+- 2: PkgImport(pkg=3 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_Health)
+- 3: PkgImport(pkg=5 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_InitialContractAmount)
+- 4: PkgImport(pkg=7 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_IsActive)
+- 5: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 6: Actor <- /Script/Engine
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: TFTAbilityDataComponent <- /Script/TFTAbility
+- 9: TFTCalcDataComponent <- /Script/TFTAbility
+- 10: TFTCalculationAttributes <- /Script/TFTAbility
+- 11: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 12: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 13: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 14: TFTCommentDataComponent <- /Script/TFTData
+- 15: TFTDescriptionDataComponent <- /Script/TFTData
+- 16: TFTIconDataComponent <- /Script/TFTData
+- 17: TFTIdentifierDataComponent <- /Script/TFTData
+- 18: TFTNameDataComponent <- /Script/TFTData
+- 19: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 20: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 21: TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 22: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 23: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 24: TFTTraitAttributes <- /Script/TFTTrait
+- 25: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 26: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 27: TFTTraitData <- /Script/TFTTrait
+- 28: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 29: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 30: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 31: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 32: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 33: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 34: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 35: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 36: PkgImport(pkg=1 -> /Set_19/Champions/DrMundo/UniqueTrait/CT_DrMundo19_UniqueTrait)
+- 37: PkgImport(pkg=6 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_GrantAnimationManager)
+- 38: PkgImport(pkg=6 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_GrantAnimationManager)
+- 39: PkgImport(pkg=3 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_Health)
+- 40: PkgImport(pkg=5 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_InitialContractAmount)
+- 41: PkgImport(pkg=7 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_IsActive)
+- 42: /Script/Engine
+- 43: /Script/GameplayAbilities
+- 44: /Script/GameplayTags
+- 45: /Script/RGIChronoRuntime
+- 46: /Script/TFTAbility
+- 47: /Script/TFTDamage
+- 48: /Script/TFTData
+- 49: /Script/TFTMusic
+- 50: /Script/TFTTarget
+- 51: /Script/TFTTooltip
+- 52: /Script/TFTTrait
+- 53: /Script/TFTView
+- 54: Null
+- 55: Null
+- 56: Null
+- 57: Null
+- 58: Null
+- 59: Null
+- 60: Null
+- 61: Null
+- 62: GameplayAttribute <- /Script/GameplayAbilities
+- 63: GameplayTag <- /Script/GameplayTags
+- 64: PkgImport(pkg=7 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_IsActive)
+- 65: PkgImport(pkg=6 -> /Set_19/Champions/DrMundo/UniqueTrait/Effects/GE_DrMundo19_UniqueTrait_GrantAnimationManager)
+- 66: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 68: Default__TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 69: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: PkgImport(pkg=4 -> /Set_19/Champions/DrMundo/DA_DrMundo19)
+- 71: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 73: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 75: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 76: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 77: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 78: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 79: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 80: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 81: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 82: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 83: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 84: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 85: Default__TFTTraitData <- /Script/TFTTrait
+- 86: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 87: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 88: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 89: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 90: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 91: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 92: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 93: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)

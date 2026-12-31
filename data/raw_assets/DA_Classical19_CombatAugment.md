@@ -1,0 +1,78 @@
+# DA_Classical19_CombatAugment
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000900000000000000`
+- 1: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007d8ffffff050100000000`
+- 2: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007d8ffffff050200000000`
+- 3: DA_Classical19_CombatAugment (206 bytes)
+  - hex: `02060102010203100102010502000000000000000c000000000000000000000000030a0000000000000003000000070000000000000008000000000000000900000000000000d8ffffff0200000000070000000000000000020000000005010000000900000000000000010000000600000000000000000700000000000000000300000000050100000008000000000000000100000006000000000000000c0000000d0000000b0000000f000000050000000a00000007000000080000000e000000010000000600000000000000`
+- 4: CalcComponent (26 bytes)
+  - hex: `010302000000000000000c000000000000000000000000000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (294 bytes)
+  - hex: `00030000000000010000000021000000323336354543444134354338354445414346453234434139453437334535304600ed000000546865206669727374203c54465443757276655461626c6520726f773d224e756d416c6c696573546f537461747565222f3e20616c6c69657320746f20646965206561636820636f6d626174206265636f6d6520737461747565732e205768656e207468652073746174756573206469652c2074686579204361707469766174652061646a6163656e7420656e656d69657320666f72203c54465443757276655461626c6520726f773d224361707469766174654475726174696f6e222f3e207365636f6e64732e204761696e2061204b61746172696e6120616e6420612052656e61746120476c6173632e0000000000`
+  - ascii: `2365ECDA45C85DEACFE24CA9E473E50F`, `The first <TFTCurveTable row="NumAlliesToStatue"/> allies to die each combat become statues. When the statues die, they Captivate adjacent enemies for <TFTCurveTable row="CaptivateDuration"/> seconds. Gain a Katarina and a Renata Glasc.`
+- 8: TFTGameplayAbilityRef (141 bytes)
+  - hex: `0004010303000000000000000f00000000000000000000000100000001000000f8ffffff9ead10170a95424dbe025fdc110e13f10b000000000000000d0101000000002e00000000030200000000000000000000000d000000000000000000000001000000000000000e0000000000000000000000010000009ead10170a95424dbe025fdc110e13f100000000`
+- 9: TagsComponent (18 bytes)
+  - hex: `000301000000050000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003040000000000000011000000000000000000000000000000`
+- 11: IdentifierComponent (49 bytes)
+  - hex: `00051d00000044415f436c6173736963616c31395f436f6d6261744175676d656e74000003100000000000000000000000`
+  - ascii: `DA_Classical19_CombatAugment`
+- 12: NameComponent (81 bytes)
+  - hex: `0003000000000001000000002100000036374636334439433443463534333143463141443244384233433532433337420018000000496d6d6f7274616c697a656420696e20546865617465720000000000`
+  - ascii: `67F63D9C4CF5431CF1AD2D8B3C52C37B`, `Immortalized in Theater`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTChampionData <- /Script/TFTChampion
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: /Script/GameplayTags
+- 16: /Script/TFTAbility
+- 17: /Script/TFTArmy
+- 18: /Script/TFTAugment
+- 19: /Script/TFTChampion
+- 20: /Script/TFTDamage
+- 21: /Script/TFTData
+- 22: /Script/TFTTooltip
+- 23: Null
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 26: Default__TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 27: Default__TFTAugmentData <- /Script/TFTAugment
+- 28: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 33: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: PkgImport(pkg=0 -> /Set_19/Traits/Virtuosos/Trait/DA_Virtuosos19)

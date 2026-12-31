@@ -1,0 +1,51 @@
+# CD_Chogath19_Attack
+
+## Exports
+- 0: CD_Chogath19_Attack (59 bytes)
+  - hex: `01020403020000000005000000000100000006000000000000005555553f010000008005010100000000050600000000000000ffffffff00000000`
+  - ascii: `UUU?`
+- 1: root (31 bytes)
+  - hex: `01020103010000008007010300000008000000010000000800000000000000`
+- 2: AttackGroup (44 bytes)
+  - hex: `0004010300030100000000050c00000001010000008007010400000005000000010000000500000000000000`
+- 3: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000050d00000001020000000a0000000900000002000000060000000700000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 8: TFTChronoModuleAnimation (60 bytes)
+  - hex: `010205021e02070401035555553f000301000000000000000400000000000000000000000100000080050201800702010000803f0700000000000000`
+  - ascii: `UUU?`
+- 9: TFTChronoModuleAnimation (54 bytes)
+  - hex: `01020502260401035555553f0003000000000000000003000000000000000000000080050201800702010000803f0600000000000000`
+  - ascii: `UUU?`
+- 10: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000005000000000000000000000000000000`
+- 11: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 12: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 9: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 10: TFTSequenceCondition <- /Script/TFTChrono
+- 11: /Script/RGIChronoRuntime
+- 12: /Script/TFTChrono
+- 13: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 14: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 15: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 16: Default__TFTSequenceCondition <- /Script/TFTChrono

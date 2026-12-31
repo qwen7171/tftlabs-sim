@@ -1,0 +1,159 @@
+# DA_Jazz19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000a00000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 3: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 4: TFTAddAlliesWithTraitsOfSource_ChampionBonus (7 bytes)
+  - hex: `00030100000000`
+- 5: CalculationDataComponent (366 bytes)
+  - hex: `000302000000000900070c0000004865616c746843616c633100010000000b00000000000000f7fffffff7ffffff03000b028007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000000bfbffffff00070000803f0005deffffff0e0000000000000080030180070180050380030100070000803f800503800301800503800501800301000301000900070f00000044616d616765416d7043616c633100010000000900000000000000f7fffffff7ffffff03000b028007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000000bfbffffff00070000803f0005deffffff0d0000000000000080030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `HealthCalc1`, `DamageAmpCalc1`
+- 6: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 7: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 8: DescriptionComponent (142 bytes)
+  - hex: `0003000000000001000000002100000034303043434539363444443245334344324342334241393233313035423235390055000000466f72206561636820616374697665207472616974202865786365707420756e6971756573292c20796f7572207465616d206761696e7320626f6e7573204865616c746820616e642044616d61676520416d702e0000000000`
+  - ascii: `400CCE964DD2E3CD2CB3BA923105B259`, `For each active trait (except uniques), your team gains bonus Health and Damage Amp.`
+- 9: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000a00000000000000000000000100000001000000faffffff04f1568b1f0e034ab32124f6c48572cd05000000000000000d000000000016000000000302000000000000000600000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003010000000000000010000000000000000000000000000000`
+- 11: IdentifierComponent (30 bytes)
+  - hex: `00050a00000044415f4a617a7a31390000030c0000000000000000000000`
+  - ascii: `DA_Jazz19`
+- 12: MusicGenreComponent (26 bytes)
+  - hex: `0003000000000000000008000000000000000000000000000000`
+- 13: NameComponent (62 bytes)
+  - hex: `00030000000000010000000021000000354131463032374434393546374543394538453331454233444330373731313900050000004a617a7a0000000000`
+  - ascii: `5A1F027D495F7EC9E8E31EB3DC077119`, `Jazz`
+- 14: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 15: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 16: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 17: TFTRemoveIfNotInArmy_ChampionBonus (6 bytes)
+  - hex: `010100000000`
+- 18: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000007000000000000000000000000000000`
+- 19: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 20: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 21: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 22: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 23: DA_Jazz19 (106 bytes)
+  - hex: `0026030201050100000011000000000000000c0000000e0000000b00000009000000190000001d0000001c00000013000000060000001f0000001e0000001a00000015000000160000001b00000017000000080000000d00000014000000010000000700000000000000`
+- 24: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 25: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 26: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 27: PostTierDescriptionComponent (333 bytes)
+  - hex: `00030000000000010000000021000000334544363341333034413937334633374535353033314145414246424338303500140100003c72756c65733e4865616c74683a3c2f3e203c544654417474726962757465207374796c653d2272756c65732220666f726d61743d2270657263656e744d696e75734f6e65222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e4865616c746843616c63312220707265636973696f6e3d2231222f3e0d0a3c72756c65733e44616d61676520416d703a3c2f3e203c544654417474726962757465207374796c653d2272756c65732220666f726d61743d2270657263656e74222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e44616d616765416d7043616c63312220707265636973696f6e3d2231222f3e0000000000`
+  - ascii: `3ED63A304A973F37E55031AEABFBC805`, `<rules>Health:</> <TFTAttribute style="rules" format="percentMinusOne" attributeID="TFTCalculationAttributes.HealthCalc1" precision="1"/>`, `<rules>Damage Amp:</> <TFTAttribute style="rules" format="percent" attributeID="TFTCalculationAttributes.DamageAmpCalc1" precision="1"/>`
+- 28: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 29: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 30: TiersComponent (978 bytes)
+  - hex: `0003030000008017e000010f000000000000000f00000000000000000000000000000000010000000021000000463230354537423734413034313037454330353542443833433639463445423000be000000283229203c54465443757276655461626c6520726f773d224a617a7a4865616c746850657263656e742220636f6c756d6e3d22312220666f726d61743d2270657263656e74222f3e203c696d672069643d2249636f6e2e4865616c7468222f3e2c203c54465443757276655461626c6520726f773d224a617a7a44616d616765416d702220636f6c756d6e3d22312220666f726d61743d2270657263656e74222f3e203c696d672069643d2249636f6e2e44616d616765416d70222f3e0000000000ff000000000000000000000000020000002c010000030000008011c802000000020000000f000000fcffffff00000000800701800503800301030000008011c8020000000400000010000000ffffffff00000000800701800503800301030000008011c8020000000300000011000000feffffff00000000800701800503800301030000008017e000020f000000000000000f00000000000000000000000000000000010000000021000000354641384130314234373439433941313035353945334246393637363931314300be000000283329203c54465443757276655461626c6520726f773d224a617a7a4865616c746850657263656e742220636f6c756d6e3d22322220666f726d61743d2270657263656e74222f3e203c696d672069643d2249636f6e2e4865616c7468222f3e2c203c54465443757276655461626c6520726f773d224a617a7a44616d616765416d702220636f6c756d6e3d22322220666f726d61743d2270657263656e74222f3e203c696d672069643d2249636f6e2e44616d616765416d70222f3e0000000000ff000000000000000000000000030000002c010000000000008017e000040f000000000000000f0000000000000000000000000000000001000000002100000030384242313639443441363430373531434635423535393135454235314133340081000000283429204a617a7a206368616d70696f6e73206761696e203c54465443757276655461626c6520726f773d224a617a7a4368616d70696f6e426f6e75732220636f6c756d6e3d22332220666f726d61743d2270657263656e742220707265636973696f6e3d2230222f3e206d6f72652066726f6d207468697320626f6e75732e0000000000ff000000000000000000000000040000002c010000010000008011c8020000000500000012000000fdffffff000000008007018005038003010300000000000000`
+  - ascii: `F205E7B74A04107EC055BD83C69F4EB0`, `(2) <TFTCurveTable row="JazzHealthPercent" column="1" format="percent"/> <img id="Icon.Health"/>, <TFTCurveTable row="JazzDamageAmp" column="1" format="percent"/> <img id="Icon.DamageAmp"/>`, `5FA8A01B4749C9A10559E3BF9676911C`, `(3) <TFTCurveTable row="JazzHealthPercent" column="2" format="percent"/> <img id="Icon.Health"/>, <TFTCurveTable row="JazzDamageAmp" column="2" format="percent"/> <img id="Icon.DamageAmp"/>`, `08BB169D4A640751CF5B55915EB51A34`, `(4) Jazz champions gain <TFTCurveTable row="JazzChampionBonus" column="3" format="percent" precision="0"/> more from this bonus.`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Set_19/Traits/Jazz/GE_Jazz19_Activate)
+- 1: PkgImport(pkg=3 -> /Set_19/Traits/Jazz/GE_Jazz19_DigOnThis_Augment)
+- 2: PkgImport(pkg=0 -> /Set_19/Traits/Jazz/GE_Jazz19_JazzChampionBonus)
+- 3: PkgImport(pkg=5 -> /Set_19/Traits/Jazz/GE_Jazz19_Trait)
+- 4: PkgImport(pkg=4 -> /Set_Shared/MMC/MMC_NumActiveTraits_NonUnique)
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: TFTAbilityDataComponent <- /Script/TFTAbility
+- 7: TFTCalcDataComponent <- /Script/TFTAbility
+- 8: TFTCalculationAttributes <- /Script/TFTAbility
+- 9: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 10: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 11: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 12: TFTCommentDataComponent <- /Script/TFTData
+- 13: TFTDescriptionDataComponent <- /Script/TFTData
+- 14: TFTIconDataComponent <- /Script/TFTData
+- 15: TFTIdentifierDataComponent <- /Script/TFTData
+- 16: TFTNameDataComponent <- /Script/TFTData
+- 17: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 18: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 19: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 20: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 21: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 22: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 23: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 24: TFTTraitData <- /Script/TFTTrait
+- 25: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 26: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 27: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 28: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 29: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 30: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 31: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 32: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 33: PkgImport(pkg=1 -> /Set_19/Traits/Jazz/CT_Jazz19)
+- 34: PkgImport(pkg=2 -> /Set_19/Traits/Jazz/GE_Jazz19_Activate)
+- 35: PkgImport(pkg=3 -> /Set_19/Traits/Jazz/GE_Jazz19_DigOnThis_Augment)
+- 36: PkgImport(pkg=0 -> /Set_19/Traits/Jazz/GE_Jazz19_JazzChampionBonus)
+- 37: PkgImport(pkg=5 -> /Set_19/Traits/Jazz/GE_Jazz19_Trait)
+- 38: PkgImport(pkg=4 -> /Set_Shared/MMC/MMC_NumActiveTraits_NonUnique)
+- 39: /Script/GameplayAbilities
+- 40: /Script/GameplayTags
+- 41: /Script/RGIChronoRuntime
+- 42: /Script/TFTAbility
+- 43: /Script/TFTDamage
+- 44: /Script/TFTData
+- 45: /Script/TFTMusic
+- 46: /Script/TFTTarget
+- 47: /Script/TFTTooltip
+- 48: /Script/TFTTrait
+- 49: /Script/TFTView
+- 50: Null
+- 51: Null
+- 52: Null
+- 53: Null
+- 54: Null
+- 55: Null
+- 56: GameplayAttribute <- /Script/GameplayAbilities
+- 57: GameplayTag <- /Script/GameplayTags
+- 58: PkgImport(pkg=3 -> /Set_19/Traits/Jazz/GE_Jazz19_DigOnThis_Augment)
+- 59: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 61: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 62: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: PkgImport(pkg=2 -> /Set_19/Traits/Jazz/GE_Jazz19_Activate)
+- 64: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 68: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 73: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 75: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 76: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 77: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 78: Default__TFTTraitData <- /Script/TFTTrait
+- 79: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 80: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 81: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 82: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 83: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 84: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 85: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

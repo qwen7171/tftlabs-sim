@@ -1,0 +1,52 @@
+# GE_Shyvana19_Transform
+
+## Exports
+- 0: GE_Shyvana19_Transform_C (104 bytes)
+  - hex: `140100000000f7ffffff000000000000000000000000000000000000000000008400fdffffff08000000000000000000000000000000000000000a0000000000000001000000030000000100000002000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: GA_ShyvanaDragon19_Passive_C (6 bytes)
+  - hex: `2e0100000000`
+- 2: Default__GE_Shyvana19_Transform_C (541 bytes)
+  - hex: `000205020e020f030102000000800d0200070a0000004865616c74684d617800010000000900000000000000f6fffffff6ffffff800b0100070000803f0005f4ffffff07000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b0100000000000000000000000000000000000d00070c00000041747461636b537065656400010000000000000000000000f6fffffff6ffffff01000b018007018005038003018013600000070000803f80050380030180070180050380030180070180050380030180070600071100000041747461636b537065656443616c633100010000000100000000000000f9fffffff9ffffff8005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b01000000000000000000000000000000000005010000000300000000000000010000000300000000000000040000000400000007000000060000000500000000000000`
+  - ascii: `HealthMax`, `AttackSpeed`, `AttackSpeedCalc1`
+- 3: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000030000000000000001000000030000000000000000000000`
+- 4: TFTAbilitiesEffectComponent (34 bytes)
+  - hex: `000301000000800b100200000000070000803f80050380030101ffffffff00000000`
+- 5: TFTDataModifierEffectComponent (38 bytes)
+  - hex: `0005e3ffffff0300000005000000000000000600000000000000040000000000000000000000`
+- 6: TFTRestrictToPhaseGameplayEffectComponent (13 bytes)
+  - hex: `00020103001e00000c00000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=1 -> /Set_19/Champions/Shyvana/Abilities/GA_ShyvanaDragon19_Passive)
+- 2: Object <- /Script/CoreUObject
+- 3: BlueprintGeneratedClass <- /Script/Engine
+- 4: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 5: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 6: TFTCalculationAttributes <- /Script/TFTAbility
+- 7: TFTDataModifierEffectComponent <- /Script/TFTAbility
+- 8: TFTGameplayEffect <- /Script/TFTAbility
+- 9: TFTDamageAttributes <- /Script/TFTDamage
+- 10: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 11: PkgImport(pkg=2 -> /Set_19/Champions/Shyvana/CT_Shyvana19)
+- 12: PkgImport(pkg=1 -> /Set_19/Champions/Shyvana/Abilities/GA_ShyvanaDragon19_Passive)
+- 13: /Script/CoreUObject
+- 14: /Script/Engine
+- 15: /Script/GameplayAbilities
+- 16: /Script/GameplayTags
+- 17: /Script/TFTAbility
+- 18: /Script/TFTDamage
+- 19: /Script/TFTRound
+- 20: Null
+- 21: Null
+- 22: Null
+- 23: GameplayAttribute <- /Script/GameplayAbilities
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 26: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 27: Default__TFTDataModifierEffectComponent <- /Script/TFTAbility
+- 28: PkgImport(pkg=0 -> /Set_19/Champions/Shyvana/DA_Shyvana19_TransformedOverride)
+- 29: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 30: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound

@@ -1,0 +1,11 @@
+# T_Artifact_ForbiddenIdol
+
+## Exports
+- 0: T_Artifact_ForbiddenIdol (5737 bytes)
+  - hex(head): `040409038000000080000000c09f62a4335a8949801b95dfb8e87eb82b0000000005000500010000000100000001000000000000002c16000000000000000000000000000000000000000000008000000080000000010000000800000050465f445854350000000000080000000000000080000000800000000100000001000000f4f74892fff99fff61004000fffffffff6f749f2ffffffffa1002000ffffff7ff6f749f2ffffffffb6a3610055555500f6f749f2ffffffff1fae6100555555aaf6f749f2ffffffffb2344000555555e0f6f749f2ffffffffa1002000fffffff5f6f749f2ffffffff81004000bfaf2f2ff6f749f2ffffffffc2008100d5f52d`
+  - ascii: `PF_DXT5`, `UW_\`, `UU\``, `3\\Zp`, `}UVT`, `\\TV`, `_UU/`, `UWVT`, `^oUUW`, `hUUVT`, `xUVTX`, `hUUTX`, `x5UUU`, `q\XP``, `=---`, `hXX\\`, `& XZ\^`, `{{zz`, `(8ZXX\`, `$W_~`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

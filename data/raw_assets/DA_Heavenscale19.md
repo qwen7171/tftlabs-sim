@@ -1,0 +1,172 @@
+# DA_Heavenscale19
+
+## Exports
+- 0: AbilityComponent (22 bytes)
+  - hex: `0403030000000c0000000d0000000e00000000000000`
+- 1: TFTAddAllAlliesTargetRule (6 bytes)
+  - hex: `050100000000`
+- 2: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105011a00000000000000`
+- 3: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105011a00000000000000`
+- 4: TFTAddBenchUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 5: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 6: CalculationDataComponent (527 bytes)
+  - hex: `00030300000080090200070d00000047656e6572696343616c633100010000001400000000000000f7fffffff7ffffff000b028007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000000bf4ffffff00070000803f0005d9ffffff170000000000000080030180070180050380030180070180050380030180050380050180030100030180090200070d00000047656e6572696343616c633200010000001500000000000000f7fffffff7ffffff000b028007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000000bf4ffffff00070000803f0005d9ffffff160000000000000080030180070180050380030180070180050380030180050380050180030100030180090200070d00000047656e6572696343616c633200010000001500000000000000f7fffffff7ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `GenericCalc1`, `GenericCalc2`, `GenericCalc2`
+- 7: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 8: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 9: DescriptionComponent (119 bytes)
+  - hex: `000300000000000100000000210000003630394244383242343746464233463836393646334542373935423741304235003e00000047752046656e67206368616d70696f6e73206761696e2073746174732c207363616c696e67207769746820796f757220706c61796572206c6576656c2e0000000000`
+  - ascii: `609BD82B47FFB3F8696F3EB795B7A0B5`, `Gu Feng champions gain stats, scaling with your player level.`
+- 10: TFTDisableTargetEffectRefreshRule (6 bytes)
+  - hex: `000100000000`
+- 11: TFTGameplayAbilityRef (148 bytes)
+  - hex: `000505000000000000001200000000000000000000000100000002000000e6ffffffa6d6307f0528ca4682670c054bf219120b000000000000000d0000000000e6ffffff289e0c346de2e04bb051c03dc95a72530a000000000000000d00000000002a000000000507000000000000000f000000000000000000000006000000000000000e000000000000000000000000000000`
+- 12: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010308000000000000001300000000000000000000000100000001000000faffffff04f1568b1f0e034ab32124f6c48572cd09000000000000000d000000000016000000000302000000000000000c00000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 13: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003040000000000000011000000000000000000000000000000`
+- 14: IconComponent (26 bytes)
+  - hex: `000301000000000000001a000000000000000000000000000000`
+- 15: IdentifierComponent (37 bytes)
+  - hex: `00051100000044415f48656176656e7363616c653139000003180000000000000000000000`
+  - ascii: `DA_Heavenscale19`
+- 16: MusicGenreComponent (26 bytes)
+  - hex: `0003000000000000000010000000000000000000000000000000`
+- 17: NameComponent (65 bytes)
+  - hex: `000300000000000100000000210000004335433542393639343843363945463531424138344538374546324333324632000800000047752046656e670000000000`
+  - ascii: `C5C5B96948C69EF51BA84E87EF2C32F2`, `Gu Feng`
+- 18: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 19: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 20: RichTextCurveTableComponent (26 bytes)
+  - hex: `000303000000000000000d000000000000000000000000000000`
+- 21: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 22: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 23: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 24: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 25: DA_Heavenscale19 (106 bytes)
+  - hex: `002603020105010000001b0000000000000010000000120000000f0000000a0000001b0000001f0000001e000000150000000700000021000000200000001c00000017000000180000001d00000019000000090000001100000016000000010000000800000000000000`
+- 26: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 27: EffectDataComponent (49 bytes)
+  - hex: `00030100000000038011c0020000000200000005000000fbffffff00000000018007018005038003010300000000000000`
+- 28: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 29: PostTierDescriptionComponent (567 bytes)
+  - hex: `00030000000000010000000021000000364535364132303034433634413638443443463446334231313133303344344400fe0100003c72756c65733e53746174733a3c2f3e203c5446544174747269627574652061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c633122207374796c653d2272756c6573222f3e3c72756c65733e253c2f3e203c696d672069643d2269636f6e2e4144222f3e3c696d672069643d2269636f6e2e4150222f3e2c203c5446544174747269627574652061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c633122207374796c653d2272756c6573222f3e203c696d672069643d2269636f6e2e41726d6f72222f3e3c696d672069643d2269636f6e2e4d52222f3e3c544654436f6e646974696f6e616c5374796c652061747472696275746549643d225446544c6576656c417474726962757465732e4c6576656c222076616c75653d22322c20332220696e6163746976655374796c653d226869646522206163746976655374796c653d2272756c6573223e2c203c5446544174747269627574652061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c63322220666f726d61743d2270657263656e746d696e75736f6e65222f3e203c696d672069643d2269636f6e2e4865616c7468222f3e3c2f3e200000000000`
+  - ascii: `6E56A2004C64A68D4CF4F3B111303D4D`, `<rules>Stats:</> <TFTAttribute attributeID="TFTCalculationAttributes.GenericCalc1" style="rules"/><rules>%</> <img id="icon.AD"/><img id="icon.AP"/>, <TFTAttribute attributeID="TFTCalculationAttributes.GenericCalc1" style="rules"/> <img id="icon.Armor"/><img id="icon.MR"/><TFTConditionalStyle attributeId="TFTLevelAttributes.Level" value="2, 3" inactiveStyle="hide" activeStyle="rules">, <TFTAttribute attributeID="TFTCalculationAttributes.GenericCalc2" format="percentminusone"/> <img id="icon.Health"/></> `
+- 30: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 31: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 32: TiersComponent (907 bytes)
+  - hex: `0003030000008017e0000119000000000000001900000000000000000000000000000000010000000021000000354346383437443034303145414645353433373733303830383333363945343600cb000000283229203c54465443757276655461626c6520726f773d2248656176656e7363616c6553746174732220636f6c756d6e3d2231222f3e25203c696d672069643d2269636f6e2e4144222f3e3c696d672069643d2269636f6e2e4150222f3e20616e64203c54465443757276655461626c6520726f773d2248656176656e7363616c6553746174732220636f6c756d6e3d2231222f3e203c696d672069643d2269636f6e2e41726d6f72222f3e3c696d672069643d2269636f6e2e4d52222f3e20706572206c6576656c2e0000000000ff00000000000000000000000002000000e8030000010000008011c8020000000300000013000000feffffff00000000800701800503800301030000008017e00002190000000000000019000000000000000000000000000000000100000000210000004231354638394445343442343243303442304242363238364438373234464336007300000028332920616e64203c54465443757276655461626c6520726f773d2248656176656e7363616c65485050657263656e742220636f6c756d6e3d22322220666f726d61743d2270657263656e74222f3e203c696d672069643d2269636f6e2e4865616c7468222f3e20706572206c6576656c2e0000000000ff000000000000000000000000030000002c010000010000008011c8020000000400000014000000fdffffff00000000000700008040800503800301030000008017e0000419000000000000001900000000000000000000000000000000010000000021000000333645314343314434454241323033443134323738314139443731313332364400960000002834292043686f6f7365206265747765656e2074776f205363726f6c6c7320746861742063616e2062652065717569707065642062792047752046656e67206368616d70696f6e732e204f6e65206f6620746865205363726f6c6c73206f70656e732061203c636f6c6f7253746174526564756365643e64616e6765726f75733c2f3e207061746820746f204c6576656c2031312e0000000000ff000000000000000000000000040000002c010000010000008011480100000006000000ffffffff00000000000700008040800503800301030000000b00000000000000`
+  - ascii: `5CF847D0401EAFE54377308083369E46`, `(2) <TFTCurveTable row="HeavenscaleStats" column="1"/>% <img id="icon.AD"/><img id="icon.AP"/> and <TFTCurveTable row="HeavenscaleStats" column="1"/> <img id="icon.Armor"/><img id="icon.MR"/> per level.`, `B15F89DE44B42C04B0BB6286D8724FC6`, `(3) and <TFTCurveTable row="HeavenscaleHPPercent" column="2" format="percent"/> <img id="icon.Health"/> per level.`, `36E1CC1D4EBA203D142781A9D711326D`, `(4) Choose between two Scrolls that can be equipped by Gu Feng champions. One of the Scrolls opens a <colorStatReduced>dangerous</> path to Level 11.`
+
+## Imports
+- 0: PkgImport(pkg=3 -> /Set_19/Traits/Heavenscale/Trait/GE_Heavenscale19_ApplyUltimatumPassive)
+- 1: PkgImport(pkg=1 -> /Set_19/Traits/Heavenscale/Trait/GE_Heavenscale19_BaseStats)
+- 2: PkgImport(pkg=5 -> /Set_19/Traits/Heavenscale/Trait/GE_Heavenscale19_HPStats)
+- 3: PkgImport(pkg=4 -> /Set_19/Traits/Heavenscale/Trait/Items/GA_Heavenscale19_PopHeavenscaleItems)
+- 4: PkgImport(pkg=2 -> /Set_19/Traits/Heavenscale/Trait/Items/GE_Heavenscale19_PopHeavenscaleItems)
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: TFTAbilityDataComponent <- /Script/TFTAbility
+- 7: TFTCalcDataComponent <- /Script/TFTAbility
+- 8: TFTCalculationAttributes <- /Script/TFTAbility
+- 9: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 10: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 11: TFTArmyLevelMagnitude <- /Script/TFTArmy
+- 12: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 13: TFTCommentDataComponent <- /Script/TFTData
+- 14: TFTDescriptionDataComponent <- /Script/TFTData
+- 15: TFTIconDataComponent <- /Script/TFTData
+- 16: TFTIdentifierDataComponent <- /Script/TFTData
+- 17: TFTNameDataComponent <- /Script/TFTData
+- 18: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 19: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 20: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 21: TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 22: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 23: TFTDisableTargetEffectRefreshRule <- /Script/TFTTarget
+- 24: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 25: TFTToastData <- /Script/TFTToast
+- 26: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 27: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 28: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 29: TFTTraitData <- /Script/TFTTrait
+- 30: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 31: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 32: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 33: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 34: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 35: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 36: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 37: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 38: PkgImport(pkg=0 -> /Set_19/Traits/Heavenscale/Trait/CT_Heavenscale19)
+- 39: PkgImport(pkg=2 -> /Set_19/Traits/Heavenscale/Trait/Items/GE_Heavenscale19_PopHeavenscaleItems)
+- 40: PkgImport(pkg=3 -> /Set_19/Traits/Heavenscale/Trait/GE_Heavenscale19_ApplyUltimatumPassive)
+- 41: PkgImport(pkg=1 -> /Set_19/Traits/Heavenscale/Trait/GE_Heavenscale19_BaseStats)
+- 42: PkgImport(pkg=5 -> /Set_19/Traits/Heavenscale/Trait/GE_Heavenscale19_HPStats)
+- 43: PkgImport(pkg=2 -> /Set_19/Traits/Heavenscale/Trait/Items/GE_Heavenscale19_PopHeavenscaleItems)
+- 44: /Script/GameplayAbilities
+- 45: /Script/GameplayTags
+- 46: /Script/RGIChronoRuntime
+- 47: /Script/TFTAbility
+- 48: /Script/TFTArmy
+- 49: /Script/TFTDamage
+- 50: /Script/TFTData
+- 51: /Script/TFTMusic
+- 52: /Script/TFTTarget
+- 53: /Script/TFTToast
+- 54: /Script/TFTTooltip
+- 55: /Script/TFTTrait
+- 56: /Script/TFTView
+- 57: Null
+- 58: Null
+- 59: Null
+- 60: Null
+- 61: Null
+- 62: Null
+- 63: GameplayAttribute <- /Script/GameplayAbilities
+- 64: GameplayTag <- /Script/GameplayTags
+- 65: PkgImport(pkg=2 -> /Set_19/Traits/Heavenscale/Trait/Items/GE_Heavenscale19_PopHeavenscaleItems)
+- 66: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 68: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 69: Default__TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 70: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 71: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 73: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 75: Default__TFTDisableTargetEffectRefreshRule <- /Script/TFTTarget
+- 76: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 77: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 78: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 79: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 80: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 81: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 82: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 83: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 84: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 85: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 86: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 87: Default__TFTTraitData <- /Script/TFTTrait
+- 88: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 89: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 90: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 91: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 92: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 93: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 94: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

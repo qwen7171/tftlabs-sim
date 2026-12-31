@@ -1,0 +1,57 @@
+# CD_Janna19_UniqueTrait_Tornado
+
+## Exports
+- 0: CD_Janna19_UniqueTrait_Tornado (56 bytes)
+  - hex: `0102040302000000000500000000010000000600000000000000c492dc3f0100000080050101000000800502060000000000000000000000`
+- 1: root (54 bytes)
+  - hex: `0205050000000d0000000a0000000b000000080000000900000005000000040000000300000005000000060000000700000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 7: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d0cccc3d030000000a0000000000000003800702014dfbcf3e800702014dfbcf3e0600000000000000`
+- 8: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ebffffff00000000c492dc3f0400000080050201800702010000803f0700000000000000`
+- 9: TFTChronoModuleAnimation (60 bytes)
+  - hex: `010205021e02070401033333333f000300000000000000000300000000000000000000000100000080050201800702014dfbcf3e0300000000000000`
+  - ascii: `333?`
+- 10: TFTChronoModuleProjectile (136 bytes)
+  - hex: `06020d020704010301020e020102050509000000000000000003000000000000000000000000000000800000000000000000000000000000f03f0200000000000000080000000000000000000000010300000000000049400000000000406f4000000000000049400c0000000200000080070201d65a3f3e800702010000803f0500000000000000`
+- 11: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000964400000000`
+- 12: TFTNiagaraChronoModule (132 bytes)
+  - hex: `080203020f040103000406070100000000000000070000000000000000000000000301000000800b1205000000000000003333b33e800502000900000000ffff7f7f0404010101000301020102030304000000000000000000000000005cbd1a34a5f24d05533dab6a13fdff7f56c0018005020180070201ab41953e0400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 10: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 11: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: /Script/RGIChronoAudioRuntime
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTChrono
+- 16: /Script/TFTMovement
+- 17: /Script/TFTProjectile
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: PkgImport(pkg=0 -> /Set_19/Champions/Janna/Chronos/Audio/A_sfx_Janna19_3Star_Spell_Knockup_Cue)
+- 21: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 22: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 23: Default__TFTFixedSpeedMovement <- /Script/TFTMovement
+- 24: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

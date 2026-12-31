@@ -1,0 +1,11 @@
+# T_Artifact_LichBane
+
+## Exports
+- 0: T_Artifact_LichBane (8329 bytes)
+  - hex(head): `0404090380000000800000005ffbe18d13e63249a2a6405203d6da98320000000005000500010000000100000001000000000000004c20000000000000000000000000000000000000000000008000000080000000010000000800000050465f445854310000000000010000000000000044ee02d40303092d2ff7a5f6000b2db575f70df77f2fb5d578ffe4f6555e708a07f703f7fffffdf445ff60d3fee08000a4f6a0db7a8a0a0083f600e4f595d67802f6c0e3557ce082c3f5e0d2557d8b0080f4a0db55fdfdf600e420d37a00000042ed40d3ad0b0b0b01edc0da575cfcf8e0dac1c95e78e8eea1c941b157e8a8a8c2c923997feaeaaa83a943997d0282`
+  - ascii: `PF_DXT1`, `xpppp`, `hf@W`, `~xxg@'(x`, `P\) `, `TV) `, `Xppp`, `^^|x"`, `%%%%`, `Pxxxp`, `XH0~~zz&(`, `TVVW)(`, `%5' `, `VVTTI0`, `pPXX`, `W^x``, `W^\X`, `bbcA`, `Hxxxx`, `XF0?`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

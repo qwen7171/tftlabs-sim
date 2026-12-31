@@ -1,0 +1,66 @@
+# CD_Aphelios19_GunManager
+
+## Exports
+- 0: CD_Aphelios19_GunManager (59 bytes)
+  - hex: `01020403020000000005000000000100000004000000000000004073a63f010000008005010100000000050400000000000000ffffffff00000000`
+- 1: root (61 bytes)
+  - hex: `01020103030000008007010300000009000000800701050000000700000080070104000000080000000300000009000000070000000800000000000000`
+- 2: Calibrum (38 bytes)
+  - hex: `0002010700030100000000050e00000001010000001100000001000000060000000100000000`
+- 3: Crescendum (45 bytes)
+  - hex: `0002010500030100000000050f00000001020000001200000013000000020000000a0000000b00000000000000`
+- 4: Severum (46 bytes)
+  - hex: `0002010700030100000000051000000001020000001500000014000000020000000c0000000d0000000100000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 13: TFTChronoActorTagCondition (28 bytes)
+  - hex: `01030103020000000700000000000000050000000000000000000000`
+- 14: TFTChronoActorTagCondition (6 bytes)
+  - hex: `030100000000`
+- 15: TFTChronoActorTagCondition (32 bytes)
+  - hex: `0103000501000000070000000000000001000000050000000000000000000000`
+- 16: TFTChronoModuleSubmeshVisibility (41 bytes)
+  - hex: `020208020b0401030100000001000000000000000180050201800702010000803f0600000000000000`
+- 17: TFTChronoModuleSubmeshVisibility (41 bytes)
+  - hex: `020208020b0401030100000002000000000000000180050201800702010000803f0a00000000000000`
+- 18: TFTChronoModuleSubmeshVisibility (48 bytes)
+  - hex: `8204070203020704010302010000000100000000000000010100000080050201800702010000803f0b00000000000000`
+- 19: TFTChronoModuleSubmeshVisibility (48 bytes)
+  - hex: `8204070203020704010302010000000100000000000000010100000080050201800702010000803f0d00000000000000`
+- 20: TFTChronoModuleSubmeshVisibility (41 bytes)
+  - hex: `020208020b0401030100000006000000000000000180050201800702010000803f0c00000000000000`
+- 21: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 8: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: /Script/GameplayTags
+- 11: /Script/RGIChronoRuntime
+- 12: /Script/TFTChrono
+- 13: GameplayTag <- /Script/GameplayTags
+- 14: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 15: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 16: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono

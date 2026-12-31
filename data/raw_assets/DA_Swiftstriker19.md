@@ -1,0 +1,162 @@
+# DA_Swiftstriker19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000e00000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 3: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 4: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 5: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105012000000000000000`
+- 6: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105012000000000000000`
+- 7: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105012000000000000000`
+- 8: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105012000000000000000`
+- 9: CalculationDataComponent (6 bytes)
+  - hex: `040100000000`
+- 10: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 11: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 12: DescriptionComponent (283 bytes)
+  - hex: `00030000000000010000000021000000453032383235393934463442363031364131324142373841374642424543323600e2000000596f7572207465616d206761696e73203c54465443757276655461626c6520726f773d225465616d41532220636f6c756d6e3d22312220666f726d61743d2270657263656e74222f3e2041747461636b2053706565642e200d0a0d0a5377696674737472696b657273206761696e206d6f7265206576657279203c54465443757276655461626c6520726f773d22506572696f642220636f6c756d6e3d2231222f3e207365636f6e64732c20757020746f203c54465443757276655461626c6520726f773d22537461636b732220636f6c756d6e3d2231222f3e2074696d65732e0000000000`
+  - ascii: `E02825994F4B6016A12AB78A7FBBEC26`, `Your team gains <TFTCurveTable row="TeamAS" column="1" format="percent"/> Attack Speed. `, `Swiftstrikers gain more every <TFTCurveTable row="Period" column="1"/> seconds, up to <TFTCurveTable row="Stacks" column="1"/> times.`
+- 13: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010303000000000000000700000000000000000000000100000001000000fcffffff04f1568b1f0e034ab32124f6c48572cd04000000000000000d000000000016000000000301000000000000000500000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 14: IconComponent (26 bytes)
+  - hex: `000300000000000000000a000000000000000000000000000000`
+- 15: IdentifierComponent (38 bytes)
+  - hex: `00051200000044415f5377696674737472696b65723139000003080000000000000000000000`
+  - ascii: `DA_Swiftstriker19`
+- 16: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 17: NameComponent (70 bytes)
+  - hex: `000300000000000100000000210000003845384532313032343636324645303439314539314542363433383141333430000d0000005377696674737472696b65720000000000`
+  - ascii: `8E8E21024662FE0491E91EB64381A340`, `Swiftstriker`
+- 18: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 19: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 20: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 21: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 22: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 23: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 24: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 25: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 26: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 27: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 28: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 29: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 30: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 31: DA_Swiftstriker19 (106 bytes)
+  - hex: `002603020105010000000b0000000000000010000000120000000f0000000d0000002100000025000000240000001b0000000a0000002700000026000000220000001d0000001e000000230000001f0000000c000000110000001c000000010000000b00000000000000`
+- 32: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 33: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 34: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 35: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 36: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 37: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 38: TiersComponent (1078 bytes)
+  - hex(head): `0003040000008017e00001090000000000000009000000000000000000000000000000000100000000210000003531393846423833343433334446363732424246444339443132313436374636005a000000283229203c54465443757276655461626c6520726f773d225377696674696541532220636f6c756d6e3d22312220666f726d61743d2270657263656e74222069636f6e3d2249636f6e2e4153222f3e2070657220737461636b0000000000ff0000000000000000000000000200000002000000020000008011c8020000000300000013000000fdffffff00000000800701800503800301030000008011c8020000000700000014000000feffffff`
+  - ascii: `5198FB834433DF672BBFDC9D121467F6`, `(2) <TFTCurveTable row="SwiftieAS" column="1" format="percent" icon="Icon.AS"/> per stack`, `ABACBB9E4E6298FF1BCFF59C33507AFC`, `(3) <TFTCurveTable row="SwiftieAS" column="2" format="percent" icon="Icon.AS"/> per stack`, `4D134C4B4F3860278A9F55BA986D5F94`, `(4) <TFTCurveTable row="SwiftieAS" column="3" format="percent" icon="Icon.AS"/> per stack`, `4F5A75E84AD8309A3214EA97DA6800B5`, `(5) <TFTCurveTable row="SwiftieAS" column="4" format="percent" icon="Icon.AS"/> per stack`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/Swiftstriker/Trait/GA_Swiftstriker19)
+- 1: PkgImport(pkg=2 -> /Set_19/Traits/Swiftstriker/Trait/GE_Swiftstriker19_AttackSpeed_SelfishInitial)
+- 2: PkgImport(pkg=1 -> /Set_19/Traits/Swiftstriker/Trait/GE_Swiftstriker19_AttackSpeed_Team)
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 15: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 16: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 17: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 20: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 21: TFTTraitData <- /Script/TFTTrait
+- 22: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 23: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 24: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 25: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 26: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 27: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 28: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 29: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 30: PkgImport(pkg=2 -> /Set_19/Traits/Swiftstriker/Trait/GE_Swiftstriker19_AttackSpeed_SelfishInitial)
+- 31: PkgImport(pkg=2 -> /Set_19/Traits/Swiftstriker/Trait/GE_Swiftstriker19_AttackSpeed_SelfishInitial)
+- 32: PkgImport(pkg=1 -> /Set_19/Traits/Swiftstriker/Trait/GE_Swiftstriker19_AttackSpeed_Team)
+- 33: /Script/GameplayTags
+- 34: /Script/RGIChronoRuntime
+- 35: /Script/TFTAbility
+- 36: /Script/TFTDamage
+- 37: /Script/TFTData
+- 38: /Script/TFTMusic
+- 39: /Script/TFTTarget
+- 40: /Script/TFTTooltip
+- 41: /Script/TFTTrait
+- 42: /Script/TFTView
+- 43: Null
+- 44: Null
+- 45: Null
+- 46: GameplayTag <- /Script/GameplayTags
+- 47: PkgImport(pkg=2 -> /Set_19/Traits/Swiftstriker/Trait/GE_Swiftstriker19_AttackSpeed_SelfishInitial)
+- 48: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 50: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 51: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 56: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 58: PkgImport(pkg=1 -> /Set_19/Traits/Swiftstriker/Trait/GE_Swiftstriker19_AttackSpeed_Team)
+- 59: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 62: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: Default__TFTTraitData <- /Script/TFTTrait
+- 68: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 73: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

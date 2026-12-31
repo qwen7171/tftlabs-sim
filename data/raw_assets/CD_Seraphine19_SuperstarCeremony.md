@@ -1,0 +1,79 @@
+# CD_Seraphine19_SuperstarCeremony
+
+## Exports
+- 0: CD_Seraphine19_SuperstarCeremony (56 bytes)
+  - hex: `01020403020000000005000000000100000009000000000000007ad4a0400100000080050101000000800502090000000000000000000000`
+- 1: root (94 bytes)
+  - hex: `02050a000000110000001200000014000000150000000d000000160000000e000000130000000f000000100000000a00000003000000070000000b000000060000000c000000040000000a00000009000000050000000800000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 12: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d8cccc3d040000000f000000000000000380070201240a203d80070201240a203d0c00000000000000`
+- 13: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803d8cccc3d060000000b00000000000000038007020166a7393e8007020166a7393e0a00000000000000`
+- 14: RGIChronoAudioModule (60 bytes)
+  - hex: `0202030207020602070401030003010000000005e8ffffff000000009a99993e381a823f080000008005020180070201f0164f3e0500000000000000`
+- 15: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005e7ffffff00000000e6fb2940090000008007020166a7393e80070201eab2353f0800000000000000`
+- 16: TFTChronoModuleAnimation (82 bytes)
+  - hex: `00040502260401020403dc08733f3e65fb3f000203030200000000000000080000000000000000000000010301039a99193e80070201e5623c3f8007020134b07e3f03000000010000000100000000000000`
+  - ascii: `s?>e`
+- 17: TFTChronoModuleAnimation (71 bytes)
+  - hex: `010204041e0207040102050357b46c400100030100000000000000070000000000000000000000010000008005020180070201ef623c3f07000000010000000000000000000000`
+- 18: TFTChronoModulePlayAudio (68 bytes)
+  - hex: `00040802860b0803000000000000000500000000000000000000000000000000000000060000000000000000000000070000000380050201800502010900000000000000`
+- 19: TFTChronoModuleSubmeshVisibility (48 bytes)
+  - hex: `02020c0207040103010000000a000000000000000200000080070201d2227c3d80070201e5623c3f0b00000000000000`
+- 20: TFTChronoModuleSubmeshVisibility (49 bytes)
+  - hex: `82040b020704010302010000000c000000000000000300000080070201d2227c3d800702014cb07e3f0600000000000000`
+- 21: TFTNiagaraDataChannelChronoModule (135 bytes)
+  - hex: `000209020704010300060a0304000000000000000d0000000000000000000000f2ffffff010100000000050e0000000000000080136a0100070101800301000000000000000000000000000000000000000000004940000000000000f03f000000000000f03f000000000000f03f010500000080050201800702010000803f0400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModulePlayAudio <- /Script/TFTAudio
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 11: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: PkgImport(pkg=1 -> /Set_19/Champions/Seraphine/VFX/Niagara/NS_Seraphine19_SuperstarCeremony1)
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTAudio
+- 17: /Script/TFTChrono
+- 18: /Script/TFTNiagara
+- 19: Null
+- 20: Null
+- 21: Null
+- 22: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 23: PkgImport(pkg=0 -> /Set_19/Champions/Seraphine/Chrono/Audio/A_sfx_Seraphine19_Spell_SuperStar_Cast_Cue)
+- 24: PkgImport(pkg=2 -> /Set_19/Champions/Seraphine/Chrono/Audio/A_sfx_Seraphine19_Spell_SuperStar_Explosion_Cue)
+- 25: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 26: Default__TFTChronoModulePlayAudio <- /Script/TFTAudio
+- 27: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 28: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara

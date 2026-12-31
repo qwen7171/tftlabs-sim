@@ -1,0 +1,59 @@
+# GE_DrMundo19_UniqueTrait_Headliner
+
+## Exports
+- 0: GE_DrMundo19_UniqueTrait_Headliner_C (104 bytes)
+  - hex: `140100000000f7ffffff000000000000000000000000000000000000000000008400fcffffff0100000000000000000000000000000000000000030000000000000001000000030000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: GA_DrMundo19_UniqueTrait_Star_C (6 bytes)
+  - hex: `310100000000`
+- 2: Default__GE_DrMundo19_UniqueTrait_Headliner_C (81 bytes)
+  - hex: `0002140201020d0301000501000000060000000000000001000000060000000000000000030100000005000000000000000600000005000000040000000700000006000000080000000900000000000000`
+- 3: TargetTagRequirementsGameplayEffectComponent (20 bytes)
+  - hex: `0103000301000000050000000000000000000000`
+- 4: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000060000000000000001000000060000000000000000000000`
+- 5: TFTAbilitiesEffectComponent (33 bytes)
+  - hex: `000301000000800b140200000000070000803f800503800301ffffffff00000000`
+- 6: TFTChronoEffectComponent (10 bytes)
+  - hex: `0003fdffffff00000000`
+- 7: TFTModifierEffectComponent (202 bytes)
+  - hex: `000201030007190000004f7574676f696e6744616d6167654d756c7469706c69657200010000000400000000000000f3fffffff3ffffff000301000000800702800b0100070000803f0005f2ffffff02000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000`
+  - ascii: `OutgoingDamageMultiplier`
+- 8: TFTPersistThroughDataPushEffectComponent (6 bytes)
+  - hex: `000100000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=2 -> /Set_19/Champions/DrMundo/UniqueTrait/Abilities/GA_DrMundo19_UniqueTrait_Headliner)
+- 2: PkgImport(pkg=0 -> /Set_19/Champions/DrMundo/UniqueTrait/Chronos/CD_DrMundo19_UniqueTrait_ContractActive)
+- 3: Object <- /Script/CoreUObject
+- 4: BlueprintGeneratedClass <- /Script/Engine
+- 5: TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 6: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 7: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 8: TFTGameplayEffect <- /Script/TFTAbility
+- 9: TFTModifierEffectComponent <- /Script/TFTAbility
+- 10: TFTPersistThroughDataPushEffectComponent <- /Script/TFTAbility
+- 11: TFTChronoEffectComponent <- /Script/TFTChrono
+- 12: TFTDamageAttributes <- /Script/TFTDamage
+- 13: PkgImport(pkg=1 -> /Set_19/Champions/DrMundo/UniqueTrait/CT_DrMundo19_UniqueTrait)
+- 14: PkgImport(pkg=2 -> /Set_19/Champions/DrMundo/UniqueTrait/Abilities/GA_DrMundo19_UniqueTrait_Headliner)
+- 15: /Script/CoreUObject
+- 16: /Script/Engine
+- 17: /Script/GameplayAbilities
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTChrono
+- 21: /Script/TFTDamage
+- 22: Null
+- 23: Null
+- 24: Null
+- 25: GameplayAttribute <- /Script/GameplayAbilities
+- 26: GameplayTag <- /Script/GameplayTags
+- 27: Default__TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 28: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 29: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 30: Default__TFTChronoEffectComponent <- /Script/TFTChrono
+- 31: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 32: Default__TFTModifierEffectComponent <- /Script/TFTAbility
+- 33: Default__TFTPersistThroughDataPushEffectComponent <- /Script/TFTAbility

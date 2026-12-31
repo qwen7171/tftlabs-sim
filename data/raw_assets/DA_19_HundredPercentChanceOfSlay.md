@@ -1,0 +1,135 @@
+# DA_19_HundredPercentChanceOfSlay
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `0403020000000d0000000e00000000000000`
+- 1: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003ff01000000000000`
+- 2: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003ff01000000000000`
+- 3: TFTAnyArmyDataTableFilter (22 bytes)
+  - hex: `00030300000006000000070000000500000000000000`
+- 4: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007bcffffff050100000000`
+- 5: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007bdffffff050100000000`
+- 6: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007bbffffff050100000000`
+- 7: DA_19_HundredPercentChanceOfSlay (232 bytes)
+  - hex: `0208020203100102010500000000000000000a000000000000000000000000030800000000000000010000000700000000000000020000008011480300000016000000170000001a000000fdffffff0000000080070180050380030103000000020000008011480400000018000000190000001b00000013000000feffffff00000000800701800503800301030000000300000001000000000700000000000000000400000000050000000001000000060000000000000011000000120000001000000015000000090000000f0000000b0000000c00000014000000010000000a00000000000000`
+- 8: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 9: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 10: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 11: DescriptionComponent (791 bytes)
+  - hex: `0003000000000001000000002100000033394132433941343436464545383045343332433832383442394345444441300091feffff4700610069006e002000610020004b0061006900270053006100200061006e006400200061006e0020004500760065006c0079006e006e002e0020005700680065006e00200079006f007500720020007300740072006f006e00670065007300740020004b00610069002700530061002000610074007400610063006b0073002c002000730068006500200061006e006400200079006f007500720020007300740072006f006e00670065007300740020004500760065006c0079006e006e0020006700610069006e0020003c00540046005400430075007200760065005400610062006c006500200072006f0077003d0022004300720069007400500065007200410074007400610063006b002200200066006f0072006d00610074003d002200700065007200630065006e0074002200200070007200650063006900730069006f006e003d002200300022002f003e003c0069006d0067002000690064003d002200490063006f006e002e0043007200690074006300680061006e006300650022002f003e00a00043007200690074006900630061006c00200053007400720069006b00650020004300680061006e00630065002e00200041007400200031003000300025003c0069006d0067002000690064003d002200490063006f006e002e0043007200690074006300680061006e006300650022002f003e002c0020004500760065006c0079006e006e00200065007800650063007500740065007300200065006e0065006d006900650073002000620065006c006f00770020003c00540046005400430075007200760065005400610062006c006500200072006f0077003d00220045007800650063007500740065005400680072006500730068006f006c0064002200200066006f0072006d00610074003d002200700065007200630065006e0074002200200070007200650063006900730069006f006e003d002200300022002f003e00a0004800650061006c00740068002e00000000000000`
+  - ascii: `39A2C9A446FEE80E432C8284B9CEDDA0`
+- 12: TFTGameplayAbilityRef (176 bytes)
+  - hex: `0004010305000000000000000f00000000000000000000000100000002000000f0ffffff22928f9f48e19b46b7fb1d4ec39928170d000000000000000d010100000000b8ffffff23ed4574b19fef4b9f6c6e5772d33d3212000000000000000a00000000002f00000000050200000004000000000000000c000000000000000000000003000000000000000b0000000000000000000000010100000022928f9f48e19b46b7fb1d4ec399281700000000`
+  - ascii: `lnWr`
+- 13: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000301000000000000000e000000000000000000000000000000`
+- 14: TagsComponent (18 bytes)
+  - hex: `000301000000090000000000000000000000`
+- 15: IconComponent (26 bytes)
+  - hex: `0003020000000000000011000000000000000000000000000000`
+- 16: IdentifierComponent (53 bytes)
+  - hex: `00052100000044415f31395f48756e6472656450657263656e744368616e63654f66536c6179000003100000000000000000000000`
+  - ascii: `DA_19_HundredPercentChanceOfSlay`
+- 17: NameComponent (77 bytes)
+  - hex: `000300000000000100000000210000004141394632343937343845313939443736454339373541383144383932323834001400000031303025204368616e6365206f6620536c61790000000000`
+  - ascii: `AA9F249748E199D76EC975A81D892284`, `100% Chance of Slay`
+- 18: TFTRemoveIfNotSpecifiedChampionTargetRule (10 bytes)
+  - hex: `0003c9ffffff00000000`
+- 19: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 20: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 21: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103c9ffffff0100000000`
+- 22: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103caffffff0100000000`
+- 23: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103c9ffffff0100000000`
+- 24: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103caffffff0100000000`
+- 25: TR_RemoveAllUnlessExactlyN_C (10 bytes)
+  - hex: `01030200000000000000`
+- 26: TR_RemoveAllUnlessExactlyN_C (10 bytes)
+  - hex: `01030200000000000000`
+
+## Imports
+- 0: PkgImport(pkg=9 -> /Set_19/Augments/HundredPercentChanceOfSlay/GA_19_HundredPercentChanceOfSlay_Kaisa)
+- 1: PkgImport(pkg=3 -> /Set_19/Augments/HundredPercentChanceOfSlay/GE_19_HundredPercentChanceOfSlay_GrantKaisaAbility)
+- 2: PkgImport(pkg=10 -> /Set_19/Augments/HundredPercentChanceOfSlay/GE_19_HundredPercentChanceOfSlay_Indicator)
+- 3: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 4: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Remove/TR_RemoveAllUnlessExactlyN)
+- 5: TFTAbilityDataComponent <- /Script/TFTAbility
+- 6: TFTCalcDataComponent <- /Script/TFTAbility
+- 7: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 8: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 9: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 10: TFTAnyArmyDataTableFilter <- /Script/TFTArmy
+- 11: TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 12: TFTAugmentData <- /Script/TFTAugment
+- 13: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 14: TFTCommentDataComponent <- /Script/TFTData
+- 15: TFTData <- /Script/TFTData
+- 16: TFTDescriptionDataComponent <- /Script/TFTData
+- 17: TFTIconDataComponent <- /Script/TFTData
+- 18: TFTIdentifierDataComponent <- /Script/TFTData
+- 19: TFTNameDataComponent <- /Script/TFTData
+- 20: TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 21: TFTRemoveIfNotSpecifiedChampionTargetRule <- /Script/TFTTarget
+- 22: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 23: PkgImport(pkg=3 -> /Set_19/Augments/HundredPercentChanceOfSlay/GE_19_HundredPercentChanceOfSlay_GrantKaisaAbility)
+- 24: PkgImport(pkg=3 -> /Set_19/Augments/HundredPercentChanceOfSlay/GE_19_HundredPercentChanceOfSlay_GrantKaisaAbility)
+- 25: PkgImport(pkg=10 -> /Set_19/Augments/HundredPercentChanceOfSlay/GE_19_HundredPercentChanceOfSlay_Indicator)
+- 26: /Script/GameplayTags
+- 27: /Script/TFTAbility
+- 28: /Script/TFTArmy
+- 29: /Script/TFTAugment
+- 30: /Script/TFTDamage
+- 31: /Script/TFTData
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: Null
+- 35: Null
+- 36: Null
+- 37: Null
+- 38: Null
+- 39: Null
+- 40: Null
+- 41: Null
+- 42: Null
+- 43: Null
+- 44: Null
+- 45: GameplayTag <- /Script/GameplayTags
+- 46: PkgImport(pkg=3 -> /Set_19/Augments/HundredPercentChanceOfSlay/GE_19_HundredPercentChanceOfSlay_GrantKaisaAbility)
+- 47: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: Default__TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 49: Default__TFTAnyArmyDataTableFilter <- /Script/TFTArmy
+- 50: Default__TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 51: Default__TFTAugmentData <- /Script/TFTAugment
+- 52: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 53: PkgImport(pkg=6 -> /Set_19/Champions/Evelynn/DA_Evelynn19)
+- 54: PkgImport(pkg=7 -> /Set_19/Champions/Kaisa/DA_Kaisa19)
+- 55: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 56: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 57: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 58: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 59: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 60: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 61: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 62: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 63: Default__TFTRemoveIfNotSpecifiedChampionTargetRule <- /Script/TFTTarget
+- 64: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 65: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 66: PkgImport(pkg=4 -> /Set_19/Traits/KDA/Trait/DA_KDA19)
+- 67: PkgImport(pkg=0 -> /Set_19/Traits/Renegade/Trait/DA_Renegade19)
+- 68: PkgImport(pkg=8 -> /Set_19/Traits/Trickshot/Trait/DA_Trickshot19)
+- 69: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 70: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Remove/TR_RemoveAllUnlessExactlyN)
+- 71: PkgImport(pkg=5 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

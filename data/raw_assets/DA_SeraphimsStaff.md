@@ -1,0 +1,90 @@
+# DA_SeraphimsStaff
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: DA_SeraphimsStaff (211 bytes)
+  - hex: `0208040201100102010500000000000000000f0000000000000000000000000308000000000000000200000006000000000000000700000000000000010000008011c002000000020000000d000000ffffffff000000000100070000803f8005038003010300000001000000000501060000000c000000000000000e0000000000000009000000000000000a000000000000000b000000000000000d000000000000000b0000000c0000000a0000000f000000040000000900000006000000070000000e000000010000000500000000000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (269 bytes)
+  - hex: `00030000000000010000000021000000464534314130363234364246434535423642393541384144374338334644383400d40000004761696e20616e2041726368616e67656c27732053746166662e2041726368616e67656c2773205374616666206772616e7473203c54465443757276655461626c6520726f773d224d616e615065725365636f6e64222f3e206164646974696f6e616c204d616e6120526567656e2069662069747320686f6c64657220686173203c54465443757276655461626c6520726f773d2241505468726573686f6c642220666f726d61743d2270657263656e744d696e75734f6e65222f3e206f72206d6f7265204162696c69747920506f7765722e0000000000`
+  - ascii: `FE41A06246BFCE5B6B95A8AD7C83FD84`, `Gain an Archangel's Staff. Archangel's Staff grants <TFTCurveTable row="ManaPerSecond"/> additional Mana Regen if its holder has <TFTCurveTable row="APThreshold" format="percentMinusOne"/> or more Ability Power.`
+- 7: TFTGameplayAbilityRef (282 bytes)
+  - hex: `0004010304000000000000001300000000000000000000000100000005000000f6ffffff6b59d0aeda9d2d46bccf5eda722be37e12000000000000000d010100000000f1ffffffeb518e1659cd25418cb19899d599229715000000000000000d0000000000dfffffff436325fd3c0f4147991f0dd9365f8ac216000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41700000000000000010000000000ccffffff3624ad98a7ac8d449573279b84e34cef19000000000000000a000000000033000000800b08010000000200000000000000100000000000000000000000030000000000000011000000000000000000000080050301010000006b59d0aeda9d2d46bccf5eda722be37e00000000`
+- 8: TagsComponent (18 bytes)
+  - hex: `000301000000050000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003010000000000000018000000000000000000000000000000`
+- 10: IdentifierComponent (38 bytes)
+  - hex: `00051200000044415f536572617068696d735374616666000003140000000000000000000000`
+  - ascii: `DA_SeraphimsStaff`
+- 11: NameComponent (74 bytes)
+  - hex: `0003000000000001000000002100000042434646443741313436334633443337453832443639393535313032303432460011000000536572617068696d27732053746166660000000000`
+  - ascii: `BCFFD7A1463F3D37E82D69955102042F`, `Seraphim's Staff`
+- 12: TFTRemoveIfNotHasSpecificItemsTargetRule (19 bytes)
+  - hex: `000502000000d2ffffffd1ffffff0100000000`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Item_Shared/Augment/SeraphimsStaff/GE_SeraphimsStaff_Mana)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTData <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTLootData <- /Script/TFTLoot
+- 15: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 16: TFTRemoveIfNotHasSpecificItemsTargetRule <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: PkgImport(pkg=2 -> /Item_Shared/Augment/SeraphimsStaff/GE_SeraphimsStaff_Mana)
+- 19: Null
+- 20: Null
+- 21: Null
+- 22: /Script/Engine
+- 23: /Script/GameplayTags
+- 24: /Script/TFTAbility
+- 25: /Script/TFTAugment
+- 26: /Script/TFTDamage
+- 27: /Script/TFTData
+- 28: /Script/TFTLoot
+- 29: /Script/TFTTarget
+- 30: /Script/TFTTooltip
+- 31: Null
+- 32: CurveTableRowHandle <- /Script/Engine
+- 33: GameplayTag <- /Script/GameplayTags
+- 34: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 36: Default__TFTAugmentData <- /Script/TFTAugment
+- 37: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 42: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: PkgImport(pkg=0 -> /Item_Shared/Item/ArchangelsStaff/Base/DA_ArchangelsStaff)
+- 46: PkgImport(pkg=1 -> /Item_Shared/Item/ArchangelsStaff/Radiant/DA_ArchangelsStaffRadiant)
+- 47: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: Default__TFTRemoveIfNotHasSpecificItemsTargetRule <- /Script/TFTTarget
+- 49: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: PkgImport(pkg=3 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

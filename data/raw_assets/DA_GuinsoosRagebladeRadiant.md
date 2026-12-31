@@ -1,0 +1,104 @@
+# DA_GuinsoosRagebladeRadiant
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (170 bytes)
+  - hex: `00030000000000010000000021000000393732313337383934343632453342433833303735354231373336453138344300710000004761696e203c54465443757276655461626c6520726f773d224153436f756e74657222207374796c653d22636f6c6f7252616469616e74222f3e3c636f6c6f7252616469616e743e253c2f3e20737461636b696e672041747461636b205370656564206576657279207365636f6e642e0000000000`
+  - ascii: `972137894462E3BC830755B1736E184C`, `Gain <TFTCurveTable row="ASCounter" style="colorRadiant"/><colorRadiant>%</> stacking Attack Speed every second.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010300000000000000000500000000000000000000000100000001000000fbffffff782074bbd506a44586198855c13c45640b000000000000000f0000000000160000000003020000000000000006000000000000000000000001000000782074bbd506a44586198855c13c456400000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000303000000000000000d000000000000000000000000000000`
+- 9: IdentifierComponent (48 bytes)
+  - hex: `00051c00000044415f4775696e736f6f7352616765626c61646552616469616e74000003070000000000000000000000`
+  - ascii: `DA_GuinsoosRagebladeRadiant`
+- 10: DA_GuinsoosRagebladeRadiant (138 bytes)
+  - hex: `02020402021a010201050300000009000000000000000a000000000000000800000000000000000706000000537461636b00010000000c00000000000000f2fffffff2ffffff06000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+  - ascii: `Stack`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (213 bytes)
+  - hex: `000300000000000100000000210000003739374431333838343538373943303641324446334439454535413737393538009c0000003c54465443757276655461626c6520726f773d22426173654150222069636f6e3d2269636f6e2e41502220747970653d22737461742220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d22426173654153222069636f6e3d2269636f6e2e41532220747970653d22737461742220666f726d61743d2270657263656e744d696e75734f6e65222f3e0000000000`
+  - ascii: `797D138845879C06A2DF3D9EE5A77958`, `<TFTCurveTable row="BaseAP" icon="icon.AP" type="stat" format="percent"/> <TFTCurveTable row="BaseAS" icon="icon.AS" type="stat" format="percentMinusOne"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (85 bytes)
+  - hex: `000300000000000100000000210000004444373635324432344538453243463338413244433742454432393444314641001c00000052616469616e74204775696e736f6f27732052616765626c6164650000000000`
+  - ascii: `DD7652D24E8E2CF38A2DC7BED294D1FA`, `Radiant Guinsoo's Rageblade`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/GuinsoosRageblade/Radiant/GE_GuinsoosRagebladeRadiant_Base)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayEffect <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemAttributes <- /Script/TFTItem
+- 14: TFTItemData <- /Script/TFTItem
+- 15: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 16: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 17: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 18: TFTShopDataComponent <- /Script/TFTShop
+- 19: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/GuinsoosRageblade/Radiant/GE_GuinsoosRagebladeRadiant_Base)
+- 23: Null
+- 24: /Script/GameplayAbilities
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTDrag
+- 30: /Script/TFTItem
+- 31: /Script/TFTShop
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: /Script/TFTView
+- 35: GameplayAttribute <- /Script/GameplayAbilities
+- 36: GameplayTag <- /Script/GameplayTags
+- 37: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 39: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 45: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: Default__TFTItemData <- /Script/TFTItem
+- 48: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

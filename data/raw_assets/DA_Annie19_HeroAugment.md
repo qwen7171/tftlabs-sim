@@ -1,0 +1,94 @@
+# DA_Annie19_HeroAugment
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000080000000900000000000000`
+- 1: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003ff00000000000000`
+- 2: DA_Annie19_HeroAugment (118 bytes)
+  - hex: `030606100102010500030800000000000000010000000700000000000000010000008011480100000010000000ffffffff0000000080070180050380030103000000020000000c0000000d0000000b0000000f000000040000000a00000006000000070000000e000000010000000500000000000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (198 bytes)
+  - hex: `000300000000000100000000210000003337384338303837344535374637433838393939424442424645443637383533008d0000004761696e20616e20416e6e696520616e6420756e6c6f636b20546962626572732e20596f7572207374726f6e6765737420416e6e6965206265636f6d65732061204d61676963204361737465722074686174206c65617073206f6e746f20796f7572207374726f6e67657374205469626265727320617420746865207374617274206f6620636f6d6261742e0000000000`
+  - ascii: `378C80874E57F7C88999BDBBFED67853`, `Gain an Annie and unlock Tibbers. Your strongest Annie becomes a Magic Caster that leaps onto your strongest Tibbers at the start of combat.`
+- 7: TFTGameplayAbilityRef (334 bytes)
+  - hex: `0004010305000000000000000e00000000000000000000000100000005000000f5ffffff6b59d0aeda9d2d46bccf5eda722be37e0c000000000000000d010100000000f0ffffffeb518e1659cd25418cb19899d599229710000000000000000d0000000000dfffffff436325fd3c0f4147991f0dd9365f8ac211000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41200000000000000010000000000caffffff3624ad98a7ac8d449573279b84e34cef14000000000000000a000000000047000000800b0802000000020000000000000009000000000000000000000003000000000000000b000000000000000000000004000000000000000a000000000000000000000080050301030000006b59d0aeda9d2d46bccf5eda722be37eeb518e1659cd25418cb19899d59922973624ad98a7ac8d449573279b84e34cef00000000`
+- 8: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000300000000000000000d000000000000000000000000000000`
+- 9: TagsComponent (18 bytes)
+  - hex: `000301000000060000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003010000000000000013000000000000000000000000000000`
+- 11: IdentifierComponent (43 bytes)
+  - hex: `00051700000044415f416e6e696531395f4865726f4175676d656e740000030f0000000000000000000000`
+  - ascii: `DA_Annie19_HeroAugment`
+- 12: NameComponent (88 bytes)
+  - hex: `000300000000000100000000210000004631323338393245343643384333304144363645303542424445393544324134001f000000546962626572732120492043616e277420536565207468652053746167650000000000`
+  - ascii: `F123892E46C8C30AD66E05BBDE95D2A4`, `Tibbers! I Can't See the Stage`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 15: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103d8ffffff0100000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Augments/Annie19_HeroAugment/GE_Annie19_HeroAugment)
+- 1: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTData <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTLootData <- /Script/TFTLoot
+- 16: TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: PkgImport(pkg=1 -> /Set_19/Augments/Annie19_HeroAugment/GE_Annie19_HeroAugment)
+- 19: /Script/Engine
+- 20: /Script/GameplayTags
+- 21: /Script/TFTAbility
+- 22: /Script/TFTAugment
+- 23: /Script/TFTDamage
+- 24: /Script/TFTData
+- 25: /Script/TFTLoot
+- 26: /Script/TFTTarget
+- 27: /Script/TFTTooltip
+- 28: Null
+- 29: Null
+- 30: Null
+- 31: Null
+- 32: CurveTableRowHandle <- /Script/Engine
+- 33: GameplayTag <- /Script/GameplayTags
+- 34: PkgImport(pkg=1 -> /Set_19/Augments/Annie19_HeroAugment/GE_Annie19_HeroAugment)
+- 35: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: Default__TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 37: Default__TFTAugmentData <- /Script/TFTAugment
+- 38: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: PkgImport(pkg=2 -> /Set_19/Champions/Annie/DA_Annie19)
+- 40: PkgImport(pkg=1 -> /Set_19/Augments/Annie19_HeroAugment/GE_Annie19_HeroAugment)
+- 41: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: PkgImport(pkg=1 -> /Set_19/Augments/Annie19_HeroAugment/GE_Annie19_HeroAugment)
+- 44: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 46: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 52: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 53: PkgImport(pkg=3 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

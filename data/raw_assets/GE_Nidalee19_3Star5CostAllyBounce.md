@@ -1,0 +1,53 @@
+# GE_Nidalee19_3Star5CostAllyBounce
+
+## Exports
+- 0: BlockAbilityTagsGameplayEffectComponent (80 bytes)
+  - hex: `0003000504000000020000000000000003000000000000000400000000000000050000000000000004000000020000000000000003000000000000000400000000000000050000000000000000000000`
+- 1: GE_Nidalee19_3Star5CostAllyBounce_C (104 bytes)
+  - hex: `140100000000f6ffffff000000000000000000000000000000000000000000008400fbffffff06000000000000000000000000000000000000000a0000000000000001000000050000000100000001000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 2: CancelAbilityTagsGameplayEffectComponent (80 bytes)
+  - hex: `0103000504000000020000000000000003000000000000000400000000000000050000000000000004000000020000000000000003000000000000000400000000000000050000000000000000000000`
+- 3: GA_Nidalee19_3Star5CostAllyBounce_C (6 bytes)
+  - hex: `340100000000`
+- 4: Default__GE_Nidalee19_3Star5CostAllyBounce_C (118 bytes)
+  - hex: `0002820411020e030201000300000040000504000000020000000000000003000000000000000400000000000000050000000000000004000000020000000000000003000000000000000400000000000000050000000000000005000000080000000600000007000000010000000300000000000000`
+- 5: TFTAbilitiesEffectComponent (34 bytes)
+  - hex: `000301000000800b100400000000070000803f80050380030101ffffffff00000000`
+- 6: TFTHealEffectComponent (195 bytes)
+  - hex: `80050201000000000701000000800702000b018007018005038003018013600000070000803f0005f2ffffff000000000000000080030180070180050380030180070180050380030180070400070a0000004865616c74684d617800010000000900000000000000f5fffffff5ffffff018005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003010100000008000000000000000003070000000000000000000000`
+  - ascii: `HealthMax`
+- 7: TFTRestrictToPhaseGameplayEffectComponent (13 bytes)
+  - hex: `00020103000200000900000000`
+
+## Imports
+- 0: Default__BlockAbilityTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 1: Default__BlueprintGeneratedClass <- /Script/Engine
+- 2: PkgImport(pkg=0 -> /Set_19/Champions/Nidalee/3Star5Cost/GA_Nidalee19_3Star5CostAllyBounce)
+- 3: Default__CancelAbilityTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 4: Object <- /Script/CoreUObject
+- 5: BlueprintGeneratedClass <- /Script/Engine
+- 6: BlockAbilityTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 7: CancelAbilityTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 8: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 9: TFTGameplayEffect <- /Script/TFTAbility
+- 10: TFTDamageAttributes <- /Script/TFTDamage
+- 11: TFTHealEffectComponent <- /Script/TFTDamage
+- 12: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 13: PkgImport(pkg=1 -> /Set_19/Champions/Nidalee/CT_Nidalee19)
+- 14: PkgImport(pkg=0 -> /Set_19/Champions/Nidalee/3Star5Cost/GA_Nidalee19_3Star5CostAllyBounce)
+- 15: /Script/CoreUObject
+- 16: /Script/Engine
+- 17: /Script/GameplayAbilities
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTDamage
+- 21: /Script/TFTRound
+- 22: Null
+- 23: Null
+- 24: GameplayAttribute <- /Script/GameplayAbilities
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 27: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 28: Default__TFTHealEffectComponent <- /Script/TFTDamage
+- 29: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound

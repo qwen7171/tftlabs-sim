@@ -1,0 +1,58 @@
+# GE_Chill
+
+## Exports
+- 0: AdditionalEffectsGameplayEffectComponent (20 bytes)
+  - hex: `0103010000000005fcffffff0000000000000000`
+- 1: AssetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000040000000000000001000000040000000000000000000000`
+- 2: GE_Chill_C (104 bytes)
+  - hex: `140100000000f5ffffff000000000000000000000000000000000000000000008400fbffffff0600000000000000000000000000000000000000070000000000000001000000040000000100000001000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 3: Default__GE_Chill_C (413 bytes)
+  - hex: `000404020302090401060502050302000203030301030003050000000000000001000000000d00070c00000041747461636b537065656400010000000000000000000000f3fffffff3ffffff06800b0100070000803f0005f1ffffff08000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b0100000000000000000000000000000000010000000005fcffffff0000000000050100000004000000000000000100000004000000000000000005010000000400000000000000010000000400000000000000000301000000030000000000000001030100000002000000000000000003010000000200000000000000010000000600000007000000020000000600000005000000080000000100000000000000`
+  - ascii: `AttackSpeed`
+- 4: TargetTagRequirementsGameplayEffectComponent (48 bytes)
+  - hex: `000701030100000002000000000000000003010000000300000000000000000301000000020000000000000000000000`
+- 5: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000040000000000000001000000040000000000000000000000`
+- 6: TFTLevelRestrictEffectComponent (6 bytes)
+  - hex: `010100000000`
+- 7: TFTRestrictToPhaseGameplayEffectComponent (13 bytes)
+  - hex: `00020103000200000900000000`
+
+## Imports
+- 0: Default__AdditionalEffectsGameplayEffectComponent <- /Script/GameplayAbilities
+- 1: Default__AssetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 2: Default__BlueprintGeneratedClass <- /Script/Engine
+- 3: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Chill_Chrono)
+- 4: Object <- /Script/CoreUObject
+- 5: BlueprintGeneratedClass <- /Script/Engine
+- 6: AdditionalEffectsGameplayEffectComponent <- /Script/GameplayAbilities
+- 7: AssetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 8: TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 9: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 10: TFTGameplayEffect <- /Script/TFTAbility
+- 11: TFTLevelRestrictEffectComponent <- /Script/TFTAbility
+- 12: TFTDamageAttributes <- /Script/TFTDamage
+- 13: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 14: PkgImport(pkg=0 -> /Set_Shared/Debuff/CT_DebuffLevelToValue)
+- 15: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Chill_Chrono)
+- 16: /Script/CoreUObject
+- 17: /Script/Engine
+- 18: /Script/GameplayAbilities
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTDamage
+- 22: /Script/TFTRound
+- 23: Null
+- 24: Null
+- 25: GameplayAttribute <- /Script/GameplayAbilities
+- 26: GameplayTag <- /Script/GameplayTags
+- 27: Default__TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 28: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Chill_Chrono)
+- 29: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 30: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Chill_Chrono)
+- 31: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 32: Default__TFTLevelRestrictEffectComponent <- /Script/TFTAbility
+- 33: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 34: PkgImport(pkg=1 -> /Set_Shared/Debuff/GE_Chill_Chrono)

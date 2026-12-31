@@ -1,0 +1,77 @@
+# CD_Nunu19_BallGrow
+
+## Exports
+- 0: CD_Nunu19_BallGrow (56 bytes)
+  - hex: `01020403020000000005000000000100000005000000000000008c04803f0100000080050101000000800502050000000000000000000000`
+- 1: root (89 bytes)
+  - hex: `010701000000800701030000000700000007000000120000000f00000011000000100000000d000000140000000e000000080000000b0000000a00000009000000060000000800000004000000050000000700000000000000`
+- 2: VO (22 bytes)
+  - hex: `02050100000013000000010000000c00000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 12: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b08034806cc3d04000000080000000000000003800702012594193f800702012594193f0800000000000000`
+- 13: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e6ffffff000000008bbf573f060000008005020180070201e1b7573f0500000000000000`
+- 14: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `0202050210020704010301000000000000000000803f0100000080050201800702012594193f0a00000000000000`
+- 15: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d0207040103010a000000000000003b8e773fac532d3f1fa2813e7190103e0300000080050201800702012594193f0600000000000000`
+- 16: TFTChronoModuleMaterialParam (56 bytes)
+  - hex: `02020502050409020704010309000000000000000000803fcdcccc3d0000003f0200000080050201800702012594193f0900000000000000`
+- 17: TFTChronoModuleMaterialParam (40 bytes)
+  - hex: `020205021804010300000000000000000000803f80050201800702012594193f0b00000000000000`
+- 18: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030300000000000000000301000000000515000000010380050201800502010c00000000000000`
+- 19: TFTNiagaraDataChannelChronoModule (152 bytes)
+  - hex: `000408020704010300060a030200000000000000060000000000000000000000f1ffffff0101000000000507000000000000008013e4010007010180030104000000000000000000000000000000000000000000000000000000008056c0000000000000f03f000000000000f03f000000000000f03f010304000000000000000500000080050201800702010000803f0400000000000000`
+- 20: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 11: TFTProbabilityCondition <- /Script/TFTChrono
+- 12: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 13: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 14: PkgImport(pkg=0 -> /Set_19/Champions/Nunu/VFX/NS_Nunu19_SelfBuff)
+- 15: /Script/GameplayTags
+- 16: /Script/RGIChronoAudioRuntime
+- 17: /Script/RGIChronoRuntime
+- 18: /Script/TFTAudio
+- 19: /Script/TFTChrono
+- 20: /Script/TFTNiagara
+- 21: Null
+- 22: Null
+- 23: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: PkgImport(pkg=1 -> /Set_19/Champions/Nunu/Chronos/Audio/A_sfx_Nunu19_Ball_Grow_Cue)
+- 26: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 27: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 28: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 29: Default__TFTProbabilityCondition <- /Script/TFTChrono

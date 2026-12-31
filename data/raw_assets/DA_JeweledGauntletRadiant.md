@@ -1,0 +1,97 @@
+# DA_JeweledGauntletRadiant
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (199 bytes)
+  - hex: `000300000000000100000000210000003230363131394446344638463538344130464330343538383939433530433642008e0000004761696e203c4b6579776f72643e507265636973696f6e3c2f3e2e200d0a0d0a3c52756c65733e507265636973696f6e3a204162696c6974792064616d6167652063616e20637269746963616c6c7920737472696b652e20457874726120507265636973696f6e206772616e74732031302520437269746963616c20537472696b652044616d6167652e3c2f3e0000000000`
+  - ascii: `206119DF4F8F584A0FC0458899C50C6B`, `Gain <Keyword>Precision</>. `, `<Rules>Precision: Ability damage can critically strike. Extra Precision grants 10% Critical Strike Damage.</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003010000000000000006000000000000000000000000000000`
+- 8: IdentifierComponent (46 bytes)
+  - hex: `00051a00000044415f4a6577656c65644761756e746c657452616469616e74000003030000000000000000000000`
+  - ascii: `DA_JeweledGauntletRadiant`
+- 9: DA_JeweledGauntletRadiant (96 bytes)
+  - hex: `0202071a010201050200000005000000000000000400000000000000060000000f000000090000000e000000080000001000000007000000120000000d00000003000000050000000b0000000c00000011000000010000000400000000000000`
+- 10: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 11: StatLineComponent (223 bytes)
+  - hex: `00030000000000010000000021000000464239333834303934353433454635343036333233444232394542333637444600a60000003c54465443757276655461626c6520726f773d22426173655f4150222069636f6e3d2249636f6e2e41502220747970653d22737461742220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d22426173655f437269744368616e6365222069636f6e3d2249636f6e2e437269744368616e63652220747970653d22737461742220666f726d61743d2270657263656e74222f3e0000000000`
+  - ascii: `FB9384094543EF5406323DB29EB367DF`, `<TFTCurveTable row="Base_AP" icon="Icon.AP" type="stat" format="percent"/> <TFTCurveTable row="Base_CritChance" icon="Icon.CritChance" type="stat" format="percent"/>`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (82 bytes)
+  - hex: `000300000000000100000000210000004339323445393137344631373437313233384133433342324237463834353031001900000052616469616e74204a6577656c6564204761756e746c65740000000000`
+  - ascii: `C924E9174F17471238A3C3B2B7F84501`, `Radiant Jeweled Gauntlet`
+- 14: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 15: ShopComponent (76 bytes)
+  - hex: `0003000000000001000000002100000039353132313932423445353143424543443332443941393041423831354543440013000000626967676572206d616769632063726974730000000000`
+  - ascii: `9512192B4E51CBECD32D9A90AB815ECD`, `bigger magic crits`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/JeweledGauntlet/Radiant/GE_JeweledGauntletRadiant)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 5: TFTCommentDataComponent <- /Script/TFTData
+- 6: TFTDescriptionDataComponent <- /Script/TFTData
+- 7: TFTIconDataComponent <- /Script/TFTData
+- 8: TFTIdentifierDataComponent <- /Script/TFTData
+- 9: TFTNameDataComponent <- /Script/TFTData
+- 10: TFTDragDataComponent <- /Script/TFTDrag
+- 11: TFTItemData <- /Script/TFTItem
+- 12: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 13: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 14: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 15: TFTShopDataComponent <- /Script/TFTShop
+- 16: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 19: PkgImport(pkg=0 -> /Item_Shared/Item/JeweledGauntlet/Radiant/GE_JeweledGauntletRadiant)
+- 20: Null
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTDamage
+- 24: /Script/TFTData
+- 25: /Script/TFTDrag
+- 26: /Script/TFTItem
+- 27: /Script/TFTShop
+- 28: /Script/TFTTarget
+- 29: /Script/TFTTooltip
+- 30: /Script/TFTView
+- 31: GameplayTag <- /Script/GameplayTags
+- 32: PkgImport(pkg=0 -> /Item_Shared/Item/JeweledGauntlet/Radiant/GE_JeweledGauntletRadiant)
+- 33: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 35: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: Default__TFTItemData <- /Script/TFTItem
+- 43: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

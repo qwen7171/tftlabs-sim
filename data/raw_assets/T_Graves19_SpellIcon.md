@@ -1,0 +1,11 @@
+# T_Graves19_SpellIcon
+
+## Exports
+- 0: T_Graves19_SpellIcon (2977 bytes)
+  - hex(head): `040409034000000040000000cc1531a73587d04b8210ce59c383f4082b000000000500050001000000010000000100000000000000640b000000000000000000000000000000000000000000004000000040000000010000000800000050465f44585431000000000007000000000000008b6b883a55d5ef2e6c8c883a557ff3c94b6b884255ffaa024d84884a55ffaf02f08ce95a55fdab008f842a6bd50ae0e8ac7bc95a70787e806c63884a5f5fff00ad530642ffffaa00ad53a8425555aa004f5cc539ffffaaaa2b4b684255ff0000ea4a2642ffaa0000ea4a674255ffeaeaa94a474255fefaff674a474255eaaafa8ea46c63153fbfbf71ffa418a7965e`
+  - ascii: `PF_DXT1`, `Zpx~`, `+KhBU`, `JgBU`, `JGBU`, `gJGBU`, `FJhB`, `c(XPpp-`, `d ^^Xs`, `JhJ~`, `" ppPX`, `hd z`, `c(U}`, `\kS^xxxJK`, `-//!`, `0zp``@`, `d8rB`, `VUUUd0$`, `tUU/`, `jUU^x`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

@@ -1,0 +1,34 @@
+# CD_Artifact_TheIndomitable_Projectile
+
+## Exports
+- 0: CD_Artifact_TheIndomitable_Projectile (56 bytes)
+  - hex: `010204030200000000050000000001000000030000000000000008d21f410100000080050101000000800502030000000000000000000000`
+- 1: root (30 bytes)
+  - hex: `020502000000050000000600000002000000040000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: TFTChronoModuleProjectile (132 bytes)
+  - hex: `02040202020212040103010302000000000000000103020000000000000001020e020102060307000000000000000003000000000000000000000000000000800000000000000000000000000000f03f00000000000000000500000000000000000000000700000003000000000000008005020180070201b7667f3f0400000000000000`
+- 5: TFTChronoModuleProjectile (138 bytes)
+  - hex: `0204020202020a0207040103010302000000000000000103020000000000000001020e020102060306000000000000000003cc3b7f669ea0e63fd78e03bea0f588bccd3b7f669ea0e63fd88e03bea0f5883c0100000000000000040000000000000000000000080000000300000000000000010000008005020180070201b7667f3f0300000000000000`
+- 6: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000964400000000`
+- 7: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000964400000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 7: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 8: /Script/RGIChronoRuntime
+- 9: /Script/TFTMovement
+- 10: /Script/TFTProjectile
+- 11: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 12: Default__TFTFixedSpeedMovement <- /Script/TFTMovement

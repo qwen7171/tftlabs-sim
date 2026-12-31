@@ -1,0 +1,81 @@
+# DA_GoldenEgg
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTArmyAttributeDataTableFilter (46 bytes)
+  - hex: `000300070007070000004865616c746800010000001000000000000000f7fffffff7ffffff030000204200000000`
+  - ascii: `Health`
+- 2: DA_GoldenEgg (136 bytes)
+  - hex: `0206030203100102010500000000000000000b0000000000000000000000000309000000000000000100000008000000000000000100000000070000000000000000020000000005000000000100000006000000000000000b0000000c0000000a0000000e000000040000000900000006000000070000000d000000010000000500000000000000`
+- 3: CalcComponent (206 bytes)
+  - hex: `000501000000000900070d00000047656e6572696343616c633100010000000e00000000000000fcfffffffcffffff03800b0100070000803f0005eeffffff12000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100000000000000000b000000000000000000000000000000`
+  - ascii: `GenericCalc1`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (222 bytes)
+  - hex: `00030000000000010000000021000000353038333045443434393146413038433143323633353830423838394238414500a50000004761696e206120676f6c64656e206567672074686174206861746368657320696e203c54465443757276655461626c6520726f773d22526f756e6473222f3e20726f756e647320666f722061206875676520616d6f756e74206f66206c6f6f742e2057696e6e696e6720706c6179657220636f6d62617420737065656473207570207468652068617463682074696d657220627920616e20657874726120726f756e642e0000000000`
+  - ascii: `50830ED4491FA08C1C263580B889B8AE`, `Gain a golden egg that hatches in <TFTCurveTable row="Rounds"/> rounds for a huge amount of loot. Winning player combat speeds up the hatch timer by an extra round.`
+- 7: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010301000000000000000c00000000000000000000000100000001000000ffffffff083e0e7886772249a0433865e35e35720f000000000000000f000000000016000000000302000000000000000d000000000000000000000001000000083e0e7886772249a0433865e35e357200000000`
+- 8: TagsComponent (42 bytes)
+  - hex: `00030400000004000000000000000a000000000000000500000000000000070000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003030000000000000013000000000000000000000000000000`
+- 10: IdentifierComponent (33 bytes)
+  - hex: `00050d00000044415f476f6c64656e456767000003110000000000000000000000`
+  - ascii: `DA_GoldenEgg`
+- 11: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000003039343331383439344542324444463539303943383541454131373435424438000f00000054686520476f6c64656e204567670000000000`
+  - ascii: `094318494EB2DDF5909C85AEA1745BD8`, `The Golden Egg`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: GameplayEffect <- /Script/GameplayAbilities
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTCalculationAttributes <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTArmyAttributeDataTableFilter <- /Script/TFTArmy
+- 8: TFTArmyAttributes <- /Script/TFTArmy
+- 9: TFTAugmentData <- /Script/TFTAugment
+- 10: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 11: TFTCommentDataComponent <- /Script/TFTData
+- 12: TFTDescriptionDataComponent <- /Script/TFTData
+- 13: TFTIconDataComponent <- /Script/TFTData
+- 14: TFTIdentifierDataComponent <- /Script/TFTData
+- 15: TFTNameDataComponent <- /Script/TFTData
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: PkgImport(pkg=0 -> /Item_Shared/Augment/GoldenEgg/CT_GoldenEgg)
+- 18: Null
+- 19: /Script/GameplayAbilities
+- 20: /Script/GameplayTags
+- 21: /Script/TFTAbility
+- 22: /Script/TFTArmy
+- 23: /Script/TFTAugment
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTTooltip
+- 27: GameplayAttribute <- /Script/GameplayAbilities
+- 28: GameplayTag <- /Script/GameplayTags
+- 29: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: Default__TFTArmyAttributeDataTableFilter <- /Script/TFTArmy
+- 31: Default__TFTAugmentData <- /Script/TFTAugment
+- 32: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 37: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

@@ -1,0 +1,106 @@
+# DA_Evenshroud
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (356 bytes)
+  - hex: `000300000000000100000000210000003037374146343237344142434638463333354546433841303346453234343136002b0100003c54465443757276655461626c6520726f773d2253756e64657250657263656e74222f3e25203c4b6579776f72643e53756e6465723c2f3e20656e656d6965732077697468696e203c54465443757276655461626c6520726f773d2248657852616e6765222f3e2068657865732e204761696e203c54465443757276655461626c6520726f773d2241726d6f724f6e426174746c655374617274222f3e2041726d6f7220616e64204d616769632052657369737420666f7220746865206669727374203c54465443757276655461626c6520726f773d224f6e426174746c6553746172744566666563744475726174696f6e222f3e207365636f6e6473206f6620636f6d6261742e0d0a0d0a3c52756c65733e53756e6465723a205265647563652041726d6f723c2f3e0000000000`
+  - ascii: `077AF4274ABCF8F335EFC8A03FE24416`, `<TFTCurveTable row="SunderPercent"/>% <Keyword>Sunder</> enemies within <TFTCurveTable row="HexRange"/> hexes. Gain <TFTCurveTable row="ArmorOnBattleStart"/> Armor and Magic Resist for the first <TFTCurveTable row="OnBattleStartEffectDuration"/> seconds of combat.`, `<Rules>Sunder: Reduce Armor</>`
+- 7: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000304000000000000000c000000000000000000000000000000`
+- 9: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f4576656e7368726f7564000003090000000000000000000000`
+  - ascii: `DA_Evenshroud`
+- 10: DA_Evenshroud (166 bytes)
+  - hex: `020201020102031a01020105020000000b000000000000000a0000000000000001000000000501000000000000000700000000000000000000000000000000000000060000000000000000000000030000000000000008000000000000000000000007000000100000000a0000000f000000090000001100000008000000130000000e00000004000000060000000c0000000d00000012000000010000000500000000000000`
+- 11: ItemEffectsComponent (40 bytes)
+  - hex: `000302000000800704ffffffff0100000002000000800704feffffff010000000300000000000000`
+- 12: StatLineComponent (183 bytes)
+  - hex: `000300000000000100000000210000003141454145383742344230433335443633433931333339393446383933373642007e0000003c54465443757276655461626c6520726f773d224d616769635265736973742220747970653d2273746174222069636f6e3d2249636f6e2e4d52222f3e203c54465443757276655461626c6520726f773d224865616c74684d61782220747970653d2273746174222069636f6e3d2249636f6e2e4865616c7468222f3e0000000000`
+  - ascii: `1AEAE87B4B0C35D63C9133994F89376B`, `<TFTCurveTable row="MagicResist" type="stat" icon="Icon.MR"/> <TFTCurveTable row="HealthMax" type="stat" icon="Icon.Health"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (68 bytes)
+  - hex: `000300000000000100000000210000003033423443443842343034453046333942323341413739364133363131444545000b0000004576656e7368726f75640000000000`
+  - ascii: `03B4CD8B404E0F39B23AA796A3611DEE`, `Evenshroud`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000005000000000000000000000000000000`
+- 16: ShopComponent (7 bytes)
+  - hex: `83030100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Item_Shared/Item/Evenshroud/Base/GE_Evenshroud_ApplyGA)
+- 1: PkgImport(pkg=0 -> /Item_Shared/Item/Evenshroud/Base/GE_Evenshroud_Stats)
+- 2: PkgImport(pkg=2 -> /Item_Shared/Item/Evenshroud/GA_Evenshroud)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=1 -> /Item_Shared/Item/Evenshroud/Base/GE_Evenshroud_ApplyGA)
+- 22: PkgImport(pkg=1 -> /Item_Shared/Item/Evenshroud/Base/GE_Evenshroud_ApplyGA)
+- 23: PkgImport(pkg=0 -> /Item_Shared/Item/Evenshroud/Base/GE_Evenshroud_Stats)
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: /Script/GameplayTags
+- 28: /Script/TFTAbility
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTDrag
+- 32: /Script/TFTItem
+- 33: /Script/TFTShop
+- 34: /Script/TFTTarget
+- 35: /Script/TFTTooltip
+- 36: /Script/TFTView
+- 37: GameplayTag <- /Script/GameplayTags
+- 38: PkgImport(pkg=1 -> /Item_Shared/Item/Evenshroud/Base/GE_Evenshroud_ApplyGA)
+- 39: PkgImport(pkg=1 -> /Item_Shared/Item/Evenshroud/Base/GE_Evenshroud_ApplyGA)
+- 40: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: PkgImport(pkg=1 -> /Item_Shared/Item/Evenshroud/Base/GE_Evenshroud_ApplyGA)
+- 42: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 43: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTItemData <- /Script/TFTItem
+- 51: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

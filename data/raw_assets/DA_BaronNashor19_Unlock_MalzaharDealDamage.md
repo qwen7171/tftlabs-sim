@@ -1,0 +1,58 @@
+# DA_BaronNashor19_Unlock_MalzaharDealDamage
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (142 bytes)
+  - hex: `00030000000000010000000021000000363633373842373734464635413041463832443044444238383333364136384100550000004465616c203c54465443757276655461626c6520726f773d224d616c7a6168617244616d6167654465616c74222f3e2064616d616765207769746820796f7572207374726f6e67657374204d616c7a616861722e0000000000`
+  - ascii: `66378B774FF5A0AF82D0DDB88336A68A`, `Deal <TFTCurveTable row="MalzaharDamageDealt"/> damage with your strongest Malzahar.`
+- 2: TFTGameplayAbilityRef (285 bytes)
+  - hex: `0004010303000000000000000900000000000000000000000100000004000000ebffffff35684ce54b960e4c8b3ef827252a1bcf08000000000000000b0000000000000000008dbc8c399a589946af015bb835bef6b70400000000000000010000000000fcffffff748b61e269a24f4a834a252c0474d58b0b000000000000000d0000000000f8ffffff5418f54a0f2bdf43a73384d2bb20e11b0c000000000000000d0000000000390000008009020005f4ffffff0a00000000000000020000000000000007000000000000000000000001000000000000000600000000000000000000000300000035684ce54b960e4c8b3ef827252a1bcf748b61e269a24f4a834a252c0474d58b5418f54a0f2bdf43a73384d2bb20e11b00000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_BaronNashor19_Unlock_MalzaharDealDamage (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (134 bytes)
+  - hex: `0005010300050000803f0005f4ffffff0a0000000000000000050200000010270000409c00000000000000010000000021000000423238374542323534434641313442323443363143383943313639363143324100290000004d616c7a616861722044616d6167653a207b56616c75657d2f7b526571756972656456616c75657d0000000000`
+  - ascii: `B287EB254CFA14B24C61C89C16961C2A`, `Malzahar Damage: {Value}/{RequiredValue}`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTCharacterData <- /Script/TFTCharacter
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/BaronNashor/CT_BaronNashor19_UnlockCurve)
+- 12: /Script/Engine
+- 13: /Script/TFTAbility
+- 14: /Script/TFTCharacter
+- 15: /Script/TFTData
+- 16: /Script/TFTQuest
+- 17: /Script/TFTTooltip
+- 18: /Script/TFTView
+- 19: Null
+- 20: CurveTableRowHandle <- /Script/Engine
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

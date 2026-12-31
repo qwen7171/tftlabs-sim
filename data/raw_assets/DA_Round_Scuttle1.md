@@ -1,0 +1,55 @@
+# DA_Round_Scuttle1
+
+## Exports
+- 0: BP_RoundIcon_Minions_C (10 bytes)
+  - hex: `0803ffffffff00000000`
+- 1: ArmyDataComponent (26 bytes)
+  - hex: `0003010000000000000006000000000000000000000000000000`
+- 2: TFTDisableShopRoundModifier (6 bytes)
+  - hex: `000100000000`
+- 3: TFTItemTagDataTableFilter (30 bytes)
+  - hex: `000501000000070000000000000001000000080000000000000000000000`
+- 4: TFTLootItemPoolRoundModifier (20 bytes)
+  - hex: `0003010000000005040000000100000000000000`
+- 5: TFTMinionLootRoundModifier (110 bytes)
+  - hex: `0103050000000000000000000000040000000000000000000000000000000000000004000000000000000000000000000000000000000400000000000000000000000000000000000000040000000000000000000000000000000000000004000000000000000000000000000000`
+- 6: PhasesDataComponent (26 bytes)
+  - hex: `0003030000000000000005000000000000000000000000000000`
+- 7: DA_Round_Scuttle1 (133 bytes)
+  - hex: `00060102010201070304000000060000000500000003000000090000000100000000000000000100000000210000004134303134313438343437363245323730333032413742443543353136443436000d00000053637574746c65637261627300020000000000000009000000000000000000000007000000020000000a00000000000000`
+  - ascii: `A401414844762E270302A7BD5C516D46`, `Scuttlecrabs`
+- 8: TFTShopConfigRoundModifier (9 bytes)
+  - hex: `000380050300000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_Shared/Rounds/Icons/Minions/BP_RoundIcon_Minions)
+- 1: PkgImport(pkg=0 -> /Set_Shared/Rounds/Icons/Minions/BP_RoundIcon_Minions)
+- 2: TFTArmyDataComponent <- /Script/TFTArmy
+- 3: TFTItemTagDataTableFilter <- /Script/TFTItem
+- 4: TFTLootItemPoolRoundModifier <- /Script/TFTLoot
+- 5: TFTLootRoundModifier <- /Script/TFTLoot
+- 6: TFTPhaseDataComponent <- /Script/TFTRound
+- 7: TFTRoundData <- /Script/TFTRound
+- 8: TFTDisableShopRoundModifier <- /Script/TFTShop
+- 9: TFTShopConfigRoundModifier <- /Script/TFTShop
+- 10: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 11: /Script/GameplayTags
+- 12: /Script/TFTArmy
+- 13: /Script/TFTItem
+- 14: /Script/TFTLoot
+- 15: /Script/TFTRound
+- 16: /Script/TFTShop
+- 17: /Script/TFTTooltip
+- 18: Null
+- 19: GameplayTag <- /Script/GameplayTags
+- 20: ArmyDataComponent <- Default__TFTRoundData <- /Script/TFTRound
+- 21: Default__TFTDisableShopRoundModifier <- /Script/TFTShop
+- 22: Default__TFTItemTagDataTableFilter <- /Script/TFTItem
+- 23: Default__TFTLootItemPoolRoundModifier <- /Script/TFTLoot
+- 24: Default__TFTLootRoundModifier <- /Script/TFTLoot
+- 25: PhasesDataComponent <- Default__TFTRoundData <- /Script/TFTRound
+- 26: Default__TFTRoundData <- /Script/TFTRound
+- 27: Default__TFTShopConfigRoundModifier <- /Script/TFTShop
+- 28: TooltipComponent <- Default__TFTRoundData <- /Script/TFTRound

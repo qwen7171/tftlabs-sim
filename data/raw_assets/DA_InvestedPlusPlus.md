@@ -1,0 +1,77 @@
+# DA_InvestedPlusPlus
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: DA_InvestedPlusPlus (107 bytes)
+  - hex: `03040502011001020105000306000000000000000100000005000000000000000100000000050102000000080000000000000007000000000000000b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (160 bytes)
+  - hex: `00030000000000010000000021000000383941384246463634374235354243333836373946424136444134334235464300670000004761696e20343520676f6c642e20417420746865207374617274206f66206561636820726f756e642c206761696e20312053686f70207265726f6c6c20666f7220657665727920313020676f6c642061626f766520353020286d617820383020676f6c64292e0000000000`
+  - ascii: `89A8BFF647B55BC38679FBA6DA43B5FC`, `Gain 45 gold. At the start of each round, gain 1 Shop reroll for every 10 gold above 50 (max 80 gold).`
+- 6: TFTGameplayAbilityRef (180 bytes)
+  - hex: `0004010302000000000000000a00000000000000000000000100000003000000e6ffffff0ca4d261515da744b180dd07af08df8111000000000000000b0000000000f1ffffff555a48909e7f584ca67d9eedca12443514000000000000000a0000000000d7ffffffc24e09dae636514996c1699c785191d712000000000000000a00000000001200000000070005f2ffffff0d000000000000000101010000000ca4d261515da744b180dd07af08df8100000000`
+- 7: TFTGameplayAbilityRef (151 bytes)
+  - hex: `000500000000000000000b00000000000000000000000100000003000000e6ffffff186cba796b8c734083bfe82ef73433a810000000000000000b0000000000e6ffffffc5d6d76fff1ab94f922ca9d25bc008790f000000000000000b0000000000e6ffffff8973936c2a2cc745856f238f965681060e000000000000000b00000000000b000000000780050380050380050300000000`
+- 8: TagsComponent (34 bytes)
+  - hex: `00030300000009000000000000000300000000000000040000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003010000000000000013000000000000000000000000000000`
+- 10: IdentifierComponent (40 bytes)
+  - hex: `00051400000044415f496e766573746564506c7573506c75730000030c0000000000000000000000`
+  - ascii: `DA_InvestedPlusPlus`
+- 11: NameComponent (68 bytes)
+  - hex: `000300000000000100000000210000004532374432393631344141343441323441433232334441323935324130363730000b000000496e7665737465642b2b0000000000`
+  - ascii: `E27D29614AA44A24AC223DA2952A0670`, `Invested++`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 13: PkgImport(pkg=0 -> /Item_Shared/Augment/Invested/InvestedPlusPlus/CT_InvestedPlusPlus)
+- 14: ETFTLootCollectionTiming <- /Script/TFTLoot
+- 15: Null
+- 16: /Script/Engine
+- 17: /Script/GameplayTags
+- 18: /Script/TFTAbility
+- 19: /Script/TFTAugment
+- 20: /Script/TFTDamage
+- 21: /Script/TFTData
+- 22: /Script/TFTLoot
+- 23: /Script/TFTTooltip
+- 24: Null
+- 25: CurveTableRowHandle <- /Script/Engine
+- 26: GameplayTag <- /Script/GameplayTags
+- 27: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: Default__TFTAugmentData <- /Script/TFTAugment
+- 29: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 34: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

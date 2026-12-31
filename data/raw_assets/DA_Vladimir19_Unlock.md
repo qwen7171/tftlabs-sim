@@ -1,0 +1,57 @@
+# DA_Vladimir19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (152 bytes)
+  - hex: `000300000000000100000000210000004333434332454133344646303643463732344239394241384336313338383546005f0000004f6e6c79203c54465443757276655461626c6520726f773d2246726f6e74526f774368616d70696f6e73222f3e206368616d70696f6e20696e2074686520322066726f6e7420726f7773206f662074686520626174746c656669656c642e0000000000`
+  - ascii: `C3CC2EA34FF06CF724B99BA8C613885F`, `Only <TFTCurveTable row="FrontRowChampions"/> champion in the 2 front rows of the battlefield.`
+- 2: TFTGameplayAbilityRef (243 bytes)
+  - hex: `00040103020000000000000006000000000000000000000001000000030000000000000095a904ce7fcd84408cb0f55ce81ec966080000000000000003010100000000edffffffe26866275a4fc84db6a08b6c7635178907000000000000000b0000000000f9ffffff662969f1105b6148a9a98b16f837a94309000000000000000d00000000003000000000070200000002000000030000000005f5ffffff050000000000000001000000000000000400000000000000000000000300000095a904ce7fcd84408cb0f55ce81ec966e26866275a4fc84db6a08b6c76351789662969f1105b6148a9a98b16f837a94300000000`
+  - ascii: `hf'ZO`, `hf'ZO`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Vladimir19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (161 bytes)
+  - hex: `0005010300050000803f0005f5ffffff0a0000000000000000050100000001000000000000000001000000002a00000044415f566c6164696d697231395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e003f0000004f6e6c792031204368616d70696f6e20696e207468652074776f2066726f6e7420726f77733a207b56616c75657d2f7b526571756972656456616c75657d0000000000`
+  - ascii: `DA_Vladimir19_Unlock_MilestoneDescription`, `Only 1 Champion in the two front rows: {Value}/{RequiredValue}`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 10: PkgImport(pkg=0 -> /Set_19/Champions/Vladimir/CT_Vladimir19_UnlockCurve)
+- 11: /Script/Engine
+- 12: /Script/TFTAbility
+- 13: /Script/TFTData
+- 14: /Script/TFTQuest
+- 15: /Script/TFTTooltip
+- 16: /Script/TFTView
+- 17: Null
+- 18: CurveTableRowHandle <- /Script/Engine
+- 19: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 20: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 21: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 22: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 24: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: Default__TFTQuestData <- /Script/TFTQuest
+- 26: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

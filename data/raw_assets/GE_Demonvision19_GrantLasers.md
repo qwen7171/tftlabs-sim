@@ -1,0 +1,51 @@
+# GE_Demonvision19_GrantLasers
+
+## Exports
+- 0: GE_Demonvision19_GrantLasers_C (104 bytes)
+  - hex: `140100000000f8ffffff000000000000000000000000000000000000000000008400fcffffff0100000000000000000000000000000000000000020000000000000001000000030000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: GA_Demonvision19_AbilityCast_C (61 bytes)
+  - hex: `01040c03010000008011c00100000006000000fdffffff0000000001800701800503800301030000000100000008000000010000000700000000000000`
+- 2: Default__GE_Demonvision19_GrantLasers_C (56 bytes)
+  - hex: `0002140208040503010005010000000300000000000000010000000300000000000000010100000002000000050000000400000000000000`
+- 3: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000030000000000000001000000030000000000000000000000`
+- 4: TFTAbilitiesEffectComponent (33 bytes)
+  - hex: `000301000000800b140200000000070000803f800503800301ffffffff00000000`
+- 5: TFTAddAllEnemiesTargetRule (6 bytes)
+  - hex: `030100000000`
+- 6: TFTRemoveIfAllyTargetRule (6 bytes)
+  - hex: `010100000000`
+- 7: TFTRemoveIfAllyTargetRule (6 bytes)
+  - hex: `010100000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=0 -> /Set_19/Traits/DemonVision/Trait/Summon/Abilities/GA_InfernalIdol19_AbilityCast)
+- 2: PkgImport(pkg=1 -> /Set_19/Traits/DemonVision/Trait/Summon/Effects/GE_Demonvision19_InfernalIdolDOT)
+- 3: Object <- /Script/CoreUObject
+- 4: BlueprintGeneratedClass <- /Script/Engine
+- 5: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 6: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 7: TFTGameplayEffect <- /Script/TFTAbility
+- 8: TFTAddAllEnemiesTargetRule <- /Script/TFTTarget
+- 9: TFTRemoveIfAllyTargetRule <- /Script/TFTTarget
+- 10: PkgImport(pkg=0 -> /Set_19/Traits/DemonVision/Trait/Summon/Abilities/GA_InfernalIdol19_AbilityCast)
+- 11: PkgImport(pkg=1 -> /Set_19/Traits/DemonVision/Trait/Summon/Effects/GE_Demonvision19_InfernalIdolDOT)
+- 12: /Script/CoreUObject
+- 13: /Script/Engine
+- 14: /Script/GameplayAbilities
+- 15: /Script/GameplayTags
+- 16: /Script/TFTAbility
+- 17: /Script/TFTTarget
+- 18: Null
+- 19: Null
+- 20: GameplayTag <- /Script/GameplayTags
+- 21: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 22: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 23: PkgImport(pkg=0 -> /Set_19/Traits/DemonVision/Trait/Summon/Abilities/GA_InfernalIdol19_AbilityCast)
+- 24: PkgImport(pkg=1 -> /Set_19/Traits/DemonVision/Trait/Summon/Effects/GE_Demonvision19_InfernalIdolDOT)
+- 25: PkgImport(pkg=1 -> /Set_19/Traits/DemonVision/Trait/Summon/Effects/GE_Demonvision19_InfernalIdolDOT)
+- 26: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 27: PkgImport(pkg=0 -> /Set_19/Traits/DemonVision/Trait/Summon/Abilities/GA_InfernalIdol19_AbilityCast)
+- 28: PkgImport(pkg=0 -> /Set_19/Traits/DemonVision/Trait/Summon/Abilities/GA_InfernalIdol19_AbilityCast)

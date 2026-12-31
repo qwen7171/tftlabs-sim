@@ -1,0 +1,83 @@
+# DA_MagicRoll
+
+## Exports
+- 0: GA_MagicEgg_C (6 bytes)
+  - hex: `2e0100000000`
+- 1: GA_MagicRollHugify_C (14 bytes)
+  - hex: `0503010000000400000000000000`
+- 2: AbilityComponent (14 bytes)
+  - hex: `0403010000000a00000000000000`
+- 3: TFTAddAllAlliesTargetRule (6 bytes)
+  - hex: `050100000000`
+- 4: DA_MagicRoll (98 bytes)
+  - hex: `02060710010201050000000000000000060000000000000000000000000304000000000000000100000003000000000000000d0000000e0000000c00000010000000060000000b00000008000000090000000f000000030000000700000000000000`
+- 5: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 6: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 7: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 8: DescriptionComponent (143 bytes)
+  - hex: `0003000000000001000000002100000041394238354443453436414130423841363032383332423334333242324637440056000000526f6c6c203320646963652e204761696e2072657761726473206261736564206f6e20746865697220746f74616c2e0d0a0d0a7b4175676d656e742e56617269616e742e4d61676963526f6c6c2e5265776172647d0000000000`
+  - ascii: `A9B85DCE46AA0B8A602832B3432B2F7D`, `Roll 3 dice. Gain rewards based on their total.`, `{Augment.Variant.MagicRoll.Reward}`
+- 9: TFTGameplayAbilityRef (154 bytes)
+  - hex: `0004010301000000000000000700000000000000000000000100000002000000fbffffff9f488bd075acda4991ac51a69f07fc630a000000000000000c0000000000fbffffffb948dbc4fb526845a25d54391f98abb809000000000000000c00000000000a0000000005010000000200000002000000b948dbc4fb526845a25d54391f98abb89f488bd075acda4991ac51a69f07fc6300000000`
+- 10: TagsComponent (18 bytes)
+  - hex: `000301000000050000000000000000000000`
+- 11: IconComponent (26 bytes)
+  - hex: `000302000000000000000b000000000000000000000000000000`
+- 12: IdentifierComponent (33 bytes)
+  - hex: `00050d00000044415f4d61676963526f6c6c000003080000000000000000000000`
+  - ascii: `DA_MagicRoll`
+- 13: NameComponent (68 bytes)
+  - hex: `000300000000000100000000210000003437343643413441343333343346333535343239463442333842313937334532000b0000004d6167696320526f6c6c0000000000`
+  - ascii: `4746CA4A43343F355429F4B38B1973E2`, `Magic Roll`
+- 14: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 15: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Augment/MagicRoll/MagicRoll/Egg/GA_MagicEgg)
+- 1: PkgImport(pkg=1 -> /Item_Shared/Augment/MagicRoll/MagicRoll/GA_MagicRollHugify)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbility <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTAugmentData <- /Script/TFTAugment
+- 9: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 10: TFTCommentDataComponent <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: PkgImport(pkg=0 -> /Item_Shared/Augment/MagicRoll/MagicRoll/Egg/GA_MagicEgg)
+- 18: PkgImport(pkg=1 -> /Item_Shared/Augment/MagicRoll/MagicRoll/GA_MagicRollHugify)
+- 19: Null
+- 20: Null
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTAugment
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTTarget
+- 27: /Script/TFTTooltip
+- 28: GameplayTag <- /Script/GameplayTags
+- 29: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: PkgImport(pkg=1 -> /Item_Shared/Augment/MagicRoll/MagicRoll/GA_MagicRollHugify)
+- 31: Default__TFTAugmentData <- /Script/TFTAugment
+- 32: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 37: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

@@ -1,0 +1,64 @@
+# DA_Augment_Prop
+
+## Exports
+- 0: AbilityComponent (22 bytes)
+  - hex: `020303000000fffffffffdfffffffeffffff00000000`
+- 1: DA_Augment_Prop (64 bytes)
+  - hex: `010c0109050000000700000006000000030000000a00000008000000090000000200000000000000050000000000000000000000010000000400000000000000`
+- 2: MeshComponent (110 bytes)
+  - hex: `010201020103000000000000000004000000000000000000000001000000000000000300000000000000000000000002010300000000000000000000000000000080cd3b7f669ea0e63fce3b7f669ea0e63f8fc2f5285c8fc23f8fc2f5285c8fc23f8fc2f5285c8fc23f00000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: CustomSpatialWidgetComponent (6 bytes)
+  - hex: `030100000000`
+- 5: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 6: TFTHealthBarDataComponent (94 bytes)
+  - hex: `040708000000000000000000000000000000000000000000000000000000000034400000000002000000070000000000000000000000008041c0000000000000000006000000000000000000000000004ec0000000000000000000000000`
+- 7: NiagaraDataComponent (6 bytes)
+  - hex: `030100000000`
+- 8: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 9: TooltipDataComponent (6 bytes)
+  - hex: `080100000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_DoesNotBlockCombatResolution)
+- 1: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_DoesNotReinforce)
+- 2: PkgImport(pkg=2 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCustomSpatialWidgetDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentPropData <- /Script/TFTAugment
+- 7: TFTCharacterDataComponent <- /Script/TFTCharacter
+- 8: TFTHealthBarDataComponent <- /Script/TFTCharacter
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDragDataComponent <- /Script/TFTDrag
+- 11: TFTNiagaraDataComponent <- /Script/TFTNiagara
+- 12: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 13: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_DoesNotBlockCombatResolution)
+- 14: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_DoesNotReinforce)
+- 15: PkgImport(pkg=2 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 16: /Script/TFTAbility
+- 17: /Script/TFTAugment
+- 18: /Script/TFTCharacter
+- 19: /Script/TFTData
+- 20: /Script/TFTDrag
+- 21: /Script/TFTNiagara
+- 22: /Script/TFTTooltip
+- 23: Null
+- 24: Null
+- 25: Null
+- 26: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_DoesNotBlockCombatResolution)
+- 27: PkgImport(pkg=1 -> /Set_Shared/UnitInitialization/GE_DoesNotReinforce)
+- 28: PkgImport(pkg=2 -> /Set_Shared/UnitInitialization/GE_HideHealthBar)
+- 29: AbilityComponent <- Default__TFTAugmentPropData <- /Script/TFTAugment
+- 30: Default__TFTAugmentPropData <- /Script/TFTAugment
+- 31: MeshComponent <- Default__TFTAugmentPropData <- /Script/TFTAugment
+- 32: CommentComponent <- Default__TFTAugmentPropData <- /Script/TFTAugment
+- 33: CustomSpatialWidgetComponent <- Default__TFTAugmentPropData <- /Script/TFTAugment
+- 34: DragComponent <- Default__TFTAugmentPropData <- /Script/TFTAugment
+- 35: TFTHealthBarDataComponent_0 <- Default__TFTAugmentPropData <- /Script/TFTAugment
+- 36: NiagaraDataComponent <- Default__TFTAugmentPropData <- /Script/TFTAugment
+- 37: TelemetryComponent <- Default__TFTAugmentPropData <- /Script/TFTAugment
+- 38: TooltipDataComponent <- Default__TFTAugmentPropData <- /Script/TFTAugment

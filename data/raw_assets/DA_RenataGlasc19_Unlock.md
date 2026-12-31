@@ -1,0 +1,59 @@
+# DA_RenataGlasc19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (196 bytes)
+  - hex: `0003000000000001000000002300000044415f52656e617461476c61736331395f556e6c6f636b4465736372697074696f6e00890000003c54465443757276655461626c6520726f773d224e756d4974656d73222f3e206974656d73206f6e2061203c696d672069643d2249636f6e2e56697274756f736f222f3e20436c6173736963616c206f72203c696d672069643d2249636f6e2e43686f72656f67726170686572222f3e2043686f72656f67726170686572204368616d70696f6e2e0000000000`
+  - ascii: `DA_RenataGlasc19_UnlockDescription`, `<TFTCurveTable row="NumItems"/> items on a <img id="Icon.Virtuoso"/> Classical or <img id="Icon.Choreographer"/> Choreographer Champion.`
+- 2: TFTGameplayAbilityRef (310 bytes)
+  - hex: `0004010305000000000000000a00000000000000000000000100000004000000ebffffff4bc34b8077686a49ab9bd6ddd828bf3d0c000000000000000b0000000000f6ffffff42271b6e3a6dca4e8f4c84737510d3fb0f000000000000000d010100000000f9ffffff7622235d64faaf4dafc4b854e0e504c20e000000000000000d00000000000000000096b6f6b5bf272445a63bd53fbc1b681d0b00000000000000030000000000510000008009080005f4ffffff0c0000000000000002000000040000000000000009000000000000000000000003000000000000000700000000000000000000000100000000000000080000000000000000000000030000004bc34b8077686a49ab9bd6ddd828bf3d42271b6e3a6dca4e8f4c84737510d3fb7622235d64faaf4dafc4b854e0e504c200000000`
+  - ascii: `whjI`, `v"#]d`, `whjI`, `v"#]d`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (26 bytes)
+  - hex: `000302000000000000000d000000000000000000000000000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_RenataGlasc19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (176 bytes)
+  - hex: `0005010300050000803f0005f4ffffff0c000000000000000005020000000100000002000000000000000001000000002d00000044415f52656e617461476c61736331395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e00470000007b56616c75657d2f7b526571756972656456616c75657d206974656d73206f6e206120436c6173736963616c206f722043686f72656f67726170686572204368616d70696f6e0000000000`
+  - ascii: `DA_RenataGlasc19_Unlock_MilestoneDescription`, `{Value}/{RequiredValue} items on a Classical or Choreographer Champion`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000006000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTTraitData <- /Script/TFTTrait
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/RenataGlasc/CT_RenataGlasc19_UnlockCurve)
+- 12: /Script/Engine
+- 13: /Script/TFTAbility
+- 14: /Script/TFTData
+- 15: /Script/TFTQuest
+- 16: /Script/TFTTooltip
+- 17: /Script/TFTTrait
+- 18: /Script/TFTView
+- 19: Null
+- 20: CurveTableRowHandle <- /Script/Engine
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

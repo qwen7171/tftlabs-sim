@@ -1,0 +1,100 @@
+# DA_Artifact_Hullcrusher
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (282 bytes)
+  - hex: `00030000000000010000000021000000393842364143354434374641334332434543443741434138304134383044413500e1000000436f6d6261742053746172743a20496620746865726520617265206e6f2061646a6163656e7420616c6c6965732c206761696e203c54465443757276655461626c6520726f773d224865616c7468426f6e7573222f3e204865616c74682c203c54465443757276655461626c6520726f773d224144426f6e75732220666f726d61743d2270657263656e74222f3e2041747461636b2044616d6167652c20616e64203c54465443757276655461626c6520726f773d224150426f6e75732220666f726d61743d2270657263656e74222f3e204162696c69747920506f7765722e0000000000`
+  - ascii: `98B6AC5D47FA3C2CECD7ACA80A480DA5`, `Combat Start: If there are no adjacent allies, gain <TFTCurveTable row="HealthBonus"/> Health, <TFTCurveTable row="ADBonus" format="percent"/> Attack Damage, and <TFTCurveTable row="APBonus" format="percent"/> Ability Power.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 9: IdentifierComponent (44 bytes)
+  - hex: `00051800000044415f41727469666163745f48756c6c63727573686572000003050000000000000000000000`
+  - ascii: `DA_Artifact_Hullcrusher`
+- 10: DA_Artifact_Hullcrusher (88 bytes)
+  - hex: `0202071a0102010501000000060000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (178 bytes)
+  - hex: `00030000000000010000000021000000303741434634334434454544423746373637323231454145423641433144414100790000003c54465443757276655461626c6520726f773d2241726d6f72426173652220747970653d2273746174222069636f6e3d2249636f6e2e41726d6f72222f3e203c54465443757276655461626c6520726f773d224d52426173652220747970653d2273746174222069636f6e3d2249636f6e2e4d52222f3e200000000000`
+  - ascii: `07ACF43D4EEDB7F767221EAEB6AC1DAA`, `<TFTCurveTable row="ArmorBase" type="stat" icon="Icon.Armor"/> <TFTCurveTable row="MRBase" type="stat" icon="Icon.MR"/> `
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000004641414346413646344130373145374641423242353539463541323537394339000c00000048756c6c637275736865720000000000`
+  - ascii: `FAACFA6F4A071E7FAB2B559F5A2579C9`, `Hullcrusher`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_Hullcrusher/GE_Artifact_Hullcrusher_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_Hullcrusher/GE_Artifact_Hullcrusher_Stats)
+- 21: Null
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTDrag
+- 27: /Script/TFTItem
+- 28: /Script/TFTShop
+- 29: /Script/TFTTarget
+- 30: /Script/TFTTooltip
+- 31: /Script/TFTView
+- 32: GameplayTag <- /Script/GameplayTags
+- 33: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_Hullcrusher/GE_Artifact_Hullcrusher_Stats)
+- 34: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 36: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 42: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTItemData <- /Script/TFTItem
+- 45: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

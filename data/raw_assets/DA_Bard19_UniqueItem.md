@@ -1,0 +1,112 @@
+# DA_Bard19_UniqueItem
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (661 bytes)
+  - hex: `00030000000000010000000021000000383744433743464134343035453234314246343645343832373532363034354600d2feffff4300680061006e0067006500200042006100720064001920730020004100620069006c00690074007900200074006f0020006f006e006500200074006800610074002000730075006d006d006f006e00730020006d006500650070007300200077006800690063006800200079006f0075002000630061006e002000730065006c006c00200066006f0072002000580050002e002000540068006900730020004100620069006c00690074007900200063006f0073007400730020003c00540046005400430075007200760065005400610062006c006500200072006f0077003d00220042006f006e00750073004d00610078004d0061006e0061005700680069006c0065004500710075006900690070006500640022002f003e0020006d006f007200650020004d0061006e006100200074006f00200063006100730074002e000d000a000d000a003c00520075006c00650073003e004f006e006c007900200042006100720064002000630061006e00200068006f006c0064002000740068006900730020006900740065006d002e002000420065006e006300680020004200610072006400200074006f002000720065006d006f007600650020006900740021002000540065006d0070006f0072006100720069006c007900200062007200650061006b007300200069006e00200072006f0075006e006400730020007600730020006d006f006e0073007400650072007300200061006e0064002000610066007400650072002000630061007300740069006e006700200069006e0020006f00760065007200740069006d0065002e003c002f003e00000000000000`
+  - ascii: `87DC7CFA4405E241BF46E4827526045F`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000303000000000000000c000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003040000000000000011000000000000000000000000000000`
+- 9: IdentifierComponent (41 bytes)
+  - hex: `00051500000044415f4261726431395f556e697175654974656d0000030d0000000000000000000000`
+  - ascii: `DA_Bard19_UniqueItem`
+- 10: DA_Bard19_UniqueItem (190 bytes)
+  - hex: `0204061a01020105030000000f000000000000000e000000000000001000000000000000020000000009010000001000000002000312000000000000000100000000000000060000000000000000000000000901000000150000000200031200000000000000020000000000000007000000000000000000000006000000110000000a0000000f000000090000001200000007000000140000000e00000003000000050000000c0000000d00000013000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (85 bytes)
+  - hex: `000300000000000100000000210000003235304635384644344541343737413042413037353938463042373944423030001c00000042617264277320486f726e206f66207468652054726176656c65720000000000`
+  - ascii: `250F58FD4EA477A0BA07598F0B79DB00`, `Bard's Horn of the Traveler`
+- 15: TFTRemoveNonmatchingActorDataTargetRule (14 bytes)
+  - hex: `000301000000d5ffffff00000000`
+- 16: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 17: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 20: TR_Remove_ALLUnitsIfPhaseIsNot_C (42 bytes)
+  - hex: `000304000000090000000000000008000000000000000a000000000000000b0000000000000000000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Champions/Bard/Bard19_UniqueItem/GE_Bard19_UniqueItem_Stats)
+- 1: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_ALLUnitsIfPhaseIsNot)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTRemoveNonmatchingActorDataTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=1 -> /Set_19/Champions/Bard/Bard19_UniqueItem/GE_Bard19_UniqueItem_Stats)
+- 23: /Script/GameplayTags
+- 24: /Script/TFTAbility
+- 25: /Script/TFTDamage
+- 26: /Script/TFTData
+- 27: /Script/TFTDrag
+- 28: /Script/TFTItem
+- 29: /Script/TFTShop
+- 30: /Script/TFTTarget
+- 31: /Script/TFTTooltip
+- 32: /Script/TFTView
+- 33: Null
+- 34: Null
+- 35: Null
+- 36: GameplayTag <- /Script/GameplayTags
+- 37: PkgImport(pkg=1 -> /Set_19/Champions/Bard/Bard19_UniqueItem/GE_Bard19_UniqueItem_Stats)
+- 38: PkgImport(pkg=1 -> /Set_19/Champions/Bard/Bard19_UniqueItem/GE_Bard19_UniqueItem_Stats)
+- 39: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 41: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: PkgImport(pkg=0 -> /Set_19/Champions/Bard/DA_Bard19)
+- 43: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: PkgImport(pkg=1 -> /Set_19/Champions/Bard/Bard19_UniqueItem/GE_Bard19_UniqueItem_Stats)
+- 46: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 49: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: Default__TFTItemData <- /Script/TFTItem
+- 52: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: Default__TFTRemoveNonmatchingActorDataTargetRule <- /Script/TFTTarget
+- 57: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 60: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_ALLUnitsIfPhaseIsNot)

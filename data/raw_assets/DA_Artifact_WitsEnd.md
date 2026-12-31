@@ -1,0 +1,107 @@
+# DA_Artifact_WitsEnd
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (186 bytes)
+  - hex: `000301000000000900070d00000047656e6572696343616c633100010000000500000000000000fcfffffffcffffff03000b028007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000000beeffffff00070000803f8005038003018007018005038003018007018005038003010005e9ffffff080000000000000080050180030100030100000000`
+  - ascii: `GenericCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (294 bytes)
+  - hex: `00030000000000010000000021000000413132443238443234463431394239394434343741464244434442343346463500ed00000041747461636b73206465616c203c5446544174747269627574652061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6331222f3e20626f6e7573206d616769632064616d6167652e0d0a4865616c732074686520686f6c64657220666f72203c54465443757276655461626c6520726f773d224d6167696356616d7050657263656e74222f3e25206f6620616c6c206d616769632064616d616765206465616c742e0d0a0d0a3c52756c65733e44616d61676520696e63726561736573206261736564206f6e2053746167652e3c2f3e0000000000`
+  - ascii: `A12D28D24F419B99D447AFBDCDB43FF5`, `Attacks deal <TFTAttribute attributeID="TFTCalculationAttributes.GenericCalc1"/> bonus magic damage.`, `Heals the holder for <TFTCurveTable row="MagicVampPercent"/>% of all magic damage dealt.`, `<Rules>Damage increases based on Stage.</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000009000000000000000000000000000000`
+- 9: IdentifierComponent (40 bytes)
+  - hex: `00051400000044415f41727469666163745f57697473456e64000003060000000000000000000000`
+  - ascii: `DA_Artifact_WitsEnd`
+- 10: DA_Artifact_WitsEnd (88 bytes)
+  - hex: `0202071a0102010501000000070000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (326 bytes)
+  - hex: `000300000000000100000000210000003541313935383842343236394132464334364144414338444239354333423039000d0100003c54465443757276655461626c6520726f773d224865616c74682220747970653d2273746174222069636f6e3d2269636f6e2e4865616c7468222f3e203c54465443757276655461626c6520726f773d2241726d6f722220747970653d2273746174222069636f6e3d2269636f6e2e41726d6f72222f3e203c54465443757276655461626c6520726f773d224d616769635265736973742220747970653d2273746174222069636f6e3d2269636f6e2e4d52222f3e203c54465443757276655461626c6520726f773d2241747461636b53706565642220747970653d22737461742220666f726d61743d2270657263656e744d696e75734f6e65222069636f6e3d2269636f6e2e4153222f3e0000000000`
+  - ascii: `5A19588B4269A2FC46ADAC8DB95C3B09`, `<TFTCurveTable row="Health" type="stat" icon="icon.Health"/> <TFTCurveTable row="Armor" type="stat" icon="icon.Armor"/> <TFTCurveTable row="MagicResist" type="stat" icon="icon.MR"/> <TFTCurveTable row="AttackSpeed" type="stat" format="percentMinusOne" icon="icon.AS"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (67 bytes)
+  - hex: `000300000000000100000000210000003335433741434445343130413031413136424331384442434439343543343639000a000000576974277320456e640000000000`
+  - ascii: `35C7ACDE410A01A16BC18DBCD945C469`, `Wit's End`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_WitsEnd/GE_Artifact_WitsEnd_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTCalculationAttributes <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTStageMagnitude <- /Script/TFTRound
+- 18: TFTShopDataComponent <- /Script/TFTShop
+- 19: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_WitsEnd/CT_Artifact_WitsEnd)
+- 23: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_WitsEnd/GE_Artifact_WitsEnd_Stats)
+- 24: Null
+- 25: Null
+- 26: /Script/GameplayAbilities
+- 27: /Script/GameplayTags
+- 28: /Script/TFTAbility
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTDrag
+- 32: /Script/TFTItem
+- 33: /Script/TFTRound
+- 34: /Script/TFTShop
+- 35: /Script/TFTTarget
+- 36: /Script/TFTTooltip
+- 37: /Script/TFTView
+- 38: GameplayAttribute <- /Script/GameplayAbilities
+- 39: GameplayTag <- /Script/GameplayTags
+- 40: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 42: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 48: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTItemData <- /Script/TFTItem
+- 51: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

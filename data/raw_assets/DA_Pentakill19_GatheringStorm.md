@@ -1,0 +1,79 @@
+# DA_Pentakill19_GatheringStorm
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: DA_Pentakill19_GatheringStorm (268 bytes)
+  - hex: `010801020510010201050000000000010000000021000000434332414537354534323836334636323342433035364239394132383445433800710000003c52756c65733e4865616c74683a3c2f3e203c544654417474726962757465207374796c653d2272756c6573222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e4865616c746843616c63312220707265636973696f6e3d2230222f3e0003000000000000000b000000000000000000000000030a00000000000000010000000900000000000000d6ffffff0b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+  - ascii: `CC2AE75E42863F623BC056B99A284EC8`, `<Rules>Health:</> <TFTAttribute style="rules" attributeID="TFTCalculationAttributes.HealthCalc1" precision="0"/>`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (246 bytes)
+  - hex: `00030000000000010000000021000000313735413630383534423138374443303442323242413836453539343742444600bd000000596f75722050656e74616b696c6c206368616d70696f6e73206761696e203c54465443757276655461626c6520726f773d224865616c746850657253756d6d6f6e2220707265636973696f6e3d2230222f3e204865616c7468207065726d616e656e746c792065766572792074696d65207468652050656e74616b696c6c20747261697420657865637574657320616e20656e656d792e204761696e20616e204f6c61662c206120476e61722c20616e642061204b6172746875732e0000000000`
+  - ascii: `175A60854B187DC04B22BA86E5947BDF`, `Your Pentakill champions gain <TFTCurveTable row="HealthPerSummon" precision="0"/> Health permanently every time the Pentakill trait executes an enemy. Gain an Olaf, a Gnar, and a Karthus.`
+- 6: TFTGameplayAbilityRef (212 bytes)
+  - hex: `0004010304000000000000001200000000000000000000000100000003000000f1ffffff3d0911c88b9b2546abbdb39549fce0d416000000000000000d0000000000e5ffffffe4f81477ad9b1d4aa196682e98f672e918000000000000000b0000000000e5ffffff142a2bfb9d99f4468f8961604cc8b50213000000000000000b000000000032000000000706000000000000000f00000000000000000000000005f0ffffff17000000000000000005f0ffffff140000000000000001000000142a2bfb9d99f4468f8961604cc8b50200000000`
+- 7: TFTGameplayAbilityRef (161 bytes)
+  - hex: `0004010307000000000000001100000000000000000000000100000001000000f7ffffff22928f9f48e19b46b7fb1d4ec399281710000000000000000d0101000000004200000000030300000002000000000000000e000000000000000000000000000000000000000c000000000000000000000001000000000000000d00000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 8: TagsComponent (18 bytes)
+  - hex: `000301000000080000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003050000000000000019000000000000000000000000000000`
+- 10: IdentifierComponent (50 bytes)
+  - hex: `00051e00000044415f50656e74616b696c6c31395f476174686572696e6753746f726d000003150000000000000000000000`
+  - ascii: `DA_Pentakill19_GatheringStorm`
+- 11: NameComponent (73 bytes)
+  - hex: `0003000000000001000000002100000031393536333335373438464339383030443543454436393734314536353733420010000000476174686572696e672053746f726d0000000000`
+  - ascii: `1956335748FC9800D5CED69741E6573B`, `Gathering Storm`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 14: TFTTraitData <- /Script/TFTTrait
+- 15: PkgImport(pkg=0 -> /Set_19/Traits/Pentakill/Augment/GatheringStorm/CT_Pentakill19_GatheringStorm)
+- 16: /Script/Engine
+- 17: /Script/GameplayTags
+- 18: /Script/TFTAbility
+- 19: /Script/TFTAugment
+- 20: /Script/TFTDamage
+- 21: /Script/TFTData
+- 22: /Script/TFTTooltip
+- 23: /Script/TFTTrait
+- 24: Null
+- 25: Null
+- 26: CurveTableRowHandle <- /Script/Engine
+- 27: GameplayTag <- /Script/GameplayTags
+- 28: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: Default__TFTAugmentData <- /Script/TFTAugment
+- 30: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 35: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: PkgImport(pkg=1 -> /Set_19/Traits/Pentakill/Trait/DA_Pentakill19)

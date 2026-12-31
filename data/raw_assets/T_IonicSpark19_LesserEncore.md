@@ -1,0 +1,11 @@
+# T_IonicSpark19_LesserEncore
+
+## Exports
+- 0: T_IonicSpark19_LesserEncore (8329 bytes)
+  - hex(head): `04040903800000008000000082cad666fc90b244849250b31b3969cc320000000005000500010000000100000001000000000000004c20000000000000000000000000000000000000000000008000000080000000010000000800000050465f4458543100000000000100000000000000c310e51800a8a8a80519c31055afafab2519a310ffaaaa2a4621c310ffabaa2a6621e418f5ab0a00c829252155bf2b022a3a662155bfab0aad42872955ffab0aee4ac92955bf2a00b25b0a3255ffaa0214646c3a55bfaa009674ee4255bfaa00d774305355bfaa007153d77400aa5555d774b25b55aa0000f87cd25b55aa0000ba85104bffaaaa00da85f04affaaaa`
+  - ascii: `PF_DXT1`, `)%!U`, `*:f!U`, `dl:U`, `t0SU`, `VlrSU`, `Sm:_`, `/k:F!UU`, `2Km:_z`, `m:g!_`, `)55=`, `<e|;\`, `\T\;-`, `^T;L`, `SUVp`, `ppX^`, `px[T>T`, `>T;L`, `Cz~^_`, `M|*%`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

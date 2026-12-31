@@ -1,0 +1,52 @@
+# CD_Pentakill19_PrismaticGhoulWallOfDeath
+
+## Exports
+- 0: CD_Pentakill19_PrismaticGhoulWallOfDeath (67 bytes)
+  - hex: `01020405020000000005000000000100000006000000000000003333b33f010000008005010100000000050600000000000000ffffffff010000000300000000000000`
+- 1: root (46 bytes)
+  - hex: `0205040000000b000000080000000a00000009000000040000000400000007000000050000000600000000000000`
+- 2: ChronoParameterDefComponent (65 bytes)
+  - hex: `00030100000080112a07000000000000000000fa430000803f0000803f0000803f0000803f08000000000000000800000000000000000000000000000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: TFTChronoModuleAnimation (76 bytes)
+  - hex: `0102850401021b04060401020503024444443f000501000000000000000400000000000000000000000101010000000180050201800702016cdb363f07000000010000000300000000000000`
+  - ascii: `DDD?`
+- 8: TFTChronoModuleAnimation (74 bytes)
+  - hex: `010205021e02070401020403111111400003000000000000000003000000000000000000000003000000800702016cdb363f800702010000803f06000000010000000100000000000000`
+- 9: TFTChronoModuleMovement (40 bytes)
+  - hex: `03021702070401030d0000000200000080070201dbb62d3f800702010000803f0500000000000000`
+- 10: TFTChronoModuleMovement (187 bytes)
+  - hex: `0302090202028102060209040103010c000000060000000000000002000000000000000400000080090c0c0000004d6f64652e52616469757300090000000000000080090c130000004d6f64652e5374617274696e67416e676c65000a0000000000000080090c160000004d6f64652e62526f74617465436c6f636b7769736500050000000000000080090c0f0000004d6f64652e4d6f7665537065656400070000000000000080050201800702016cdb363f0400000000000000`
+  - ascii: `Mode.Radius`, `Mode.StartingAngle`, `Mode.bRotateClockwise`, `Mode.MoveSpeed`
+- 11: TFTFixedTimeMovement (6 bytes)
+  - hex: `010100000000`
+- 12: TFTTeleportMovement (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoModuleMovement <- /Script/TFTChrono
+- 10: TFTFixedTimeMovement <- /Script/TFTMovement
+- 11: TFTTeleportMovement <- /Script/TFTMovement
+- 12: /Script/RGIChronoRuntime
+- 13: /Script/TFTChrono
+- 14: /Script/TFTMovement
+- 15: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 16: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 17: Default__TFTFixedTimeMovement <- /Script/TFTMovement
+- 18: Default__TFTTeleportMovement <- /Script/TFTMovement

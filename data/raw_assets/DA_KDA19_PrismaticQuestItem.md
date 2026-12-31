@@ -1,0 +1,96 @@
+# DA_KDA19_PrismaticQuestItem
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: CalcComponent (726 bytes)
+  - hex: `0005040000008009020007100000004475726162696c69747943616c633100010000000700000000000000fdfffffffdffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000700000000000000fdfffffffdffffff800b010007000080bf0005ecffffff09000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000400000000000000fdfffffffdffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000400000000000000fdfffffffdffffff800b0100070000803f0005ecffffff08000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301010000000000000005000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`, `AttackSpeedCalc1`, `AttackSpeedCalc1`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (144 bytes)
+  - hex: `00030000000000010000000021000000313935373837444234333045343038433934433433304238333943334143333900570000005265616368203c54465443757276655461626c6520726f773d225265717569726564537461724c6576656c73222f3e3c696d672069643d2269636f6e2e53746172222f3e204b2f44412073746172206c6576656c73210000000000`
+  - ascii: `195787DB430E408C94C430B839C3AC39`, `Reach <TFTCurveTable row="RequiredStarLevels"/><img id="icon.Star"/> K/DA star levels!`
+- 5: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 6: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000303000000000000000a000000000000000000000000000000`
+- 7: IconComponent (26 bytes)
+  - hex: `000300000000000000000e000000000000000000000000000000`
+- 8: IdentifierComponent (48 bytes)
+  - hex: `00051c00000044415f4b444131395f507269736d6174696351756573744974656d0000030b0000000000000000000000`
+  - ascii: `DA_KDA19_PrismaticQuestItem`
+- 9: DA_KDA19_PrismaticQuestItem (96 bytes)
+  - hex: `0202071a01020105020000000c000000000000000d00000000000000050000000f000000090000000e000000080000001000000006000000120000000d00000002000000040000000b0000000c00000011000000010000000300000000000000`
+- 10: ItemEffectsComponent (6 bytes)
+  - hex: `030100000000`
+- 11: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (77 bytes)
+  - hex: `00030000000000010000000021000000363233464335443934413138424432304544423633364238343242364635433700140000004b444120507269736d617469632051756573740000000000`
+  - ascii: `623FC5D94A18BD20EDB636B842B6F5C7`, `KDA Prismatic Quest`
+- 14: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 15: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTCalculationAttributes <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 19: PkgImport(pkg=0 -> /Set_19/Traits/IonicSpark/Emblem/CT_IonicSpark19_Emblem)
+- 20: /Script/GameplayAbilities
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTDamage
+- 24: /Script/TFTData
+- 25: /Script/TFTDrag
+- 26: /Script/TFTItem
+- 27: /Script/TFTShop
+- 28: /Script/TFTTooltip
+- 29: /Script/TFTView
+- 30: Null
+- 31: GameplayAttribute <- /Script/GameplayAbilities
+- 32: GameplayTag <- /Script/GameplayTags
+- 33: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 40: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: Default__TFTItemData <- /Script/TFTItem
+- 43: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

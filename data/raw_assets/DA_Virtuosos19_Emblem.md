@@ -1,0 +1,117 @@
+# DA_Virtuosos19_Emblem
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddCarouselUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (726 bytes)
+  - hex: `0005040000008009020007100000004475726162696c69747943616c633100010000000a00000000000000fafffffffaffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000a00000000000000fafffffffaffffff800b010007000080bf0005e8ffffff0c000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000fafffffffaffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000fafffffffaffffff800b0100070000803f0005e8ffffff0b000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301030000000000000006000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`, `AttackSpeedCalc1`, `AttackSpeedCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (275 bytes)
+  - hex: `00030000000000010000000021000000323443433439453134424531324634303932443943344241433545324134333700da00000054686520686f6c646572206761696e732074686520436c6173736963616c2074726169742e20456e656d69657320686974206279207468656972204162696c69747920617265203c6b6579776f72643e436170746976617465643c2f3e20666f72203c54465443757276655461626c6520726f773d224361707469766174654475726174696f6e222f3e207365636f6e64732e0d0a0d0a3c52756c65733e4361707469766174656420656e656d696573206772616e7420626f6e7573657320746f20436c6173736963616c206368616d70696f6e732e3c2f3e0000000000`
+  - ascii: `24CC49E14BE12F4092D9C4BAC5E2A437`, `The holder gains the Classical trait. Enemies hit by their Ability are <keyword>Captivated</> for <TFTCurveTable row="CaptivateDuration"/> seconds.`, `<Rules>Captivated enemies grant bonuses to Classical champions.</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003020000000000000010000000000000000000000000000000`
+- 8: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f56697274756f736f7331395f456d626c656d0000030d0000000000000000000000`
+  - ascii: `DA_Virtuosos19_Emblem`
+- 9: DA_Virtuosos19_Emblem (191 bytes)
+  - hex: `0206051a01020105020000000e000000000000000f00000000000000010000000009020000000f0000000200000002000311000000000000000400000000000000070000000000000000000000010000000005010000000000000009000000000000000000000000000000000000000800000000000000000000000600000010000000090000000e000000080000001100000007000000130000000d00000003000000050000000b0000000c00000012000000010000000400000000000000`
+- 10: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704feffffff010000001400000000000000`
+- 11: StatLineComponent (258 bytes)
+  - hex: `00030000000000010000000021000000353433453934393434373637363435363938364338423933343631413634454200c90000003c54465443757276655461626c6520726f773d22456d626c656d41726d6f72222069636f6e3d2269636f6e2e41726d6f722220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22456d626c656d4d52222069636f6e3d2269636f6e2e4d522220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22456d626c656d4153222069636f6e3d2269636f6e2e41532220747970653d22737461742220666f726d61743d2270657263656e74222f3e200000000000`
+  - ascii: `543E949447676456986C8B93461A64EB`, `<TFTCurveTable row="EmblemArmor" icon="icon.Armor" type="stat"/> <TFTCurveTable row="EmblemMR" icon="icon.MR" type="stat"/> <TFTCurveTable row="EmblemAS" icon="icon.AS" type="stat" format="percent"/> `
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (74 bytes)
+  - hex: `0003000000000001000000002100000032413342303136343446363436344245444544433142383439333339344537310011000000436c6173736963616c20456d626c656d0000000000`
+  - ascii: `2A3B01644F6464BEDEDC1B8493394E71`, `Classical Emblem`
+- 14: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `0003bfffffff00000000`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000006000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 19: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=3 -> /Set_19/Traits/Virtuosos/Emblem/GA_Virtuosos19_EmblemCaptivate)
+- 1: PkgImport(pkg=2 -> /Set_19/Traits/Virtuosos/Emblem/GE_Virtuosos19_Emblem)
+- 2: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTCalculationAttributes <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTDragDataComponent <- /Script/TFTDrag
+- 14: TFTItemData <- /Script/TFTItem
+- 15: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 16: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 17: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 18: TFTShopDataComponent <- /Script/TFTShop
+- 19: TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 20: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 21: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 22: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 23: PkgImport(pkg=1 -> /Set_19/Traits/Virtuosos/Emblem/CT_Virtuosos19_Emblem)
+- 24: PkgImport(pkg=2 -> /Set_19/Traits/Virtuosos/Emblem/GE_Virtuosos19_Emblem)
+- 25: PkgImport(pkg=2 -> /Set_19/Traits/Virtuosos/Emblem/GE_Virtuosos19_Emblem)
+- 26: /Script/GameplayAbilities
+- 27: /Script/GameplayTags
+- 28: /Script/TFTAbility
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTDrag
+- 32: /Script/TFTItem
+- 33: /Script/TFTShop
+- 34: /Script/TFTTarget
+- 35: /Script/TFTTooltip
+- 36: /Script/TFTView
+- 37: Null
+- 38: Null
+- 39: Null
+- 40: Null
+- 41: Null
+- 42: GameplayAttribute <- /Script/GameplayAbilities
+- 43: GameplayTag <- /Script/GameplayTags
+- 44: PkgImport(pkg=2 -> /Set_19/Traits/Virtuosos/Emblem/GE_Virtuosos19_Emblem)
+- 45: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: Default__TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 47: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: Default__TFTItemData <- /Script/TFTItem
+- 55: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 60: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 63: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 64: PkgImport(pkg=4 -> /Set_19/Traits/Virtuosos/Trait/DA_Virtuosos19)
+- 65: PkgImport(pkg=2 -> /Set_19/Traits/Virtuosos/Emblem/GE_Virtuosos19_Emblem)
+- 66: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)

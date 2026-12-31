@@ -1,0 +1,51 @@
+# CD_ShopPurchase_Ground
+
+## Exports
+- 0: CD_ShopPurchase_Ground (56 bytes)
+  - hex: `0102040302000000000500000000010000000300000000000000a0a05e3f0100000080050101000000800502030000000000000000000000`
+- 1: root (31 bytes)
+  - hex: `01020103010000008007010300000005000000010000000500000000000000`
+- 2: DeactivateIfHasTag (54 bytes)
+  - hex: `000900030100000000050900000001010000008007010400000007000000010000000b00000002000000060000000700000000000000`
+- 3: Self (37 bytes)
+  - hex: `0002010500030100000000050c00000001010000000a000000010000000800000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103010301000000020000000000000000000000`
+- 9: TFTChronoModulePlayAudioFromTag (46 bytes)
+  - hex: `0002010202028a0b0800030100000000000000010103800702016f663c3c800702016f66bc3c0800000000000000`
+  - ascii: `of<<`
+- 10: TFTNiagaraChronoModule (58 bytes)
+  - hex: `0802030203020b04010300030000000000000000040000000000000000000000000307030101800502018007020180673d3e0600000000000000`
+- 11: TFTOwnerRelationshipCondition (10 bytes)
+  - hex: `00030100000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: NiagaraChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 9: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: TFTOwnerRelationshipCondition <- /Script/TFTChrono
+- 12: /Script/GameplayTags
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTAudio
+- 15: /Script/TFTChrono
+- 16: GameplayTag <- /Script/GameplayTags
+- 17: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 18: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 19: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 20: Default__TFTOwnerRelationshipCondition <- /Script/TFTChrono

@@ -1,0 +1,11 @@
+# T_Consumable_LesserChampionDuplicator
+
+## Exports
+- 0: T_Consumable_LesserChampionDuplicator (8329 bytes)
+  - hex(head): `04040903800000008000000065aba9ef0eb4b14f90dd6c58f953bd08320000000005000500010000000100000001000000000000004c20000000000000000000000000000000000000000000008000000080000000010000000800000050465f4458543100000000000100000000000000220043005858565444002100aaaaaaaa64002300abab2b2aa5004300bfafafaac5006400ffffbf0327018400f5f52b004701c60055d5abaac801e70055fdffbf4c0248015555f50b1003890155f5bf0a140c0b025555bf0a970c0b0255ffab00190d6d0255fdaa00d70ccf0255bf00a0b70ccf02d5aa805f350c2c02aa00ea55d30b2b020000ff55920b0b0200a07f`
+  - ascii: `PF_DXT1`, `XXVTD`, `**(D`, `WUdA  `, `UU"I@ `, `8*UUU`, `UW^\(`, `????`, `bVUU@ `, `/!9@ UU-`, `"bbQ_`, `hu]x`, `cpX\m`, `  U_~`, `l^&/UUU`, `UW^x`, ``a`8`, `+sA 5z`, `~&UU`, `_g~&U`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

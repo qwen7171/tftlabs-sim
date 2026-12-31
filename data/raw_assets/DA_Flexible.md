@@ -1,0 +1,77 @@
+# DA_Flexible
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: DA_Flexible (187 bytes)
+  - hex: `0208040201100102010500000000000000000d000000000000000000000000030600000000000000010000000500000000000000010000008011c80100000002000000ffffffff00000000800701800503800301030000000100000000050105000000090000000000000008000000000000000b000000000000000a000000000000000c000000000000000b0000000c0000000a0000000e000000040000000900000006000000070000000d000000010000000500000000000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (217 bytes)
+  - hex: `00030000000000010000000021000000394438434130384134324435343734363742313632463832314441323934343500a00000004761696e20312072616e646f6d20456d626c656d2e20417420746865207374617274206f662065766572792053746167652c206761696e20612072616e646f6d20456d626c656d2e20596f7572207465616d206761696e73203c54465443757276655461626c6520726f773d224865616c7468222f3e204865616c746820666f72206561636820456d626c656d20746865792061726520686f6c64696e672e0000000000`
+  - ascii: `9D8CA08A42D547467B162F821DA29445`, `Gain 1 random Emblem. At the start of every Stage, gain a random Emblem. Your team gains <TFTCurveTable row="Health"/> Health for each Emblem they are holding.`
+- 7: TFTGameplayAbilityRef (77 bytes)
+  - hex: `000501000000000000000e00000000000000000000000100000001000000e6ffffffd34e859896cf294d862cec165fa09f4e0f000000000000000b000000000005000000000380050300000000`
+- 8: TagsComponent (34 bytes)
+  - hex: `00030300000007000000000000000400000000000000030000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003020000000000000011000000000000000000000000000000`
+- 10: IdentifierComponent (32 bytes)
+  - hex: `00050c00000044415f466c657869626c65000003100000000000000000000000`
+  - ascii: `DA_Flexible`
+- 11: NameComponent (66 bytes)
+  - hex: `0003000000000001000000002100000039314341464444443434383645393246353234393537423338383238423731420009000000466c657869626c650000000000`
+  - ascii: `91CAFDDD4486E92F524957B38828B71B`, `Flexible`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Augment/Flexible/GE_Flexible)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: PkgImport(pkg=0 -> /Item_Shared/Augment/Flexible/GE_Flexible)
+- 16: Null
+- 17: /Script/Engine
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTAugment
+- 21: /Script/TFTDamage
+- 22: /Script/TFTData
+- 23: /Script/TFTTarget
+- 24: /Script/TFTTooltip
+- 25: CurveTableRowHandle <- /Script/Engine
+- 26: GameplayTag <- /Script/GameplayTags
+- 27: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 29: Default__TFTAugmentData <- /Script/TFTAugment
+- 30: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 35: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

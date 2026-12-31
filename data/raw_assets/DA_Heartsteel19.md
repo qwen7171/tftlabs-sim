@@ -1,0 +1,448 @@
+# DA_Heartsteel19
+
+## Exports
+- 0: DF_PrismaticQuest_TraitPrismaticQuestComplete_C (10 bytes)
+  - hex: `00035e00000000000000`
+- 1: DF_PrismaticQuest_TraitPrismaticQuestNotComplete_C (10 bytes)
+  - hex: `00035e00000000000000`
+- 2: AbilityComponent (73 bytes)
+  - hex: `00020303000300000000010000000007090000004c6576656c4d617800010000002000000000000000dcffffffdcffffff00002041030000002d0000002b0000002c00000000000000`
+  - ascii: `LevelMax`
+- 3: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 4: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 5: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 6: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 7: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 8: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 9: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 10: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 11: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 12: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 13: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 14: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 15: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 16: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 17: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 18: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 19: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 20: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 21: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 22: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 23: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 24: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 25: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 26: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 27: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 28: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 29: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 30: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 31: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 32: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 33: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 34: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105015e00000000000000`
+- 35: TFTAddAlliesWithTraitsOfSource (7 bytes)
+  - hex: `00030100000000`
+- 36: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 37: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 38: CalculationDataComponent (6041 bytes)
+  - hex(head): `00052100000080090200070d00000047656e6572696343616c633100010000001700000000000000dfffffffdfffffff800b0100070000803f0005c1ffffff2c000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000005472756544616d61676543616c633300010000003000000000000000dfffffffdfffffff800b0100070000803f8005038003018013600000070000803f80050380`
+  - ascii: `GenericCalc1`, `TrueDamageCalc3`, `MagicDamageCalc1`, `MagicDamageCalc2`, `MagicDamageCalc1`, `MagicDamageCalc2`, `GenericCalc1`, `HealthCalc1`, `HealthCalc2`, `HealthCalc1`, `HealthCalc2`, `GenericCalc1`, `PhysicalDamageCalc1`, `PhysicalDamageCalc2`, `PhysicalDamageCalc1`, `PhysicalDamageCalc2`, `GenericCalc1`, `DamageAmpCalc1`, `TrueDamageCalc1`, `DamageAmpCalc1`
+- 39: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 40: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 41: DescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 42: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010306000000000000001600000000000000000000000100000001000000e2ffffff04f1568b1f0e034ab32124f6c48572cd07000000000000000d000000000016000000000303000000000000000d00000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 43: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003050000000000000015000000000000000000000000000000`
+- 44: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003020000000000000014000000000000000000000000000000`
+- 45: TFTGameplayAbilityRef (6 bytes)
+  - hex: `040100000000`
+- 46: TFTGameplayAbilityRef (6 bytes)
+  - hex: `040100000000`
+- 47: TFTGameplayAbilityRef (6 bytes)
+  - hex: `040100000000`
+- 48: TFTGameplayAbilityRef (6 bytes)
+  - hex: `040100000000`
+- 49: IconComponent (26 bytes)
+  - hex: `000301000000000000002d000000000000000000000000000000`
+- 50: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f4865617274737465656c31390000031d0000000000000000000000`
+  - ascii: `DA_Heartsteel19`
+- 51: MusicGenreComponent (26 bytes)
+  - hex: `000300000000000000000f000000000000000000000000000000`
+- 52: NameComponent (68 bytes)
+  - hex: `000300000000000100000000210000003046334344444431343038314536364443424445373241393533413644414436000b0000004865617274737465656c0000000000`
+  - ascii: `0F3CDDD14081E66DCBDE72A953A6DAD6`, `Heartsteel`
+- 53: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 54: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 55: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 56: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 57: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 58: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 59: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 60: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 61: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 62: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 63: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 64: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 65: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 66: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 67: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 68: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 69: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 70: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 71: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 72: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 73: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 74: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 75: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 76: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 77: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 78: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 79: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 80: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 81: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 82: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 83: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 84: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 85: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 86: RichTextCurveTableComponent (26 bytes)
+  - hex: `000304000000000000000e000000000000000000000000000000`
+- 87: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030200000000000000`
+- 88: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030100000000000000`
+- 89: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 90: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 91: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 92: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 93: DA_Heartsteel19 (106 bytes)
+  - hex: `002603020105010000002e000000000000003300000035000000320000002a0000005f000000630000006200000057000000270000006500000064000000600000005b0000005c000000610000005d00000029000000340000005a000000030000002800000000000000`
+- 94: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 95: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 96: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 97: PostTierDescriptionComponent (1756 bytes)
+  - hex(head): `00030000000000010000000021000000354644443837354334363133384139313636363444324242443936304438303900a30600003c544654436f6e646974696f6e616c5374796c65207461673d2253657431392e54726169742e4865617274737465656c2e5365747441637469766522206163746976655374796c653d22546f6f6c746970426f64792220696e6163746976655374796c653d2264696d223e536574743a203c54465443757276655461626c6520726f773d22536574744865616c7468222069636f6e3d2249636f6e2e4865616c7468222f3e3c2f3e0d0a3c544654436f6e646974696f6e616c5374796c65207461673d2253657431392e54`
+  - ascii: `5FDD875C46138A916664D2BBD960D809`, `<TFTConditionalStyle tag="Set19.Trait.Heartsteel.SettActive" activeStyle="TooltipBody" inactiveStyle="dim">Sett: <TFTCurveTable row="SettHealth" icon="Icon.Health"/></>`, `<TFTConditionalStyle tag="Set19.Trait.Heartsteel.KaynActive" activeStyle="TooltipBody" inactiveStyle="dim">Kayn: <TFTCurveTable row="KaynAD" icon="Icon.AD" format="percent"/></>`, `<TFTConditionalStyle tag="Set19.Trait.Heartsteel.EzrealActive" activeStyle="TooltipBody" inactiveStyle="dim">Ezreal: <TFTCurveTable row="EzrealCritChance" icon="Icon.Critchance" format="percent"/></>`, `<TFTConditionalStyle tag="Set19.Trait.Heartsteel.KSanteActive" activeStyle="TooltipBody" inactiveStyle="dim">K'Sante: <TFTCurveTable row="KSanteArmorMR" icon="Icon.Armor, Icon.MR"/></>`, `<TFTConditionalStyle tag="Set19.Trait.Heartsteel.AluneActive" activeStyle="TooltipBody" inactiveStyle="dim">Alune: <TFTCurveTable row="AluneAP" icon="Icon.AP" format="percent"/></>`, `<TFTConditionalStyle tag="Set19.Trait.Heartsteel.YoneActive" activeStyle="TooltipBody" inactiveStyle="dim">Yone: <TFTCurveTable row="YoneOmnivamp" icon="Icon.Omnivamp" format="percent"/></>`, `<TFTConditionalStyle tag="Set19.Trait.Heartsteel.ApheliosActive" activeStyle="TooltipBody" inactiveStyle="dim">Aphelios: <TFTCurveTable row="ApheliosAS" icon="Icon.AS" format="percent"/></>`, `<TFTConditionalStyle tag="Set19.Trait.Heartsteel.EmblemActive" activeStyle="TooltipBody" inactiveStyle="dim">Emblem: <TFTCurveTable row="EmblemDurability" icon="Icon.Dura" format="percent"/></>`, `<TFTConditionalStyle tag="Set19.Trait.Heartsteel.SonaActive" activeStyle="TooltipBody" inactiveStyle="dim">Sona: <TFTCurveTable row="SonaHealShieldPower" format="percent"/> increased Healing/Shielding</>`
+- 98: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 99: PrismaticQuestComponent (291 bytes)
+  - hex: `0005010002010300000000000100000000210000003933323246414134343037464338423946334435323739414141444232393337008d00000048656c7020746865204865617274737465656c206d656d62657273207072657061726520666f72207468656972206e65787420636f6d656261636b210d0a0d0a3c72756c65733e576974682037204865617274737465656c2061637469766520286f6e6c79204865617274737465656c206d656d62657273206772616e742070726f6772657373293a3c2f3e0004000000800d1227ffffff2f00000000000000ff0000000001800d1228ffffff2e00000000000000ff0000000001800d1225ffffff3000000000000000ff0000000001800d1226ffffff3100000000000000ff000000000100000000`
+  - ascii: `9322FAA4407FC8B9F3D5279AAADB2937`, `Help the Heartsteel members prepare for their next comeback!`, `<rules>With 7 Heartsteel active (only Heartsteel members grant progress):</>`
+- 100: TiersComponent (2435 bytes)
+  - hex(head): `0003050000008017e000012300000000000000230000000000000000000000000000000001000000002100000045453936464544453433373236433238393646374531394231443539464633440030000000283129204865617274737465656c206d656d62657273206772616e7420796f7572207465616d20626f6e757365732e0000000000ff00000000000000000000000001000000e80300000d0000008011c8020000000c00000036000000f0ffffff00000000800701800503800301030000008011c8020000000400000037000000ebffffff00000000800701800503800301030000008011c8020000000800000042000000fbffffff000000008007`
+  - ascii: `EE96FEDE43726C2896F7E19B1D59FF3D`, `(1) Heartsteel members grant your team bonuses.`, `F90541BB48F39B565AE11EA27C9FDE2F`, `(3) Choose a Bias, empowering their Ability.`, `228FF27B4B93F4230B61CEAC5386EF59`, `(5) Choose a 2nd Bias.`, `B6BC5F2B43A31ECC4B95A2A81B57DE14`, `(7) Heartsteel champions gain an additional <TFTCurveTable row="StanIncreaseTooltip1" format="percent"/> of active Heartsteel bonuses.`, `D84B286443E598AAC863248E4468D831`
+
+## Imports
+- 0: PkgImport(pkg=33 -> /Set_19/PrismaticQuests/DF_PrismaticQuest_TraitPrismaticQuestComplete)
+- 1: PkgImport(pkg=27 -> /Set_19/PrismaticQuests/DF_PrismaticQuest_TraitPrismaticQuestNotComplete)
+- 2: PkgImport(pkg=5 -> /Set_19/Traits/Heartsteel/Trait/Abilities/GA_Heartsteel19_GrantSelector)
+- 3: PkgImport(pkg=26 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Active)
+- 4: PkgImport(pkg=30 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Alune_SelflessBonus)
+- 5: PkgImport(pkg=34 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Alune_StanBonus)
+- 6: PkgImport(pkg=14 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Aphelios_SelflessBonus)
+- 7: PkgImport(pkg=25 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Aphelios_StanBonus)
+- 8: PkgImport(pkg=15 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Emblem_SelflessBonus)
+- 9: PkgImport(pkg=3 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Emblem_StanBonus)
+- 10: PkgImport(pkg=11 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Ezreal_SelflessBonus)
+- 11: PkgImport(pkg=2 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Ezreal_StanBonus)
+- 12: PkgImport(pkg=17 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_GrantSelector1)
+- 13: PkgImport(pkg=1 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_GrantSelector2)
+- 14: PkgImport(pkg=13 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_GrantTagIfSelectedAndUpgradeAdded)
+- 15: PkgImport(pkg=19 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Kayn_SelflessBonus)
+- 16: PkgImport(pkg=21 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Kayn_StanBonus)
+- 17: PkgImport(pkg=4 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_SelflessBonus_Armor)
+- 18: PkgImport(pkg=28 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_SelflessBonus_MagicResist)
+- 19: PkgImport(pkg=8 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_StanBonus)
+- 20: PkgImport(pkg=16 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sett_SelflessBonus)
+- 21: PkgImport(pkg=18 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sett_StanBonus)
+- 22: PkgImport(pkg=31 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_SelflessBonus_Healing)
+- 23: PkgImport(pkg=29 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_SelflessBonus_Shielding)
+- 24: PkgImport(pkg=0 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_StanBonus)
+- 25: PkgImport(pkg=20 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_TraitTierHighEnoughForSpellUpgrade)
+- 26: PkgImport(pkg=23 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_TraitTierHighEnoughForSpellUpgrade2)
+- 27: PkgImport(pkg=7 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Yone_SelflessBonus)
+- 28: PkgImport(pkg=9 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Yone_StanBonus)
+- 29: ChronoDef <- /Script/RGIChronoRuntime
+- 30: TFTAbilityDataComponent <- /Script/TFTAbility
+- 31: TFTCalcDataComponent <- /Script/TFTAbility
+- 32: TFTCalculationAttributes <- /Script/TFTAbility
+- 33: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 34: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 35: TFTLevelAttributes <- /Script/TFTActor
+- 36: TFTScriptedArmyDataTableFilter <- /Script/TFTArmy
+- 37: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 38: TFTCommentDataComponent <- /Script/TFTData
+- 39: TFTDescriptionDataComponent <- /Script/TFTData
+- 40: TFTIconDataComponent <- /Script/TFTData
+- 41: TFTIdentifierDataComponent <- /Script/TFTData
+- 42: TFTNameDataComponent <- /Script/TFTData
+- 43: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 44: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 45: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 46: TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 47: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 48: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 49: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 50: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 51: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 52: TFTTraitData <- /Script/TFTTrait
+- 53: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 54: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 55: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 56: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 57: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 58: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 59: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 60: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 61: PkgImport(pkg=6 -> /Set_19/Traits/Heartsteel/Emblem/CT_Heartsteel19_Emblem)
+- 62: PkgImport(pkg=22 -> /Set_19/Traits/Heartsteel/Trait/CT_Heartsteel19)
+- 63: PkgImport(pkg=33 -> /Set_19/PrismaticQuests/DF_PrismaticQuest_TraitPrismaticQuestComplete)
+- 64: PkgImport(pkg=27 -> /Set_19/PrismaticQuests/DF_PrismaticQuest_TraitPrismaticQuestNotComplete)
+- 65: PkgImport(pkg=17 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_GrantSelector1)
+- 66: PkgImport(pkg=1 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_GrantSelector2)
+- 67: PkgImport(pkg=26 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Active)
+- 68: PkgImport(pkg=30 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Alune_SelflessBonus)
+- 69: PkgImport(pkg=34 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Alune_StanBonus)
+- 70: PkgImport(pkg=14 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Aphelios_SelflessBonus)
+- 71: PkgImport(pkg=25 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Aphelios_StanBonus)
+- 72: PkgImport(pkg=15 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Emblem_SelflessBonus)
+- 73: PkgImport(pkg=3 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Emblem_StanBonus)
+- 74: PkgImport(pkg=11 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Ezreal_SelflessBonus)
+- 75: PkgImport(pkg=2 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Ezreal_StanBonus)
+- 76: PkgImport(pkg=17 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_GrantSelector1)
+- 77: PkgImport(pkg=1 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_GrantSelector2)
+- 78: PkgImport(pkg=13 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_GrantTagIfSelectedAndUpgradeAdded)
+- 79: PkgImport(pkg=19 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Kayn_SelflessBonus)
+- 80: PkgImport(pkg=21 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Kayn_StanBonus)
+- 81: PkgImport(pkg=4 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_SelflessBonus_Armor)
+- 82: PkgImport(pkg=28 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_SelflessBonus_MagicResist)
+- 83: PkgImport(pkg=8 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_StanBonus)
+- 84: PkgImport(pkg=16 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sett_SelflessBonus)
+- 85: PkgImport(pkg=18 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sett_StanBonus)
+- 86: PkgImport(pkg=31 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_SelflessBonus_Healing)
+- 87: PkgImport(pkg=29 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_SelflessBonus_Shielding)
+- 88: PkgImport(pkg=0 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_StanBonus)
+- 89: PkgImport(pkg=23 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_TraitTierHighEnoughForSpellUpgrade2)
+- 90: PkgImport(pkg=20 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_TraitTierHighEnoughForSpellUpgrade)
+- 91: PkgImport(pkg=7 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Yone_SelflessBonus)
+- 92: PkgImport(pkg=9 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Yone_StanBonus)
+- 93: /Script/GameplayAbilities
+- 94: /Script/GameplayTags
+- 95: /Script/RGIChronoRuntime
+- 96: /Script/TFTAbility
+- 97: /Script/TFTActor
+- 98: /Script/TFTArmy
+- 99: /Script/TFTDamage
+- 100: /Script/TFTData
+- 101: /Script/TFTMusic
+- 102: /Script/TFTTarget
+- 103: /Script/TFTTooltip
+- 104: /Script/TFTTrait
+- 105: /Script/TFTView
+- 106: Null
+- 107: Null
+- 108: Null
+- 109: Null
+- 110: Null
+- 111: Null
+- 112: Null
+- 113: Null
+- 114: Null
+- 115: Null
+- 116: Null
+- 117: Null
+- 118: Null
+- 119: Null
+- 120: Null
+- 121: Null
+- 122: Null
+- 123: Null
+- 124: Null
+- 125: Null
+- 126: Null
+- 127: Null
+- 128: Null
+- 129: Null
+- 130: Null
+- 131: Null
+- 132: Null
+- 133: Null
+- 134: Null
+- 135: Null
+- 136: Null
+- 137: Null
+- 138: Null
+- 139: Null
+- 140: Null
+- 141: GameplayAttribute <- /Script/GameplayAbilities
+- 142: GameplayTag <- /Script/GameplayTags
+- 143: PkgImport(pkg=30 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Alune_SelflessBonus)
+- 144: PkgImport(pkg=34 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Alune_StanBonus)
+- 145: PkgImport(pkg=14 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Aphelios_SelflessBonus)
+- 146: PkgImport(pkg=25 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Aphelios_StanBonus)
+- 147: PkgImport(pkg=15 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Emblem_SelflessBonus)
+- 148: PkgImport(pkg=3 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Emblem_StanBonus)
+- 149: PkgImport(pkg=11 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Ezreal_SelflessBonus)
+- 150: PkgImport(pkg=2 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Ezreal_StanBonus)
+- 151: PkgImport(pkg=13 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_GrantTagIfSelectedAndUpgradeAdded)
+- 152: PkgImport(pkg=19 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Kayn_SelflessBonus)
+- 153: PkgImport(pkg=21 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Kayn_StanBonus)
+- 154: PkgImport(pkg=4 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_SelflessBonus_Armor)
+- 155: PkgImport(pkg=28 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_SelflessBonus_MagicResist)
+- 156: PkgImport(pkg=8 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_StanBonus)
+- 157: PkgImport(pkg=16 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sett_SelflessBonus)
+- 158: PkgImport(pkg=18 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sett_StanBonus)
+- 159: PkgImport(pkg=31 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_SelflessBonus_Healing)
+- 160: PkgImport(pkg=29 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_SelflessBonus_Shielding)
+- 161: PkgImport(pkg=0 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_StanBonus)
+- 162: PkgImport(pkg=7 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Yone_SelflessBonus)
+- 163: PkgImport(pkg=9 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Yone_StanBonus)
+- 164: PkgImport(pkg=26 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Active)
+- 165: PkgImport(pkg=13 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_GrantTagIfSelectedAndUpgradeAdded)
+- 166: PkgImport(pkg=20 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_TraitTierHighEnoughForSpellUpgrade)
+- 167: PkgImport(pkg=23 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_TraitTierHighEnoughForSpellUpgrade2)
+- 168: PkgImport(pkg=17 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_GrantSelector1)
+- 169: PkgImport(pkg=1 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_GrantSelector2)
+- 170: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 171: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 172: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 173: Default__TFTAddAlliesWithTraitsOfSource <- /Script/TFTTarget
+- 174: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 175: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 176: PkgImport(pkg=30 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Alune_SelflessBonus)
+- 177: PkgImport(pkg=34 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Alune_StanBonus)
+- 178: PkgImport(pkg=14 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Aphelios_SelflessBonus)
+- 179: PkgImport(pkg=25 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Aphelios_StanBonus)
+- 180: PkgImport(pkg=15 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Emblem_SelflessBonus)
+- 181: PkgImport(pkg=3 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Emblem_StanBonus)
+- 182: PkgImport(pkg=11 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Ezreal_SelflessBonus)
+- 183: PkgImport(pkg=2 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Ezreal_StanBonus)
+- 184: PkgImport(pkg=19 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Kayn_SelflessBonus)
+- 185: PkgImport(pkg=21 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Kayn_StanBonus)
+- 186: PkgImport(pkg=4 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_SelflessBonus_Armor)
+- 187: PkgImport(pkg=28 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_SelflessBonus_MagicResist)
+- 188: PkgImport(pkg=8 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_StanBonus)
+- 189: PkgImport(pkg=16 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sett_SelflessBonus)
+- 190: PkgImport(pkg=18 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sett_StanBonus)
+- 191: PkgImport(pkg=31 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_SelflessBonus_Healing)
+- 192: PkgImport(pkg=29 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_SelflessBonus_Shielding)
+- 193: PkgImport(pkg=0 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_StanBonus)
+- 194: PkgImport(pkg=7 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Yone_SelflessBonus)
+- 195: PkgImport(pkg=9 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Yone_StanBonus)
+- 196: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 197: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 198: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 199: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 200: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 201: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 202: PkgImport(pkg=30 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Alune_SelflessBonus)
+- 203: PkgImport(pkg=14 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Aphelios_SelflessBonus)
+- 204: PkgImport(pkg=15 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Emblem_SelflessBonus)
+- 205: PkgImport(pkg=11 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Ezreal_SelflessBonus)
+- 206: PkgImport(pkg=19 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Kayn_SelflessBonus)
+- 207: PkgImport(pkg=4 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_SelflessBonus_Armor)
+- 208: PkgImport(pkg=28 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_KSante_SelflessBonus_MagicResist)
+- 209: PkgImport(pkg=16 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sett_SelflessBonus)
+- 210: PkgImport(pkg=31 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_SelflessBonus_Healing)
+- 211: PkgImport(pkg=29 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Sona_SelflessBonus_Shielding)
+- 212: PkgImport(pkg=7 -> /Set_19/Traits/Heartsteel/Trait/Effects/GE_Heartsteel19_Yone_SelflessBonus)
+- 213: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 214: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 215: PkgImport(pkg=12 -> /Set_19/Traits/Heartsteel/Trait/PrismaticQuest/DA_Heartsteel19_Quest_PrismaticQuest_DealMagicDamage)
+- 216: PkgImport(pkg=32 -> /Set_19/Traits/Heartsteel/Trait/PrismaticQuest/DA_Heartsteel19_Quest_PrismaticQuest_DealPhysicalDamage)
+- 217: PkgImport(pkg=10 -> /Set_19/Traits/Heartsteel/Trait/PrismaticQuest/DA_Heartsteel19_Quest_PrismaticQuest_HealHealth)
+- 218: PkgImport(pkg=24 -> /Set_19/Traits/Heartsteel/Trait/PrismaticQuest/DA_Heartsteel19_Quest_PrismaticQuest_MitigateDamage)
+- 219: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 220: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 221: Default__TFTScriptedArmyDataTableFilter <- /Script/TFTArmy
+- 222: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 223: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 224: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 225: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 226: Default__TFTTraitData <- /Script/TFTTrait
+- 227: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 228: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 229: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 230: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 231: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 232: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 233: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

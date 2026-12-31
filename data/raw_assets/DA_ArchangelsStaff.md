@@ -1,0 +1,109 @@
+# DA_ArchangelsStaff
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (163 bytes)
+  - hex: `000300000000000100000000210000003445393143414242444631353745373144453930394433304446313537453731006a0000004761696e203c54465443757276655461626c6520726f773d224150537461636b222f3e25204162696c69747920506f776572206576657279203c54465443757276655461626c6520726f773d22506572696f64222f3e207365636f6e647320696e20636f6d6261742e0000000000`
+  - ascii: `4E91CABBDF157E71DE909D30DF157E71`, `Gain <TFTCurveTable row="APStack"/>% Ability Power every <TFTCurveTable row="Period"/> seconds in combat.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (180 bytes)
+  - hex: `0004010302000000000000000c00000000000000000000000100000002000000d9ffffffc311479390c1c54392ebde31314a30b00b000000000000000b0000000000fbffffffb9fe6f3d4f223d47a781d99a6338990114000000000000000f00000000002400000000050005e9ffffff130000000000000001000000000000000d000000000000000000000002000000c311479390c1c54392ebde31314a30b0b9fe6f3d4f223d47a781d99a6338990100000000`
+  - ascii: `11J0`, `o=O"=G`, `11J0`, `o=O"=G`
+- 8: IconComponent (26 bytes)
+  - hex: `0003040000000000000016000000000000000000000000000000`
+- 9: IdentifierComponent (39 bytes)
+  - hex: `00051300000044415f41726368616e67656c7353746166660000030e0000000000000000000000`
+  - ascii: `DA_ArchangelsStaff`
+- 10: DA_ArchangelsStaff (214 bytes)
+  - hex: `020201020104021a0102010504000000100000000000000011000000000000000f000000000000001200000000000000010000000005050000000000000009000000000000000000000006000000000000000a00000000000000000000000300000000000000080000000000000000000000000706000000537461636b00010000001500000000000000f2fffffff2ffffff06000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+  - ascii: `Stack`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (208 bytes)
+  - hex: `00030000000000010000000021000000304441354135423734413433413031463639423036463833433938353332434400970000003c54465443757276655461626c6520726f773d22426173655f4150222069636f6e3d2269636f6e2e41502220666f726d61743d2270657263656e742220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22426173655f4d616e615065725365636f6e64222069636f6e3d2269636f6e2e4d616e61526567656e2220747970653d2273746174222f3e0000000000`
+  - ascii: `0DA5A5B74A43A01F69B06F83C98532CD`, `<TFTCurveTable row="Base_AP" icon="icon.AP" format="percent" type="stat"/> <TFTCurveTable row="Base_ManaPerSecond" icon="icon.ManaRegen" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (75 bytes)
+  - hex: `000300000000000100000000210000003543353844453235343138393232433546374544384638393334433138353544001200000041726368616e67656c27732053746166660000000000`
+  - ascii: `5C58DE25418922C5F7ED8F8934C1855D`, `Archangel's Staff`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000007000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Item_Shared/Item/ArchangelsStaff/Base/GE_ArchangelsStaff_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayEffect <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemAttributes <- /Script/TFTItem
+- 14: TFTItemData <- /Script/TFTItem
+- 15: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 16: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 17: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 18: TFTShopDataComponent <- /Script/TFTShop
+- 19: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/ArchangelsStaff/Base/CT_ArchangelsStaff)
+- 23: PkgImport(pkg=1 -> /Item_Shared/Item/ArchangelsStaff/Base/GE_ArchangelsStaff_Stats)
+- 24: Null
+- 25: Null
+- 26: /Script/Engine
+- 27: /Script/GameplayAbilities
+- 28: /Script/GameplayTags
+- 29: /Script/TFTAbility
+- 30: /Script/TFTDamage
+- 31: /Script/TFTData
+- 32: /Script/TFTDrag
+- 33: /Script/TFTItem
+- 34: /Script/TFTShop
+- 35: /Script/TFTTarget
+- 36: /Script/TFTTooltip
+- 37: /Script/TFTView
+- 38: CurveTableRowHandle <- /Script/Engine
+- 39: GameplayAttribute <- /Script/GameplayAbilities
+- 40: GameplayTag <- /Script/GameplayTags
+- 41: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 43: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 49: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: Default__TFTItemData <- /Script/TFTItem
+- 52: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

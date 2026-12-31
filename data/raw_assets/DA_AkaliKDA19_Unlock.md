@@ -1,0 +1,59 @@
+# DA_AkaliKDA19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (203 bytes)
+  - hex: `00030000000000010000000021000000323337314233353234363344443841424137323632363834423739423238424400920000003c54465443757276655461626c6520726f773d22537461724c6576656c73222f3e20756e697175652073746172206c6576656c73206f66203c696d672069643d2249636f6e2e4b4441222f3e204b2f444120776974686f7574203c696d672069643d2249636f6e2e5472756544616d616765222f3e20547275652044616d61676520416b616c6920756e6c6f636b65642e0000000000`
+  - ascii: `2371B352463DD8ABA7262684B79B28BD`, `<TFTCurveTable row="StarLevels"/> unique star levels of <img id="Icon.KDA"/> K/DA without <img id="Icon.TrueDamage"/> True Damage Akali unlocked.`
+- 2: TFTGameplayAbilityRef (261 bytes)
+  - hex: `0004010304000000000000000a00000000000000000000000100000003000000f5ffffff64ba1777586a844c82f06f762dbfa56c0d000000000000000d010100000000fcffffff02063e7878cd914ebc16f451a8810be705000000000000000d0000000000f8ffffff31415d4401a02041bd5fefa6e37264110c000000000000000d0000000000420000000007010000000300000000000000090000000000000000000000020000000000000007000000000000000000000001000000000000000800000000000000000000000300000064ba1777586a844c82f06f762dbfa56c31415d4401a02041bd5fefa6e372641102063e7878cd914ebc16f451a8810be700000000`
+  - ascii: `1A]D`, `l1A]D`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_AkaliKDA19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (197 bytes)
+  - hex: `0005010300050000803f0005f3ffffff0b00000000000000000502000000080000000c0000000000000000010000000021000000384143454546443234333232424539453035363541333932393644373437363900680000007b56616c75657d2f7b526571756972656456616c75657d20756e697175652073746172206c6576656c73206f66204b2f444120776974686f757420416b616c6920283c696d672069643d2249636f6e2e5472756544616d616765222f3e2920756e6c6f636b65640000000000`
+  - ascii: `8ACEEFD24322BE9E0565A39296D74769`, `{Value}/{RequiredValue} unique star levels of K/DA without Akali (<img id="Icon.TrueDamage"/>) unlocked`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000006000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTActorData <- /Script/TFTActor
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTTraitData <- /Script/TFTTrait
+- 11: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 12: PkgImport(pkg=0 -> /Set_19/Champions/Akali_KDA/CT_AkaliKDA19_UnlockCurve)
+- 13: /Script/TFTAbility
+- 14: /Script/TFTActor
+- 15: /Script/TFTData
+- 16: /Script/TFTQuest
+- 17: /Script/TFTTooltip
+- 18: /Script/TFTTrait
+- 19: /Script/TFTView
+- 20: Null
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

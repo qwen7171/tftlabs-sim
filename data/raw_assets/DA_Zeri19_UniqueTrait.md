@@ -1,0 +1,123 @@
+# DA_Zeri19_UniqueTrait
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: TFTAddAllEnemiesTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalculationDataComponent (26 bytes)
+  - hex: `0103010000000000000007000000000000000000000000000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (251 bytes)
+  - hex: `00030000000000010000000021000000393642453034463734413836303430373843423343344244313644333130423500c20000005468652066697273742074696d6520796f7572207374726f6e67657374205a6572692064616d6167657320616e20656e656d79206561636820636f6d6261742c2076616d7069726963206261747320737465616c203c54465443757276655461626c6520726f773d22556e6971756554726169744144537465616c2220666f726d61743d2270657263656e74222f3e2041747461636b2044616d6167652066726f6d207468656d2c206272696e67696e67206974206261636b20746f206865722e0000000000`
+  - ascii: `96BE04F74A8604078CB3C4BD16D310B5`, `The first time your strongest Zeri damages an enemy each combat, vampiric bats steal <TFTCurveTable row="UniqueTraitADSteal" format="percent"/> Attack Damage from them, bringing it back to her.`
+- 6: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000001000000fdffffff04f1568b1f0e034ab32124f6c48572cd05000000000000000d000000000016000000000302000000000000000600000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 7: IconComponent (26 bytes)
+  - hex: `000303000000000000000c000000000000000000000000000000`
+- 8: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f5a65726931395f556e6971756554726169740000030a0000000000000000000000`
+  - ascii: `DA_Zeri19_UniqueTrait`
+- 9: MusicGenreComponent (26 bytes)
+  - hex: `0003000000000000000008000000000000000000000000000000`
+- 10: NameComponent (62 bytes)
+  - hex: `0003000000000001000000002100000036303339433737373441303930423130303334454130424145374538364532310005000000476f74680000000000`
+  - ascii: `6039C7774A090B10034EA0BAE7E86E21`, `Goth`
+- 11: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 14: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 15: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 16: DA_Zeri19_UniqueTrait (106 bytes)
+  - hex: `002603020105010000000d00000000000000090000000b00000008000000060000001200000016000000150000000c000000030000001800000017000000130000000e0000000f0000001400000010000000050000000a0000000d000000010000000400000000000000`
+- 17: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 18: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 19: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 20: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 21: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 22: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 23: TiersComponent (106 bytes)
+  - hex: `0003010000008017e000030b000000000000000b000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c010000010000008011c00100000002000000feffffff00000000018007018005038003010300000000000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Champions/Zeri/UniqueTrait/GA_Zeri19_UniqueTrait_SpawnBatTracker)
+- 1: PkgImport(pkg=1 -> /Set_19/Champions/Zeri/UniqueTrait/GE_Zeri19_UniqueTrait_ApplyEnemyTracker)
+- 2: ChronoDef <- /Script/RGIChronoRuntime
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 14: TFTAddAllEnemiesTargetRule <- /Script/TFTTarget
+- 15: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 16: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 17: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 18: TFTTraitData <- /Script/TFTTrait
+- 19: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 20: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 21: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 22: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 23: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 24: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 25: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 26: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 27: PkgImport(pkg=1 -> /Set_19/Champions/Zeri/UniqueTrait/GE_Zeri19_UniqueTrait_ApplyEnemyTracker)
+- 28: PkgImport(pkg=1 -> /Set_19/Champions/Zeri/UniqueTrait/GE_Zeri19_UniqueTrait_ApplyEnemyTracker)
+- 29: /Script/GameplayTags
+- 30: /Script/RGIChronoRuntime
+- 31: /Script/TFTAbility
+- 32: /Script/TFTDamage
+- 33: /Script/TFTData
+- 34: /Script/TFTMusic
+- 35: /Script/TFTTarget
+- 36: /Script/TFTTooltip
+- 37: /Script/TFTTrait
+- 38: /Script/TFTView
+- 39: Null
+- 40: Null
+- 41: GameplayTag <- /Script/GameplayTags
+- 42: PkgImport(pkg=1 -> /Set_19/Champions/Zeri/UniqueTrait/GE_Zeri19_UniqueTrait_ApplyEnemyTracker)
+- 43: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 44: Default__TFTAddAllEnemiesTargetRule <- /Script/TFTTarget
+- 45: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 46: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 47: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 48: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 50: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 58: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 59: Default__TFTTraitData <- /Script/TFTTrait
+- 60: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

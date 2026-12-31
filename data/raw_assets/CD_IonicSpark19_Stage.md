@@ -1,0 +1,27 @@
+# CD_IonicSpark19_Stage
+
+## Exports
+- 0: CD_IonicSpark19_Stage (67 bytes)
+  - hex: `01020405020000000005000000000100000001000000000000004a37c347010000008005010100000000050100000000000000ffffffff010000000300000000000000`
+- 1: root (22 bytes)
+  - hex: `02050100000005000000010000000400000000000000`
+- 2: ChronoParameterDefComponent (171 bytes)
+  - hex: `00030300000080112a04000000000000000000803f0000803f0000803f0000803f0000803f02000000000000000200000000000000000000000000000080112a04000000030000000000803f0000803f0000803f0000803f0000803f02000000000000000200000000000000000000000000000080112e04000000040000000000803f0000803f0000803f0000803f02000000000000000200000000000000000000000000000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: TFTNiagaraChronoModule (56 bytes)
+  - hex: `080203020f040103000300000000000000000300000000000000000000008005020703018005020180070201ffff7f3f0400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 9: /Script/RGIChronoRuntime
+- 10: /Script/TFTChrono
+- 11: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

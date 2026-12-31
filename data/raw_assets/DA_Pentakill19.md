@@ -1,0 +1,186 @@
+# DA_Pentakill19
+
+## Exports
+- 0: DF_PrismaticQuest_TraitPrismaticQuestComplete_C (10 bytes)
+  - hex: `00032100000000000000`
+- 1: DF_PrismaticQuest_TraitPrismaticQuestNotComplete_C (10 bytes)
+  - hex: `00032100000000000000`
+- 2: AbilityComponent (69 bytes)
+  - hex: `00020303000300000000010000000007090000004c6576656c4d617800010000001100000000000000f4fffffff4ffffff00002041020000000d0000000e00000000000000`
+  - ascii: `LevelMax`
+- 3: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105012100000000000000`
+- 4: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105012100000000000000`
+- 5: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105012100000000000000`
+- 6: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105012100000000000000`
+- 7: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 8: CalculationDataComponent (26 bytes)
+  - hex: `010303000000000000000a000000000000000000000000000000`
+- 9: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 10: DamageTrackingDataComponent (8 bytes)
+  - hex: `0005020100000000`
+- 11: DescriptionComponent (267 bytes)
+  - hex: `00030000000000010000000021000000334230354243423834393243334138363135423344384236443130453737464600d200000050656e74616b696c6c206d656d62657273206761696e2041747461636b2044616d61676520616e64204162696c69747920506f7765722e200d0a0d0a5468652066697273742066657720656e656d69657320746f2064726f702062656c6f77203c54465443757276655461626c6520726f773d22457865637574655468726573686f6c642220666f726d61743d2270222f3e204865616c74682061726520657865637574656420616e642073756d6d6f6e20616e20616c6c6965642067686f756c20696e20746865697220706c6163652e0000000000`
+  - ascii: `3B05BCB8492C3A8615B3D8B6D10E77FF`, `Pentakill members gain Attack Damage and Ability Power. `, `The first few enemies to drop below <TFTCurveTable row="ExecuteThreshold" format="p"/> Health are executed and summon an allied ghoul in their place.`
+- 12: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010307000000000000000f00000000000000000000000100000001000000faffffff04f1568b1f0e034ab32124f6c48572cd08000000000000000d000000000016000000000302000000000000000900000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 13: TFTGameplayAbilityRef (148 bytes)
+  - hex: `000504000000000000000e00000000000000000000000100000002000000f5ffffff763fa97efd567c44abd3f1d243c1569316000000000000000d0000000000f5ffffff75b8e4e4f3ab77479c6e3690ceaeb3d612000000000000000d00000000002a000000000505000000000000000c000000000000000000000006000000000000000d000000000000000000000000000000`
+- 14: TFTGameplayAbilityRef (6 bytes)
+  - hex: `040100000000`
+- 15: TFTGameplayAbilityRef (6 bytes)
+  - hex: `040100000000`
+- 16: TFTGameplayAbilityRef (6 bytes)
+  - hex: `040100000000`
+- 17: IconComponent (26 bytes)
+  - hex: `0003010000000000000014000000000000000000000000000000`
+- 18: IdentifierComponent (35 bytes)
+  - hex: `00050f00000044415f50656e74616b696c6c3139000003100000000000000000000000`
+  - ascii: `DA_Pentakill19`
+- 19: MusicGenreComponent (26 bytes)
+  - hex: `000300000000000000000b000000000000000000000000000000`
+- 20: NameComponent (67 bytes)
+  - hex: `000300000000000100000000210000003636433541384431344341394532323439313430313541394439464634333145000a00000050656e74616b696c6c0000000000`
+  - ascii: `66C5A8D14CA9E224914015A9D9FF431E`, `Pentakill`
+- 21: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 22: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 23: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 24: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 25: RichTextCurveTableComponent (26 bytes)
+  - hex: `000303000000000000000a000000000000000000000000000000`
+- 26: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030200000000000000`
+- 27: TFTScriptedArmyDataTableFilter (10 bytes)
+  - hex: `00030100000000000000`
+- 28: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 29: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 30: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 31: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 32: DA_Pentakill19 (106 bytes)
+  - hex: `0026030201050100000015000000000000001300000015000000120000000c0000002200000026000000250000001a000000090000002800000027000000230000001e0000001f00000024000000200000000b000000140000001d000000030000000a00000000000000`
+- 33: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 34: EffectDataComponent (44 bytes)
+  - hex: `00030100000000038011c80100000008000000fcffffff000000008007018005038003010300000000000000`
+- 35: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 36: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 37: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 38: PrismaticQuestComponent (154 bytes)
+  - hex: `000501000201030000000000010000000021000000344442303245313434393033444630424139423636414146373532433442353500190000005769746820372050656e74616b696c6c206163746976653a0003000000800d32b2ffffff1000000000000000ff00000000800d22b3ffffff0f00000000000000ff0000000001800d02b1ffffff1100000000000000ff00000000010100000000`
+  - ascii: `4DB02E144903DF0BA9B66AAF752C4B55`, `With 7 Pentakill active:`
+- 39: TiersComponent (1188 bytes)
+  - hex(head): `0003040000008017e000011300000000000000130000000000000000000000000000000001000000002100000044344233374133413435443541424331424431393941423936434436303244390092000000283329203c54465443757276655461626c6520726f773d22414441502220636f6c756d6e3d22312220666f726d61743d2270222f3e203c696d672069643d2269636f6e2e4144222f3e3c696d672069643d2269636f6e2e4150222f3e2c203c54465443757276655461626c6520726f773d224e756d47686f756c732220636f6c756d6e3d2231222f3e20656e656d6965730000000000ff0000000000000000000000000300000004000000010000`
+  - ascii: `D4B37A3A45D5ABC1BD199AB96CD602D9`, `(3) <TFTCurveTable row="ADAP" column="1" format="p"/> <img id="icon.AD"/><img id="icon.AP"/>, <TFTCurveTable row="NumGhouls" column="1"/> enemies`, `819050204E8BA23E52FCDCAA0E5BD469`, `(5) <TFTCurveTable row="ADAP" column="2" format="p"/> <img id="icon.AD"/><img id="icon.AP"/>, <TFTCurveTable row="NumGhouls" column="2"/> enemies`, `47373E074E7E1795AE684390BA1844A9`, `(7) <TFTCurveTable row="ADAP" column="3" format="p"/> <img id="icon.AD"/><img id="icon.AP"/>, <TFTCurveTable row="NumGhouls" column="3"/> enemies. The first enemy to die summons the Iron Maiden instead.`, `8508B40347AE0CA88B08DA80DF8A5026`, `(7) <TFTCurveTable row="ADAP" column="3" format="p"/> <img id="icon.AD"/><img id="icon.AP"/>. MOSH PIT!!!!!!!`
+
+## Imports
+- 0: PkgImport(pkg=6 -> /Set_19/PrismaticQuests/DF_PrismaticQuest_TraitPrismaticQuestComplete)
+- 1: PkgImport(pkg=5 -> /Set_19/PrismaticQuests/DF_PrismaticQuest_TraitPrismaticQuestNotComplete)
+- 2: PkgImport(pkg=2 -> /Set_19/Traits/Pentakill/Trait/GA_Pentakill19_PentakillListener)
+- 3: PkgImport(pkg=1 -> /Set_19/Traits/Pentakill/Trait/GE_Pentakill19_ApplyPentakillTrackerGA)
+- 4: PkgImport(pkg=0 -> /Set_19/Traits/Pentakill/Trait/GE_Pentakill19_Stats)
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: TFTAbilityDataComponent <- /Script/TFTAbility
+- 7: TFTCalcDataComponent <- /Script/TFTAbility
+- 8: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 9: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 10: TFTActorData <- /Script/TFTActor
+- 11: TFTLevelAttributes <- /Script/TFTActor
+- 12: TFTScriptedArmyDataTableFilter <- /Script/TFTArmy
+- 13: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 14: TFTCommentDataComponent <- /Script/TFTData
+- 15: TFTDescriptionDataComponent <- /Script/TFTData
+- 16: TFTIconDataComponent <- /Script/TFTData
+- 17: TFTIdentifierDataComponent <- /Script/TFTData
+- 18: TFTNameDataComponent <- /Script/TFTData
+- 19: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 20: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 21: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 22: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 23: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 24: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 25: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 26: TFTTraitData <- /Script/TFTTrait
+- 27: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 28: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 29: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 30: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 31: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 32: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 33: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 34: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 35: PkgImport(pkg=6 -> /Set_19/PrismaticQuests/DF_PrismaticQuest_TraitPrismaticQuestComplete)
+- 36: PkgImport(pkg=5 -> /Set_19/PrismaticQuests/DF_PrismaticQuest_TraitPrismaticQuestNotComplete)
+- 37: PkgImport(pkg=1 -> /Set_19/Traits/Pentakill/Trait/GE_Pentakill19_ApplyPentakillTrackerGA)
+- 38: PkgImport(pkg=1 -> /Set_19/Traits/Pentakill/Trait/GE_Pentakill19_ApplyPentakillTrackerGA)
+- 39: PkgImport(pkg=0 -> /Set_19/Traits/Pentakill/Trait/GE_Pentakill19_Stats)
+- 40: /Script/GameplayAbilities
+- 41: /Script/GameplayTags
+- 42: /Script/RGIChronoRuntime
+- 43: /Script/TFTAbility
+- 44: /Script/TFTActor
+- 45: /Script/TFTArmy
+- 46: /Script/TFTDamage
+- 47: /Script/TFTData
+- 48: /Script/TFTMusic
+- 49: /Script/TFTTarget
+- 50: /Script/TFTTooltip
+- 51: /Script/TFTTrait
+- 52: /Script/TFTView
+- 53: Null
+- 54: Null
+- 55: Null
+- 56: Null
+- 57: Null
+- 58: Null
+- 59: Null
+- 60: Null
+- 61: GameplayAttribute <- /Script/GameplayAbilities
+- 62: GameplayTag <- /Script/GameplayTags
+- 63: PkgImport(pkg=1 -> /Set_19/Traits/Pentakill/Trait/GE_Pentakill19_ApplyPentakillTrackerGA)
+- 64: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 65: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 66: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 67: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 71: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 72: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 73: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 75: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 76: PkgImport(pkg=3 -> /Set_19/Traits/Pentakill/Trait/PrismaticQuest/DA_Pentakill19_Quest_PrismaticQuestCarryKills)
+- 77: PkgImport(pkg=7 -> /Set_19/Traits/Pentakill/Trait/PrismaticQuest/DA_Pentakill19_Quest_PrismaticQuestPentaKill)
+- 78: PkgImport(pkg=4 -> /Set_19/Traits/Pentakill/Trait/PrismaticQuest/DA_Pentakill19_Quest_PrismaticQuestReachLvl10)
+- 79: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 80: PkgImport(pkg=1 -> /Set_19/Traits/Pentakill/Trait/GE_Pentakill19_ApplyPentakillTrackerGA)
+- 81: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 82: Default__TFTScriptedArmyDataTableFilter <- /Script/TFTArmy
+- 83: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 84: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 85: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 86: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 87: Default__TFTTraitData <- /Script/TFTTrait
+- 88: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 89: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 90: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 91: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 92: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 93: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 94: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

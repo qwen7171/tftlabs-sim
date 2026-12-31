@@ -1,0 +1,11 @@
+# T_IonicSparkFans_D_BonePosition_VAT
+
+## Exports
+- 0: T_IonicSparkFans_D_BonePosition_VAT (16529 bytes)
+  - hex(head): `040482040903024000000040000000e00436b64e640349a395362ffa15cda205000000000005000500010000000100000001000000000000005040000000000000000000000000000000000000000000004000000040000000010000000c00000050465f4238473852384138000000000001000000000000001c80aeff1c90aeff1c80aeff1c80aeff7880aeff4f8000ffc45ae1ffdb36c2ffe15caeffc4a5e1ffdbc9c2ffe1a3aeffc45ae1ffe94398ffff343affc4a5e1ffe9bc98ffffcb3affc45ae1ffde31beffe70888ffc4a5e1ffdecebeffe7f788ffbe42c4ffdf2290ffbe0298ff9600b7ff6900beffbebdc4ffdfdd90ffbefd98ff96ffb7ff69ffbe`
+  - ascii: `PF_B8G8R8A8`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

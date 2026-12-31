@@ -1,0 +1,94 @@
+# DA_CryMeARiver
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000900000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 3: DA_CryMeARiver (211 bytes)
+  - hex: `0208040201100102010500000000000000000b0000000000000000000000000308000000000000000200000006000000000000000700000000000000020000008011c002000000020000000f000000ffffffff000000000100070000803f800503800301030000008011c002000000030000000e000000feffffff000000000100070000803f8005038003010300000001000000000501010000000a000000000000000c0000000d0000000b00000011000000050000000a000000070000000800000010000000010000000600000000000000`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (268 bytes)
+  - hex: `00030000000000010000000021000000424544354435384534414342343844413832444534423836463635373739424400d30000004761696e20612054656172204f662054686520476f64646573732e20596f7572207465616d206761696e73203c54465443757276655461626c6520726f773d22526567656e426f6e7573222f3e204d616e6120526567656e2e204166746572203c54465443757276655461626c6520726f773d225570677261646544656c6179222f3e207365636f6e647320696e20636f6d6261742c20696e637265617365207468697320746f203c54465443757276655461626c6520726f773d225570677261646564526567656e426f6e7573222f3e2e0000000000`
+  - ascii: `BED5D58E4ACB48DA82DE4B86F65779BD`, `Gain a Tear Of The Goddess. Your team gains <TFTCurveTable row="RegenBonus"/> Mana Regen. After <TFTCurveTable row="UpgradeDelay"/> seconds in combat, increase this to <TFTCurveTable row="UpgradedRegenBonus"/>.`
+- 8: TFTGameplayAbilityRef (282 bytes)
+  - hex: `0004010304000000000000000f00000000000000000000000100000005000000f5ffffff6b59d0aeda9d2d46bccf5eda722be37e0e000000000000000d010100000000f0ffffffeb518e1659cd25418cb19899d599229711000000000000000d0000000000deffffff436325fd3c0f4147991f0dd9365f8ac212000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41300000000000000010000000000ccffffff3624ad98a7ac8d449573279b84e34cef15000000000000000a000000000033000000800b080100000002000000000000000d000000000000000000000003000000000000000c000000000000000000000080050301010000006b59d0aeda9d2d46bccf5eda722be37e00000000`
+- 9: TagsComponent (26 bytes)
+  - hex: `0003020000000900000000000000050000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003010000000000000014000000000000000000000000000000`
+- 11: IdentifierComponent (35 bytes)
+  - hex: `00050f00000044415f4372794d65415269766572000003100000000000000000000000`
+  - ascii: `DA_CryMeARiver`
+- 12: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000004336463432433941343346433441323741464444383042424338313233464431000f000000437279204d6520412052697665720000000000`
+  - ascii: `C6F42C9A43FC4A27AFDD80BBC8123FD1`, `Cry Me A River`
+- 13: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 14: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 15: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 16: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Augment/CryMeARiver/GE_CryMeARiver_BonusRegen)
+- 1: PkgImport(pkg=2 -> /Item_Shared/Augment/CryMeARiver/GE_CryMeARiver_UpgradedBonusRegen)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTData <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTLootData <- /Script/TFTLoot
+- 16: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 17: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: PkgImport(pkg=0 -> /Item_Shared/Augment/CryMeARiver/GE_CryMeARiver_BonusRegen)
+- 20: PkgImport(pkg=2 -> /Item_Shared/Augment/CryMeARiver/GE_CryMeARiver_UpgradedBonusRegen)
+- 21: Null
+- 22: Null
+- 23: /Script/Engine
+- 24: /Script/GameplayTags
+- 25: /Script/TFTAbility
+- 26: /Script/TFTAugment
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTLoot
+- 30: /Script/TFTTarget
+- 31: /Script/TFTTooltip
+- 32: Null
+- 33: CurveTableRowHandle <- /Script/Engine
+- 34: GameplayTag <- /Script/GameplayTags
+- 35: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 37: Default__TFTAugmentData <- /Script/TFTAugment
+- 38: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 43: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 48: PkgImport(pkg=2 -> /Item_Shared/Augment/CryMeARiver/GE_CryMeARiver_UpgradedBonusRegen)
+- 49: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 50: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

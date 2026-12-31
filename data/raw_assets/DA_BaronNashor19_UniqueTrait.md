@@ -1,0 +1,105 @@
+# DA_BaronNashor19_UniqueTrait
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: CalculationDataComponent (26 bytes)
+  - hex: `0103010000000000000003000000000000000000000000000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (342 bytes)
+  - hex: `000300000000000100000000210000004636423142373935344542413243333339463639423639313632444635304330001d0100004261726f6e204e6173686f722074616b65732075702032207465616d20736c6f747320616e6420697320756e73746f707061626c652e200d0a0d0a4166746572207468652066697273742074696d65204261726f6e204e6173686f722063617374732c20686520656e76656c6f70732074686520626f61726420696e20736f6e672c20737465616c696e67203c54465443757276655461626c6520726f773d22556e6971756554726169745f53746174537465616c2220666f726d61743d2270222f3e2041747461636b2044616d6167652c204162696c69747920506f7765722c2041747461636b2053706565642c20616e6420437269746963616c20537472696b65204368616e63652066726f6d20616c6c20656e656d6965732e0000000000`
+  - ascii: `F6B1B7954EBA2C339F69B69162DF50C0`, `Baron Nashor takes up 2 team slots and is unstoppable. `, `After the first time Baron Nashor casts, he envelops the board in song, stealing <TFTCurveTable row="UniqueTrait_StatSteal" format="p"/> Attack Damage, Ability Power, Attack Speed, and Critical Strike Chance from all enemies.`
+- 5: IconComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 6: IdentifierComponent (49 bytes)
+  - hex: `00051d00000044415f4261726f6e4e6173686f7231395f556e697175655472616974000003050000000000000000000000`
+  - ascii: `DA_BaronNashor19_UniqueTrait`
+- 7: MusicGenreComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 8: NameComponent (74 bytes)
+  - hex: `00030000000000010000000021000000464438394637364534464643373034443539414235434142373332353034304500110000004f6e65204d6f6e737465722042616e640000000000`
+  - ascii: `FD89F76E4FFC704D59AB5CAB7325040E`, `One Monster Band`
+- 9: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000003000000000000000000000000000000`
+- 10: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 11: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 12: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 13: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 14: DA_BaronNashor19_UniqueTrait (106 bytes)
+  - hex: `002603020105010000000800000000000000070000000900000006000000050000001000000014000000130000000a000000020000001600000015000000110000000c0000000d000000120000000e00000004000000080000000b000000010000000300000000000000`
+- 15: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 16: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 17: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 18: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 19: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 20: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 21: TiersComponent (73 bytes)
+  - hex: `0003010000008017e00003060000000000000006000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c0100000000000000000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 3: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 4: TFTCommentDataComponent <- /Script/TFTData
+- 5: TFTDescriptionDataComponent <- /Script/TFTData
+- 6: TFTIconDataComponent <- /Script/TFTData
+- 7: TFTIdentifierDataComponent <- /Script/TFTData
+- 8: TFTNameDataComponent <- /Script/TFTData
+- 9: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 10: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 11: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 12: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 13: TFTTraitData <- /Script/TFTTrait
+- 14: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 15: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 16: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 17: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 18: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 19: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 20: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTMusic
+- 27: /Script/TFTTooltip
+- 28: /Script/TFTTrait
+- 29: /Script/TFTView
+- 30: GameplayTag <- /Script/GameplayTags
+- 31: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 32: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 33: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 34: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 35: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 36: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 37: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 38: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 39: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 40: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 41: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 42: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 43: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 44: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 45: Default__TFTTraitData <- /Script/TFTTrait
+- 46: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 47: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 48: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 50: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

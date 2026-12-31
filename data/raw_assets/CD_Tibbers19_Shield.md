@@ -1,0 +1,51 @@
+# CD_Tibbers19_Shield
+
+## Exports
+- 0: CD_Tibbers19_Shield (59 bytes)
+  - hex: `010204030200000000050000000001000000040000000000000007f37f40010000008005010100000000050400000000000000ffffffff00000000`
+- 1: root (41 bytes)
+  - hex: `0107010000008007010300000007000000010000000c00000002000000060000000700000000000000`
+- 2: Audio Cooldown (45 bytes)
+  - hex: `0002010500030100000000050b0000000102000000080000000900000002000000040000000500000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 7: RGIChronoAudioModule (57 bytes)
+  - hex: `02020102010207020e0401030003010000000005edffffff00000000010000803e07f37f4080050201800702010000803f0400000000000000`
+- 8: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005eeffffff000000000d84b93f010000008005020180070201748db93e0500000000000000`
+- 9: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000003000000000000000000000000000000`
+- 10: TFTCooldownCondition (6 bytes)
+  - hex: `040100000000`
+- 11: TFTNiagaraChronoModule (70 bytes)
+  - hex: `080203020f04010300020707000000000000000005000000000000000000000001010100030102050302000000000000000180050201800702010000803f0600000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 9: TFTCooldownCondition <- /Script/TFTChrono
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: Null
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: Null
+- 16: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 17: PkgImport(pkg=1 -> /Audio_Shared/SoundWaves/SFX/CombatEffects/A_sfx_CombatEffect_shield_Cue)
+- 18: PkgImport(pkg=0 -> /Set_19/Champions/Tibbers/Chronos/Audio/A_sfx_Tibbers19_Spell_Cast_Cue)
+- 19: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 20: Default__TFTCooldownCondition <- /Script/TFTChrono
+- 21: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

@@ -1,0 +1,124 @@
+# CD_Akali_TrueDamage19_3StarSpell
+
+## Exports
+- 0: CD_Akali_TrueDamage19_3StarSpell (107 bytes)
+  - hex: `0004040303000000070000000000000010000000000000000800000000000000020000000005000000000200000007000000000000000413b43f1000000000000000a6b5083e01000000800501020000008005020700000000000000800502100000000000000000000000`
+- 1: root (129 bytes)
+  - hex: `01070100000080070103000000040000000d000000160000001a0000001b00000019000000150000001800000017000000110000001d0000001e0000001200000013000000140000000c0000000b0000000e0000000f00000007000000080000000c0000000a0000000600000009000000050000000d0000000400000000000000`
+- 2: VO (22 bytes)
+  - hex: `0205010000001c000000010000001000000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003ffffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003ecffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 16: EventChronoModule (47 bytes)
+  - hex: `000206020202830b080305000000090000000000000003800702012b4e7c3f800702012b4e7c3f0c00000000000000`
+  - ascii: `+N|?`, `+N|?`
+- 17: MapActionFaceCamera_C (34 bytes)
+  - hex: `09020704010308000000800702014144183e80070201568b153f0900000000000000`
+- 18: RGIChronoAudioModule (57 bytes)
+  - hex: `0202020208020602070401030003010000000005dcffffff0000000001ac1e273f0900000080050201800702015e95ed3e0500000000000000`
+- 19: RGIChronoAudioModule (64 bytes)
+  - hex: `0202020208020602070401030003010000000005ddffffff0000000001c634633f0a000000800702015e95ed3e000701010000000000803f0d00000000000000`
+- 20: TFTChronoModuleAnimation (96 bytes)
+  - hex: `000405021e020704010204053e014e401e76bc4000020303000000000000000003000000000000000000000001030103cdcccc3d03000000800702014144183e800702015351683f070000000100000000000000010000000500000000000000`
+  - ascii: `SQh?`
+- 21: TFTChronoModuleAnimation (72 bytes)
+  - hex: `010285042504010205030214ae073f000203030100000000000000040000000000000000000000010381030180050201800702014144183e0b000000010000000400000000000000`
+- 22: TFTChronoModuleAnimation (74 bytes)
+  - hex: `000405021e02070401037c90be400000d040000300000000000000000300000000000000000000000400000000070101000000f0879d3b000701010000000000803f0800000000000000`
+- 23: TFTChronoModuleAnimation (88 bytes)
+  - hex: `000405021e020704010204031e76bc40298dbe40000203030000000000000000030000000000000000000000010381030103000000800702015351683f00070101000000fc564b3d07000000010000000400000000000000`
+  - ascii: `SQh?`
+- 24: TFTChronoModuleFacing (39 bytes)
+  - hex: `01028204070207040103031f0000000200000080050201800702014144183e0f00000000000000`
+- 25: TFTChronoModuleMovement (42 bytes)
+  - hex: `0302820202021102070401030120000000010100000080050201800702014144183e0e00000000000000`
+- 26: TFTChronoModuleMovement (78 bytes)
+  - hex: `010201028204010211020704010301020300000000000000000000000000000000000000000000394023000000cdcc4c3e0101000000800702014144183e800702017f116d3f0e00000000000000`
+- 27: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030500000000000000000301000000000522000000010380050201800502011000000000000000`
+- 28: TFTChronoModuleProjectile (86 bytes)
+  - hex: `020203020d020704010301030f00000000000000010210020603060000000000000002000000000000000e000000000000000000000021000000060000008007020100bd433f80070201bb207f3f0a00000000000000`
+- 29: TFTChronoModuleSubmeshVisibility (77 bytes)
+  - hex: `82040b020704010302050000000c000000000000000d000000000000000a0000000000000011000000000000000b00000000000000070000008005020180070201ac56193e0600000000000000`
+- 30: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 31: TFTFixedTimeMovement (6 bytes)
+  - hex: `010100000000`
+- 32: TFTFixedTimeMovement (6 bytes)
+  - hex: `010100000000`
+- 33: TFTProbabilityCondition (10 bytes)
+  - hex: `00033200000000000000`
+- 34: TFTTeleportMovement (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Arena_Shared/Actions/MapActionFaceCamera)
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: ChronoGroup <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: EventChronoModule <- /Script/RGIChronoRuntime
+- 10: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 11: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 12: TFTChronoModuleFacing <- /Script/TFTChrono
+- 13: TFTChronoModuleMovement <- /Script/TFTChrono
+- 14: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 15: TFTProbabilityCondition <- /Script/TFTChrono
+- 16: TFTFaceTargetMovement <- /Script/TFTMovement
+- 17: TFTFixedTimeMovement <- /Script/TFTMovement
+- 18: TFTTeleportMovement <- /Script/TFTMovement
+- 19: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 20: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 21: PkgImport(pkg=1 -> /Arena_Shared/Actions/MapActionFaceCamera)
+- 22: Null
+- 23: /Script/GameplayTags
+- 24: /Script/RGIChronoAudioRuntime
+- 25: /Script/RGIChronoRuntime
+- 26: /Script/TFTAudio
+- 27: /Script/TFTChrono
+- 28: /Script/TFTMovement
+- 29: /Script/TFTProjectile
+- 30: Null
+- 31: Null
+- 32: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 33: GameplayTag <- /Script/GameplayTags
+- 34: PkgImport(pkg=2 -> /Set_19/Champions/Akali_TrueDamage/Chronos/Audio/A_sfx_Akali_TrueDamage19_Passive_SwapToA_Cue)
+- 35: PkgImport(pkg=0 -> /Set_19/Champions/Akali_TrueDamage/Chronos/Audio/A_sfx_Akali_TrueDamage19_Spell_Cast_Cue)
+- 36: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 37: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 38: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 39: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 40: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 41: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 42: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 43: Default__TFTFixedTimeMovement <- /Script/TFTMovement
+- 44: Default__TFTProbabilityCondition <- /Script/TFTChrono
+- 45: Default__TFTTeleportMovement <- /Script/TFTMovement

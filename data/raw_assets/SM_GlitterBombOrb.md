@@ -1,0 +1,28 @@
+# SM_GlitterBombOrb
+
+## Exports
+- 0: BodySetup (87 bytes)
+  - hex: `0c0383021a0301000000000000000000000000e95375f92b2813498fac4eaa6ae0763501000000010000000100000001000000000000000000000004000000000000000000000000000000000000000000000000000000`
+- 1: NavCollision (124 bytes)
+  - hex: `06010000000037f237a2040000000000000000000000000000000000000001000000010000000700000000000000010000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000`
+- 2: SM_GlitterBombOrb (39527 bytes)
+  - hex(head): `03040102130305000000800b10fbffffff02000000000000000200000000000000800d3a018b2f4443800b10faffffff03000000000000000300000000000000800d0e0141ebe8426ec0ec42800b10f8ffffff06000000000000000600000000000000800d3a01f640e342800b10f9ffffff04000000000000000400000000000000800d32013270234324694343800b10faffffff05000000000000000500000000000000800d3201f24d3043b44d14436ec0ec420300000000070000000040edb7bf00000000672e0ec0000000000078593f00000080a6d54c40000000002c924e400000008042ce4c40000000c09c72564000000000050001000000010000`
+  - ascii: `2p#C$iCC`, `@h1LA`, `IX"B1`, `-zeB`, `mG&A`, `fG&A;`, `^1LAJ`, `:,B<`, `*@B;`, `dgVB~`, `jA1P`, `*@B1`, `Af1LA`, `AkG&A`, `(Am<`, `!BQu`, `:,B0`, `BbgVBj`, `*@Bo`, `jAPg`
+
+## Imports
+- 0: Default__BodySetup <- /Script/Engine
+- 1: BodySetup <- /Script/Engine
+- 2: StaticMesh <- /Script/Engine
+- 3: NavCollision <- /Script/NavigationSystem
+- 4: PkgImport(pkg=1 -> /Set_19/Traits/GlitterBomb/Trait/GlitterBombOrb/Materials/MI_GlitterBombOrb_Base)
+- 5: PkgImport(pkg=3 -> /Set_19/Traits/GlitterBomb/Trait/GlitterBombOrb/Materials/MI_GlitterBombOrb_Center_01)
+- 6: PkgImport(pkg=2 -> /Set_19/Traits/GlitterBomb/Trait/GlitterBombOrb/Materials/MI_GlitterBombOrb_Center_02)
+- 7: PkgImport(pkg=0 -> /Set_19/Traits/GlitterBomb/Trait/GlitterBombOrb/Materials/MI_GlitterBombOrb_Highlights)
+- 8: Default__NavCollision <- /Script/NavigationSystem
+- 9: /Script/Engine
+- 10: /Script/NavigationSystem
+- 11: Null
+- 12: Null
+- 13: Null
+- 14: Null
+- 15: Default__StaticMesh <- /Script/Engine

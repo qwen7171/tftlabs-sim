@@ -1,0 +1,86 @@
+# DA_LuxurySubscription
+
+## Exports
+- 0: DF_ChampionDataOfCost_C (14 bytes)
+  - hex: `0003010000000500000000000000`
+- 1: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 2: DA_LuxurySubscription (279 bytes)
+  - hex: `01080710010201050000000000010000000021000000313644353142424534394535433942353543303732303844323435343335463300820000007b4175676d656e742e56617269616e742e4c7578757279537562736372697074696f6e7d207b4175676d656e742e56617269616e742e4c7578757279537562736372697074696f6e4368616d70696f6e317d2c207b4175676d656e742e56617269616e742e4c7578757279537562736372697074696f6e4368616d70696f6e327d0000000000000000000c000000000000000000000000030a000000000000000100000009000000000000000b0000000c0000000a00000010000000040000000900000006000000070000000f000000020000000500000000000000`
+  - ascii: `16D51BBE49E5C9B55C07208D245435F3`, `{Augment.Variant.LuxurySubscription} {Augment.Variant.LuxurySubscriptionChampion1}, {Augment.Variant.LuxurySubscriptionChampion2}`
+- 3: CalcComponent (26 bytes)
+  - hex: `010300000000000000000c000000000000000000000000000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (318 bytes)
+  - hex: `00030000000000010000000021000000433038443037304234304232443932443437343543364132434246363941374200050100004761696e2061207061636b61676520636f6e7461696e696e672061203c54465443757276655461626c6520726f773d223153746172436f7374222f3e2d636f7374206368616d70696f6e2c206120322d73746172203c54465443757276655461626c6520726f773d223253746172436f7374222f3e2d636f7374206368616d70696f6e2c20616e64203c54465443757276655461626c6520726f773d22476f6c64222f3e20676f6c642e0d0a0d0a417420746865207374617274206f6620746865206e657874203c54465443757276655461626c6520726f773d22537461676573222f3e207374616765732c206761696e20746865207061636b61676520616761696e2e0000000000`
+  - ascii: `C08D070B40B2D92D4745C6A2CBF69A7B`, `Gain a package containing a <TFTCurveTable row="1StarCost"/>-cost champion, a 2-star <TFTCurveTable row="2StarCost"/>-cost champion, and <TFTCurveTable row="Gold"/> gold.`, `At the start of the next <TFTCurveTable row="Stages"/> stages, gain the package again.`
+- 7: TFTGameplayAbilityRef (360 bytes)
+  - hex: `0004010301000000000000000f00000000000000000000000100000006000000e3ffffff58df31bf9958bf4eb231449602c97e7705000000000000000b0000000000e3fffffffea88690afa4704798449cedcf2e7aec07000000000000000b0000000000e3ffffff725b0662698bf14a909aa4545ceb338f11000000000000000b0000000000e3ffffff74f188ebdfbc874ca8cd0c4686f3838514000000000000000b0000000000f6ffffff72b16c1b1e5ab1419b8fec33cae969c308000000000000000c010100000000f6ffffff4302c7310ea39949944053227cd8ba6f03000000000000000c0101000000004e000000000d0005efffffff04000000000000000005efffffff06000000000000000005efffffff10000000000000000005efffffff1300000000000000020000000d00000001000000010000000e0000000200000072b16c1b1e5ab1419b8fec33cae969c34302c7310ea39949944053227cd8ba6f00000000`
+  - ascii: `@S"|`, `@S"|`
+- 8: TagsComponent (18 bytes)
+  - hex: `0003010000000b0000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003020000000000000015000000000000000000000000000000`
+- 10: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f4c7578757279537562736372697074696f6e000003120000000000000000000000`
+  - ascii: `DA_LuxurySubscription`
+- 11: NameComponent (77 bytes)
+  - hex: `00030000000000010000000021000000463642443530364434463135424345323332323332384231463738464537463100140000004c757875727920537562736372697074696f6e0000000000`
+  - ascii: `F6BD506D4F15BCE2322328B1F78FE7F1`, `Luxury Subscription`
+- 12: TFTShopTierDataTableFilter (18 bytes)
+  - hex: `0003010000000d0000000000000000000000`
+- 13: TFTShopTierDataTableFilter (18 bytes)
+  - hex: `0003010000000e0000000000000000000000`
+- 14: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 15: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_Shared/DataFilters/DF_ChampionDataOfCost)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDataTableFilter <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTShopTierDataTableFilter <- /Script/TFTShop
+- 15: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 16: PkgImport(pkg=1 -> /Item_Shared/Augment/LuxurySubscription/CT_LuxurySubscription)
+- 17: PkgImport(pkg=0 -> /Set_Shared/DataFilters/DF_ChampionDataOfCost)
+- 18: Null
+- 19: /Script/Engine
+- 20: /Script/GameplayTags
+- 21: /Script/TFTAbility
+- 22: /Script/TFTAugment
+- 23: /Script/TFTDamage
+- 24: /Script/TFTData
+- 25: /Script/TFTShop
+- 26: /Script/TFTTooltip
+- 27: Null
+- 28: CurveTableRowHandle <- /Script/Engine
+- 29: GameplayTag <- /Script/GameplayTags
+- 30: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: Default__TFTAugmentData <- /Script/TFTAugment
+- 32: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 37: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: Default__TFTShopTierDataTableFilter <- /Script/TFTShop
+- 42: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

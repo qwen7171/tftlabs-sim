@@ -1,0 +1,66 @@
+# CD_Taliyah19_HopOff
+
+## Exports
+- 0: CD_Taliyah19_HopOff (56 bytes)
+  - hex: `0102040302000000000500000000010000000a0000000000000021c8193f01000000800501010000008005020a0000000000000000000000`
+- 1: root (66 bytes)
+  - hex: `0205070000000c0000000d0000000a0000000b0000000e00000011000000090000000600000003000000080000000400000005000000070000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 8: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803c0cccc3d050000000d000000000000000380070201ff74773f80070201ff74773f0600000000000000`
+- 9: TFTChronoModuleAnimation (81 bytes)
+  - hex: `010205021e02070401020503abaa2a3f000203030100000000000000060000000000000000000000010381030102000000800702016b9d913a800702019de8133f04000000010000000300000000000000`
+- 10: TFTChronoModuleAnimation (76 bytes)
+  - hex: `010285061c02070401020403029a99993e000300000000000000000500000000000000000000000102000000800702019de8133f800702010000803f04000000010000000200000000000000`
+- 11: TFTChronoModuleGameplayTag (38 bytes)
+  - hex: `000212040103010000000800000000000000800502018007020177f5c83e0300000000000000`
+- 12: TFTChronoModuleMovement (53 bytes)
+  - hex: `03028202020205040a020704010301100000000101040000000000000001000000800502018007020177f5c83e0800000000000000`
+- 13: TFTChronoModuleSubmeshVisibility (44 bytes)
+  - hex: `02020c0207040103010000000c0000000000000003000000800502018007020134f1cc3e0500000000000000`
+- 14: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000009000000000000000000000000000000`
+- 15: TFTFixedTimeMovement (6 bytes)
+  - hex: `010100000000`
+- 16: TFTNiagaraChronoModule (119 bytes)
+  - hex: `08020302070207040103000303000000000000000b00000000000000000000000003010603030700000000000000000000000000000000000000000039c0000000000000000000000000008056c0000000000000000000000000008056c00104000000800502018007020134f1cc3e0700000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: EventChronoModule <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 9: TFTChronoModuleMovement <- /Script/TFTChrono
+- 10: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 11: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 12: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 13: TFTFixedTimeMovement <- /Script/TFTMovement
+- 14: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 15: /Script/GameplayTags
+- 16: /Script/RGIChronoRuntime
+- 17: /Script/TFTChrono
+- 18: /Script/TFTMovement
+- 19: GameplayTag <- /Script/GameplayTags
+- 20: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 21: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 22: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 23: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 24: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 25: Default__TFTFixedTimeMovement <- /Script/TFTMovement
+- 26: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

@@ -1,0 +1,84 @@
+# CD_Tristana19_Attack
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e5ffffff00000000`
+- 1: CD_Tristana19_Attack (59 bytes)
+  - hex: `0102040303000000000500000000010000000b000000000000002a38e63f010000008005010100000000050b00000000000000ffffffff00000000`
+- 2: root (49 bytes)
+  - hex: `010701000000800701040000000c00000002000000160000000f000000030000000c0000000d0000000e00000000000000`
+- 3: AttackGroup (59 bytes)
+  - hex: `0004010300030100000000051500000001020000008007010600000009000000800701050000000a00000002000000090000000a00000000000000`
+- 4: AnimationSequence (45 bytes)
+  - hex: `000201050003010000000005170000000102000000100000001100000002000000070000000800000000000000`
+- 5: Crit (37 bytes)
+  - hex: `00020105000301000000000514000000010100000012000000010000000b00000000000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 14: RGIChronoAudioModule (48 bytes)
+  - hex: `02021202070401030003010000000005e6ffffff0000000002000000800502018007020109b47e3e0e00000000000000`
+- 15: TFTChronoModuleAnimation (96 bytes)
+  - hex: `01020202020203021e0203040103abaaea3f0100030000000000000000050000000000000000000000020000008007040c000000000000009910633e8007040e00000000000000b6bb3b3f0180050201800702010000803f0700000000000000`
+- 16: TFTChronoModuleAnimation (102 bytes)
+  - hex: `01020202020203021a02030203040103abaaea3f0100030100000000000000060000000000000000000000020000008007040c000000000000009910633e8007040e00000000000000b6bb3b3f010000000180050201800702010000803f0800000000000000`
+- 17: TFTChronoModuleAnimation (112 bytes)
+  - hex: `01020202020202061d0203040103abaaea3f010003020000000000000007000000000000000000000001020000008007040c000000000000009910633e8007040e00000000000000b6bb3b3f0100000080090a01000000cdcc4c3e0180050201800702010000803f0b00000000000000`
+- 18: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `000303000000000000000a000000000000000000000000000000`
+- 19: TFTChronoTagCondition (20 bytes)
+  - hex: `0003000301000000090000000000000000000000`
+- 20: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 21: TFTNiagaraChronoModule (78 bytes)
+  - hex: `05020202030207020704010301000304000000000000000d000000000000000000000000030102050308000000020000000101000000800702017ce7173e8007020161e5553f0d00000000000000`
+- 22: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: ChronoGroup <- /Script/RGIChronoRuntime
+- 9: ChronoTrack <- /Script/RGIChronoRuntime
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 12: TFTChronoTagCondition <- /Script/TFTChrono
+- 13: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 14: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 15: TFTSequenceCondition <- /Script/TFTChrono
+- 16: /Script/Engine
+- 17: /Script/GameplayTags
+- 18: /Script/RGIChronoAudioRuntime
+- 19: /Script/RGIChronoRuntime
+- 20: /Script/TFTChrono
+- 21: Null
+- 22: Null
+- 23: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: PkgImport(pkg=0 -> /Set_19/Champions/Tristana/Chronos/Audio/A_sfx_Tristana19_Attack_Cast2_Cue)
+- 26: PkgImport(pkg=1 -> /Set_19/Champions/Tristana/Chronos/Audio/A_sfx_Tristana19_Attack_Launch_Cue)
+- 27: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 28: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 29: Default__TFTChronoTagCondition <- /Script/TFTChrono
+- 30: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 31: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 32: Default__TFTSequenceCondition <- /Script/TFTChrono

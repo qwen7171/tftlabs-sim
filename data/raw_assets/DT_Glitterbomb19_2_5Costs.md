@@ -1,0 +1,17 @@
+# DT_Glitterbomb19_2_5Costs
+
+## Exports
+- 0: DT_Glitterbomb19_2_5Costs (88 bytes)
+  - hex: `030302000000800d12000000000000000001000000000000000000000001000000010000000100000003000000800d1200000000000000000100000000000000000000000100000001000000010000000200000000000000`
+- 1: TFTShopTierDataTableFilter (18 bytes)
+  - hex: `000301000000020000000000000000000000`
+- 2: TFTShopTierDataTableFilter (18 bytes)
+  - hex: `000301000000020000000000000000000000`
+
+## Imports
+- 0: TFTDataTable <- /Script/TFTData
+- 1: TFTShopTierDataTableFilter <- /Script/TFTShop
+- 2: /Script/TFTData
+- 3: /Script/TFTShop
+- 4: Default__TFTDataTable <- /Script/TFTData
+- 5: Default__TFTShopTierDataTableFilter <- /Script/TFTShop

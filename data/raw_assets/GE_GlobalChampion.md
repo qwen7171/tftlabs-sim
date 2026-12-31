@@ -1,0 +1,79 @@
+# GE_GlobalChampion
+
+## Exports
+- 0: AdditionalEffectsGameplayEffectComponent (121 bytes)
+  - hex: `0005010b0000000005f2ffffff000000000005f9ffffff000000000005fbffffff000000000005faffffff000000000005fdffffff000000000005f6ffffff000000000005f0ffffff000000000005f4ffffff000000000005fcffffff000000000005f1ffffff000000000005f5ffffff0000000000000000`
+- 1: GE_GlobalChampion_C (104 bytes)
+  - hex: `140100000000ecffffff000000000000000000000000000000000000000000008400efffffff0100000000000000000000000000000000000000020000000000000001000000030000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 2: Default__GE_GlobalChampion_C (130 bytes)
+  - hex: `0a021a030b0000000005f2ffffff000000000005f9ffffff000000000005fbffffff000000000005faffffff000000000005fdffffff000000000005f6ffffff000000000005f0ffffff000000000005f4ffffff000000000005fcffffff000000000005f1ffffff000000000005f5ffffff00000000010000000100000000000000`
+
+## Imports
+- 0: Default__AdditionalEffectsGameplayEffectComponent <- /Script/GameplayAbilities
+- 1: Default__BlueprintGeneratedClass <- /Script/Engine
+- 2: PkgImport(pkg=10 -> /Set_Shared/AttackSpeed/GE_AttackSpeedMax)
+- 3: PkgImport(pkg=13 -> /Set_Shared/Crit/GE_ExcessCritChanceConversion)
+- 4: PkgImport(pkg=6 -> /Set_Shared/Crit/GE_SpellCrit_BonusCritDamage)
+- 5: PkgImport(pkg=7 -> /Set_Shared/Death/GE_Death)
+- 6: PkgImport(pkg=12 -> /Set_Shared/Mana/GE_ManaPerSecond)
+- 7: PkgImport(pkg=8 -> /Set_Shared/UnitCeremony/GA_ItemEquip)
+- 8: PkgImport(pkg=3 -> /Set_Shared/UnitCeremony/GA_StarUp)
+- 9: PkgImport(pkg=11 -> /Set_Shared/UnitCeremony/GE_CeremonyHandler)
+- 10: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_IsPlanningPhase)
+- 11: PkgImport(pkg=5 -> /Set_Shared/UnitInitialization/GE_Manaless)
+- 12: PkgImport(pkg=9 -> /Set_Shared/UnitLevelUp/GA_Unit_ThreeStarBonusStats)
+- 13: PkgImport(pkg=1 -> /Set_Shared/UnitLevelUp/GE_StatScaling)
+- 14: PkgImport(pkg=2 -> /Set_Shared/UnitLevelUp/GE_Unit_ThreeStarBonusStats)
+- 15: PkgImport(pkg=4 -> /Set_Shared/Utility/GE_HideHealthBarOnBenchDuringCombat)
+- 16: Object <- /Script/CoreUObject
+- 17: BlueprintGeneratedClass <- /Script/Engine
+- 18: AdditionalEffectsGameplayEffectComponent <- /Script/GameplayAbilities
+- 19: TFTGameplayEffect <- /Script/TFTAbility
+- 20: PkgImport(pkg=11 -> /Set_Shared/UnitCeremony/GE_CeremonyHandler)
+- 21: PkgImport(pkg=11 -> /Set_Shared/UnitCeremony/GE_CeremonyHandler)
+- 22: PkgImport(pkg=2 -> /Set_Shared/UnitLevelUp/GE_Unit_ThreeStarBonusStats)
+- 23: PkgImport(pkg=10 -> /Set_Shared/AttackSpeed/GE_AttackSpeedMax)
+- 24: PkgImport(pkg=11 -> /Set_Shared/UnitCeremony/GE_CeremonyHandler)
+- 25: PkgImport(pkg=7 -> /Set_Shared/Death/GE_Death)
+- 26: PkgImport(pkg=13 -> /Set_Shared/Crit/GE_ExcessCritChanceConversion)
+- 27: PkgImport(pkg=4 -> /Set_Shared/Utility/GE_HideHealthBarOnBenchDuringCombat)
+- 28: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_IsPlanningPhase)
+- 29: PkgImport(pkg=5 -> /Set_Shared/UnitInitialization/GE_Manaless)
+- 30: PkgImport(pkg=12 -> /Set_Shared/Mana/GE_ManaPerSecond)
+- 31: PkgImport(pkg=6 -> /Set_Shared/Crit/GE_SpellCrit_BonusCritDamage)
+- 32: PkgImport(pkg=1 -> /Set_Shared/UnitLevelUp/GE_StatScaling)
+- 33: PkgImport(pkg=2 -> /Set_Shared/UnitLevelUp/GE_Unit_ThreeStarBonusStats)
+- 34: /Script/CoreUObject
+- 35: /Script/Engine
+- 36: /Script/GameplayAbilities
+- 37: /Script/TFTAbility
+- 38: Null
+- 39: Null
+- 40: Null
+- 41: Null
+- 42: Null
+- 43: Null
+- 44: Null
+- 45: Null
+- 46: Null
+- 47: Null
+- 48: Null
+- 49: Null
+- 50: Null
+- 51: Null
+- 52: PkgImport(pkg=7 -> /Set_Shared/Death/GE_Death)
+- 53: PkgImport(pkg=5 -> /Set_Shared/UnitInitialization/GE_Manaless)
+- 54: PkgImport(pkg=1 -> /Set_Shared/UnitLevelUp/GE_StatScaling)
+- 55: PkgImport(pkg=4 -> /Set_Shared/Utility/GE_HideHealthBarOnBenchDuringCombat)
+- 56: PkgImport(pkg=7 -> /Set_Shared/Death/GE_Death)
+- 57: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_IsPlanningPhase)
+- 58: PkgImport(pkg=4 -> /Set_Shared/Utility/GE_HideHealthBarOnBenchDuringCombat)
+- 59: PkgImport(pkg=11 -> /Set_Shared/UnitCeremony/GE_CeremonyHandler)
+- 60: PkgImport(pkg=2 -> /Set_Shared/UnitLevelUp/GE_Unit_ThreeStarBonusStats)
+- 61: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 62: PkgImport(pkg=12 -> /Set_Shared/Mana/GE_ManaPerSecond)
+- 63: PkgImport(pkg=12 -> /Set_Shared/Mana/GE_ManaPerSecond)
+- 64: PkgImport(pkg=0 -> /Set_Shared/UnitInitialization/GE_IsPlanningPhase)
+- 65: PkgImport(pkg=4 -> /Set_Shared/Utility/GE_HideHealthBarOnBenchDuringCombat)
+- 66: PkgImport(pkg=6 -> /Set_Shared/Crit/GE_SpellCrit_BonusCritDamage)

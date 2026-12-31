@@ -1,0 +1,73 @@
+# CD_Alistar19_Spell
+
+## Exports
+- 0: AnimNotify_PlaySound (6 bytes)
+  - hex: `050100000000`
+- 1: CD_Alistar19_Spell (56 bytes)
+  - hex: `01020403030000000005000000000100000005000000000000000431933f0100000080050101000000800502050000000000000000000000`
+- 2: root (73 bytes)
+  - hex: `0107010000008007010400000005000000060000000c0000000e000000100000000f0000000b0000000d00000005000000070000000900000006000000080000000500000000000000`
+- 3: VO (22 bytes)
+  - hex: `02050100000011000000010000000a00000000000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 10: EventChronoModule (40 bytes)
+  - hex: `800405020202830481051501020000000700000000000000800702018bec7d3f0600000000000000`
+- 11: EventChronoModule (38 bytes)
+  - hex: `80060702830481052901cccccc3d060000000000000080070201797f0b3f0700000000000000`
+- 12: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e6ffffff000000000431933f0300000080050201800702010000803f0800000000000000`
+- 13: TFTChronoModuleAnimation (87 bytes)
+  - hex: `01020502040219020704010205039a13943e000300000000000000000200000000000000000000000100000080090a01000000cdcccc3d01000000800502018007020101d92c3e09000000010000000200000000000000`
+- 14: TFTChronoModuleAnimation (87 bytes)
+  - hex: `000485061c0207040102040302bdf0b23e4444843f0002030300000000000000000200000000000000000000000103810301010100000080070201e7dae43e800702018bec7d3f09000000010000000200000000000000`
+- 15: TFTChronoModuleAnimation (93 bytes)
+  - hex: `000405021e020704010204059a13943ebdf0b23e0002030300000000000000000200000000000000000000000103810301010000008007020101d92c3e80070201e7dae43e090000000100000001000000010000000300000000000000`
+- 16: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030300000000000000000301000000000513000000010380050201800502010a00000000000000`
+- 17: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 18: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: ChronoGroup <- /Script/RGIChronoRuntime
+- 9: ChronoTrack <- /Script/RGIChronoRuntime
+- 10: EventChronoModule <- /Script/RGIChronoRuntime
+- 11: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 12: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 13: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 14: TFTProbabilityCondition <- /Script/TFTChrono
+- 15: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 16: /Script/Engine
+- 17: /Script/GameplayTags
+- 18: /Script/RGIChronoAudioRuntime
+- 19: /Script/RGIChronoRuntime
+- 20: /Script/TFTAudio
+- 21: /Script/TFTChrono
+- 22: Null
+- 23: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: PkgImport(pkg=0 -> /Set_19/Champions/Alistar/Chronos/Audio/A_sfx_Alistar19_Spell_Cast_Cue)
+- 26: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 27: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 28: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 29: Default__TFTProbabilityCondition <- /Script/TFTChrono

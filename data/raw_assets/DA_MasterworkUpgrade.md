@@ -1,0 +1,107 @@
+# DA_MasterworkUpgrade
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (219 bytes)
+  - hex: `00030000000000010000000021000000333343394645413134453242353433353236424333394246464443313035333400a2000000557365206f6e2061206368616d70696f6e20746f2063686f6f736520612052616469616e742076657273696f6e206f662074686174206368616d70696f6e277320637261667461626c6520636f6d706c65746564206974656d732e205570677261646520746865206974656d20796f752063686f6f736520746f206974732052616469616e74206571756976616c656e7420616e6420756e65717569702069742e0000000000`
+  - ascii: `33C9FEA14E2B543526BC39BFFDC10534`, `Use on a champion to choose a Radiant version of that champion's craftable completed items. Upgrade the item you choose to its Radiant equivalent and unequip it.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `000301000000000000000a000000000000000000000000000000`
+- 8: IdentifierComponent (41 bytes)
+  - hex: `00051500000044415f4d6173746572776f726b55706772616465000003040000000000000000000000`
+  - ascii: `DA_MasterworkUpgrade`
+- 9: DA_MasterworkUpgrade (144 bytes)
+  - hex: `02048402011a01020105010100000006000000000000000100000000090300000010000000150000000f0000000200030b0000000000000000000000000000000300000000000000000000000600000011000000090000000e000000080000001200000007000000140000000d00000003000000050000000b0000000c00000013000000010000000400000000000000`
+- 10: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704feffffff010000000200000000000000`
+- 11: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (76 bytes)
+  - hex: `00030000000000010000000021000000363745393744363834334346444139333341383038303946434138423933464200130000004d6173746572776f726b20557067726164650000000000`
+  - ascii: `67E97D6843CFDA933A80809FCA8B93FB`, `Masterwork Upgrade`
+- 14: TFTRemoveIfHasTagTargetRule (16 bytes)
+  - hex: `00030003020000000000000000000000`
+- 15: TFTRemoveSourceTargetRule (6 bytes)
+  - hex: `010100000000`
+- 16: RichTextCurveTableComponent (6 bytes)
+  - hex: `030100000000`
+- 17: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 20: TR_Get_RemoverableAllies_C (56 bytes)
+  - hex: `0003000501000000070000000000000004000000060000000000000005000000000000000900000000000000080000000000000000000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Item_Shared/Item/Consumable_ItemRemover/TR_Add_RemoverableAllies)
+- 1: PkgImport(pkg=0 -> /Item_Shared/Item/MasterworkUpgrade/GE_MasterworkUpgrade)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTRemoveIfHasTagTargetRule <- /Script/TFTTarget
+- 19: TFTRemoveSourceTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/MasterworkUpgrade/GE_MasterworkUpgrade)
+- 23: Null
+- 24: Null
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTDrag
+- 30: /Script/TFTItem
+- 31: /Script/TFTShop
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: /Script/TFTView
+- 35: GameplayTag <- /Script/GameplayTags
+- 36: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 38: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: Default__TFTItemData <- /Script/TFTItem
+- 46: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTRemoveIfHasTagTargetRule <- /Script/TFTTarget
+- 51: Default__TFTRemoveSourceTargetRule <- /Script/TFTTarget
+- 52: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: PkgImport(pkg=1 -> /Item_Shared/Item/Consumable_ItemRemover/TR_Add_RemoverableAllies)

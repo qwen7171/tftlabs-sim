@@ -1,0 +1,80 @@
+# DA_Heavenscale19_TheImmortalJourney
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: DA_Heavenscale19_TheImmortalJourney (104 bytes)
+  - hex: `0206010205100102010502000000000000000a000000000000000000000000030900000000000000010000000800000000000000d5ffffff0b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (147 bytes)
+  - hex: `000300000000000100000000210000004430344146363432343633374434323538434232344439454332334433324631005a0000004761696e20612058617961682c2061205370656172206f662053686f6a696e20616e64203c54465443757276655461626c6520726f773d22476f6c64416d6f756e742220707265636973696f6e3d2230222f3e20676f6c642e0000000000`
+  - ascii: `D04AF6424637D4258CB24D9EC23D32F1`, `Gain a Xayah, a Spear of Shojin and <TFTCurveTable row="GoldAmount" precision="0"/> gold.`
+- 6: TFTGameplayAbilityRef (141 bytes)
+  - hex: `0004010304000000000000000e00000000000000000000000100000001000000f7ffffff22928f9f48e19b46b7fb1d4ec39928170d000000000000000d0101000000002e00000000030200000001000000000000000c000000000000000000000000000000000000000b00000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 7: TFTGameplayAbilityRef_Gold (211 bytes)
+  - hex: `0004010305000000000000000f00000000000000000000000100000003000000e4ffffff0ca4d261515da744b180dd07af08df8112000000000000000b0000000000f0ffffff555a48909e7f584ca67d9eedca12443515000000000000000a0000000000d4ffffffc24e09dae636514996c1699c785191d713000000000000000a0000000000110000008007060005f1ffffff1000000000000000030000000ca4d261515da744b180dd07af08df81555a48909e7f584ca67d9eedca124435c24e09dae636514996c1699c785191d700000000`
+- 8: TagsComponent (26 bytes)
+  - hex: `0003020000000700000000000000060000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003030000000000000014000000000000000000000000000000`
+- 10: IdentifierComponent (56 bytes)
+  - hex: `00052400000044415f48656176656e7363616c6531395f546865496d6d6f7274616c4a6f75726e6579000003110000000000000000000000`
+  - ascii: `DA_Heavenscale19_TheImmortalJourney`
+- 11: NameComponent (78 bytes)
+  - hex: `000300000000000100000000210000003939384342333132343430343346453231323834394142353231383238423437001500000054686520496d6d6f7274616c204a6f75726e65790000000000`
+  - ascii: `998CB31244043FE212849AB521828B47`, `The Immortal Journey`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 14: PkgImport(pkg=2 -> /Set_19/Traits/Heavenscale/Augment/TheImmortalJourney/CT_Heavenscale19_TheImmortalJourney)
+- 15: ETFTLootCollectionTiming <- /Script/TFTLoot
+- 16: /Script/Engine
+- 17: /Script/GameplayTags
+- 18: /Script/TFTAbility
+- 19: /Script/TFTAugment
+- 20: /Script/TFTDamage
+- 21: /Script/TFTData
+- 22: /Script/TFTLoot
+- 23: /Script/TFTTooltip
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: CurveTableRowHandle <- /Script/Engine
+- 28: GameplayTag <- /Script/GameplayTags
+- 29: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: Default__TFTAugmentData <- /Script/TFTAugment
+- 31: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 36: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: PkgImport(pkg=0 -> /Set_19/Traits/Heavenscale/Trait/DA_Heavenscale19)
+- 43: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

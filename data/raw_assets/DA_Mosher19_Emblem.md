@@ -1,0 +1,124 @@
+# DA_Mosher19_Emblem
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddCarouselUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: EmblemSelf_Ability (6 bytes)
+  - hex: `030100000000`
+- 3: CalcComponent (726 bytes)
+  - hex: `0005040000008009020007100000004475726162696c69747943616c633100010000000a00000000000000f9fffffff9ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000a00000000000000f9fffffff9ffffff800b010007000080bf0005e6ffffff0c000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000f9fffffff9ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000f9fffffff9ffffff800b0100070000803f0005e6ffffff0b000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301030000000000000006000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`, `AttackSpeedCalc1`, `AttackSpeedCalc1`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (231 bytes)
+  - hex: `00030000000000010000000021000000304645434246453834394636323833304134433833384245393838354331353200ae00000054686520686f6c646572206761696e732074686520536c617965722074726169742e0d0a0d0a4465616c20757020746f203c54465443757276655461626c6520726f773d22456e656d794865616c7468426173656444616d616765496e6372656173652220666f726d61743d2270657263656e74222f3e206d6f72652064616d61676520746f20656e656d696573206261736564206f6e207468656972206d697373696e67204865616c74682e0000000000`
+  - ascii: `0FECBFE849F62830A4C838BE9885C152`, `The holder gains the Slayer trait.`, `Deal up to <TFTCurveTable row="EnemyHealthBasedDamageIncrease" format="percent"/> more damage to enemies based on their missing Health.`
+- 7: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000010000000000000000000000000000000`
+- 9: IdentifierComponent (39 bytes)
+  - hex: `00051300000044415f4d6f7368657231395f456d626c656d0000030d0000000000000000000000`
+  - ascii: `DA_Mosher19_Emblem`
+- 10: DA_Mosher19_Emblem (191 bytes)
+  - hex: `0206051a01020105020000000e000000000000000f00000000000000010000000009020000001000000002000000020003110000000000000004000000000000000700000000000000000000000100000000050000000000000000080000000000000000000000010000000000000009000000000000000000000007000000110000000a0000000f000000090000001200000008000000140000000e00000004000000060000000c0000000d00000013000000010000000500000000000000`
+- 11: ItemEffectsComponent (40 bytes)
+  - hex: `000302000000800704feffffff0100000015000000800704fdffffff010000000300000000000000`
+- 12: StatLineComponent (257 bytes)
+  - hex: `00030000000000010000000021000000383234394244413934383943324533463443453642353842453130323134333900c80000003c54465443757276655461626c6520726f773d22456d626c656d41726d6f72222069636f6e3d2269636f6e2e41726d6f722220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22456d626c656d4d52222069636f6e3d2269636f6e2e4d522220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22456d626c656d4153222069636f6e3d2269636f6e2e41532220747970653d22737461742220666f726d61743d2270657263656e74222f3e0000000000`
+  - ascii: `8249BDA9489C2E3F4CE6B58BE1021439`, `<TFTCurveTable row="EmblemArmor" icon="icon.Armor" type="stat"/> <TFTCurveTable row="EmblemMR" icon="icon.MR" type="stat"/> <TFTCurveTable row="EmblemAS" icon="icon.AS" type="stat" format="percent"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000003735443831363637343744384639354641364639383538393537343239383742000e000000536c6179657220456d626c656d0000000000`
+  - ascii: `75D8166747D8F95FA6F985895742987B`, `Slayer Emblem`
+- 15: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `0003baffffff00000000`
+- 16: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000006000000000000000000000000000000`
+- 17: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 20: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=3 -> /Set_19/Traits/Mosher/Emblem/GA_Mosher19_Emblem)
+- 1: PkgImport(pkg=5 -> /Set_19/Traits/Mosher/Emblem/GE_Mosher19_Emblem)
+- 2: PkgImport(pkg=0 -> /Set_19/Traits/Mosher/Emblem/GE_Mosher19_Emblem_Ability)
+- 3: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTCalculationAttributes <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTDragDataComponent <- /Script/TFTDrag
+- 15: TFTItemData <- /Script/TFTItem
+- 16: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 17: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 18: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 19: TFTShopDataComponent <- /Script/TFTShop
+- 20: TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 21: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 22: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 23: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 24: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 25: PkgImport(pkg=4 -> /Set_19/Traits/Mosher/Emblem/CT_Mosher19_Emblem)
+- 26: PkgImport(pkg=0 -> /Set_19/Traits/Mosher/Emblem/GE_Mosher19_Emblem_Ability)
+- 27: PkgImport(pkg=0 -> /Set_19/Traits/Mosher/Emblem/GE_Mosher19_Emblem_Ability)
+- 28: PkgImport(pkg=5 -> /Set_19/Traits/Mosher/Emblem/GE_Mosher19_Emblem)
+- 29: /Script/GameplayAbilities
+- 30: /Script/GameplayTags
+- 31: /Script/TFTAbility
+- 32: /Script/TFTDamage
+- 33: /Script/TFTData
+- 34: /Script/TFTDrag
+- 35: /Script/TFTItem
+- 36: /Script/TFTShop
+- 37: /Script/TFTTarget
+- 38: /Script/TFTTooltip
+- 39: /Script/TFTView
+- 40: Null
+- 41: Null
+- 42: Null
+- 43: Null
+- 44: Null
+- 45: Null
+- 46: GameplayAttribute <- /Script/GameplayAbilities
+- 47: GameplayTag <- /Script/GameplayTags
+- 48: PkgImport(pkg=0 -> /Set_19/Traits/Mosher/Emblem/GE_Mosher19_Emblem_Ability)
+- 49: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 51: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 52: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: Default__TFTItemData <- /Script/TFTItem
+- 60: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 63: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 64: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 65: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 66: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 67: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 68: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 69: PkgImport(pkg=2 -> /Set_19/Traits/Mosher/Trait/DA_Mosher19)
+- 70: PkgImport(pkg=5 -> /Set_19/Traits/Mosher/Emblem/GE_Mosher19_Emblem)
+- 71: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)

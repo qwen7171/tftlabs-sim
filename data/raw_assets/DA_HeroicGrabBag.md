@@ -1,0 +1,80 @@
+# DA_HeroicGrabBag
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: DA_HeroicGrabBag (236 bytes)
+  - hex: `010805020110010201050000000000010000000021000000323446303934353934394443323633374338393633314232354434393537363200420000003c52756c65733e54686973206974656d20616c6c6f777320796f7520746f20636f7079206120332d636f7374206f72206c657373206368616d70696f6e2e3c2f3e0000000000000000000a000000000000000000000000030800000000000000010000000700000000000000010000000005010100000009000000000000000b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+  - ascii: `24F0945949DC2637C89631B25D495762`, `<Rules>This item allows you to copy a 3-cost or less champion.</>`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (132 bytes)
+  - hex: `000300000000000100000000210000003831344341424345343536304638314334434538314242343736354245324434004b0000004761696e2032204c6573736572204368616d70696f6e204475706c696361746f72732e204761696e203c54465443757276655461626c6520726f773d22476f6c64222f3e20676f6c642e0000000000`
+  - ascii: `814CABCE4560F81C4CE81BB4765BE2D4`, `Gain 2 Lesser Champion Duplicators. Gain <TFTCurveTable row="Gold"/> gold.`
+- 6: TFTGameplayAbilityRef (302 bytes)
+  - hex: `0004010304000000000000000e00000000000000000000000100000005000000f7ffffff6b59d0aeda9d2d46bccf5eda722be37e0d000000000000000d010100000000f2ffffffeb518e1659cd25418cb19899d599229712000000000000000d0000000000e4ffffff436325fd3c0f4147991f0dd9365f8ac214000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41500000000000000010000000000d5ffffff3624ad98a7ac8d449573279b84e34cef19000000000000000a000000000047000000800b080200000002000000000000000c000000000000000000000002000000000000000c000000000000000000000003000000000000000b000000000000000000000080050301010000006b59d0aeda9d2d46bccf5eda722be37e00000000`
+- 7: TFTGameplayAbilityRef (180 bytes)
+  - hex: `0004010305000000000000000f00000000000000000000000100000003000000e4ffffff0ca4d261515da744b180dd07af08df8113000000000000000b0000000000efffffff555a48909e7f584ca67d9eedca12443518000000000000000a0000000000d5ffffffc24e09dae636514996c1699c785191d716000000000000000a00000000001200000000070005f0ffffff10000000000000000101010000000ca4d261515da744b180dd07af08df8100000000`
+- 8: TagsComponent (26 bytes)
+  - hex: `0003020000000900000000000000060000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003010000000000000017000000000000000000000000000000`
+- 10: IdentifierComponent (37 bytes)
+  - hex: `00051100000044415f4865726f696347726162426167000003110000000000000000000000`
+  - ascii: `DA_HeroicGrabBag`
+- 11: NameComponent (73 bytes)
+  - hex: `00030000000000010000000021000000373835344139364334444633423935353834324646414143424437333946414600100000004865726f69632047726162204261670000000000`
+  - ascii: `7854A96C4DF3B955842FFAACBD739FAF`, `Heroic Grab Bag`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTLootData <- /Script/TFTLoot
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: PkgImport(pkg=0 -> /Item_Shared/Augment/HeroicGrabBag/HeroicGrabBag/CT_HeroicGrabBag)
+- 16: ETFTLootCollectionTiming <- /Script/TFTLoot
+- 17: Null
+- 18: /Script/Engine
+- 19: /Script/GameplayTags
+- 20: /Script/TFTAbility
+- 21: /Script/TFTAugment
+- 22: /Script/TFTDamage
+- 23: /Script/TFTData
+- 24: /Script/TFTLoot
+- 25: /Script/TFTTooltip
+- 26: Null
+- 27: CurveTableRowHandle <- /Script/Engine
+- 28: GameplayTag <- /Script/GameplayTags
+- 29: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: Default__TFTAugmentData <- /Script/TFTAugment
+- 31: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 36: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: PkgImport(pkg=1 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

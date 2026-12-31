@@ -1,0 +1,122 @@
+# DA_Prodigy19_Emblem
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddCarouselUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (726 bytes)
+  - hex: `0005040000008009020007100000004475726162696c69747943616c633100010000000a00000000000000f9fffffff9ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000a00000000000000f9fffffff9ffffff800b010007000080bf0005e7ffffff0c000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000f9fffffff9ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000f9fffffff9ffffff800b0100070000803f0005e7ffffff0b000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301030000000000000006000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`, `AttackSpeedCalc1`, `AttackSpeedCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (238 bytes)
+  - hex: `00030000000000010000000021000000363344314442423936423433343437374233333033334337373036334144384200b500000054686520686f6c646572206761696e73207468652050726f646967792074726169742e0d0a0d0a4f6e20636173742c206761696e203c54465443757276655461626c6520726f773d224865616c74684761696e50657263656e742220666f726d61743d2270657263656e74222f3e206d6178204865616c746820666f72206576657279203c54465443757276655461626c6520726f773d22506572584d616e615370656e74222f3e204d616e61207370656e742e0000000000`
+  - ascii: `63D1DBB96B434477B33033C77063AD8B`, `The holder gains the Prodigy trait.`, `On cast, gain <TFTCurveTable row="HealthGainPercent" format="percent"/> max Health for every <TFTCurveTable row="PerXManaSpent"/> Mana spent.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003020000000000000010000000000000000000000000000000`
+- 8: IdentifierComponent (40 bytes)
+  - hex: `0005140000005446545f456d626c656d5f4348414e47454d450000030d0000000000000000000000`
+  - ascii: `TFT_Emblem_CHANGEME`
+- 9: DA_Prodigy19_Emblem (191 bytes)
+  - hex: `0206051a01020105020000000e000000000000000f00000000000000010000000009020000000f0000000200000002000311000000000000000400000000000000070000000000000000000000010000000005000000000000000008000000000000000000000001000000000000000900000000000000000000000600000010000000090000000e000000080000001100000007000000130000000d00000003000000050000000b0000000c00000012000000010000000400000000000000`
+- 10: ItemEffectsComponent (40 bytes)
+  - hex: `000302000000800704feffffff0100000015000000800704fdffffff010000001400000000000000`
+- 11: StatLineComponent (197 bytes)
+  - hex: `000300000000000100000000210000003339303739344334444338413434304138333636444137464645363434373244008c0000003c54465443757276655461626c6520726f773d22456d626c656d4865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22456d626c656d4d616e61526567656e222069636f6e3d2269636f6e2e4d616e61526567656e2220747970653d2273746174222f3e0000000000`
+  - ascii: `390794C4DC8A440A8366DA7FFE64472D`, `<TFTCurveTable row="EmblemHealth" icon="icon.Health" type="stat"/> <TFTCurveTable row="EmblemManaRegen" icon="icon.ManaRegen" type="stat"/>`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (72 bytes)
+  - hex: `000300000000000100000000210000003238373841323645433041313431413239414135324437343237394630333832000f00000050726f6469677920456d626c656d0000000000`
+  - ascii: `2878A26EC0A141A29AA52D74279F0382`, `Prodigy Emblem`
+- 14: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `0003bcffffff00000000`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000006000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 19: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+- 20: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=5 -> /Set_19/Traits/Prodigy/Emblem/GA_Prodigy19_Emblem)
+- 1: PkgImport(pkg=0 -> /Set_19/Traits/Prodigy/Emblem/GE_Prodigy19_Emblem)
+- 2: PkgImport(pkg=4 -> /Set_19/Traits/Prodigy/Emblem/GE_Prodigy19_Emblem_GrantAbility)
+- 3: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTCalculationAttributes <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTDragDataComponent <- /Script/TFTDrag
+- 15: TFTItemData <- /Script/TFTItem
+- 16: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 17: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 18: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 19: TFTShopDataComponent <- /Script/TFTShop
+- 20: TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 21: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 22: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 23: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 24: PkgImport(pkg=1 -> /Set_19/Traits/Prodigy/Emblem/CT_Prodigy19_Emblem)
+- 25: PkgImport(pkg=4 -> /Set_19/Traits/Prodigy/Emblem/GE_Prodigy19_Emblem_GrantAbility)
+- 26: PkgImport(pkg=0 -> /Set_19/Traits/Prodigy/Emblem/GE_Prodigy19_Emblem)
+- 27: PkgImport(pkg=4 -> /Set_19/Traits/Prodigy/Emblem/GE_Prodigy19_Emblem_GrantAbility)
+- 28: /Script/GameplayAbilities
+- 29: /Script/GameplayTags
+- 30: /Script/TFTAbility
+- 31: /Script/TFTDamage
+- 32: /Script/TFTData
+- 33: /Script/TFTDrag
+- 34: /Script/TFTItem
+- 35: /Script/TFTShop
+- 36: /Script/TFTTarget
+- 37: /Script/TFTTooltip
+- 38: /Script/TFTView
+- 39: Null
+- 40: Null
+- 41: Null
+- 42: Null
+- 43: Null
+- 44: Null
+- 45: GameplayAttribute <- /Script/GameplayAbilities
+- 46: GameplayTag <- /Script/GameplayTags
+- 47: PkgImport(pkg=4 -> /Set_19/Traits/Prodigy/Emblem/GE_Prodigy19_Emblem_GrantAbility)
+- 48: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: Default__TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 50: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: Default__TFTItemData <- /Script/TFTItem
+- 58: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 60: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 63: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 64: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 65: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 66: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 67: PkgImport(pkg=3 -> /Set_19/Traits/Prodigy/Trait/DA_Prodigy19)
+- 68: PkgImport(pkg=0 -> /Set_19/Traits/Prodigy/Emblem/GE_Prodigy19_Emblem)
+- 69: PkgImport(pkg=2 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)

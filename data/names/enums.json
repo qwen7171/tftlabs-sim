@@ -1,0 +1,4888 @@
+{
+ "ERGILogLevel": {
+  "None": 0,
+  "VeryVerbose": 1,
+  "Debug": 2,
+  "Info": 3,
+  "Warning": 4,
+  "Error": 5,
+  "Fatal": 6,
+  "All": 1,
+  "Log": 3,
+  "Display": 3,
+  "Verbose": 2,
+  "NoLogging": 0,
+  "ERGILogLevel_MAX": 7
+ },
+ "ERGILogConfigSetting": {
+  "Never": 0,
+  "Always": 1,
+  "DebugAndAbove": 2,
+  "InfoAndAbove": 3,
+  "WarningsAndErrors": 4,
+  "Errors": 5,
+  "No": 0,
+  "Off": 0,
+  "Yes": 1,
+  "On": 1,
+  "VeryVerbose": 1,
+  "Verbose": 2,
+  "Debug": 2,
+  "Infos": 3,
+  "Info": 3,
+  "Log": 3,
+  "Display": 3,
+  "DebugInfos": 2,
+  "Warnings": 4,
+  "Warning": 4,
+  "Error": 5,
+  "ERGILogConfigSetting_MAX": 6
+ },
+ "ERGITelemetryOtelLogSeverity": {
+  "Unspecified": 0,
+  "Trace": 1,
+  "Debug": 5,
+  "Info": 9,
+  "Warn": 13,
+  "Error": 17,
+  "Fatal": 21,
+  "ERGITelemetryOtelLogSeverity_MAX": 22
+ },
+ "ERGITargetSizeStrategy": {
+  "Min": 0,
+  "Exact": 1,
+  "ERGITargetSizeStrategy_MAX": 2
+ },
+ "ERGICleanupReason": {
+  "Pooled": 0,
+  "Destroyed": 1,
+  "LevelTransition": 2,
+  "EndPlayInEditor": 3,
+  "RemoveFromWorld": 4,
+  "Quit": 5,
+  "Max": 6,
+  "Min": 0
+ },
+ "ERGIEffectStopType": {
+  "Normal": 0,
+  "ForceKill": 1,
+  "ERGIEffectStopType_MAX": 2
+ },
+ "ERGIEffectAlliance": {
+  "Effect_Ally": 0,
+  "Effect_Enemy": 1,
+  "Effect_Neutral": 2,
+  "Effect_Any": 3,
+  "Effect_Count": 4,
+  "Effect_MAX": 5
+ },
+ "ERGIEffectSpawnType": {
+  "Spawned": 0,
+  "Pooled": 1,
+  "ERGIEffectSpawnType_MAX": 2
+ },
+ "ERGICosmeticEffectType": {
+  "Undefined": 0,
+  "Cosmetic": 1,
+  "Gameplay": 2,
+  "ERGICosmeticEffectType_MAX": 3
+ },
+ "ERGIEffectContainerMovementSyncType": {
+  "Always": 0,
+  "Never": 1,
+  "SpectatorOnly": 2,
+  "Count": 3,
+  "ERGIEffectContainerMovementSyncType_MAX": 4
+ },
+ "ERGIMaterialParameterTargetSelection": {
+  "EffectTarget": 0,
+  "SpecificMesh": 1,
+  "ERGIMaterialParameterTargetSelection_MAX": 2
+ },
+ "ERGIOPPublisher": {
+  "Riot": 0,
+  "Tencent": 1,
+  "ERGIOPPublisher_MAX": 2
+ },
+ "ERGIOPPlayerPlatformEnvironment": {
+  "Stage": 0,
+  "Preprod": 1,
+  "Prod": 2,
+  "Esports": 3,
+  "Tencent": 4,
+  "ERGIOPPlayerPlatformEnvironment_MAX": 5
+ },
+ "ERGISocialFriendInformationLevel": {
+  "Full": 0,
+  "Limited": 1,
+  "Blocked": 2,
+  "ERGISocialFriendInformationLevel_MAX": 3
+ },
+ "ERGISocialSharedActivityProgressType": {
+  "StartTime": 0,
+  "EndTime": 1,
+  "Custom": 2,
+  "ERGISocialSharedActivityProgressType_MAX": 3
+ },
+ "ERGISocialContextMenuItemIntent": {
+  "Positive": 0,
+  "Neutral": 1,
+  "Negative": 2,
+  "ERGISocialContextMenuItemIntent_MAX": 3
+ },
+ "ERGISocialSharedUpdatePresenceErrors": {
+  "NoPlayerPUUID": 0,
+  "InternalError": 1,
+  "ERGISocialSharedUpdatePresenceErrors_MAX": 2
+ },
+ "ERGISocialSharedPresencesPartyStatus": {
+  "Open": 0,
+  "Closed": 1,
+  "ERGISocialSharedPresencesPartyStatus_MAX": 2
+ },
+ "ERGISocialSharedPresencesPartyMemberRole": {
+  "Member": 0,
+  "Leader": 1,
+  "ERGISocialSharedPresencesPartyMemberRole_MAX": 2
+ },
+ "ERGISocialSharedPlatform": {
+  "FirstPartyA": 0,
+  "FirstPartyB": 1,
+  "FirstPartyC": 2,
+  "NotFirstParty": 3,
+  "Windows": 4,
+  "Mac": 5,
+  "Ios": 6,
+  "Android": 7,
+  "Web": 8,
+  "Riot": 9,
+  "Unknown": 10,
+  "ERGISocialSharedPlatform_MAX": 11
+ },
+ "ERGISocialSharedPresenceStatus": {
+  "Chat": 0,
+  "Away": 1,
+  "Dnd": 2,
+  "FirstPartyOnline": 3,
+  "FirstPartyBlocked": 4,
+  "DiscordOnline": 5,
+  "Offline": 6,
+  "ERGISocialSharedPresenceStatus_MAX": 7
+ },
+ "ERGISocialSharedDiscordStatus": {
+  "Online": 0,
+  "Offline": 1,
+  "ERGISocialSharedDiscordStatus_MAX": 2
+ },
+ "ERGITelemetryOtelLogSeverityMirror": {
+  "Unspecified": 0,
+  "Trace": 1,
+  "Debug": 5,
+  "Info": 9,
+  "Warn": 13,
+  "Error": 17,
+  "Fatal": 21,
+  "ERGITelemetryOtelLogSeverityMirror_MAX": 22
+ },
+ "ERGIPermissionsUsersCommunicationPermissionsResponseErrors": {
+  "RiotGamesApiUpdateRequired": 0,
+  "NotAvailable": 1,
+  "PlatformUserNotConnected": 2,
+  "InternalError": 3,
+  "ERGIPermissionsUsersCommunicationPermissionsResponseErrors_MAX": 4
+ },
+ "ERGIPermissionsCommunicationPermissionState": {
+  "NotAllowed": 0,
+  "Allowed": 1,
+  "ERGIPermissionsCommunicationPermissionState_MAX": 2
+ },
+ "ERGIPermissionsCommunicationPermissionType": {
+  "Unknown": 0,
+  "Text": 1,
+  "Voice": 2,
+  "ERGIPermissionsCommunicationPermissionType_MAX": 3
+ },
+ "ERGIPermissionsCrossPlayPermissionsPartyCompatibility": {
+  "Compatible": 0,
+  "NewMemberDoesNotSupportCrossPlay": 1,
+  "TargetPartyDoesNotSupportCrossPlay": 2,
+  "Invalid": 3,
+  "PartyFull": 4,
+  "MissingData": 5,
+  "ERGIPermissionsCrossPlayPermissionsPartyCompatibility_MAX": 6
+ },
+ "ERGIPermissionsCrossPlayPermissionsPlayerCompatibility": {
+  "Compatible": 0,
+  "LocalPlayerCrossPlayOff": 1,
+  "TargetPlayerCrossPlayOff": 2,
+  "Invalid": 3,
+  "ERGIPermissionsCrossPlayPermissionsPlayerCompatibility_MAX": 4
+ },
+ "ERGIPermissionsTextChatPermission": {
+  "Everyone": 0,
+  "FriendsOnly": 1,
+  "None": 2,
+  "ERGIPermissionsTextChatPermission_MAX": 3
+ },
+ "ERGIPermissionsUsersCommunicationPermissionsDenyReasons": {
+  "Unknown": 0,
+  "NotAllowed": 1,
+  "MissingPrivilege": 2,
+  "PrivilegeRestrictsTarget": 3,
+  "BlockListRestrictsTarget": 4,
+  "MuteListRestrictsTarget": 5,
+  "PrivacySettingRestrictsTarget": 6,
+  "CrossNetworkUserMustBeFriend": 7,
+  "ERGIPermissionsUsersCommunicationPermissionsDenyReasons_MAX": 8
+ },
+ "ERGIChatChatboxUserRelationship": {
+  "None": 0,
+  "Friend": 1,
+  "Blocked": 2,
+  "ERGIChatChatboxUserRelationship_MAX": 3
+ },
+ "ERGIChatFriendStatus": {
+  "Chat": 0,
+  "Away": 1,
+  "Dnd": 2,
+  "FirstPartyOnline": 3,
+  "FirstPartyBlocked": 4,
+  "Offline": 5,
+  "ERGIChatFriendStatus_MAX": 6
+ },
+ "ERGIChatChatboxMessagesEventType": {
+  "Create": 0,
+  "Update": 1,
+  "Delete": 2,
+  "ERGIChatChatboxMessagesEventType_MAX": 3
+ },
+ "ERGIChatMessageDirection": {
+  "Incoming": 0,
+  "Outgoing": 1,
+  "Other": 2,
+  "ERGIChatMessageDirection_MAX": 3
+ },
+ "ERGIChatDisplayFirstPartyProfileResponseErrors": {
+  "FirstPartyAPINotReady": 0,
+  "UserNotLoggedIn": 1,
+  "FirstPartyProfileNotFound": 2,
+  "InvalidIdFormat": 3,
+  "InternalError": 4,
+  "ERGIChatDisplayFirstPartyProfileResponseErrors_MAX": 5
+ },
+ "ERGISocialSharedContextMenuItemIntent": {
+  "Positive": 0,
+  "Neutral": 1,
+  "Negative": 2,
+  "ERGISocialSharedContextMenuItemIntent_MAX": 3
+ },
+ "ERGISocialSharedPlatformMask": {
+  "None": 0,
+  "FirstPartyA": 1,
+  "FirstPartyB": 2,
+  "FirstPartyC": 4,
+  "ERGISocialSharedPlatformMask_MAX": 5
+ },
+ "ERGISocialSharedUIStateVisualType": {
+  "None": 0,
+  "Loading": 1,
+  "Error": 2,
+  "Empty": 3,
+  "Pending": 4,
+  "Restricted": 5,
+  "ERGISocialSharedUIStateVisualType_MAX": 6
+ },
+ "ERGISocialSharedUIStateKey": {
+  "None": 0,
+  "NoConnection": 1,
+  "ServiceUnavailable": 2,
+  "LoadingInitial": 3,
+  "CommunicationRestricted": 4,
+  "PlatformFeedUnavailable": 5,
+  "NoFriends": 6,
+  "NoConversations": 7,
+  "ERGISocialSharedUIStateKey_MAX": 8
+ },
+ "ERGISocialUIInteractionState": {
+  "Hovered": 0,
+  "Default": 1,
+  "Focused": 2,
+  "ERGISocialUIInteractionState_MAX": 3
+ },
+ "ERGISocialUIVisualState": {
+  "Default": 0,
+  "DefaultWithBackground": 1,
+  "DefaultBrushBackgroundLast": 2,
+  "Hovered": 3,
+  "HoveredWithBackground": 4,
+  "Focused": 5,
+  "ERGISocialUIVisualState_MAX": 6
+ },
+ "ERGISocialUIVisualTier": {
+  "Primary": 0,
+  "Secondary": 1,
+  "Tertiary": 2,
+  "ERGISocialUIVisualTier_MAX": 3
+ },
+ "ERGISocialSlotNames": {
+  "ChatboxSlot": 0,
+  "ConversationsSlot": 1,
+  "FriendsSlot": 2,
+  "NotificationsSlot": 3,
+  "PartyInvitesSlot": 4,
+  "ToastSlot": 5,
+  "FriendsToastSlot": 6,
+  "ModalSlot": 7,
+  "PanelShroudButton": 8,
+  "ModalShroud": 9,
+  "ERGISocialSlotNames_MAX": 10
+ },
+ "ERGIChatItemVisualState": {
+  "Default": 0,
+  "DefaultWithBackground": 1,
+  "Hovered": 2,
+  "HoveredWithBackground": 3,
+  "Focused": 4,
+  "ERGIChatItemVisualState_MAX": 5
+ },
+ "ERGIFriendsBlockPlayerResponseErrors": {
+  "NoPuuidProvided": 0,
+  "MissingPuuidOrName": 1,
+  "AlreadyBlocked": 2,
+  "TargetingSelf": 3,
+  "InternalError": 4,
+  "ERGIFriendsBlockPlayerResponseErrors_MAX": 5
+ },
+ "ERGIFriendsDeclineRequestErrors": {
+  "RequestNotFound": 0,
+  "InternalError": 1,
+  "ERGIFriendsDeclineRequestErrors_MAX": 2
+ },
+ "ERGIFriendsRequestResponseErrors": {
+  "NoGameNameAndTagLineProvided": 0,
+  "InvalidNameTagFormatting": 1,
+  "RequestSentToFriend": 2,
+  "RequestSentToBlockedPlayer": 3,
+  "RequestSentToBlockingPlayer": 4,
+  "RequestSentToSelf": 5,
+  "RequestAlreadyExists": 6,
+  "RequestedPlayerNotFound": 7,
+  "FriendListFull": 8,
+  "MaxOutgoingInvites": 9,
+  "MaxIncomingInvites": 10,
+  "InternalError": 11,
+  "MissingPrivileges": 12,
+  "ERGIFriendsRequestResponseErrors_MAX": 13
+ },
+ "ERGIFriendsPlatform": {
+  "FirstPartyA": 0,
+  "FirstPartyB": 1,
+  "FirstPartyC": 2,
+  "NotFirstParty": 3,
+  "Windows": 4,
+  "Mac": 5,
+  "Ios": 6,
+  "Android": 7,
+  "Web": 8,
+  "Riot": 9,
+  "Unknown": 10,
+  "ERGIFriendsPlatform_MAX": 11
+ },
+ "ERGIFriendRequestType": {
+  "Inbound": 0,
+  "Outbound": 1,
+  "ERGIFriendRequestType_MAX": 2
+ },
+ "ERGIFriendsPermissionRequestResponseErrors": {
+  "PermissionIdNotFound": 0,
+  "InternalError": 1,
+  "ERGIFriendsPermissionRequestResponseErrors_MAX": 2
+ },
+ "ERGIFriendsRemoveFriendErrors": {
+  "FriendNotFound": 0,
+  "InternalError": 1,
+  "ERGIFriendsRemoveFriendErrors_MAX": 2
+ },
+ "ERGIFriendsSetCrossPlatformSocialPermissionErrors": {
+  "InternalError": 0,
+  "ERGIFriendsSetCrossPlatformSocialPermissionErrors_MAX": 1
+ },
+ "ERGIFriendsUnblockPlayerResponseErrors": {
+  "NoPuuidProvided": 0,
+  "NotBlocked": 1,
+  "TargetingSelf": 2,
+  "InternalError": 3,
+  "ERGIFriendsUnblockPlayerResponseErrors_MAX": 4
+ },
+ "ERGIFriendsUpdateFriendsResponseErrors": {
+  "FriendGroupEmpty": 0,
+  "MetaGroupName": 1,
+  "FriendNotFound": 2,
+  "StatusAlreadyTrue": 3,
+  "InternalError": 4,
+  "FriendNoteRestricted": 5,
+  "ERGIFriendsUpdateFriendsResponseErrors_MAX": 6
+ },
+ "ERGIFriendsUpdatePresenceErrors": {
+  "NoPlayerPUUID": 0,
+  "InternalError": 1,
+  "ERGIFriendsUpdatePresenceErrors_MAX": 2
+ },
+ "ERGIFriendsDisplayFirstPartyProfileResponseErrors": {
+  "FirstPartyAPINotReady": 0,
+  "UserNotLoggedIn": 1,
+  "FirstPartyProfileNotFound": 2,
+  "InvalidIdFormat": 3,
+  "InternalError": 4,
+  "ERGIFriendsDisplayFirstPartyProfileResponseErrors_MAX": 5
+ },
+ "ERGIFriendsFriendStatus": {
+  "Chat": 0,
+  "Away": 1,
+  "Dnd": 2,
+  "FirstPartyOnline": 3,
+  "FirstPartyBlocked": 4,
+  "DiscordOnline": 5,
+  "Offline": 6,
+  "ERGIFriendsFriendStatus_MAX": 7
+ },
+ "ERGIFriendsDiscordStatus": {
+  "Online": 0,
+  "Offline": 1,
+  "ERGIFriendsDiscordStatus_MAX": 2
+ },
+ "ERGIFriendsPresencesPartyStatus": {
+  "Unknown": 0,
+  "Open": 1,
+  "Closed": 2,
+  "ERGIFriendsPresencesPartyStatus_MAX": 3
+ },
+ "ERGIFriendsPresencesPartyMemberRole": {
+  "Unknown": 0,
+  "Member": 1,
+  "Leader": 2,
+  "ERGIFriendsPresencesPartyMemberRole_MAX": 3
+ },
+ "ERGIFriendsListInviteType": {
+  "Incoming": 0,
+  "Outgoing": 1,
+  "ERGIFriendsListInviteType_MAX": 2
+ },
+ "ERGIFriendsListInviteState": {
+  "Valid": 0,
+  "Cancelled": 1,
+  "Expired": 2,
+  "ERGIFriendsListInviteState_MAX": 3
+ },
+ "ERGIFriendsPlatformMask": {
+  "None": 0,
+  "FirstPartyA": 1,
+  "FirstPartyB": 2,
+  "FirstPartyC": 4,
+  "ERGIFriendsPlatformMask_MAX": 5
+ },
+ "ERGIFriendsActivityProgressType": {
+  "StartTime": 0,
+  "EndTime": 1,
+  "Custom": 2,
+  "ERGIFriendsActivityProgressType_MAX": 3
+ },
+ "ERGIFriendsLinkDiscordAccountErrors": {
+  "AlreadyLinked": 0,
+  "Disabled": 1,
+  "InternalError": 2,
+  "RateLimited": 3,
+  "ERGIFriendsLinkDiscordAccountErrors_MAX": 4
+ },
+ "ERGIMusicTimeSignatureDenominator": {
+  "One": 1,
+  "Two": 2,
+  "Four": 4,
+  "Eight": 8,
+  "Sixteen": 16,
+  "ThirtyTwo": 32,
+  "SixtyFour": 64,
+  "Count": 65,
+  "ERGIMusicTimeSignatureDenominator_MAX": 66
+ },
+ "ERGIMusicStopBehavior": {
+  "Immediate": 0,
+  "NextSixteenth": 1,
+  "NextEighth": 2,
+  "NextQuarter": 3,
+  "NextHalf": 4,
+  "NextBeat": 5,
+  "NextBar": 6,
+  "NextCue": 7,
+  "ExitCue": 8,
+  "Count": 9,
+  "ERGIMusicStopBehavior_MAX": 10
+ },
+ "ERGIMusicFadeCurve": {
+  "Linear": 0,
+  "Count": 1,
+  "ERGIMusicFadeCurve_MAX": 2
+ },
+ "ERGIMusicCueType": {
+  "User": 0,
+  "Entry": 1,
+  "Exit": 2,
+  "Count": 3,
+  "ERGIMusicCueType_MAX": 4
+ },
+ "ERGIOperationalTelemetryMetricType": {
+  "Gauge": 0,
+  "Count": 1,
+  "Unknown": 2,
+  "ERGIOperationalTelemetryMetricType_MAX": 3
+ },
+ "ERGIOPInitializerStatus": {
+  "Uninitialized": 0,
+  "PreLoggingIn": 1,
+  "LoggingIn": 2,
+  "PostLoggingIn": 3,
+  "Initialized": 4,
+  "LoggingOut": 5,
+  "Failed": 6,
+  "Destroyed": 7,
+  "ERGIOPInitializerStatus_MAX": 8
+ },
+ "ERGIOPInitializerServiceState": {
+  "Uninitialized": 0,
+  "PreLoggingIn": 1,
+  "PreLoggedIn": 2,
+  "LoggingIn": 3,
+  "LoggedIn": 4,
+  "PostLoggingIn": 5,
+  "Initialized": 6,
+  "LoggingOut": 7,
+  "LoggedOut": 8,
+  "Failed": 9,
+  "Destroyed": 10,
+  "ERGIOPInitializerServiceState_MAX": 11
+ },
+ "ERGIOPInitializerServiceImportance": {
+  "Optional": 0,
+  "Required": 1,
+  "ERGIOPInitializerServiceImportance_MAX": 2
+ },
+ "ERGIOPInitializerTimeoutOption": {
+  "Ignore": 0,
+  "Enforced": 1,
+  "WaitIndefinitely": 2,
+  "ERGIOPInitializerTimeoutOption_MAX": 3
+ },
+ "ERGIOPPatchingProfile": {
+  "Server": 0,
+  "Desktop": 1,
+  "DesktopBackground": 2,
+  "Mobile": 3,
+  "MobileBackground": 4,
+  "ERGIOPPatchingProfile_MAX": 5
+ },
+ "ERGIOPPatchingLogLevel": {
+  "None": 0,
+  "Error": 1,
+  "Warning": 2,
+  "Info": 3,
+  "Trace": 4,
+  "Trace2": 5,
+  "ERGIOPPatchingLogLevel_MAX": 6
+ },
+ "ERGIOPPatchingErrno": {
+  "Ok": 0,
+  "Unspecified": 1,
+  "Canceled": 2,
+  "NoDiskSpace": 3,
+  "AccessDenied": 4,
+  "FileNotFound": 5,
+  "DownloaderConnection": 6,
+  "DownloaderClientError": 7,
+  "DownloaderServerError": 8,
+  "DownloaderAuthorization": 9,
+  "DownloadedCorruptData": 10,
+  "CorruptData": 11,
+  "AddressResolution": 12,
+  "FileLocked": 13,
+  "InvalidArgument": 14,
+  "TimedOut": 15,
+  "ERGIOPPatchingErrno_MAX": 16
+ },
+ "ERGIOPPatchingUrlState": {
+  "Pending": 0,
+  "Available": 1,
+  "Unavailable": 2,
+  "ERGIOPPatchingUrlState_MAX": 3
+ },
+ "ERGIOPPaymentsSubState": {
+  "None": 0,
+  "Initiated": 1,
+  "Processing": 2,
+  "Fulfilled": 3,
+  "CAPOrderCreated": 4,
+  "VerificationPending": 5,
+  "FulfillPending": 6,
+  "RetriesFailed": 7,
+  "InvalidPurchaseRequest": 8,
+  "PurchaseVelocityReached": 9,
+  "MissingTransaction": 10,
+  "ERGIOPPaymentsSubState_MAX": 11
+ },
+ "ERGIOPPaymentsState": {
+  "NotStarted": 0,
+  "Ready": 1,
+  "InProgress": 2,
+  "Completed": 3,
+  "Cancelled": 4,
+  "Error": 5,
+  "ERGIOPPaymentsState_MAX": 6
+ },
+ "ERGIOPPaymentsPurchaseFlow": {
+  "VirtualCurrencyWebBrowser": 0,
+  "Direct": 1,
+  "ERGIOPPaymentsPurchaseFlow_MAX": 2
+ },
+ "ERGIOPStreamingInstallTaskState": {
+  "Waiting": 0,
+  "Started": 1,
+  "Downloading": 2,
+  "Mounting": 3,
+  "Complete": 4,
+  "Stopped": 5,
+  "Errored": 6,
+  "ERGIOPStreamingInstallTaskState_MAX": 7
+ },
+ "ERGIOPStreamingInstallPreviewState": {
+  "UpToDate": 0,
+  "OutOfDate": 1,
+  "Inconsistent": 2,
+  "Errored": 3,
+  "ERGIOPStreamingInstallPreviewState_MAX": 4
+ },
+ "ERGIOPStreamingInstallReleaseStatus": {
+  "Unknown": 0,
+  "Unavailable": 1,
+  "Fetching": 2,
+  "Pending": 3,
+  "Available": 4,
+  "Errored": 5,
+  "ERGIOPStreamingInstallReleaseStatus_MAX": 6
+ },
+ "ERGIOPStreamingInstallChunkState": {
+  "Unloaded": 0,
+  "Downloading": 1,
+  "Downloaded": 2,
+  "Mounting": 3,
+  "Mounted": 4,
+  "Errored": 5,
+  "Unknown": 6,
+  "Unmounting": 7,
+  "ERGIOPStreamingInstallChunkState_MAX": 8
+ },
+ "ERGIOPStreamingInstallRepairStatus": {
+  "Started": 0,
+  "Succeeded": 1,
+  "Failed": 2,
+  "Canceled": 3,
+  "ERGIOPStreamingInstallRepairStatus_MAX": 4
+ },
+ "ERGITraceTransferMethod": {
+  "Http": 0,
+  "ERGITraceTransferMethod_MAX": 1
+ },
+ "ERGIMetricsTelemetryAggregationFlags": {
+  "None": 0,
+  "Min": 1,
+  "Max": 2,
+  "Avg": 4,
+  "P90": 8,
+  "P99": 16
+ },
+ "ERGIOPReporterFeedbackCategory": {
+  "AFK": 0,
+  "Cheating": 1,
+  "CommsAbuseText": 2,
+  "CommsAbuseVoice": 3,
+  "DisrespectfulBehavior": 4,
+  "OffensiveName": 5,
+  "RankManipulation": 6,
+  "SabotagingTeam": 7,
+  "Threats": 8,
+  "Unknown": 9,
+  "ERGIOPReporterFeedbackCategory_MAX": 10
+ },
+ "ERGIOPSignedReportTokenType": {
+  "Match": 0,
+  "Guild": 1,
+  "ERGIOPSignedReportTokenType_MAX": 2
+ },
+ "ERGIOPReportCategory": {
+  "AbusingGlitches": 0,
+  "AssistingEnemyTeam": 1,
+  "Botting": 2,
+  "Cheating": 3,
+  "CommsAbuseText": 4,
+  "CommsAbuseVoice": 5,
+  "DisrespectfulBehavior": 6,
+  "HateSpeech": 7,
+  "InappropriateName": 8,
+  "LeavingAFK": 9,
+  "NegativeAttitude": 10,
+  "OffensiveName": 11,
+  "RankManipulation": 12,
+  "SabotagingTeam": 13,
+  "Threats": 14,
+  "ThirdPartyTools": 15,
+  "VerbalAbuse": 16,
+  "Unknown": 17,
+  "ERGIOPReportCategory_MAX": 18
+ },
+ "ERGIOPPFTAvailableSurveyType": {
+  "NoSurvey": 0,
+  "FirstParty": 1,
+  "ThirdParty": 2,
+  "ERGIOPPFTAvailableSurveyType_MAX": 3
+ },
+ "ERGIOPPFTSurveyAction": {
+  "Served": 0,
+  "Started": 1,
+  "Viewed": 2,
+  "Closed": 3,
+  "Completed": 4,
+  "ERGIOPPFTSurveyAction_MAX": 5
+ },
+ "ERGIOPPFTQuestionType": {
+  "OpenEnded": 0,
+  "SingleSelect": 1,
+  "MultiSelect": 2,
+  "PolarSingleSelect": 3,
+  "Matrix": 4,
+  "ERGIOPPFTQuestionType_MAX": 5
+ },
+ "ERGIOPRestrictionType": {
+  "LegacyBan": 0,
+  "PBELoginTimeBan": 1,
+  "PermanentBan": 2,
+  "QueueLockout": 3,
+  "QueueRestriction": 4,
+  "RankManipulation": 5,
+  "TextChatMuted": 6,
+  "TimeBan": 7,
+  "VoiceChatMuted": 8,
+  "Unknown": 9,
+  "ERGIOPRestrictionType_MAX": 10
+ },
+ "ETFTActorEndGameReason": {
+  "Destroyed": 0,
+  "Pooled": 1,
+  "ETFTActorEndGameReason_MAX": 2
+ },
+ "ETFTEffectTargetingStrategy": {
+  "None": 0,
+  "Army": 1,
+  "Trait": 2,
+  "Enemy": 3,
+  "ETFTEffectTargetingStrategy_MAX": 4
+ },
+ "ETFTCombineOperation": {
+  "Max": 0,
+  "Min": 1,
+  "Sum": 2,
+  "KeepTarget": 3
+ },
+ "ETFTDataSelectorType": {
+  "Object": 0,
+  "Class": 1,
+  "ETFTDataSelectorType_MAX": 2
+ },
+ "ETFTAbilityModifierOrder": {
+  "Mode": 0,
+  "Set": 1,
+  "ETFTAbilityModifierOrder_MAX": 2
+ },
+ "ETFTAttributeFilterType": {
+  "Equals": 0,
+  "NotEquals": 1,
+  "GreaterThan": 2,
+  "GreaterThanOrEqual": 3,
+  "LessThan": 4,
+  "LessThanOrEqual": 5,
+  "BetweenInclusive": 6,
+  "BetweenExclusive": 7,
+  "OutsideInclusive": 8,
+  "OutsideExclusive": 9,
+  "ETFTAttributeFilterType_MAX": 10
+ },
+ "ETFTEffectAttribution": {
+  "Source": 0,
+  "Target": 1,
+  "ETFTEffectAttribution_MAX": 2
+ },
+ "ETFTGameplayAbilityPayloadGrantResult": {
+  "Success": 0,
+  "InvalidAbilityPayloadData": 1,
+  "InvalidAbility": 2,
+  "InvalidPlayerArmy": 3,
+  "InvalidDeliveryParams": 4,
+  "DeliveryFail": 5,
+  "UnsupportedPreSpawnedActor": 6,
+  "InvalidGameplayEffect": 7,
+  "ETFTGameplayAbilityPayloadGrantResult_MAX": 8
+ },
+ "ETFTOptionalCurveTableRowHandleDataStatus": {
+  "HasValidRowHandle": 0,
+  "IsNull": 1,
+  "ETFTOptionalCurveTableRowHandleDataStatus_MAX": 2
+ },
+ "ETFTTelemetryEntityType": {
+  "Champion": 0,
+  "Monster": 1,
+  "Trait": 2,
+  "Item": 3,
+  "Augment": 4,
+  "Army": 5,
+  "Team": 6,
+  "Count": 7,
+  "ETFTTelemetryEntityType_MAX": 8
+ },
+ "ETFTActorDataStackAction": {
+  "Push": 0,
+  "PushToTop": 1,
+  "Remove": 2,
+  "Replace": 3,
+  "ETFTActorDataStackAction_MAX": 4
+ },
+ "ETFTActorDataStackBasePolicy": {
+  "PushAsNonBaseUnlessAlreadyBase": 0,
+  "PushAsNonBase": 1,
+  "PushAsBase": 2,
+  "ETFTActorDataStackBasePolicy_MAX": 3
+ },
+ "ETFTActorPoolingType": {
+  "Enabled": 0,
+  "Disabled": 1,
+  "ETFTActorPoolingType_MAX": 2
+ },
+ "ETFTActorDataVersion": {
+  "Initial": 0,
+  "MigratedAbilitiesToAbilitiesNew": 1,
+  "MigrateRemoveNoneLevelAttribute": 2,
+  "MigratedAbilitiesToAbilitiesNewer": 3,
+  "MigrateRemoveLevelAttribute": 4,
+  "ETFTActorDataVersion_MAX": 5
+ },
+ "ETFTActorHandleResolvePolicy": {
+  "GameplayOnly": 0,
+  "GameplayOrEditorPreview": 1,
+  "ETFTActorHandleResolvePolicy_MAX": 2
+ },
+ "ETFTActorHandleResolutionState": {
+  "Empty": 0,
+  "Unresolved": 1,
+  "Resolved": 2,
+  "Stale": 3,
+  "ETFTActorHandleResolutionState_MAX": 4
+ },
+ "ETFTActorHandleResolutionReason": {
+  "None": 0,
+  "WaitingForObject": 1,
+  "WaitingForIdentity": 2,
+  "WaitingForGameplay": 3,
+  "PolicyExcluded": 4,
+  "RetiredUse": 5,
+  "WorldEnded": 6,
+  "RejectedReference": 7,
+  "ETFTActorHandleResolutionReason_MAX": 8
+ },
+ "ETFTActorPoolWarmOperationResult": {
+  "Accepted": 0,
+  "Canceled": 1,
+  "ETFTActorPoolWarmOperationResult_MAX": 2
+ },
+ "ETFTActorPoolLifecyclePhase": {
+  "Acquiring": 0,
+  "Active": 1,
+  "Returning": 2,
+  "PendingFinalization": 3,
+  "Finalizing": 4,
+  "Ready": 5,
+  "Destroying": 6,
+  "TerminalHandoffFailed": 7,
+  "ETFTActorPoolLifecyclePhase_MAX": 8
+ },
+ "ETFTActorPoolState": {
+  "InitiallyActive": 0,
+  "Pooled": 1,
+  "ReusedActive": 2,
+  "ETFTActorPoolState_MAX": 3
+ },
+ "ETFTPlayerValidType": {
+  "ValidPlayer": 0,
+  "InvalidPlayer": 1,
+  "ETFTPlayerValidType_MAX": 2
+ },
+ "ETFTArenaVisibilityFlags": {
+  "None": 0,
+  "ExternallyVisible": 1,
+  "InternallyVisible": 2,
+  "Stage1": 4,
+  "Stage2": 8,
+  "Stage3": 16,
+  "Stage4": 32,
+  "Base": 64,
+  "Default": 67,
+  "All": 127,
+  "ETFTArenaVisibilityFlags_MAX": 128
+ },
+ "ETFTArenaDataVersion": {
+  "Initial": 0,
+  "AddedCosmeticImageDataComponent": 1,
+  "ETFTArenaDataVersion_MAX": 2
+ },
+ "ETFTArmorySetDataType": {
+  "Champion": 0,
+  "Item": 1,
+  "Count": 2,
+  "ETFTArmorySetDataType_MAX": 3
+ },
+ "ETFTArmoryTakeMode": {
+  "TakeOne": 0,
+  "TakeAll": 1,
+  "ETFTArmoryTakeMode_MAX": 2
+ },
+ "ETFTArmoryPriority": {
+  "Low": 0,
+  "Default": 1,
+  "High": 2,
+  "ETFTArmoryPriority_MAX": 3
+ },
+ "ETFTArmoryType": {
+  "DataAsset": 0,
+  "ETFTArmoryType_MAX": 1
+ },
+ "ETFTArmoryTimeoutSelection": {
+  "LastChoice": 0,
+  "FirstChoice": 1,
+  "Random": 2,
+  "ETFTArmoryTimeoutSelection_MAX": 3
+ },
+ "ETFTArmoryGrantResult": {
+  "Success": 0,
+  "InvalidArmy": 1,
+  "InvalidArmoryData": 2,
+  "UnsupportedPreSpawnedActor": 3,
+  "GrantFail": 4,
+  "ETFTArmoryGrantResult_MAX": 5
+ },
+ "ETFTArmoryPresentationState": {
+  "Closed": 0,
+  "AwaitingSelection": 1,
+  "SelectionMade": 2,
+  "Closing": 3,
+  "ETFTArmoryPresentationState_MAX": 4
+ },
+ "ETFTArmyLocation": {
+  "None": 0,
+  "Board": 1,
+  "Bench": 2,
+  "OffGrid": 4,
+  "Sideboard": 8,
+  "ETFTArmyLocation_MAX": 9
+ },
+ "ETFTArmyActorLifetime": {
+  "Permanent": 0,
+  "EndOfRound": 1,
+  "CombatOnly": 2,
+  "ETFTArmyActorLifetime_MAX": 3
+ },
+ "ETFTArmyGrantResult": {
+  "Success": 0,
+  "InvalidActor": 1,
+  "CloneArmy": 2,
+  "InvalidLocationForActor": 3,
+  "BenchGridFull": 4,
+  "BoardCapacityFull": 5,
+  "NoValidSlot": 6,
+  "ItemCantEquip": 7,
+  "CharmFail": 8,
+  "LootFail": 9,
+  "UnknownGrantType": 10,
+  "InvalidDeliveryParams": 11,
+  "BoardExclusionConflict": 12,
+  "ETFTArmyGrantResult_MAX": 13
+ },
+ "ETFTArmyStreakType": {
+  "LossStreak": 0,
+  "NoStreak": 1,
+  "WinStreak": 2,
+  "Count": 3,
+  "ETFTArmyStreakType_MAX": 4
+ },
+ "ETFTPlayerCombatStatus": {
+  "None": 0,
+  "Winner": 1,
+  "Loser": 2,
+  "InCombat": 3,
+  "PossibleNextMatch": 4,
+  "ETFTPlayerCombatStatus_MAX": 5
+ },
+ "ETFTAddRemoveFromArmyDropdown": {
+  "ListenOnOwningArmy": 0,
+  "ListenOnActor": 1,
+  "ETFTAddRemoveFromArmyDropdown_MAX": 2
+ },
+ "ETFTArmyLocationChangedDropdown": {
+  "ListenOnOwningArmy": 0,
+  "ListenOnActor": 1,
+  "ETFTArmyLocationChangedDropdown_MAX": 2
+ },
+ "ETFTActorDataPushedListenMode": {
+  "ListenOnOwningArmy": 0,
+  "ListenOnActor": 1,
+  "ETFTActorDataPushedListenMode_MAX": 2
+ },
+ "ETFTArmyPlanDataVersion": {
+  "Initial": 0,
+  "ETFTArmyPlanDataVersion_MAX": 1
+ },
+ "ETFTGrantContentDeliveryDestination": {
+  "Default": 0,
+  "Bench": 1,
+  "Board": 2,
+  "Loot": 3,
+  "ETFTGrantContentDeliveryDestination_MAX": 4
+ },
+ "ETFTGrantContentFallbackDeliveryPolicy": {
+  "None": 0,
+  "Loot": 1,
+  "Overflow": 2,
+  "OverflowOffGrid": 3,
+  "ETFTGrantContentFallbackDeliveryPolicy_MAX": 4
+ },
+ "ETFTExcludeByCurrentRoundDataFilterMode": {
+  "OnRound": 0,
+  "OnOrBeforeRound": 1,
+  "OnOrAfterRound": 2,
+  "ETFTExcludeByCurrentRoundDataFilterMode_MAX": 3
+ },
+ "ETFTAudioChannelDataVersion": {
+  "Initial": 0,
+  "ETFTAudioChannelDataVersion_MAX": 1
+ },
+ "ETFTAudioLifetime": {
+  "Game": 0,
+  "World": 1,
+  "Round": 2,
+  "ETFTAudioLifetime_MAX": 3
+ },
+ "ETFTAudioState": {
+  "Playing": 0,
+  "Stopped": 1,
+  "ETFTAudioState_MAX": 2
+ },
+ "ETFTAudioDeviceTier": {
+  "High": 0,
+  "MediumHigh": 1,
+  "Medium": 2,
+  "Low": 3,
+  "ETFTAudioDeviceTier_MAX": 4
+ },
+ "ETFTAugmentTagFilterLifetime": {
+  "Round": 0,
+  "Game": 1,
+  "ETFTAugmentTagFilterLifetime_MAX": 2
+ },
+ "ETFTAugmentGrantResult": {
+  "Success": 0,
+  "InvalidArmy": 1,
+  "InvalidAugmentData": 2,
+  "InvalidAugmentActor": 3,
+  "AugmentsDisabled": 4,
+  "AugmentFail": 5,
+  "ETFTAugmentGrantResult_MAX": 6
+ },
+ "ETFTHapticFeedbackLevel": {
+  "Off": 0,
+  "Full": 1,
+  "Count": 2,
+  "ETFTHapticFeedbackLevel_MAX": 3
+ },
+ "ETFTPlayerNamePrivacyState": {
+  "Pending": 0,
+  "Visible": 1,
+  "Hidden": 2,
+  "ETFTPlayerNamePrivacyState_MAX": 3
+ },
+ "ETFTSoftObjectPtrNullBehavior": {
+  "Ignore": 0,
+  "Warn": 1,
+  "Error": 2,
+  "Info": 3,
+  "Count": 4,
+  "ETFTSoftObjectPtrNullBehavior_MAX": 5
+ },
+ "ETFTCurveTableNullBehavior": {
+  "Ignore": 0,
+  "Warn": 1,
+  "Error": 2,
+  "Info": 3,
+  "Count": 4,
+  "ETFTCurveTableNullBehavior_MAX": 5
+ },
+ "ETFTGameStateStatus": {
+  "Uninitialized": 0,
+  "ConfigLoaded": 1,
+  "Initialized": 2,
+  "Begun": 3,
+  "Ended": 4,
+  "Count": 5,
+  "ETFTGameStateStatus_MAX": 6
+ },
+ "ETFTValidResult": {
+  "Valid": 0,
+  "NotValid": 1,
+  "ETFTValidResult_MAX": 2
+ },
+ "ETFTBoomDataVersion": {
+  "Initial": 0,
+  "AddedCosmeticImageDataComponent": 1,
+  "MigratedCeremonyToAbilityRef": 2,
+  "ETFTBoomDataVersion_MAX": 3
+ },
+ "ETFTBotDifficulty": {
+  "Newbie": 0,
+  "Intermediate": 1,
+  "Advanced": 2,
+  "Uber": 3,
+  "Tutorial": 4,
+  "Intro": 5,
+  "RSIntro": 6,
+  "RSBeginner": 7,
+  "RSIntermediate": 8,
+  "RSWarmIntro": 9,
+  "RSDoombots": 10,
+  "MLIntro": 11,
+  "MLIntermediate": 12,
+  "MLAdvanced": 13,
+  "Count": 14,
+  "None": 14,
+  "ETFTBotDifficulty_MAX": 15
+ },
+ "ETFTBotPowerPosture": {
+  "Dominating": 0,
+  "Comfortable": 1,
+  "Struggling": 2,
+  "Desperate": 3,
+  "Count": 4,
+  "ETFTBotPowerPosture_MAX": 5
+ },
+ "ETFTBotEconStance": {
+  "SavingForInterest": 0,
+  "SlowRolling": 1,
+  "PushingLevels": 2,
+  "Rich": 3,
+  "Count": 4,
+  "ETFTBotEconStance_MAX": 5
+ },
+ "ETFTBotCompositionSelectionMode": {
+  "Sequential": 0,
+  "RandomSeededByGameId": 1,
+  "ETFTBotCompositionSelectionMode_MAX": 2
+ },
+ "ETFTBotLoadoutSelectionMode": {
+  "Sequential": 0,
+  "RandomSeededByGameId": 1,
+  "ETFTBotLoadoutSelectionMode_MAX": 2
+ },
+ "ETFTBotPersonalityDataVersion": {
+  "Initial": 0,
+  "ETFTBotPersonalityDataVersion_MAX": 1
+ },
+ "ETFTBotCarouselRouteKind": {
+  "None": 0,
+  "Direct": 1,
+  "OuterArcCW": 2,
+  "OuterArcCCW": 3,
+  "ThroughCenter": 4,
+  "ETFTBotCarouselRouteKind_MAX": 5
+ },
+ "ETFTPatchingBackgroundTaskStopReason": {
+  "Completed": 0,
+  "PausedMeteredConnection": 1,
+  "Stopped": 2,
+  "Error": 3,
+  "AppClosed": 4,
+  "ETFTPatchingBackgroundTaskStopReason_MAX": 5
+ },
+ "ETFTPatchingState": {
+  "NotStarted": 0,
+  "CheckingForPatch": 1,
+  "PatchRequired": 2,
+  "PatchNotRequired": 3,
+  "PatchInitiated": 4,
+  "Patching": 5,
+  "PatchingComplete": 6,
+  "PatchingInterrupted_MeteredConnection": 7,
+  "ErrorPatchNotFound": 8,
+  "Error": 9,
+  "Repairing": 10,
+  "ETFTPatchingState_MAX": 11
+ },
+ "ETFTBootstrapViewState": {
+  "None": 0,
+  "Patching": 1,
+  "Login": 2,
+  "Maintenance": 3,
+  "ETFTBootstrapViewState_MAX": 4
+ },
+ "ETFTPatchCheckResult": {
+  "UpToDate": 0,
+  "UpdateRequired": 1,
+  "RepairRequired": 2,
+  "Unavailable": 3,
+  "Skipped": 4,
+  "Error": 5,
+  "Count": 6,
+  "ETFTPatchCheckResult_MAX": 7
+ },
+ "ETFTStreamingInstallContentApplyState": {
+  "NotStarted": 0,
+  "Applying": 1,
+  "NoContentRequired": 2,
+  "Ready": 3,
+  "Count": 4,
+  "ETFTStreamingInstallContentApplyState_MAX": 5
+ },
+ "ETFTChronoEventType": {
+  "None": 0,
+  "PhaseBegin": 1,
+  "PhaseEnd": 2,
+  "EventBegin": 3,
+  "EventEnd": 4,
+  "PlaybackStopped": 5,
+  "PlaybackStarted": 6,
+  "Destroyed": 7,
+  "ETFTChronoEventType_MAX": 8
+ },
+ "ETFTCarouselState": {
+  "PreArrival": 0,
+  "Arrival": 1,
+  "Draft": 2,
+  "Departure": 3,
+  "Invalid": 4,
+  "ETFTCarouselState_MAX": 5
+ },
+ "ETFTCarouselReleaseRule": {
+  "None": 0,
+  "ImmediateRelease": 1,
+  "FirstReleaseGroup": 2,
+  "DoNotRelease": 3,
+  "PriorityRelease": 4,
+  "ETFTCarouselReleaseRule_MAX": 5
+ },
+ "ETFTCarouselPlayerState": {
+  "Wait": 0,
+  "Release": 1,
+  "Selected": 2,
+  "Invalid": 3,
+  "ETFTCarouselPlayerState_MAX": 4
+ },
+ "ETFTCatalogRarity": {
+  "Standard": 0,
+  "Legendary": 1,
+  "Mythic": 2,
+  "Prestige": 3,
+  "Exalted": 4,
+  "Count": 5,
+  "ETFTCatalogRarity_MAX": 6
+ },
+ "ETFTSimpleCeremonyViewType": {
+  "Paginated": 0,
+  "Scrollable": 1,
+  "CenteredSingle": 2,
+  "SplashOnly": 3,
+  "TenPull": 4,
+  "MilestoneReward": 5,
+  "CustomContent": 6,
+  "Count": 7,
+  "ETFTSimpleCeremonyViewType_MAX": 8
+ },
+ "ETFTSimpleCeremonyNavigationType": {
+  "PreviousPage": 0,
+  "NextPage": 1,
+  "Count": 2,
+  "ETFTSimpleCeremonyNavigationType_MAX": 3
+ },
+ "ETFTChampionPerformanceStage": {
+  "Preparing": 0,
+  "Empty": 1,
+  "Admitting": 2,
+  "PreCombat": 3,
+  "Combat": 4,
+  "Reporting": 5,
+  "Resetting": 6,
+  "Complete": 7,
+  "Failed": 8,
+  "Discarding": 9,
+  "ETFTChampionPerformanceStage_MAX": 10
+ },
+ "ETFTChampionPerformancePlacement": {
+  "Unresolved": 0,
+  "Front": 1,
+  "Back": 2,
+  "ETFTChampionPerformancePlacement_MAX": 3
+ },
+ "ETFTChampionStarUpDropdown": {
+  "ListenOnOwningArmy": 0,
+  "ListenOnActor": 1,
+  "ETFTChampionStarUpDropdown_MAX": 2
+ },
+ "ETFTChampionDataVersion": {
+  "Initial": 0,
+  "AddedSpellDescriptionComponent": 1,
+  "SeparateOutRoleTags": 2,
+  "PopulateRoleDataRef": 3,
+  "PopulateIconDataComponent": 4,
+  "ETFTChampionDataVersion_MAX": 5
+ },
+ "ETFTManaBarColor": {
+  "Blue": 0,
+  "Rage": 1,
+  "ManaReave": 2,
+  "Time": 3,
+  "Ammo": 4,
+  "Energy": 5,
+  "Count": 6,
+  "ETFTManaBarColor_MAX": 7
+ },
+ "ETFTCharacterDisplayHint": {
+  "NONE": 0,
+  "FULL_MANA": 1,
+  "ETFTCharacterDisplayHint_MAX": 2
+ },
+ "ETFTCharacterGrantResult": {
+  "Success": 0,
+  "InvalidArmy": 1,
+  "CloneArmy": 2,
+  "InvalidCharacterData": 3,
+  "InvalidCharacterActor": 4,
+  "InvalidLocationForActor": 5,
+  "BenchGridFull": 6,
+  "BoardCapacityFull": 7,
+  "NoValidSlot": 8,
+  "InvalidDeliveryParams": 9,
+  "LootFail": 10,
+  "SpawnFail": 11,
+  "UnsupportedPreSpawnedActor": 12,
+  "ExclusiveCharacterData": 13,
+  "ETFTCharacterGrantResult_MAX": 14
+ },
+ "ETFTSpatialHealthType": {
+  "Character": 0,
+  "Player": 1,
+  "Count": 2,
+  "ETFTSpatialHealthType_MAX": 3
+ },
+ "ETFTCharmGrantResult": {
+  "Success": 0,
+  "InvalidArmy": 1,
+  "InvalidCharmData": 2,
+  "InvalidCharmActor": 3,
+  "CharmFail": 4,
+  "ETFTCharmGrantResult_MAX": 5
+ },
+ "ETFTBoomTargetCloneLocation": {
+  "Away": 0,
+  "Center": 1,
+  "ETFTBoomTargetCloneLocation_MAX": 2
+ },
+ "ETFTRandomizeColumnPoolType": {
+  "None": 0,
+  "Item": 1,
+  "ETFTRandomizeColumnPoolType_MAX": 2
+ },
+ "ETFTChronoPoolVariant": {
+  "Standalone": 0,
+  "Server": 1,
+  "ClientLocalActor": 2,
+  "ClientRemoteActor": 3,
+  "ETFTChronoPoolVariant_MAX": 4
+ },
+ "ETFTChronoPoolCompatibility": {
+  "Unknown": 0,
+  "Compatible": 1,
+  "Incompatible": 2,
+  "ETFTChronoPoolCompatibility_MAX": 3
+ },
+ "ETFTChronoState": {
+  "Init": 0,
+  "Seeking": 1,
+  "Playing": 2,
+  "Stopped": 3,
+  "Destroy": 4,
+  "ETFTChronoState_MAX": 5
+ },
+ "ETFTChronoViewerScope": {
+  "AllPlayers": 0,
+  "OwnersLevel": 1,
+  "ObservingOwner": 2,
+  "OwnerOnly": 3,
+  "ETFTChronoViewerScope_MAX": 4
+ },
+ "ETFTOwnerRelationship": {
+  "None": 0,
+  "Owner": 1,
+  "Opponent": 2,
+  "Spectator": 4,
+  "All": 7,
+  "ETFTOwnerRelationship_MAX": 8
+ },
+ "ETFTChronoAnimLoopTransition": {
+  "Snap": 0,
+  "Blend": 1,
+  "ETFTChronoAnimLoopTransition_MAX": 2
+ },
+ "ETFTAnimationSpringState": {
+  "Enable": 0,
+  "Disable": 1,
+  "ETFTAnimationSpringState_MAX": 2
+ },
+ "ETFTAnimationTrailState": {
+  "None": 0,
+  "Enable": 1,
+  "Disable": 2,
+  "ETFTAnimationTrailState_MAX": 3
+ },
+ "ETFTChronoDynamicLiquidQuality": {
+  "Low": 0,
+  "Medium": 1,
+  "High": 2,
+  "Epic": 3,
+  "Never": 4,
+  "ETFTChronoDynamicLiquidQuality_MAX": 5
+ },
+ "ETFTChronoTargetMode": {
+  "TargetActor": 0,
+  "TargetLocation": 1,
+  "ETFTChronoTargetMode_MAX": 2
+ },
+ "ETFTPlayChronoModuleLifetime": {
+  "ModuleLifetime": 0,
+  "ChronoLifetime": 1,
+  "ETFTPlayChronoModuleLifetime_MAX": 2
+ },
+ "ETFTChronoSplineCameraOrientation": {
+  "LookAtDefaultTarget": 0,
+  "FollowSplineTangent": 1,
+  "KeepInitialRotation": 2,
+  "KeepInitialRotationRelativeToReference": 3,
+  "ETFTChronoSplineCameraOrientation_MAX": 4
+ },
+ "ETFTChronoSplineCameraPointOrientation": {
+  "Inherit": 0,
+  "LookAt": 1,
+  "Rotation": 2,
+  "ETFTChronoSplineCameraPointOrientation_MAX": 3
+ },
+ "ETFTChronoAbilityDormantBehavior": {
+  "Dormant": 0,
+  "KeepPlaying": 1,
+  "End": 2,
+  "ETFTChronoAbilityDormantBehavior_MAX": 3
+ },
+ "ETFTChronoActor": {
+  "Source": 0,
+  "Target": 1,
+  "EffectCauser": 2,
+  "ETFTChronoActor_MAX": 3
+ },
+ "ETFTChronoSourceActor": {
+  "InheritFromOwner": 0,
+  "InheritFromTarget": 1,
+  "EffectCauser": 2,
+  "ETFTChronoSourceActor_MAX": 3
+ },
+ "ETFTChronoOrientMode": {
+  "SourceToTarget": 0,
+  "TargetToSource": 1,
+  "Perpendicular": 2,
+  "MirrorSourceRotation": 3,
+  "MirrorTargetRotation": 4,
+  "ETFTChronoOrientMode_MAX": 5
+ },
+ "ETFTCombatEffectGate": {
+  "ActiveDuringCombat": 0,
+  "InhibitedDuringCombat": 1,
+  "ETFTCombatEffectGate_MAX": 2
+ },
+ "ETFTCombatGridState": {
+  "PreCombat": 0,
+  "InCombat": 1,
+  "CombatResolved": 2,
+  "ETFTCombatGridState_MAX": 3
+ },
+ "ETFTCombatResolutionContext": {
+  "CombatEnding": 0,
+  "CombatOngoing": 1,
+  "ETFTCombatResolutionContext_MAX": 2
+ },
+ "ETFTAddActorToCombatResult": {
+  "Success": 0,
+  "FailedAlreadyInCombat": 1,
+  "FailedInvalidActorForCombat": 2,
+  "FailedNoValidCombatGrid": 3,
+  "ETFTAddActorToCombatResult_MAX": 4
+ },
+ "ETFTCombatActorStatus": {
+  "Active": 0,
+  "PendingRemoval": 1,
+  "ETFTCombatActorStatus_MAX": 2
+ },
+ "ETFTCombatRecapStatType": {
+  "Damage": 0,
+  "DamageBlock": 1,
+  "HealAndShield": 2,
+  "ETFTCombatRecapStatType_MAX": 3
+ },
+ "ETFTCommandThrottleFeature": {
+  "SummonerEmote": 0,
+  "Ping": 1,
+  "ETFTCommandThrottleFeature_MAX": 2
+ },
+ "ETFTCosmeticPreviewLevelInstanceType": {
+  "Arena": 0,
+  "Finisher": 1,
+  "ETFTCosmeticPreviewLevelInstanceType_MAX": 2
+ },
+ "ETFTCosmeticType": {
+  "None": 0,
+  "Arena": 1,
+  "Boom": 2,
+  "Portal": 3,
+  "Tactician": 4,
+  "Count": 5,
+  "ETFTCosmeticType_MAX": 6
+ },
+ "ETFTCosmeticActionType": {
+  "None": 0,
+  "ArenaIntro": 1,
+  "ArenaSwitchCamera": 2,
+  "ArenaActions": 3,
+  "ArenaGoldMine": 4,
+  "ArenaGoldMineOff": 5,
+  "ArenaMusicOn": 6,
+  "ArenaReload": 7,
+  "BoomPlay": 8,
+  "BoomPlayLevel7": 9,
+  "TacticianFinisher": 10,
+  "TacticianEmote": 11,
+  "TacticianTransform": 12,
+  "PlayPortal": 13,
+  "Count": 14,
+  "ETFTCosmeticActionType_MAX": 15
+ },
+ "ETFTLoadingCardEmblemAnchor": {
+  "TopLeft": 0,
+  "TopRight": 1,
+  "BottomLeft": 2,
+  "BottomRight": 3,
+  "TopCenter": 4,
+  "BottomCenter": 5,
+  "ETFTLoadingCardEmblemAnchor_MAX": 6
+ },
+ "ETFTCursorStyle": {
+  "Default": 0,
+  "Drag": 1,
+  "Count": 2,
+  "ETFTCursorStyle_MAX": 3
+ },
+ "ETFTCombatTextMergeMode": {
+  "StrictCombine": 0,
+  "Stacking": 1,
+  "NoCombine": 2,
+  "Default": 0,
+  "ETFTCombatTextMergeMode_MAX": 3
+ },
+ "ETFTCombatTextMergeFlags": {
+  "None": 0,
+  "WasCrit": 1,
+  "AppliesOnAttack": 2,
+  "AppliesOnSpell": 4,
+  "ETFTCombatTextMergeFlags_MAX": 5
+ },
+ "ETFTCombatTextSourceType": {
+  "None": 0,
+  "Unit": 1,
+  "Augment": 2,
+  "Trait": 3,
+  "Item": 4,
+  "Charm": 5,
+  "ETFTCombatTextSourceType_MAX": 6
+ },
+ "ETFTDataTablePickStrategy": {
+  "Normal": 0,
+  "All": 1,
+  "Unique": 2,
+  "Repeat": 3,
+  "Count": 4,
+  "ETFTDataTablePickStrategy_MAX": 5
+ },
+ "ETFTChampionPlacement": {
+  "Auto": 0,
+  "Both": 1,
+  "FormSwapper": 2,
+  "None": 3,
+  "ETFTChampionPlacement_MAX": 4
+ },
+ "ETFTDataTextComponentType": {
+  "Name": 0,
+  "Description": 1,
+  "ETFTDataTextComponentType_MAX": 2
+ },
+ "ETFTDataTableFilterFactoryCreationResult": {
+  "Valid": 0,
+  "Invalid": 1,
+  "ETFTDataTableFilterFactoryCreationResult_MAX": 2
+ },
+ "ETFTSpatialWidgetFormFactor": {
+  "Default": 0,
+  "PC": 1,
+  "Tablet": 2,
+  "Mobile": 3,
+  "ETFTSpatialWidgetFormFactor_MAX": 4
+ },
+ "ETFTDeviceSourceType": {
+  "DeviceMake": 0,
+  "DeviceModel": 1,
+  "DeviceBuildNumber": 2,
+  "OSVersion": 3,
+  "SDKLevel": 4,
+  "GPUVendorId": 5,
+  "GPUAdapterName": 6,
+  "GPUDriverVersion": 7,
+  "GPUFamily": 8,
+  "GLVersion": 9,
+  "VulkanAvailable": 10,
+  "VulkanVersion": 11,
+  "SM5Available": 12,
+  "VKQuality": 13,
+  "Memory": 14,
+  "TotalPhysicalGB": 15,
+  "ProcessorCount": 16,
+  "IsARM64": 17,
+  "Hardware": 18,
+  "Chipset": 19,
+  "ResolutionX": 20,
+  "ResolutionY": 21,
+  "Locale": 22,
+  "Language": 23,
+  "CountryCode": 24,
+  "ETFTDeviceSourceType_MAX": 25
+ },
+ "ETFTDeviceCompareType": {
+  "Equal": 0,
+  "NotEqual": 1,
+  "EqualIgnoreCase": 2,
+  "NotEqualIgnoreCase": 3,
+  "Less": 4,
+  "LessEqual": 5,
+  "Greater": 6,
+  "GreaterEqual": 7,
+  "Regex": 8,
+  "Contains": 9,
+  "StartsWith": 10,
+  "EndsWith": 11,
+  "ETFTDeviceCompareType_MAX": 12
+ },
+ "ETFTDragDropCompatibilityResult": {
+  "Success": 0,
+  "FailedInvalidActors": 1,
+  "FailedInvalidAbilitySystems": 2,
+  "FailedNoPotentialDragTags": 3,
+  "FailedTagMatch": 4,
+  "FailedBlocked": 5,
+  "ETFTDragDropCompatibilityResult_MAX": 6
+ },
+ "ETFTDragObserverCompatibilityResult": {
+  "Invalid": 0,
+  "Valid": 1,
+  "ETFTDragObserverCompatibilityResult_MAX": 2
+ },
+ "ETFTBannerPullState": {
+  "NotStarted": 0,
+  "Started": 1,
+  "Accepted": 2,
+  "Complete": 3,
+  "Failed": 4,
+  "Count": 5,
+  "ETFTBannerPullState_MAX": 6
+ },
+ "ETFTBannerRewardType": {
+  "Arena": 0,
+  "Boom": 1,
+  "Tactician": 2,
+  "Emote": 3,
+  "Currency": 4,
+  "Count": 5,
+  "ETFTBannerRewardType_MAX": 6
+ },
+ "ETFTBannerTooltipSupportedBuild": {
+  "None": 0,
+  "Riot": 1,
+  "Tencent": 2,
+  "All": 3,
+  "ETFTBannerTooltipSupportedBuild_MAX": 4
+ },
+ "ETFTDropsState": {
+  "Ceremony": 0,
+  "MilestoneReward": 1,
+  "Rewards": 2,
+  "RewardsAck": 3,
+  "Count": 4,
+  "ETFTDropsState_MAX": 5
+ },
+ "ETFTBannerType": {
+  "SingleChaseBanner": 0,
+  "MultiChaseBanner": 1,
+  "ChaseOnlyBanner": 2,
+  "ETFTBannerType_MAX": 3
+ },
+ "ETFTBannerOddsViewState": {
+  "FetchError": 0,
+  "Loading": 1,
+  "Succeeded": 2,
+  "Count": 3,
+  "ETFTBannerOddsViewState_MAX": 4
+ },
+ "ETFTMilestoneProgressionViewState": {
+  "FetchProgressionInstanceError": 0,
+  "FetchProgressionGroupError": 1,
+  "Loading": 2,
+  "Succeeded": 3,
+  "Count": 4,
+  "ETFTMilestoneProgressionViewState_MAX": 5
+ },
+ "ETFTEliminationStatus": {
+  "None": 0,
+  "Dead": 1,
+  "Eliminated": 2,
+  "ETFTEliminationStatus_MAX": 3
+ },
+ "ETFTPlayerCleanupTiming": {
+  "OnElimination": 0,
+  "DelayToPvPCombatEnd": 1,
+  "Count": 2,
+  "ETFTPlayerCleanupTiming_MAX": 3
+ },
+ "ETFTEmoteSlot": {
+  "Upper": 0,
+  "UpperRight": 1,
+  "Right": 2,
+  "LowerRight": 3,
+  "Lower": 4,
+  "LowerLeft": 5,
+  "Left": 6,
+  "UpperLeft": 7,
+  "Center": 8,
+  "Start": 9,
+  "Victory": 10,
+  "Count": 11,
+  "ETFTEmoteSlot_MAX": 12
+ },
+ "ETFTEmoteWheelMode": {
+  "None": 0,
+  "Hold": 1,
+  "Click": 2,
+  "ETFTEmoteWheelMode_MAX": 3
+ },
+ "ETFTEmoteDataVersion": {
+  "Initial": 0,
+  "AddedDescriptionDataComponent": 1,
+  "AddedCosmeticImageDataComponent": 2,
+  "ETFTEmoteDataVersion_MAX": 3
+ },
+ "ETFTEncounterSelectionState": {
+  "NoEncounter": 0,
+  "Selected": 1,
+  "Failed": 2,
+  "ETFTEncounterSelectionState_MAX": 3
+ },
+ "ETFTGdpContentType": {
+  "PlainText": 0,
+  "Json": 1,
+  "OctetStream": 2,
+  "Count": 3,
+  "ETFTGdpContentType_MAX": 4
+ },
+ "ETFTGdpEntityType": {
+  "Game": 0,
+  "Player": 1,
+  "Count": 2,
+  "ETFTGdpEntityType_MAX": 3
+ },
+ "ETFTGdpEventType": {
+  "EndOfGame": 0,
+  "PlayerElimination": 1,
+  "GameLogs": 2,
+  "Count": 3,
+  "ETFTGdpEventType_MAX": 4
+ },
+ "ETFTGridMovementResult": {
+  "Success": 0,
+  "Failed_Occupied": 1,
+  "Failed_InvalidCoord": 2,
+  "Failed_NoGrid": 3,
+  "Failed_NoActor": 4,
+  "Failed_Blocked": 5,
+  "Failed_InconsistentState": 6,
+  "ETFTGridMovementResult_MAX": 7
+ },
+ "ETFTGridCoordQueryType": {
+  "Occupied": 0,
+  "Unoccupied": 1,
+  "All": 2,
+  "ETFTGridCoordQueryType_MAX": 3
+ },
+ "ETFTGridHighlightSource": {
+  "InspectOverlay": 0,
+  "Drag": 1,
+  "Count": 2,
+  "ETFTGridHighlightSource_MAX": 3
+ },
+ "ETFTGridLookupResult": {
+  "Valid": 0,
+  "NotValid": 1,
+  "ETFTGridLookupResult_MAX": 2
+ },
+ "ETFTHapticEffectType": {
+  "None": 0,
+  "ImpactVeryLight": 1,
+  "ImpactLight": 2,
+  "ImpactMedium": 3,
+  "ImpactHeavy": 4,
+  "Selection": 5,
+  "SelectionFrequent": 6,
+  "Success": 7,
+  "Failure": 8,
+  "ButtonPressPrimary": 9,
+  "ButtonPressSecondary": 10,
+  "NotificationLight": 11,
+  "NotificationHeavy": 12,
+  "NotificationHeaviest": 13,
+  "ETFTHapticEffectType_MAX": 14
+ },
+ "ETFTHistoryLoadState": {
+  "Idle": 0,
+  "Loading": 1,
+  "Loaded": 2,
+  "Error": 3,
+  "ETFTHistoryLoadState_MAX": 4
+ },
+ "ETFTHomeIntroMessageType": {
+  "SetIntro": 0,
+  "PushOptIn": 1,
+  "ParentalRestriction": 2,
+  "RankedLoginNotifications": 3,
+  "XboxGamePass": 4,
+  "PlayerMessages": 5,
+  "Count": 6,
+  "ETFTHomeIntroMessageType_MAX": 7
+ },
+ "ETFTPromotionType": {
+  "None": 0,
+  "DateTime": 1,
+  "Queue": 2,
+  "Other": 3,
+  "Count": 4,
+  "ETFTPromotionType_MAX": 5
+ },
+ "ETFTImageType": {
+  "Material": 0,
+  "Texture": 1,
+  "None": 2,
+  "Count": 3,
+  "ETFTImageType_MAX": 4
+ },
+ "ETFTIncomeActionResult": {
+  "Success": 0,
+  "InvalidArmy": 1,
+  "InvalidAbilitySystemComponent": 2,
+  "InvalidCurrency": 3,
+  "InsufficientBalance": 4,
+  "WouldDepleteHealth": 5,
+  "ModificationRejected": 6,
+  "Count": 7,
+  "ETFTIncomeActionResult_MAX": 8
+ },
+ "ETFTGridInspectArea": {
+  "Front": 0,
+  "Back": 1,
+  "All": 2,
+  "None": 3,
+  "ETFTGridInspectArea_MAX": 4
+ },
+ "ETFTItemCategory": {
+  "None": 0,
+  "Component": 1,
+  "Completed": 2,
+  "Artifact": 3,
+  "Radiant": 4,
+  "Emblem": 5,
+  "Count": 6,
+  "ETFTItemCategory_MAX": 7
+ },
+ "ETFTItemEquipErrorToastType": {
+  "None": 0,
+  "Tag": 1,
+  "DataAsset": 2,
+  "ETFTItemEquipErrorToastType_MAX": 3
+ },
+ "ETFTItemEquipResultType": {
+  "Success": 0,
+  "NotAuthority": 1,
+  "InvalidTarget": 2,
+  "InvalidItem": 3,
+  "InvalidHolder": 4,
+  "PlayerEliminated": 5,
+  "OwnershipMismatch": 6,
+  "BlockedByEquippedItem": 7,
+  "TargetRulesRejected": 8,
+  "BlockedItemTags": 9,
+  "NoCapacity": 10,
+  "ModReplacementBlockedDuringCombat": 11,
+  "ItemAlreadyHeld": 12,
+  "DifferentItemData": 13,
+  "StackLimitExceeded": 14,
+  "EquipRejected": 15,
+  "Count": 16,
+  "ETFTItemEquipResultType_MAX": 17
+ },
+ "ETFTItemEffectLifetime": {
+  "Default": 0,
+  "WhileEquipped": 1,
+  "ETFTItemEffectLifetime_MAX": 2
+ },
+ "ETFTItemDataVersion": {
+  "Initial": 0,
+  "RemovedItemCategoryField": 1,
+  "ETFTItemDataVersion_MAX": 2
+ },
+ "ETFTItemHolderAddResult": {
+  "Success": 0,
+  "FailedInvalidItem": 1,
+  "FailedDifferentItemData": 2,
+  "FailedExceedsStackLimit": 3,
+  "FailedNoCapacity": 4,
+  "FailedItemAlreadyHeld": 5,
+  "ETFTItemHolderAddResult_MAX": 6
+ },
+ "ETFTItemGrantResultType": {
+  "Success": 0,
+  "InvalidItemData": 1,
+  "InvalidItemActor": 2,
+  "InvalidPlayerArmy": 3,
+  "ItemCantEquip": 4,
+  "ItemGrantFail": 5,
+  "InvalidDeliveryParams": 6,
+  "DeliveryFail": 7,
+  "UnsupportedDeliveryParams": 8,
+  "ETFTItemGrantResultType_MAX": 9
+ },
+ "ETFTItemEntryPresentationState": {
+  "Settled": 0,
+  "AnimationRequested": 1,
+  "Animating": 2,
+  "Count": 3,
+  "ETFTItemEntryPresentationState_MAX": 4
+ },
+ "ETFTLevelState": {
+  "Init": 0,
+  "Registering": 1,
+  "Registered": 2,
+  "Preloading": 3,
+  "BeginLoad": 4,
+  "Loading": 5,
+  "Loaded": 6,
+  "Swapping": 7,
+  "Unloading": 8,
+  "Unloaded": 9,
+  "ETFTLevelState_MAX": 10
+ },
+ "ETFTPlayerMessageActionType": {
+  "Confirm": 0,
+  "Dismiss": 1,
+  "ETFTPlayerMessageActionType_MAX": 2
+ },
+ "ETFTPlayerMessagesDisplayLocation": {
+  "None": 0,
+  "Home": 1,
+  "Frontend": 255,
+  "ETFTPlayerMessagesDisplayLocation_MAX": 256
+ },
+ "ETFTPlayerMessagesFetchLocation": {
+  "HomeModal": 0,
+  "HomeBanner": 1,
+  "Count": 2,
+  "ETFTPlayerMessagesFetchLocation_MAX": 3
+ },
+ "ETFTPlayerMessageInteractionType": {
+  "Fetch": 0,
+  "Suppress": 1,
+  "Open": 2,
+  "Close": 3,
+  "Click": 4,
+  "ETFTPlayerMessageInteractionType_MAX": 5
+ },
+ "ETFTPlayerMessageSurfaceType": {
+  "Modal": 0,
+  "Banner": 1,
+  "Count": 2,
+  "ETFTPlayerMessageSurfaceType_MAX": 3
+ },
+ "ETFTLifetimeStatProducer": {
+  "Gameplay": 0,
+  "RewardFulfillment": 1,
+  "ETFTLifetimeStatProducer_MAX": 2
+ },
+ "ETFTLifetimeStatReporting": {
+  "AccumulatedValue": 0,
+  "QualifyingIncrement": 1,
+  "ETFTLifetimeStatReporting_MAX": 2
+ },
+ "ETFTLifetimeStatSubject": {
+  "Scalar": 0,
+  "Champion": 1,
+  "Trait": 2,
+  "ETFTLifetimeStatSubject_MAX": 3
+ },
+ "ETFTLifetimeStatProgressPhase": {
+  "Unavailable": 0,
+  "Tracking": 1,
+  "Finalized": 2,
+  "ReportingFailed": 3,
+  "ETFTLifetimeStatProgressPhase_MAX": 4
+ },
+ "ETFTLifetimeStatPlayerPhase": {
+  "Tracking": 0,
+  "Finalizing": 1,
+  "Finalized": 2,
+  "ETFTLifetimeStatPlayerPhase_MAX": 3
+ },
+ "ETFTLoadingBundle": {
+  "Empty": 0,
+  "None": 1,
+  "Frontend": 2,
+  "Match": 4,
+  "Preview": 8,
+  "MatchDeferred": 16,
+  "All": 31,
+  "ETFTLoadingBundle_MAX": 32
+ },
+ "ETFTLoadingMode": {
+  "Full": 0,
+  "Asset": 1,
+  "COUNT": 2,
+  "ETFTLoadingMode_MAX": 3
+ },
+ "ETFTLoadingRequestState": {
+  "InProgress": 0,
+  "Complete": 1,
+  "Stopped": 2,
+  "Unloaded": 3,
+  "Count": 4,
+  "ETFTLoadingRequestState_MAX": 5
+ },
+ "ETFTLoadoutContentType": {
+  "Tactician": 0,
+  "Arena": 1,
+  "Boom": 2,
+  "Portal": 3,
+  "Profile": 4,
+  "Emote": 5,
+  "ETFTLoadoutContentType_MAX": 6
+ },
+ "ETFTLoadoutLevelType": {
+  "Star": 0,
+  "Moon": 1,
+  "ETFTLoadoutLevelType_MAX": 2
+ },
+ "ETFTLoadoutsEmoteSlot": {
+  "None": 0,
+  "EmoteWheelUpperSlot": 1,
+  "EmoteWheelUpperLeftSlot": 2,
+  "EmoteWheelUpperRightSlot": 3,
+  "EmoteWheelLeftSlot": 4,
+  "EmoteWheelCenterSlot": 5,
+  "EmoteWheelRightSlot": 6,
+  "EmoteWheelLowerLeftSlot": 7,
+  "EmoteWheelLowerSlot": 8,
+  "EmoteWheelLowerRightSlot": 9,
+  "EmoteWheelStartSlot": 10,
+  "EmoteWheelVictorySlot": 11,
+  "Count": 12,
+  "ETFTLoadoutsEmoteSlot_MAX": 13
+ },
+ "ETFTLoadoutsSortOrder": {
+  "Standard": 0,
+  "LastAcquired": 1,
+  "ETFTLoadoutsSortOrder_MAX": 2
+ },
+ "ETFTLoadoutsUpgradeShardState": {
+  "Hidden": 0,
+  "Active": 1,
+  "Inactive": 2,
+  "ETFTLoadoutsUpgradeShardState_MAX": 3
+ },
+ "ETFTLoyaltyType": {
+  "None": 0,
+  "XboxGamePass": 1,
+  "PCBang": 2,
+  "ETFTLoyaltyType_MAX": 3
+ },
+ "ETFTLoadoutsPreviewCTA": {
+  "Equip": 0,
+  "Purchase": 1,
+  "ETFTLoadoutsPreviewCTA_MAX": 2
+ },
+ "ETFTLobbyState": {
+  "EndOfGameInterstitial": 0,
+  "EndOfGameSummary": 1,
+  "Frontend": 2,
+  "Hub": 3,
+  "InGame": 4,
+  "Matchmaking": 5,
+  "Reconnect": 6,
+  "SoloMode": 7,
+  "SocialMode": 8,
+  "LoginInterstitial": 9,
+  "Count": 10,
+  "ETFTLobbyState_MAX": 11
+ },
+ "ETFTMatchmakingError": {
+  "None": 0,
+  "ReadyCheckDeclinedParty": 1,
+  "ReadyCheckDeclinedSelf": 2,
+  "Unknown": 3,
+  "Count": 4,
+  "ETFTMatchmakingError_MAX": 5
+ },
+ "ETFTMatchmakingState": {
+  "FindingMatch": 0,
+  "MatchAccepted": 1,
+  "MatchDeclined": 2,
+  "MatchFound": 3,
+  "None": 4,
+  "Count": 5,
+  "ETFTMatchmakingState_MAX": 6
+ },
+ "ETFTPartyMemberRole": {
+  "Member": 0,
+  "Invited": 1,
+  "Leader": 2,
+  "Open": 3,
+  "Count": 4,
+  "ETFTPartyMemberRole_MAX": 5
+ },
+ "ETFTQueueMode": {
+  "Normal": 0,
+  "Pairs": 1,
+  "Turbo": 2,
+  "Tutorial": 3,
+  "Count": 4,
+  "ETFTQueueMode_MAX": 5
+ },
+ "ETFTQueuePosition": {
+  "Top": 0,
+  "Bottom": 1,
+  "Custom": 2,
+  "Developer": 3,
+  "Count": 4,
+  "ETFTQueuePosition_MAX": 5
+ },
+ "ETFTQueueState": {
+  "Disabled": 0,
+  "Enabled": 1,
+  "Selected": 2,
+  "Count": 3,
+  "ETFTQueueState_MAX": 4
+ },
+ "ETFTQueueType": {
+  "Normal": 0,
+  "Ranked": 1,
+  "Ranked_Double_Up": 2,
+  "Tutorial": 3,
+  "PVE_Puzzle": 4,
+  "Choncc_Treasure": 5,
+  "Set_Revival": 6,
+  "Set_Remastered": 7,
+  "Count": 8,
+  "ETFTQueueType_MAX": 9
+ },
+ "ETFTQueueUnlockCeremonyStyle": {
+  "Default": 0,
+  "NPE": 1,
+  "Count": 2,
+  "ETFTQueueUnlockCeremonyStyle_MAX": 3
+ },
+ "ETFTInProgressGameCheckResult": {
+  "Pending": 0,
+  "InProgressGame": 1,
+  "NoInProgressGame": 2,
+  "ReconnectUnavailable": 3,
+  "ServiceError": 4,
+  "TimedOut": 5,
+  "ETFTInProgressGameCheckResult_MAX": 6
+ },
+ "ETFTPlayButtonState": {
+  "Enabled": 0,
+  "Disabled": 1,
+  "Matchmaking": 2,
+  "ETFTPlayButtonState_MAX": 3
+ },
+ "ETFTLoginState": {
+  "Uninitialized": 0,
+  "Initialized": 1,
+  "InProgress": 2,
+  "InQueue": 3,
+  "Succeeded": 4,
+  "Failed": 5,
+  "LoggingOut": 6,
+  "LoggedOut": 7,
+  "Count": 8,
+  "ETFTLoginState_MAX": 9
+ },
+ "ETFTLootCollectionTiming": {
+  "Default": 0,
+  "VacuumOnSpawn": 1,
+  "Count": 2,
+  "ETFTLootCollectionTiming_MAX": 3
+ },
+ "ETFTLootReturnBehavior": {
+  "MoveToHomeArena": 0,
+  "Collect": 1,
+  "Count": 2,
+  "ETFTLootReturnBehavior_MAX": 3
+ },
+ "ETFTLootDistributionStrategy": {
+  "Random": 0,
+  "Clustered": 1,
+  "FixedPoint": 2,
+  "ETFTLootDistributionStrategy_MAX": 3
+ },
+ "ETFTLootPlacementMode": {
+  "RandomWithinTargetedRadius": 0,
+  "ExplicitTarget": 1,
+  "ETFTLootPlacementMode_MAX": 2
+ },
+ "ETFTLootGrantResult": {
+  "Success": 0,
+  "InvalidPlayerSubsystem": 1,
+  "InvalidLootData": 2,
+  "LootFail": 3,
+  "UnsupportedPreSpawnedActor": 4,
+  "ETFTLootGrantResult_MAX": 5
+ },
+ "ETFTStartOfRoundLootLocation": {
+  "BoardCenter": 0,
+  "Tactician": 1,
+  "ETFTStartOfRoundLootLocation_MAX": 2
+ },
+ "ETFTLoyaltySource": {
+  "None": 0,
+  "Xbox": 1,
+  "Loyalty": 2,
+  "TFT_Compensation": 3,
+  "ETFTLoyaltySource_MAX": 4
+ },
+ "ETFTPhaseType": {
+  "Init": 0,
+  "DraftArrival": 1,
+  "Draft": 2,
+  "DraftDeparture": 3,
+  "PlanningArrival": 4,
+  "Planning": 5,
+  "PlanningCeremony": 6,
+  "PlanningDeparture": 7,
+  "CombatArrival": 8,
+  "Combat": 9,
+  "CombatCeremony": 10,
+  "CombatCleanup": 11,
+  "CombatDeparture": 12,
+  "Done": 13,
+  "Never": 14,
+  "Count": 15,
+  "ETFTPhaseType_MAX": 16
+ },
+ "ETFTRoundResult": {
+  "None": 0,
+  "Win": 1,
+  "Loss": 2,
+  "Draw": 3,
+  "Count": 4,
+  "ETFTRoundResult_MAX": 5
+ },
+ "ETFTRoundState": {
+  "None": 0,
+  "Active": 1,
+  "Complete": 2,
+  "Count": 3,
+  "ETFTRoundState_MAX": 4
+ },
+ "ETFTPlayerReadyStatusType": {
+  "NotReady": 0,
+  "Ready": 1,
+  "Count": 2,
+  "ETFTPlayerReadyStatusType_MAX": 3
+ },
+ "ETFTRoundType": {
+  "None": 0,
+  "Carousel": 1,
+  "Encounter": 2,
+  "Combat": 3,
+  "Count": 4,
+  "ETFTRoundType_MAX": 5
+ },
+ "ETFTMatchState": {
+  "None": 0,
+  "Exiting": 1,
+  "Playing": 2,
+  "Count": 3,
+  "ETFTMatchState_MAX": 4
+ },
+ "ETFTMatchEndState": {
+  "NotStarted": 0,
+  "EndingCeremonyPlaying": 1,
+  "Ended": 2,
+  "ETFTMatchEndState_MAX": 3
+ },
+ "ETFTArmyRecordLocation": {
+  "None": 0,
+  "Board": 1,
+  "Bench": 2,
+  "OffGrid": 4,
+  "Sideboard": 8,
+  "ETFTArmyRecordLocation_MAX": 9
+ },
+ "ETFTAbilityResourceSlot": {
+  "Primary": 0,
+  "Secondary": 1,
+  "Invalid": 2,
+  "ETFTAbilityResourceSlot_MAX": 3
+ },
+ "ETFTChampionInfoDisguiseHandlerFlags": {
+  "UseBase": 0,
+  "UseDisguise": 1,
+  "ETFTChampionInfoDisguiseHandlerFlags_MAX": 2
+ },
+ "ETFTChampionInfoPlayerFilterFlags": {
+  "None": 0,
+  "Self": 1,
+  "Teammates": 2,
+  "Enemies": 4,
+  "Neutral": 8,
+  "ETFTChampionInfoPlayerFilterFlags_MAX": 9
+ },
+ "ETFTChampionInfoPushHandlerFlags": {
+  "UseBase": 0,
+  "UsePushedCharacterData": 1,
+  "ETFTChampionInfoPushHandlerFlags_MAX": 2
+ },
+ "ETFTChampionInfoUnitTypeFilterFlags": {
+  "Fighter": 0,
+  "Tank": 1,
+  "Assassin": 2,
+  "Mage": 3,
+  "Marksman": 4,
+  "Support": 5,
+  "ETFTChampionInfoUnitTypeFilterFlags_MAX": 6
+ },
+ "ETFTCharacterInputControlType": {
+  "LocNone": 0,
+  "LocAny": 1,
+  "LocSuppression": 2,
+  "LocKnockup": 3,
+  "LocKnockback": 4,
+  "LocStun": 5,
+  "LocPolymorph": 6,
+  "LocSpells": 7,
+  "LocAttack": 8,
+  "LocMove": 9,
+  "LocMoveFear": 10,
+  "LocMoveBerserk": 11,
+  "LocMoveTaunt": 12,
+  "LocMoveCharm": 13,
+  "LocPartialAttack": 15,
+  "LocPartialSpells": 16,
+  "LocBlind": 17,
+  "LocGrounded": 18,
+  "LocNearsight": 19,
+  "LocAsleep": 20,
+  "LocDrowsy": 21,
+  "ETFTCharacterInputControlType_MAX": 22
+ },
+ "ETFTCosmeticDamageTypes": {
+  "Unknown": 0,
+  "Ice": 1,
+  "Poison": 2,
+  "Electricity": 3,
+  "Fire": 4,
+  "Void": 5,
+  "Light": 6,
+  "Shadow": 7,
+  "ETFTCosmeticDamageTypes_MAX": 8
+ },
+ "ETFTFloat4CompositeDriverToUse": {
+  "None": 0,
+  "XDriver": 1,
+  "YDriver": 2,
+  "ZDriver": 4,
+  "WDriver": 8,
+  "ETFTFloat4CompositeDriverToUse_MAX": 9
+ },
+ "ETFTFloatComparisonOperator": {
+  "Equals": 0,
+  "Greater": 1,
+  "GreaterEquals": 2,
+  "Less": 3,
+  "LessEquals": 4,
+  "ETFTFloatComparisonOperator_MAX": 5
+ },
+ "ETFTHasUnitTagComparisonType": {
+  "Any": 0,
+  "All": 1,
+  "ETFTHasUnitTagComparisonType_MAX": 2
+ },
+ "ETFTHextechBoolOption": {
+  "AlwaysShowExtendedTooltip": 0,
+  "AlwaysShowExtendedTooltipTFT": 1,
+  "AutoAcquireTarget": 2,
+  "AutoDisplayTarget": 3,
+  "CameraZoomOnMouseScroll": 4,
+  "ClampCastTargetLocationWithinMaxRange": 5,
+  "ColorBlindMode": 6,
+  "CursorOverride": 7,
+  "DisableHudSpellClick": 8,
+  "DisableMapSkin_Arcade": 9,
+  "DisableMapSkin_LunarRevel": 10,
+  "DisableMapSkin_MSI": 11,
+  "DisableMapSkin_Odyssey": 12,
+  "DisableMapSkin_PoolParty": 13,
+  "DisableMapSkin_Popstar": 14,
+  "DisableMapSkin_Project": 15,
+  "DisableMapSkin_Snowdown": 16,
+  "DisableMapSkin_StarGuardian": 17,
+  "DisableMapSkin_URF": 18,
+  "DisableMapSkin_Worlds": 19,
+  "EnableAudio": 20,
+  "EnableChampionSpellPreview": 21,
+  "EnableChatFilter": 22,
+  "EnableChatTFT": 23,
+  "EnableCosmeticArenaAudioTFT": 24,
+  "EnableAllCosmeticArenaAudioTFT": 25,
+  "EnableCustomAnnouncer": 26,
+  "EnableWASDMovementRotation": 27,
+  "EnableFXAA": 28,
+  "EnableGlobalSpellCastNotifications": 29,
+  "EnableHUDAnimations": 30,
+  "EnableItemComponentPurchasing": 31,
+  "EnableLightFX": 32,
+  "EnableLineMissileVisuals": 33,
+  "EnableLMBAttackMove": 34,
+  "EnableMobileFXAA": 35,
+  "EnablePushNotifications": 36,
+  "EnableScoutAheadPopOut": 37,
+  "EnableScreenShake": 38,
+  "EnableTargetedAttackMove": 39,
+  "FlashScreenWhenDamaged": 40,
+  "FlashScreenWhenStunned": 41,
+  "FlipMiniMap": 42,
+  "HidePlayerNames": 43,
+  "HideEnemySummonerEmotes": 44,
+  "HideExternalBrowserPrompt": 45,
+  "HideEyeCandy": 46,
+  "HideReciprocityFist": 47,
+  "MacBindSysKeys": 48,
+  "MapScrollSmoothingEnabled": 49,
+  "MiddleClickDragScrollingEnabled": 50,
+  "MinimapMoveSelf": 51,
+  "MinimapEnableAllTimers": 52,
+  "MinimizeCameraMotion": 53,
+  "MirroredScoreBoard": 54,
+  "MuteAmbienceVolume": 55,
+  "MuteAnnouncerVolume": 56,
+  "MuteMasterVolume": 57,
+  "MuteMusicVolume": 58,
+  "MutePingsVolume": 59,
+  "MuteSFXVolume": 60,
+  "MuteNotificationsVolume": 61,
+  "MuteVoiceVolume": 62,
+  "OSXMouseAcceleration": 63,
+  "PointAndClickUsesNewKeybinds": 64,
+  "PredictMovement": 65,
+  "RelativeTeamColors": 66,
+  "ShopBootsPanelPinned": 67,
+  "ShopConsumablesPanelPinned": 68,
+  "ShopInventoryPanelPinned": 69,
+  "ShopInvertDisplayOrder": 70,
+  "ShowAllChannelChat": 71,
+  "ShowAllChannelChatSpectator": 72,
+  "ShowAlliedChat": 73,
+  "ShowAttackRadius": 74,
+  "ShowAutoAttackRangeIndicatorLine": 75,
+  "ShowChampionIndicator": 76,
+  "ShowDamageFloatingText": 77,
+  "ShowDodgeFloatingText": 78,
+  "ShowEnemyDamageFloatingText": 79,
+  "ShowExperienceFloatingText": 80,
+  "ShowGodRay": 81,
+  "ShowGoldFloatingText": 82,
+  "ShowHealFloatingText": 83,
+  "ShowHealthBarAnimations": 84,
+  "ShowHealthBars": 85,
+  "ShowLastHitAssist": 86,
+  "ShowInvulnerableFloatingText": 87,
+  "ShowLevelFloatingText": 88,
+  "ShowLossOfControlUI": 89,
+  "ShowManaDamageFloatingText": 90,
+  "ShowNeutralCamps": 91,
+  "ShowOffScreenPointsOfInterest": 92,
+  "ShowQuestReceivedFloatingText": 93,
+  "ShowRecommendedJunglePath": 94,
+  "ShowScoreFloatingText": 95,
+  "ShowSpecialFloatingText": 96,
+  "ShowSpellCosts": 97,
+  "ShowSpellRecommendation": 98,
+  "ShowSummonerNamesInScoreboard": 99,
+  "ShowTeamFramesOnLeft": 100,
+  "ShowTimestamps": 101,
+  "ShowTurretRangeIndicators": 102,
+  "SmartCastOnKeyRelease": 103,
+  "SmartCastWithIndicator_CastWhenNewSpellSelected": 104,
+  "SnapCameraOnRespawn": 105,
+  "TargetChampionsOnlyAsToggle": 106,
+  "TFTDisableMusicSourceInfo": 107,
+  "VoiceShowPanelWithScoreBoard": 108,
+  "VoiceShowVoiceChatHalos": 109,
+  "WaitForVSync": 110,
+  "Invalid": 255,
+  "ETFTHextechBoolOption_MAX": 256
+ },
+ "ETFTHextechFloatOption": {
+  "AmbienceVolume": 0,
+  "AnnouncerVolume": 1,
+  "ChatNativeOffsetX": 2,
+  "ChatNativeOffsetY": 3,
+  "ChatReplayNativeOffsetX": 4,
+  "ChatReplayNativeOffsetY": 5,
+  "ChatTFTNativeOffsetX": 6,
+  "ChatTFTNativeOffsetY": 7,
+  "ColorBrightness": 8,
+  "ColorContrast": 9,
+  "ColorGamma": 10,
+  "ColorLevel": 11,
+  "CursorScale": 12,
+  "DeathRecapScale": 13,
+  "DynamicCameraSpeed": 14,
+  "OffsetEdgepanSpeed": 15,
+  "CameraOffsetScale": 16,
+  "GlobalScale": 17,
+  "KeyboardScrollSpeed": 18,
+  "MiddleMouseScrollSpeed": 19,
+  "MapScrollSpeed": 20,
+  "MasterVolume": 21,
+  "MinimapScale": 22,
+  "MinimapScaleSpectator": 23,
+  "MusicVolume": 24,
+  "ObjectiveVoteScale": 25,
+  "PingsVolume": 26,
+  "PracticeToolScale": 27,
+  "SfxVolume": 28,
+  "NotificationsVolume": 29,
+  "ShopScale": 32,
+  "VoiceActivationSensitivity": 33,
+  "VoiceInputVolume": 34,
+  "VoiceVolume": 35,
+  "Invalid": 255,
+  "ETFTHextechFloatOption_MAX": 256
+ },
+ "ETFTInputLockType": {
+  "None": 0,
+  "CameraLocking": 1,
+  "Movement": 2,
+  "Abilities": 3,
+  "SummonerSpells": 4,
+  "Shop": 5,
+  "Chat": 6,
+  "MinimapMovement": 7,
+  "CameraMovement": 8,
+  "LeftClick": 9,
+  "RightClick": 10,
+  "Pings": 11,
+  "Emotes": 12,
+  "ETFTInputLockType_MAX": 13
+ },
+ "ETFTIsCastingSpellSlot": {
+  "Spell1": 0,
+  "Spell2": 1,
+  "Spell3": 2,
+  "Spell4": 3,
+  "Recall": 7,
+  "SpellExtra1": 60,
+  "Respawn": 61,
+  "SpellExtra2": 61,
+  "AnySpell": 62,
+  "InvalidSpell": 255,
+  "ETFTIsCastingSpellSlot_MAX": 256
+ },
+ "ETFTIssuedOrder": {
+  "None": 0,
+  "Hold": 1,
+  "MoveTo": 2,
+  "AttackTo": 3,
+  "TempCastSpell": 4,
+  "PetHardAttack": 5,
+  "PetHardMove": 6,
+  "AttackMove": 7,
+  "Taunt": 8,
+  "PetHardReturn": 9,
+  "Stop": 10,
+  "PetHardStop": 11,
+  "Use": 12,
+  "AttackTerrainSustained": 13,
+  "AttackTerrainOnce": 14,
+  "CastSpell": 15,
+  "UnitClickTrigger": 16,
+  "ETFTIssuedOrder_MAX": 17
+ },
+ "ETFTLearnedSpellSlot": {
+  "QSlot": 0,
+  "WSlot": 1,
+  "ESlot": 2,
+  "RSlot": 3,
+  "ETFTLearnedSpellSlot_MAX": 4
+ },
+ "ETFTMaterialDriverFloatModifierType": {
+  "Add": 0,
+  "Subtract": 1,
+  "Multiply": 2,
+  "Divide": 3,
+  "ETFTMaterialDriverFloatModifierType_MAX": 4
+ },
+ "ETFTMaterialParamType": {
+  "Scalar": 0,
+  "Vector": 1,
+  "ETFTMaterialParamType_MAX": 2
+ },
+ "ETFTQualifyingUnitGroup": {
+  "Champion": 0,
+  "AllNonTrivialAIUnit": 1,
+  "AnyGroup": 2,
+  "NumGroups": 2,
+  "ETFTQualifyingUnitGroup_MAX": 3
+ },
+ "ETFTSpellBuffAttributes": {
+  "Invalid": 0,
+  "None": 1,
+  "HomeguardAnimation": 2,
+  "NotableToEsports": 4,
+  "PermanentStacking": 8,
+  "LoLModesPhaseDispellable": 16,
+  "AttackEnhancing": 32,
+  "GameModeSpecific": 64,
+  "ETFTSpellBuffAttributes_MAX": 65
+ },
+ "ETFTSpellBuffType": {
+  "Internal": 0,
+  "Aura": 1,
+  "CombatEnchancer": 2,
+  "CombatDehancer": 3,
+  "SpellShield": 4,
+  "Stun": 5,
+  "Invisibility": 6,
+  "Silence": 7,
+  "Taunt": 8,
+  "Berserk": 9,
+  "Polymorph": 10,
+  "Slow": 11,
+  "Snare": 12,
+  "Damage": 13,
+  "Heal": 14,
+  "Haste": 15,
+  "SpellImmunity": 16,
+  "PhysicalImmunity": 17,
+  "Invulnerability": 18,
+  "AttackSpeedSlow": 19,
+  "NearSight": 20,
+  "Currency": 21,
+  "Fear": 22,
+  "Charm": 23,
+  "Poison": 24,
+  "Suppression": 25,
+  "Blind": 26,
+  "Counter": 27,
+  "Shred": 28,
+  "Flee": 29,
+  "Knockup": 30,
+  "Knockback": 31,
+  "Disarm": 32,
+  "Grounded": 33,
+  "Drowsy": 34,
+  "Asleep": 35,
+  "Obscured": 36,
+  "ClickproofToEnemies": 37,
+  "UnKillable": 38,
+  "ETFTSpellBuffType_MAX": 39
+ },
+ "ETFTSpellSlotIndex": {
+  "Q": 0,
+  "W": 1,
+  "E": 2,
+  "R": 3,
+  "ETFTSpellSlotIndex_MAX": 4
+ },
+ "ETFTCollisionShape": {
+  "Box": 0,
+  "Sphere": 1,
+  "Capsule": 2,
+  "ETFTCollisionShape_MAX": 3
+ },
+ "ETFTComparator": {
+  "Equals": 0,
+  "NotEquals": 1,
+  "Greater": 2,
+  "GreaterOrEqual": 3,
+  "Less": 4,
+  "LessOrEqual": 5,
+  "ETFTComparator_MAX": 6
+ },
+ "ETFTBlendPriority": {
+  "None": 0,
+  "ServerDefaultRotation": 1,
+  "ClientDefaultRotation": 2,
+  "TargetingRotation": 3,
+  "ServerDefaultLocation": 4,
+  "ClientDefaultLocation": 5,
+  "ServerDefaultScale": 6,
+  "ClientDefaultScale": 7,
+  "Pathing": 8,
+  "Gameplay": 9,
+  "Dragging": 10,
+  "Culling": 11,
+  "ETFTBlendPriority_MAX": 12
+ },
+ "ETFTBlendMode": {
+  "Blend": 0,
+  "Multiply": 1,
+  "ETFTBlendMode_MAX": 2
+ },
+ "ETFTMenuItem": {
+  "None": 0,
+  "Friends": 1,
+  "Missions": 2,
+  "Options": 3,
+  "Planner": 4,
+  "Count": 5,
+  "ETFTMenuItem_MAX": 6
+ },
+ "ETFTMenuItemType": {
+  "Modal": 0,
+  "Toggle": 1,
+  "Count": 2,
+  "ETFTMenuItemType_MAX": 3
+ },
+ "ETFTMissionCategoryType": {
+  "Daily": 0,
+  "Weekly": 1,
+  "Event": 2,
+  "Set": 3,
+  "Completed": 4,
+  "Count": 5,
+  "ETFTMissionCategoryType_MAX": 6
+ },
+ "ETFTMissionObjectiveType": {
+  "None": 0,
+  "And": 1,
+  "Or": 2,
+  "Count": 3,
+  "ETFTMissionObjectiveType_MAX": 4
+ },
+ "ETFTMissionStatus": {
+  "Available": 0,
+  "Unavailable": 1,
+  "Error": 2,
+  "Count": 3,
+  "ETFTMissionStatus_MAX": 4
+ },
+ "ETFTMissionCombatPointSource": {
+  "ActiveTraitCount": 0,
+  "TraitLevelValue": 1,
+  "UniqueChampionCount": 2,
+  "ETFTMissionCombatPointSource_MAX": 3
+ },
+ "ETFTMissionTraitAttributeMeasurement": {
+  "PositiveGains": 0,
+  "MaximumValue": 1,
+  "ETFTMissionTraitAttributeMeasurement_MAX": 2
+ },
+ "ETFTMissionItemCountingMode": {
+  "CombinedOnly": 0,
+  "AcquiredOrUpgraded": 1,
+  "ETFTMissionItemCountingMode_MAX": 2
+ },
+ "ETFTMissionMatchRequirement": {
+  "Played": 0,
+  "Won": 1,
+  "Lost": 2,
+  "Count": 3,
+  "ETFTMissionMatchRequirement_MAX": 4
+ },
+ "ETFTMissionPlayerHealthRequirement": {
+  "AtLeastAtFinish": 0,
+  "ExactlyAtFinish": 1,
+  "NeverBelow": 2,
+  "Count": 3,
+  "ETFTMissionPlayerHealthRequirement_MAX": 4
+ },
+ "ETFTMissionBoardMeasurement": {
+  "DeployedUnitCount": 0,
+  "TotalBaseStars": 1,
+  "ActiveTraitCount": 2,
+  "PrismaticTraitCount": 3,
+  "ETFTMissionBoardMeasurement_MAX": 4
+ },
+ "ETFTMissionBoardCheckpoint": {
+  "Anytime": 0,
+  "PrimaryCombatStart": 1,
+  "ETFTMissionBoardCheckpoint_MAX": 2
+ },
+ "ETFTMissionIntegerComparison": {
+  "Any": 0,
+  "GreaterThan": 1,
+  "AtLeast": 2,
+  "EqualTo": 3,
+  "AtMost": 4,
+  "LessThan": 5,
+  "ETFTMissionIntegerComparison_MAX": 6
+ },
+ "ETFTMissionRewardKind": {
+  "Progression": 0,
+  "Currency": 1,
+  "Entitlement": 2,
+  "LifetimeStatDelta": 3,
+  "Count": 4,
+  "ETFTMissionRewardKind_MAX": 5
+ },
+ "ETFTMissionRepeatPolicy": {
+  "Once": 0,
+  "Unlimited": 1,
+  "Limited": 2,
+  "Count": 3,
+  "ETFTMissionRepeatPolicy_MAX": 4
+ },
+ "ETFTMissionType": {
+  "Easy": 0,
+  "Hard": 1,
+  "Repeatable": 2,
+  "Unlock": 3,
+  "Use": 4,
+  "Stat1": 5,
+  "Stat2": 6,
+  "Stat3": 7,
+  "Count": 8,
+  "ETFTMissionType_MAX": 9
+ },
+ "ETFTMissionSubjectType": {
+  "Champion": 0,
+  "Trait": 1,
+  "Item": 2,
+  "Augment": 3,
+  "Count": 4,
+  "ETFTMissionSubjectType_MAX": 5
+ },
+ "ETFTMissionChampionProgressMode": {
+  "Independent": 0,
+  "Shared": 1,
+  "Count": 2,
+  "ETFTMissionChampionProgressMode_MAX": 3
+ },
+ "ETFTMissionCompletionRule": {
+  "All": 0,
+  "Any": 1,
+  "Count": 2,
+  "ETFTMissionCompletionRule_MAX": 3
+ },
+ "ETFTMissionExpansionMode": {
+  "PerSubject": 0,
+  "SingleMission": 1,
+  "Count": 2,
+  "ETFTMissionExpansionMode_MAX": 3
+ },
+ "ETFTMissionReporting": {
+  "AccumulatedValue": 0,
+  "GoalCompleted": 1,
+  "Count": 2,
+  "ETFTMissionReporting_MAX": 3
+ },
+ "ETFTDeploymentEnvironment": {
+  "Internal": 0,
+  "Pbe": 1,
+  "Live": 2,
+  "ETFTDeploymentEnvironment_MAX": 3
+ },
+ "ETFTMissionGameplayEventKind": {
+  "Occurrence": 0,
+  "Amount": 1,
+  "ETFTMissionGameplayEventKind_MAX": 2
+ },
+ "ETFTMissionRuntimeState": {
+  "Uninitialized": 0,
+  "Initialized": 1,
+  "Tracking": 2,
+  "Finalized": 3,
+  "Stopped": 4,
+  "Count": 5,
+  "ETFTMissionRuntimeState_MAX": 6
+ },
+ "ETFTModalState": {
+  "Focused": 0,
+  "SuspendedVisible": 1,
+  "SuspendedHidden": 2,
+  "Count": 3,
+  "ETFTModalState_MAX": 4
+ },
+ "ETFTModalZOrder": {
+  "BaseShroud": 0,
+  "BaseContent": 1,
+  "Stack1Shroud": 2,
+  "Stack1Content": 3,
+  "Stack2Shroud": 4,
+  "Stack2Content": 5,
+  "Stack3Shroud": 6,
+  "Stack3Content": 7,
+  "Stack4Shroud": 8,
+  "Stack4Content": 9,
+  "Stack5Shroud": 10,
+  "Stack5Content": 11,
+  "Count": 12,
+  "ETFTModalZOrder_MAX": 13
+ },
+ "ETFTModalLayerType": {
+  "Base": 0,
+  "Stack1": 1,
+  "Stack2": 2,
+  "Stack3": 3,
+  "Stack4": 4,
+  "Stack5": 5,
+  "Count": 6,
+  "ETFTModalLayerType_MAX": 7
+ },
+ "ETFTMovementEasing": {
+  "Linear": 0,
+  "Step": 1,
+  "SinusoidalIn": 2,
+  "SinusoidalOut": 3,
+  "SinusoidalInOut": 4,
+  "EaseIn": 5,
+  "EaseOut": 6,
+  "EaseInOut": 7,
+  "ExpoIn": 8,
+  "ExpoOut": 9,
+  "ExpoInOut": 10,
+  "CircularIn": 11,
+  "CircularOut": 12,
+  "CircularInOut": 13,
+  "ETFTMovementEasing_MAX": 14
+ },
+ "ETFTMovementState": {
+  "Init": 0,
+  "Moving": 1,
+  "Complete": 2,
+  "BlendOut": 3,
+  "Cleanup": 4,
+  "Destroy": 5,
+  "ETFTMovementState_MAX": 6
+ },
+ "ETFTMinBounceBehavior": {
+  "Roll": 0,
+  "MinHeight": 1,
+  "ETFTMinBounceBehavior_MAX": 2
+ },
+ "ETFTSmoothMultiPointTraversalMode": {
+  "FixedSpeed": 0,
+  "FixedTime": 1,
+  "Count": 2,
+  "ETFTSmoothMultiPointTraversalMode_MAX": 3
+ },
+ "ETFTMovementEventType": {
+  "Started": 0,
+  "EndComplete": 1,
+  "EndInterrupt": 2,
+  "Bounce": 3,
+  "ETFTMovementEventType_MAX": 4
+ },
+ "ETFTMovementInstanceSpecialCaseType": {
+  "None": 0,
+  "TeleportSimple": 1,
+  "FixedSpeed": 2,
+  "FixedTimeWithHeight": 3,
+  "FaceTarget": 4,
+  "FixedSpeedRotationBlend": 5,
+  "FixedSpeedSpline": 6,
+  "Tactician": 7,
+  "Count": 8,
+  "ETFTMovementInstanceSpecialCaseType_MAX": 9
+ },
+ "ETFTMusicSelectionStrategy": {
+  "HighestScore": 0,
+  "PreferNoRepeat": 1,
+  "ETFTMusicSelectionStrategy_MAX": 2
+ },
+ "ETFTGenericMusicActTiming": {
+  "AugmentPick": 0,
+  "RoundStart": 1,
+  "ETFTGenericMusicActTiming_MAX": 2
+ },
+ "ETFTMusicType": {
+  "Arena": 0,
+  "Generic": 1,
+  "Carousel": 2,
+  "ETFTMusicType_MAX": 3
+ },
+ "ETFTNetworkCost": {
+  "Unknown": 0,
+  "Unmetered": 1,
+  "Metered": 2,
+  "ETFTNetworkCost_MAX": 3
+ },
+ "ETFTNiagaraState": {
+  "Unknown": 0,
+  "Deactivated": 1,
+  "DeactivatedOverride": 2,
+  "Hidden": 3,
+  "Visible": 4,
+  "ETFTNiagaraState_MAX": 5
+ },
+ "ETFTPassEnvironmentType": {
+  "internal": 0,
+  "preprod": 1,
+  "pbe": 2,
+  "prod": 3,
+  "Count": 4,
+  "ETFTPassEnvironmentType_MAX": 5
+ },
+ "ETFTPassMilestoneState": {
+  "Unknown": 0,
+  "Claimable": 1,
+  "Complete": 2,
+  "Rewardable": 3,
+  "Upcoming": 4,
+  "ETFTPassMilestoneState_MAX": 5
+ },
+ "ETFTTieredPassMilestoneType": {
+  "Cosmetic": 0,
+  "GameplayFeature": 1,
+  "Count": 2,
+  "ETFTTieredPassMilestoneType_MAX": 3
+ },
+ "ETFTPopupDisplayState": {
+  "NotDisplayed": 0,
+  "Displayed": 1,
+  "TransitioningOut": 2,
+  "Count": 3,
+  "ETFTPopupDisplayState_MAX": 4
+ },
+ "ETFTPopupMethod": {
+  "Modal": 0,
+  "Dialog": 1,
+  "SystemMessage": 2,
+  "Count": 3,
+  "ETFTPopupMethod_MAX": 4
+ },
+ "ETFTLivePatchStatus": {
+  "None": 0,
+  "AppUpdatePending": 1,
+  "StreamingInstallPending": 2,
+  "ContentCheckResumed": 3,
+  "Cancelled": 4,
+  "ETFTLivePatchStatus_MAX": 5
+ },
+ "ETFTPanelType": {
+  "None": 0,
+  "Right": 1,
+  "Left": 2,
+  "Count": 3,
+  "ETFTPanelType_MAX": 4
+ },
+ "ETFTPauseState": {
+  "None": 0,
+  "Paused": 1,
+  "Resuming": 2,
+  "Count": 3,
+  "ETFTPauseState_MAX": 4
+ },
+ "ETFTMetricTelemetryDataAggregationFlags": {
+  "None": 0,
+  "Min": 1,
+  "Max": 2,
+  "Avg": 4,
+  "P90": 8,
+  "P99": 16,
+  "P999": 32,
+  "P9999": 64,
+  "NumSamples": 128,
+  "LatestValue": 256
+ },
+ "ETFTPerformanceConfigTestTypes": {
+  "None": 0,
+  "Arena": 1,
+  "Character": 2,
+  "SanityTestAllocation": 4,
+  "Battle": 8,
+  "Tactician": 16,
+  "Boom": 32,
+  "Emote": 64,
+  "Portal": 128,
+  "ETFTPerformanceConfigTestTypes_MAX": 129
+ },
+ "ETFTPerformanceConfigPlatform": {
+  "None": 0,
+  "Windows": 1,
+  "Android": 2,
+  "IOS": 4,
+  "ETFTPerformanceConfigPlatform_MAX": 5
+ },
+ "ETFTPingType": {
+  "OnMyWay": 0,
+  "Danger": 1,
+  "AssistMe": 2,
+  "EnemyMissing": 3,
+  "Caution": 4,
+  "Generic": 5,
+  "Count": 6,
+  "None": 7,
+  "ETFTPingType_MAX": 8
+ },
+ "ETFTPlannerViewState": {
+  "None": 0,
+  "MyTeams": 1,
+  "TeamEditor": 2,
+  "Count": 3,
+  "ETFTPlannerViewState_MAX": 4
+ },
+ "ETFTPlannerTeamSortOption": {
+  "LastViewed": 0,
+  "LastActive": 1,
+  "LastCreated": 2,
+  "Alphabetical": 3,
+  "Count": 4,
+  "ETFTPlannerTeamSortOption_MAX": 5
+ },
+ "ETFTTeamCodeError": {
+  "None": 0,
+  "NotEnoughData": 1,
+  "TooMuchData": 2,
+  "BadVersionBlob": 3,
+  "BadSetBlob": 4,
+  "BadChampionBlob": 5,
+  "VersionNotSupported": 6,
+  "SetNotFound": 7,
+  "ChampionNotFound": 8,
+  "EmptyTeamCode": 9,
+  "EmptyTeam": 10,
+  "BadSetCode": 11,
+  "BadChampionCode": 12,
+  "TooManyChampions": 13,
+  "InvalidArmy": 14,
+  "InvalidGrid": 15,
+  "Count": 16,
+  "ETFTTeamCodeError_MAX": 17
+ },
+ "ETFTTeamNameError": {
+  "None": 0,
+  "EmptyName": 1,
+  "ProfanityFilter": 2,
+  "SanitizerError": 3,
+  "Count": 4,
+  "ETFTTeamNameError_MAX": 5
+ },
+ "ETFTPlatformLayout": {
+  "Large": 0,
+  "Small": 1,
+  "Count": 2,
+  "ETFTPlatformLayout_MAX": 3
+ },
+ "ETFTPlatformScalingProfile": {
+  "None": 0,
+  "Mobile": 1,
+  "Tablet": 2,
+  "PC": 3,
+  "Count": 4,
+  "ETFTPlatformScalingProfile_MAX": 5
+ },
+ "ETFTSubmitReportState": {
+  "None": 0,
+  "Initializing": 1,
+  "PendingUser": 2,
+  "PendingToken": 3,
+  "PendingPost": 4,
+  "ETFTSubmitReportState_MAX": 5
+ },
+ "ETFTPortalType": {
+  "Short": 0,
+  "Long": 1,
+  "Fake": 2,
+  "Count": 3,
+  "ETFTPortalType_MAX": 4
+ },
+ "ETFTPortalVisibility": {
+  "All": 0,
+  "OwnerOnly": 1,
+  "AllExceptOwner": 2,
+  "Count": 3,
+  "ETFTPortalVisibility_MAX": 4
+ },
+ "ETFTArenaQueryType": {
+  "ClosestToPlayer": 0,
+  "OwningPlayer": 1,
+  "Count": 2,
+  "ETFTArenaQueryType_MAX": 3
+ },
+ "ETFTSpawnPositionType": {
+  "Home": 0,
+  "Away": 1,
+  "Scout": 2,
+  "ETFTSpawnPositionType_MAX": 3
+ },
+ "ETFTTacticianPlayerType": {
+  "Controlled": 0,
+  "Original": 1,
+  "Clone": 2,
+  "Count": 3,
+  "ETFTTacticianPlayerType_MAX": 4
+ },
+ "ETFTPortalDataVersion": {
+  "Initial": 0,
+  "AddedCosmeticImageDataComponent": 1,
+  "AddedDescriptionDataComponent": 2,
+  "ETFTPortalDataVersion_MAX": 3
+ },
+ "ETFTProjectileState": {
+  "None": 0,
+  "Spawn": 1,
+  "Spawned": 2,
+  "Fired": 3,
+  "Moving": 4,
+  "Arrived": 5,
+  "Stopped": 6,
+  "Linger": 7,
+  "Destroy": 8,
+  "Destroyed": 9,
+  "Count": 10,
+  "ETFTProjectileState_MAX": 11
+ },
+ "ETFTProjectileTravelEffectStopBehavior": {
+  "Deactivate": 0,
+  "DeactivateImmediate": 1,
+  "ETFTProjectileTravelEffectStopBehavior_MAX": 2
+ },
+ "ETFTQuestGrantResult": {
+  "Success": 0,
+  "InvalidPlayerSubsystem": 1,
+  "InvalidQuestData": 2,
+  "InvalidQuestAbility": 3,
+  "MissingPlayerArmy": 4,
+  "UnsupportedPreSpawnedActor": 5,
+  "ETFTQuestGrantResult_MAX": 6
+ },
+ "ETFTRankedSummaryMessageType": {
+  "None": 0,
+  "Promotion": 1,
+  "Demotion": 2,
+  "FullParty": 3,
+  "RankDisparity": 4,
+  "ETFTRankedSummaryMessageType_MAX": 5
+ },
+ "ETFTRankedTier": {
+  "Unranked": 0,
+  "Iron": 1,
+  "Bronze": 2,
+  "Silver": 3,
+  "Gold": 4,
+  "Platinum": 5,
+  "Emerald": 6,
+  "Diamond": 7,
+  "Master": 8,
+  "Grandmaster": 9,
+  "Challenger": 10,
+  "Count": 11,
+  "ETFTRankedTier_MAX": 12
+ },
+ "ETFTRankedDivision": {
+  "None": 0,
+  "I": 1,
+  "II": 2,
+  "III": 3,
+  "IV": 4,
+  "Count": 5,
+  "ETFTRankedDivision_MAX": 6
+ },
+ "ETFTRankedCeremonyType": {
+  "WaitingForResults": 0,
+  "FinishedProvisionals": 1,
+  "Promotion": 2,
+  "PromotionToMasterApex": 3,
+  "NoPromotion": 4,
+  "ETFTRankedCeremonyType_MAX": 5
+ },
+ "ETFTRankedCeremonyVideoPhase": {
+  "None": 0,
+  "PreviousTierOutro": 1,
+  "NewTierIntro": 2,
+  "Count": 3,
+  "ETFTRankedCeremonyVideoPhase_MAX": 4
+ },
+ "ETFTRegion": {
+  "JP1": 0,
+  "KR": 1,
+  "OC1": 2,
+  "SG2": 3,
+  "TW2": 4,
+  "VN2": 5,
+  "EUN1": 6,
+  "EUW1": 7,
+  "ME1": 8,
+  "RU": 9,
+  "TR1": 10,
+  "BR1": 11,
+  "LA1": 12,
+  "LA2": 13,
+  "NA1": 14,
+  "Tencent": 15,
+  "PBE1": 16,
+  "ETFTRegion_MAX": 17
+ },
+ "ETFTRenderSettingMPCDataVersion": {
+  "Initial": 0,
+  "ETFTRenderSettingMPCDataVersion_MAX": 1
+ },
+ "ETFTRenderSettingMPCParam": {
+  "TFTShadingModelEnable": 0,
+  "CharacterDirectionalLightIntensity": 1,
+  "CharacterEmissiveIntensity": 2,
+  "CharacterDirectionalLightOverride": 3,
+  "CharacterIndirectLightOverride": 4,
+  "CharacterSelfShadowing": 5,
+  "CharacterSelfIllumination": 6,
+  "CharacterShadingPower": 7,
+  "CharacterCastShadowAmount": 8,
+  "ArenaShadowAmount": 9,
+  "ArenaLightmapScale": 10,
+  "ArenaUseDiffuseIrradiance": 11,
+  "MapSkinPPEnable": 12,
+  "SkyLightEnabled": 13,
+  "SkyMeasuredColor": 14,
+  "HorizonMeasuredColor": 15,
+  "GroundMeasuredColor": 16,
+  "SkylightLightingChannel": 17,
+  "EnableFog": 18,
+  "FogColor": 19,
+  "FogTransitionColor": 20,
+  "FogStart": 21,
+  "FogEnd": 22,
+  "FogEmissiveRemap": 23,
+  "FogOutputColorExponent": 24,
+  "LevelPosition": 25,
+  "Count": 26,
+  "ETFTRenderSettingMPCParam_MAX": 27
+ },
+ "ETFTColorBlendMode": {
+  "RGB": 0,
+  "HSV": 1,
+  "Count": 2,
+  "ETFTColorBlendMode_MAX": 3
+ },
+ "ETFTRenderSettingMode": {
+  "Hextech": 0,
+  "TFT": 1,
+  "Count": 2,
+  "ETFTRenderSettingMode_MAX": 3
+ },
+ "ETFTHextechSkylightMethod": {
+  "Measurement": 0,
+  "Count": 1,
+  "ETFTHextechSkylightMethod_MAX": 2
+ },
+ "ETFTRelevancySnapshotPolicy": {
+  "Location": 0,
+  "Subject": 1,
+  "Unresolved": 2,
+  "ETFTRelevancySnapshotPolicy_MAX": 3
+ },
+ "ETFTRelevancySnapshotHealth": {
+  "Current": 0,
+  "Stale": 1,
+  "Dead": 2,
+  "Error": 3,
+  "Uncached": 4,
+  "ETFTRelevancySnapshotHealth_MAX": 5
+ },
+ "ETFTRelevancySnapshotPoolState": {
+  "None": 0,
+  "Pooled": 1,
+  "Active": 2,
+  "ETFTRelevancySnapshotPoolState_MAX": 3
+ },
+ "ETFTRelevancySnapshotNetworkFilter": {
+  "NotApplicable": 0,
+  "Unfiltered": 1,
+  "Relevancy": 2,
+  "Unknown": 3,
+  "ETFTRelevancySnapshotNetworkFilter_MAX": 4
+ },
+ "ETFTReplayStreamerType": {
+  "Http": 0,
+  "InMemory": 1,
+  "LocalFile": 2,
+  "Null": 3,
+  "Unknown": 4,
+  "ETFTReplayStreamerType_MAX": 5
+ },
+ "ETFTReinforcementArmyTravelEvent": {
+  "Begin": 0,
+  "End": 1,
+  "Count": 2,
+  "ETFTReinforcementArmyTravelEvent_MAX": 3
+ },
+ "ETFTRewardType": {
+  "Arena": 0,
+  "BeginnerTalent": 1,
+  "Boom": 2,
+  "Currency": 3,
+  "Emote": 4,
+  "PlayerIcon": 5,
+  "Portal": 6,
+  "SetRevivalSkill": 7,
+  "Tactician": 8,
+  "TreasureChest": 9,
+  "Count": 10,
+  "ETFTRewardType_MAX": 11
+ },
+ "ETFTPhaseProgressionType": {
+  "Timed": 0,
+  "ReadyCheck": 1,
+  "Count": 2,
+  "ETFTPhaseProgressionType_MAX": 3
+ },
+ "ETFTPhaseDataVersion": {
+  "Initial": 0,
+  "MigratedArmyAbilitiesToAbilityRef": 1,
+  "ETFTPhaseDataVersion_MAX": 2
+ },
+ "ETFTRoundTimeline": {
+  "Past": 0,
+  "Current": 1,
+  "Future": 2,
+  "ETFTRoundTimeline_MAX": 3
+ },
+ "ETFTRoundValidType": {
+  "ValidRound": 0,
+  "InvalidRound": 1,
+  "ETFTRoundValidType_MAX": 2
+ },
+ "ETFTScalabilityQualityLevel": {
+  "None": 0,
+  "Low": 1,
+  "Medium": 2,
+  "High": 4,
+  "Epic": 8,
+  "Cinematic": 16,
+  "ETFTScalabilityQualityLevel_MAX": 17
+ },
+ "ETFTScoreboardKillEffectStep": {
+  "Killer": 0,
+  "Victim": 1,
+  "ETFTScoreboardKillEffectStep_MAX": 2
+ },
+ "ETFTScoreboardNotificationType": {
+  "LevelUp": 0,
+  "WinStreak": 1,
+  "BossesDefeatedScore": 2,
+  "ChampStarLevelScore": 3,
+  "CloseCallScore": 4,
+  "GoldInterestScore": 5,
+  "ItemGreedScore": 6,
+  "RoundsWonScore": 7,
+  "SurvivingDamageScore": 8,
+  "TimeBonusScore": 9,
+  "ETFTScoreboardNotificationType_MAX": 10
+ },
+ "ETFTCurrencyId": {
+  "Coin": 0,
+  "MythicTrovesToken": 1,
+  "RP": 2,
+  "StandardCoin": 3,
+  "StarShard": 4,
+  "TrovesToken": 5,
+  "UltraPremiumCoin": 6,
+  "Set19WelcomeToken": 7,
+  "Count": 8,
+  "ETFTCurrencyId_MAX": 9
+ },
+ "ETFTGapsLeaderboardType": {
+  "ROSTER": 0,
+  "PLAYER": 1,
+  "ETFTGapsLeaderboardType_MAX": 2
+ },
+ "ETFTInventoryId": {
+  "Arena": 0,
+  "Boom": 1,
+  "Emote": 2,
+  "EventPass": 3,
+  "EventPlayerTag": 4,
+  "EventRibbon": 5,
+  "Playbook": 6,
+  "RegaliaBanner": 7,
+  "RegaliaCrest": 8,
+  "SetRevivalSkill": 9,
+  "Tactician": 10,
+  "TournamentFlag": 11,
+  "TournamentFrame": 12,
+  "TournamentTrophy": 13,
+  "WardSkin": 14,
+  "Portal": 15,
+  "BeginnerTalent": 16,
+  "ProfileIcon": 17,
+  "EventPveBuddy": 18,
+  "EventPveDifficulty": 19,
+  "JadeRuneGlyph": 20,
+  "JadeRuneMark": 21,
+  "JadeRunePage": 22,
+  "JadeRuneQuintessence": 23,
+  "JadeRuneSeal": 24,
+  "JadeRuneSlot": 25,
+  "NexusFinisher": 26,
+  "Portrait": 27,
+  "Loyalty": 28,
+  "Count": 29,
+  "ETFTInventoryId_MAX": 30
+ },
+ "ETFTMatchHistoryTagQueryType": {
+  "And": 0,
+  "Or": 1,
+  "ETFTMatchHistoryTagQueryType_MAX": 2
+ },
+ "ETFTPartiesSetGameModeErrorType": {
+  "Generic": 0,
+  "PartyNotFound": 1,
+  "PlayerNotFound": 2,
+  "NotInParty": 3,
+  "RmsNotConnected": 4,
+  "MakeReadyFailed": 5,
+  "ExitMatchmakingFailed": 6,
+  "ETFTPartiesSetGameModeErrorType_MAX": 7
+ },
+ "ETFTPassClaimType": {
+  "Claimable": 0,
+  "AutoClaim": 1,
+  "Selectable": 2,
+  "Count": 3,
+  "ETFTPassClaimType_MAX": 4
+ },
+ "ETFTPassState": {
+  "Unknown": 0,
+  "Active": 1,
+  "NotActive": 2,
+  "ProgressionError": 3,
+  "RewardsError": 4,
+  "ETFTPassState_MAX": 5
+ },
+ "ETFTPassType": {
+  "Battle": 0,
+  "DailyLogin": 1,
+  "Event": 2,
+  "MobilePush": 3,
+  "NPETalent": 4,
+  "Pengus": 5,
+  "SetAroundGameExperience": 6,
+  "SkillTree": 7,
+  "Trait": 8,
+  "Count": 9,
+  "ETFTPassType_MAX": 10
+ },
+ "ETFTTieredPassClaimMilestoneStatus": {
+  "Unavailable": 0,
+  "Success": 1,
+  "AlreadyClaimed": 2,
+  "InsufficientCurrency": 3,
+  "PrerequisitesNotFulfilled": 4,
+  "InvalidRewardSelection": 5,
+  "RewardGrantFailed": 6,
+  "InvalidPayload": 7,
+  "Count": 8,
+  "ETFTTieredPassClaimMilestoneStatus_MAX": 9
+ },
+ "ETFTTieredPassMilestoneCostStatus": {
+  "Unavailable": 0,
+  "Fulfilled": 1,
+  "Unfulfilled": 2,
+  "Count": 3,
+  "ETFTTieredPassMilestoneCostStatus_MAX": 4
+ },
+ "ETFTTieredPassMilestonePrerequisiteStatus": {
+  "Unavailable": 0,
+  "Fulfilled": 1,
+  "Unfulfilled": 2,
+  "Count": 3,
+  "ETFTTieredPassMilestonePrerequisiteStatus_MAX": 4
+ },
+ "ETFTTieredPassMilestonePrerequisiteType": {
+  "Unknown": 0,
+  "CurrencyEarned": 1,
+  "CurrencySpent": 2,
+  "MilestoneUnlocked": 3,
+  "Count": 4,
+  "ETFTTieredPassMilestonePrerequisiteType_MAX": 5
+ },
+ "ETFTTieredPassMilestoneRewardStatus": {
+  "Unavailable": 0,
+  "Claimed": 1,
+  "Unclaimed": 2,
+  "Count": 3,
+  "ETFTTieredPassMilestoneRewardStatus_MAX": 4
+ },
+ "ETFTTieredPassMilestoneStatus": {
+  "Unavailable": 0,
+  "Locked": 1,
+  "Unlockable": 2,
+  "Unlocked": 3,
+  "Count": 4,
+  "ETFTTieredPassMilestoneStatus_MAX": 5
+ },
+ "ETFTTieredPassRewardContentType": {
+  "Unknown": 0,
+  "Entitlement": 1,
+  "Wallet": 2,
+  "Count": 3,
+  "ETFTTieredPassRewardContentType_MAX": 4
+ },
+ "ETFTTieredPassTransactionStatus": {
+  "Unavailable": 0,
+  "Success": 1,
+  "Failure": 2,
+  "Count": 3,
+  "ETFTTieredPassTransactionStatus_MAX": 4
+ },
+ "ETFTAdventuresCurrencyType": {
+  "RED": 0,
+  "GREEN": 1,
+  "BLUE": 2,
+  "KEY": 3,
+  "ETFTAdventuresCurrencyType_MAX": 4
+ },
+ "ETFTAdventuresProgressionStatus": {
+  "OWNED": 0,
+  "ELIGIBLE": 1,
+  "INELIGIBLE": 2,
+  "ETFTAdventuresProgressionStatus_MAX": 3
+ },
+ "ETFTMobileAppUpdateStatus": {
+  "UpToDate": 0,
+  "UpdateAvailable": 1,
+  "UserCancelled": 2,
+  "Checking": 3,
+  "Count": 4,
+  "ETFTMobileAppUpdateStatus_MAX": 5
+ },
+ "ETFTServiceLoadTask": {
+  "InventoryMappings": 0,
+  "SummonerToken": 1,
+  "SummonerProfile": 2,
+  "Loadouts": 3,
+  "PlayerPreferences": 4,
+  "ETFTServiceLoadTask_MAX": 5
+ },
+ "ETFTServicesStartupProfile": {
+  "FullLaunch": 0,
+  "BridgeLaunch": 1,
+  "Count": 2,
+  "ETFTServicesStartupProfile_MAX": 3
+ },
+ "ETFTServicesState": {
+  "Uninitialized": 0,
+  "Initialized": 1,
+  "LoggingIn": 2,
+  "Loading": 3,
+  "Ready": 4,
+  "LoggingOut": 5,
+  "Failed": 6,
+  "ETFTServicesState_MAX": 7
+ },
+ "ETFTServicesFailureReason": {
+  "LoadingFailed": 0,
+  "LoginQueueBusy": 1,
+  "Unknown": 2,
+  "ETFTServicesFailureReason_MAX": 3
+ },
+ "ETFTSetDataType": {
+  "Champion": 0,
+  "Character": 1,
+  "Item": 2,
+  "Trait": 3,
+  "Augment": 4,
+  "Charm": 5,
+  "Encounter": 6,
+  "Count": 7,
+  "ETFTSetDataType_MAX": 8
+ },
+ "ETFTSkillTreeRank": {
+  "Unranked": 0,
+  "Apprentice": 1,
+  "Guide": 2,
+  "Expert": 3,
+  "Guru": 4,
+  "Scholar": 5,
+  "Sage": 6,
+  "Oracle": 7,
+  "Visionary": 8,
+  "Count": 9,
+  "ETFTSkillTreeRank_MAX": 10
+ },
+ "ETFTSetRevivalHubSectionType": {
+  "Leaderboard": 0,
+  "SkillTree": 1,
+  "EventPass": 2,
+  "None": 3,
+  "Count": 4,
+  "ETFTSetRevivalHubSectionType_MAX": 5
+ },
+ "ETFTAudioSettingsChannel": {
+  "Global": 0,
+  "Music": 1,
+  "SFX": 2,
+  "Voice": 3,
+  "Ambience": 4,
+  "Count": 5,
+  "ETFTAudioSettingsChannel_MAX": 6
+ },
+ "ETFTAudioSettingsVolumeContext": {
+  "Global": 0,
+  "InGame": 1,
+  "Count": 2,
+  "ETFTAudioSettingsVolumeContext_MAX": 3
+ },
+ "ETFTKeybindModifiers": {
+  "None": 0,
+  "Ctrl": 1,
+  "Shift": 2,
+  "Alt": 4,
+  "All": 255,
+  "ETFTKeybindModifiers_MAX": 256
+ },
+ "ETFTKeyConflictBehavior": {
+  "None": 0,
+  "Unbind": 1,
+  "Prevent": 2,
+  "ETFTKeyConflictBehavior_MAX": 3
+ },
+ "ETFTSettingsBlockUserResult": {
+  "EmptyName": 0,
+  "NameTooShort": 1,
+  "MissingGameTag": 2,
+  "BlockSelf": 3,
+  "AlreadyBlocked": 4,
+  "InvalidName": 5,
+  "ServiceError": 6,
+  "Success": 7,
+  "None": 8,
+  "ETFTSettingsBlockUserResult_MAX": 9
+ },
+ "ETFTSettingsCategory": {
+  "General": 0,
+  "Audio": 1,
+  "Graphics": 2,
+  "Gameplay": 3,
+  "Social": 4,
+  "Count": 5,
+  "ETFTSettingsCategory_MAX": 6
+ },
+ "ETFTSettingsEndGameButtonState": {
+  "Hidden": 0,
+  "SurrenderEnabled": 1,
+  "SurrenderDisabled": 2,
+  "LeaveGame": 3,
+  "ETFTSettingsEndGameButtonState_MAX": 4
+ },
+ "ETFTShopActiveStatusType": {
+  "Open": 0,
+  "Closed": 1,
+  "Count": 2,
+  "ETFTShopActiveStatusType_MAX": 3
+ },
+ "ETFTShopRemovalReason": {
+  "None": 0,
+  "Purchase": 1,
+  "Reroll": 2,
+  "ETFTShopRemovalReason_MAX": 3
+ },
+ "ETFTShopItemRarity": {
+  "Empty": 0,
+  "OneCost": 1,
+  "TwoCost": 2,
+  "ThreeCost": 3,
+  "FourCost": 4,
+  "FiveCost": 5,
+  "Charm": 6,
+  "Count": 7,
+  "ETFTShopItemRarity_MAX": 8
+ },
+ "ETFTShopPurchaseFailureReason": {
+  "ShopUnavailable": 0,
+  "InvalidSlot": 1,
+  "PurchaseBlocked": 2,
+  "InvalidOffering": 3,
+  "InsufficientCurrency": 4,
+  "BenchFull": 5,
+  "BoardCapacityFull": 6,
+  "NoValidSlot": 7,
+  "GrantRejected": 8,
+  "IncomeActionFailed": 9,
+  "GrantFailed": 10,
+  "PartialGrantFailed": 11,
+  "Count": 12,
+  "ETFTShopPurchaseFailureReason_MAX": 13
+ },
+ "ETFTShopRerollCostModType": {
+  "None": -1,
+  "UnlimitedRerolls": 0,
+  "TemporaryFreeReroll": 1,
+  "TemporaryDiscountReroll": 2,
+  "PersistentFreeReroll": 3,
+  "PersistentDiscountReroll": 4,
+  "Count": 5,
+  "ETFTShopRerollCostModType_MAX": 6
+ },
+ "ETFTAutoOpenShopOnPlanning": {
+  "Unset": 0,
+  "ForceOpen": 1,
+  "ForceClose": 2,
+  "ETFTAutoOpenShopOnPlanning_MAX": 3
+ },
+ "ETFTShopLifetime": {
+  "Game": 0,
+  "Round": 1,
+  "Roll": 2,
+  "ETFTShopLifetime_MAX": 3
+ },
+ "ETFTShopSlotCostModifierMode": {
+  "Override": 0,
+  "Add": 1,
+  "Multiply": 2,
+  "ETFTShopSlotCostModifierMode_MAX": 3
+ },
+ "ETFTScoutingReason": {
+  "Myself": 0,
+  "Scouting": 1,
+  "Carousel": 2,
+  "Encounter": 3,
+  "PlayerVictory": 4,
+  "Reinforcement": 5,
+  "ETFTScoutingReason_MAX": 6
+ },
+ "ETFTEntryRefundStatus": {
+  "NotRefundable": 0,
+  "Refundable": 1,
+  "Refunded": 2,
+  "ETFTEntryRefundStatus_MAX": 3
+ },
+ "ETFTStoreFilterType": {
+  "Pass": 0,
+  "Bundle": 1,
+  "Tactician": 2,
+  "Arena": 3,
+  "Currency": 4,
+  "Count": 5,
+  "ETFTStoreFilterType_MAX": 6
+ },
+ "ETFTStoreInternalState": {
+  "None": 0,
+  "BountiesPullCelebration": 1,
+  "Crafting": 2,
+  "MythicDetail": 3,
+  "Count": 4,
+  "ETFTStoreInternalState_MAX": 5
+ },
+ "ETFTStoreItemType": {
+  "LittleLegend": 0,
+  "Arena": 1,
+  "Boom": 2,
+  "Chibi": 3,
+  "Emote": 4,
+  "Currency": 5,
+  "Bundle": 6,
+  "Pass": 7,
+  "Unbound": 8,
+  "Style3": 9,
+  "Portal": 10,
+  "Count": 11,
+  "ETFTStoreItemType_MAX": 12
+ },
+ "ETFTStoreTileType": {
+  "SmallSquare": 0,
+  "LargeSquare": 1,
+  "LongRectangle": 2,
+  "TallRectangle": 3,
+  "Count": 4,
+  "ETFTStoreTileType_MAX": 5
+ },
+ "ETFTMomentsProgressionFetchState": {
+  "NotStarted": 0,
+  "InFlight": 1,
+  "Loaded": 2,
+  "Failed": 3,
+  "Count": 4,
+  "ETFTMomentsProgressionFetchState_MAX": 5
+ },
+ "ETFTPromoBannerActionType": {
+  "OpenStore": 0,
+  "OpenUrl": 1,
+  "OpenUrlModal": 2,
+  "None": 3,
+  "ETFTPromoBannerActionType_MAX": 4
+ },
+ "ETFTPromoBannerMobileThumbFocalPoint": {
+  "Left": 0,
+  "Right": 1,
+  "Center": 2,
+  "ETFTPromoBannerMobileThumbFocalPoint_MAX": 3
+ },
+ "ETFTPurchaseHistoryDisplayState": {
+  "NotRequested": 0,
+  "Loading": 1,
+  "Error": 2,
+  "Loaded": 3,
+  "Count": 4,
+  "ETFTPurchaseHistoryDisplayState_MAX": 5
+ },
+ "ETFTStoreSection": {
+  "Bounties": 0,
+  "Catalog": 1,
+  "Mythic": 2,
+  "None": 3,
+  "Purchases": 4,
+  "Seasonal": 5,
+  "Web": 6,
+  "EventPrimary": 7,
+  "EventSecondary": 8,
+  "Count": 9,
+  "ETFTStoreSection_MAX": 10
+ },
+ "ETFTSurrenderVoteState": {
+  "None": 0,
+  "Open": 1,
+  "Succeeded": 2,
+  "Failed": 3,
+  "ETFTSurrenderVoteState_MAX": 4
+ },
+ "ETFTTacticianType": {
+  "Chibi": 0,
+  "LittleLegend": 1,
+  "Unbound": 2,
+  "Style3": 3,
+  "ETFTTacticianType_MAX": 4
+ },
+ "ETFTTacticianDataVersion": {
+  "Initial": 0,
+  "AddedCosmeticImageDataComponent": 1,
+  "AddedDescriptionDataComponent": 2,
+  "MigratedFinisherToAbilityRef": 3,
+  "ETFTTacticianDataVersion_MAX": 4
+ },
+ "ETFTTacticianSpeciesDataVersion": {
+  "Initial": 0,
+  "AddedDefaultSpeciesTags": 1,
+  "ETFTTacticianSpeciesDataVersion_MAX": 2
+ },
+ "ETFTRemoveByCoordsMode": {
+  "KeepAtCoords": 0,
+  "RemoveAtCoords": 1,
+  "ETFTRemoveByCoordsMode_MAX": 2
+ },
+ "ETFTHasSpecificItemsMatchType": {
+  "All": 0,
+  "Any": 1,
+  "ETFTHasSpecificItemsMatchType_MAX": 2
+ },
+ "ETFTTargetEffectRefreshEvent": {
+  "None": 0,
+  "SourceLevelChanged": 1,
+  "ArmyRefresh": 2,
+  "CombatPhaseStarted": 16,
+  "PlanningPhaseStarted": 32,
+  "ETFTTargetEffectRefreshEvent_MAX": 33
+ },
+ "ETFTTargetEffectLevelType": {
+  "SourceActorLevel": 0,
+  "FromDataScalableFloat": 1,
+  "ETFTTargetEffectLevelType_MAX": 2
+ },
+ "ETFTTeamCannonItemTradeState": {
+  "None": 0,
+  "PartnerWaitingForTrade": 1,
+  "WaitingForPartnerToTrade": 2,
+  "Resolving": 3,
+  "Count": 4,
+  "ETFTTeamCannonItemTradeState_MAX": 5
+ },
+ "ETFTTeamCannonTradeHintDragState": {
+  "None": 0,
+  "DropToSendChampion": 1,
+  "DropToTradeItem": 2,
+  "Count": 3,
+  "ETFTTeamCannonTradeHintDragState_MAX": 4
+ },
+ "ETFTTeamCannonTradeHintHoverState": {
+  "None": 0,
+  "CanSendHeldChampion": 1,
+  "CanSendHeldItem": 2,
+  "CannotSendHeldItem": 3,
+  "Count": 4,
+  "ETFTTeamCannonTradeHintHoverState_MAX": 5
+ },
+ "ETFTAutomationTestOwner": {
+  "CoreTech": 0,
+  "Cosmetics": 1,
+  "Gameplay": 2,
+  "Armory": 3,
+  "TFT_AUTOMATION_TEST_OWNER": -1,
+  "ETFTAutomationTestOwner_MAX": 4
+ },
+ "ETFTTestingTargetPlatformConfiguration": {
+  "Editor_Win64_Development": 0,
+  "Editor_Mac_Development": 1,
+  "Server_Win64_Development": 2,
+  "Server_Win64_Test": 3,
+  "Client_Win64_Development": 4,
+  "Client_Win64_Test": 5,
+  "ClientServer_Win64_Development": 6,
+  "ClientServer_Win64_Test": 7,
+  "Client_Android_Development": 8,
+  "Client_Android_Test": 9,
+  "ClientServer_Android_Development": 10,
+  "ClientServer_Android_Test": 11,
+  "Client_IOS_Development": 12,
+  "Client_IOS_Test": 13,
+  "Client_Mac_Test": 14,
+  "ETFTTestingTargetPlatformConfiguration_MAX": 15
+ },
+ "ETFTTestingCadence": {
+  "Latest": 0,
+  "Daily": 1,
+  "User": 2,
+  "Downstream": 3,
+  "DownstreamDaily": 4,
+  "DownstreamServerLoad": 5,
+  "ETFTTestingCadence_MAX": 6
+ },
+ "ETFTTreasureChestDataVersion": {
+  "Initial": 0,
+  "ETFTTreasureChestDataVersion_MAX": 1
+ },
+ "ETFTTickHandler": {
+  "None": 0,
+  "Movement": 1,
+  "ActorTransforms": 2,
+  "AnimationFull": 3,
+  "AnimationLite": 4,
+  "Chrono": 5,
+  "Projectiles": 6,
+  "Count": 7,
+  "ETFTTickHandler_MAX": 8
+ },
+ "ETFTTickCategory": {
+  "Default": 0,
+  "Character": 1,
+  "Prop": 2,
+  "Board": 3,
+  "Bench": 4,
+  "Tactician": 5,
+  "Crowd": 6,
+  "Count": 7,
+  "ETFTTickCategory_MAX": 8
+ },
+ "ETFTTooltipAnchorType": {
+  "Cursor": 0,
+  "ViewSlot": 1,
+  "Widget": 2,
+  "Actor": 3,
+  "WidgetTag": 4,
+  "Count": 5,
+  "ETFTTooltipAnchorType_MAX": 6
+ },
+ "ETFTTooltipNestedAnchorMode": {
+  "Default": 0,
+  "ParentBounds": 1,
+  "ParentHorizontalBounds": 2,
+  "ETFTTooltipNestedAnchorMode_MAX": 3
+ },
+ "ETFTTooltipCursorInteractionType": {
+  "Hover": 0,
+  "LeftClick": 1,
+  "RightClick": 2,
+  "HoverInHover": 3,
+  "PreciseTouch": 4,
+  "Touch": 5,
+  "Count": 6,
+  "ETFTTooltipCursorInteractionType_MAX": 7
+ },
+ "ETFTTooltipPlacement": {
+  "TopLeft": 0,
+  "Top": 1,
+  "TopRight": 2,
+  "Left": 3,
+  "Center": 4,
+  "Right": 5,
+  "BottomLeft": 6,
+  "Bottom": 7,
+  "BottomRight": 8,
+  "Count": 9,
+  "ETFTTooltipPlacement_MAX": 10
+ },
+ "ETFTTooltipAlignment": {
+  "TopLeft": 0,
+  "Top": 1,
+  "TopRight": 2,
+  "Left": 3,
+  "Center": 4,
+  "Right": 5,
+  "BottomLeft": 6,
+  "Bottom": 7,
+  "BottomRight": 8,
+  "Count": 9,
+  "ETFTTooltipAlignment_MAX": 10
+ },
+ "ETFTToastDisplayStyle": {
+  "Breadcrumb": 0,
+  "PlayerNotification": 1,
+  "ETFTToastDisplayStyle_MAX": 2
+ },
+ "ETFTTraitPrismaticQuestSubquestProgressDisplayStyle": {
+  "ProgressBar": 0,
+  "Counter": 1,
+  "None": 2,
+  "ETFTTraitPrismaticQuestSubquestProgressDisplayStyle_MAX": 3
+ },
+ "ETFTTraitProgressionDisplayStyle": {
+  "StandardBreakpoint": 0,
+  "Condensed": 1,
+  "Hidden": 2,
+  "Count": 3,
+  "ETFTTraitProgressionDisplayStyle_MAX": 4
+ },
+ "ETFTTraitSourceVisibility": {
+  "ShowAsTraitSource": 0,
+  "HideAsTraitSource": 1,
+  "ShowAsTraitSourceIfActive": 2,
+  "Count": 3,
+  "ETFTTraitSourceVisibility_MAX": 4
+ },
+ "ETFTTraitTierPrestige": {
+  "Deactivated": 0,
+  "Bronze": 1,
+  "Silver": 2,
+  "Unique": 3,
+  "Gold": 4,
+  "Prismatic": 5,
+  "Custom": 6,
+  "Count": 7,
+  "ETFTTraitTierPrestige_MAX": 8
+ },
+ "ETFTTraitDataVersion": {
+  "Initial": 0,
+  "AddDescriptionAndTargetEffectComponents": 1,
+  "ConvertToUsingTargetingRules": 2,
+  "MigrateInnateEffectsToFirstTier": 3,
+  "ETFTTraitDataVersion_MAX": 4
+ },
+ "ETFTTraitLevelExistence::Type": {
+  "Exists": 0,
+  "DoesNotExist": 1,
+  "ETFTTraitLevelExistence_MAX": 2
+ },
+ "ETFTUnlockState": {
+  "NotStarted": 0,
+  "InProgress": 1,
+  "Completed": 2,
+  "ETFTUnlockState_MAX": 3
+ },
+ "ETFTUpgradeResult": {
+  "Complete": 0,
+  "Skipped": 1,
+  "NotApplicable": 2,
+  "Failed": 3,
+  "Count": 4,
+  "ETFTUpgradeResult_MAX": 5
+ },
+ "ETFTUpgradeStatus": {
+  "Pending": 0,
+  "Blocked": 1,
+  "Modified": 2,
+  "Saved": 3,
+  "Failed": 4,
+  "Count": 5,
+  "ETFTUpgradeStatus_MAX": 6
+ },
+ "ETFTViewFormFactor": {
+  "None": 0,
+  "PC": 1,
+  "Tablet": 2,
+  "Mobile": 4,
+  "All": 7,
+  "ETFTViewFormFactor_MAX": 8
+ },
+ "ETFTRichTextFitSearchOrder": {
+  "Descending": 0,
+  "Binary": 1,
+  "Count": 2,
+  "ETFTRichTextFitSearchOrder_MAX": 3
+ },
+ "ETFTStarLevel": {
+  "HintNoStar": 0,
+  "OneStar": 1,
+  "TwoStar": 2,
+  "ThreeStar": 3,
+  "FourStar": 4,
+  "None": 5,
+  "Count": 6,
+  "ETFTStarLevel_MAX": 7
+ },
+ "ETFTDataValueFormat": {
+  "None": 0,
+  "Percent": 1,
+  "PercentMinusOne": 2,
+  "InvertedPercent": 3,
+  "Count": 4,
+  "ETFTDataValueFormat_MAX": 5
+ },
+ "ETFTViewModelPoolState": {
+  "None": 0,
+  "Active": 1,
+  "Inactive": 2,
+  "ETFTViewModelPoolState_MAX": 3
+ },
+ "ETFTViewEventInteraction": {
+  "Open": 0,
+  "Close": 1,
+  "Click": 2,
+  "Update": 3,
+  "ETFTViewEventInteraction_MAX": 4
+ },
+ "ETFTTelemetryGameContext": {
+  "AroundGame": 0,
+  "Gameplay": 1,
+  "ETFTTelemetryGameContext_MAX": 2
+ },
+ "ETFTCurrencyDataVersion": {
+  "Initial": 0,
+  "AddedDescriptionDataComponent": 1,
+  "ETFTCurrencyDataVersion_MAX": 2
+ },
+ "ETFTCustomFieldType": {
+  "AffectsVersions": 0,
+  "BugType": 1,
+  "Components": 2,
+  "DiscoveryLocation": 3,
+  "Environment": 4,
+  "EscapedDefect": 5,
+  "Feature": 6,
+  "GameMode": 7,
+  "Labels": 8,
+  "Likelihood": 9,
+  "Platform": 10,
+  "Reproducibility": 11,
+  "Severity": 12,
+  "Team": 13,
+  "Count": 14,
+  "ETFTCustomFieldType_MAX": 15
+ },
+ "ETFTEventHubSectionType": {
+  "Standard": 0,
+  "EventPass": 1,
+  "ETFTEventHubSectionType_MAX": 2
+ },
+ "ETFTCommanderGrantResult": {
+  "Success": 0,
+  "InvalidArmy": 1,
+  "InvalidCommanderData": 2,
+  "SpawnFail": 3,
+  "ETFTCommanderGrantResult_MAX": 4
+ },
+ "ETFTProgressionLoadState": {
+  "NotLoaded": 0,
+  "Loading": 1,
+  "Ready": 2,
+  "Failed": 3,
+  "Count": 4,
+  "ETFTProgressionLoadState_MAX": 5
+ },
+ "ETFTProgressionPassUnavailableReason": {
+  "Absent": 0,
+  "Failed": 1,
+  "Count": 2,
+  "ETFTProgressionPassUnavailableReason_MAX": 3
+ },
+ "ETFTProgressionClaimType": {
+  "Unknown": 0,
+  "Claimable": 1,
+  "AutoClaim": 2,
+  "Selectable": 3,
+  "Count": 4,
+  "ETFTProgressionClaimType_MAX": 5
+ },
+ "ETFTProgressionMilestoneState": {
+  "Unknown": 0,
+  "Claimable": 1,
+  "Complete": 2,
+  "Rewardable": 3,
+  "Upcoming": 4,
+  "Count": 5,
+  "ETFTProgressionMilestoneState_MAX": 6
+ },
+ "ETFTProgressionPassState": {
+  "Unknown": 0,
+  "Active": 1,
+  "Disabled": 2,
+  "NotActive": 3,
+  "Error": 4,
+  "Count": 5,
+  "ETFTProgressionPassState_MAX": 6
+ },
+ "ETFTProgressionPassType": {
+  "Unknown": 0,
+  "Battle": 1,
+  "DailyLogin": 2,
+  "Event": 3,
+  "MobilePush": 4,
+  "NPETalent": 5,
+  "Pengus": 6,
+  "SetAroundGameExperience": 7,
+  "SkillTree": 8,
+  "Trait": 9,
+  "Count": 10,
+  "ETFTProgressionPassType_MAX": 11
+ },
+ "ETFTProgressionPremiumPassOwnership": {
+  "Unknown": 0,
+  "NotApplicable": 1,
+  "NotOwned": 2,
+  "Owned": 3,
+  "Count": 4,
+  "ETFTProgressionPremiumPassOwnership_MAX": 5
+ },
+ "ETFTEventPassAvailability": {
+  "NotLoaded": 0,
+  "Loading": 1,
+  "Available": 2,
+  "Absent": 3,
+  "Failed": 4,
+  "ETFTEventPassAvailability_MAX": 5
+ },
+ "ETFTEventPassMilestoneType": {
+  "Default": 0,
+  "Keystone": 1,
+  "ETFTEventPassMilestoneType_MAX": 2
+ },
+ "ETFTEventRibbonType": {
+  "Base": 0,
+  "Premium": 1,
+  "ETFTEventRibbonType_MAX": 2
+ },
+ "ETFTFloatingLabelAnchorPoint": {
+  "TopLeft": 0,
+  "Top": 1,
+  "TopRight": 2,
+  "Left": 3,
+  "Center": 4,
+  "Right": 5,
+  "BottomLeft": 6,
+  "Bottom": 7,
+  "BottomRight": 8,
+  "Count": 9,
+  "ETFTFloatingLabelAnchorPoint_MAX": 10
+ },
+ "ETFTFloatingLabelDataVersion": {
+  "Initial": 0,
+  "ETFTFloatingLabelDataVersion_MAX": 1
+ },
+ "ERGIFriendsProfileIconStatus": {
+  "NoIcon": 0,
+  "Loading": 1,
+  "Custom": 2,
+  "ERGIFriendsProfileIconStatus_MAX": 3
+ },
+ "ERGIFriendsStateType": {
+  "Loading": 0,
+  "Error": 1,
+  "Empty": 2,
+  "Pending": 3,
+  "CommunicationRestricted": 4,
+  "None": 5,
+  "ERGIFriendsStateType_MAX": 6
+ },
+ "ERGIFriendsUIContextSurface": {
+  "FriendsList": 0,
+  "PartyPanel": 1,
+  "PlatformPanel": 2,
+  "RecentPlayer": 3,
+  "Invite": 4,
+  "Unknown": 5,
+  "ERGIFriendsUIContextSurface_MAX": 6
+ },
+ "ERGIFriendsContextMenuItemIntent": {
+  "Positive": 0,
+  "Neutral": 1,
+  "Negative": 2,
+  "ERGIFriendsContextMenuItemIntent_MAX": 3
+ },
+ "ERGIFriendListType": {
+  "RiotFriendsList": 0,
+  "PlatformFriendsList": 1,
+  "CombinedFriendsList": 2,
+  "ERGIFriendListType_MAX": 3
+ },
+ "ERGIFriendsListItemInteractionState": {
+  "Hovered": 0,
+  "Default": 1,
+  "Focused": 2,
+  "ERGIFriendsListItemInteractionState_MAX": 3
+ },
+ "ERGIFriendsListItemType": {
+  "OnlineFriend": 0,
+  "OfflineFriend": 1,
+  "PartyMember": 2,
+  "Request": 3,
+  "BlockedPlayer": 4,
+  "Collection": 5,
+  "Invite": 6,
+  "RecentPlayer": 7,
+  "ERGIFriendsListItemType_MAX": 8
+ },
+ "ERGIFriendsListItemGroupLocation": {
+  "None": 0,
+  "Solo": 1,
+  "First": 2,
+  "Mid": 3,
+  "Last": 4,
+  "ERGIFriendsListItemGroupLocation_MAX": 5
+ },
+ "ERGIFriendsScrollState": {
+  "On": 0,
+  "Off": 1,
+  "ERGIFriendsScrollState_MAX": 2
+ },
+ "ERGIFriendsRequestType": {
+  "Friend": 0,
+  "Duo": 1,
+  "ERGIFriendsRequestType_MAX": 2
+ },
+ "ERGIFriendsListItemVisualState": {
+  "Default": 0,
+  "DefaultWithBackground": 1,
+  "DefaultBrushBackgroundLast": 2,
+  "Hovered": 3,
+  "HoveredWithBackground": 4,
+  "Focused": 5,
+  "ERGIFriendsListItemVisualState_MAX": 6
+ },
+ "ERGIInputLevel": {
+  "Base": 0,
+  "Panels": 1,
+  "ExpandedSocial": 2,
+  "Global": 3,
+  "ERGIInputLevel_MAX": 4
+ },
+ "ERGIInputType": {
+  "Primary": 0,
+  "Secondary": 1,
+  "Tertiary": 2,
+  "Back": 3,
+  "Unassigned": 4,
+  "ERGIInputType_MAX": 5
+ },
+ "ERGIFriendsNotificationType": {
+  "Success": 0,
+  "Error": 1,
+  "Alert": 2,
+  "ERGIFriendsNotificationType_MAX": 3
+ },
+ "ERGIFriendsNetworkStatus": {
+  "Connected": 0,
+  "Disconnected": 1,
+  "XboxDisconnected": 2,
+  "ERGIFriendsNetworkStatus_MAX": 3
+ },
+ "ETFTFriendsContextMenuState": {
+  "Hidden": 0,
+  "Disabled": 1,
+  "Enabled": 2,
+  "ETFTFriendsContextMenuState_MAX": 3
+ },
+ "ETFTFriendsSortingType": {
+  "Default": 0,
+  "Alphabetical": 1,
+  "Status": 2,
+  "None": 3,
+  "ETFTFriendsSortingType_MAX": 4
+ },
+ "ETFTJournalEquippableItemState": {
+  "Equippable": 0,
+  "Equipped": 1,
+  "ETFTJournalEquippableItemState_MAX": 2
+ },
+ "ETFTJournalMissionGroupType": {
+  "Easy": 0,
+  "Challenge": 1,
+  "Repeatable": 2,
+  "ETFTJournalMissionGroupType_MAX": 3
+ },
+ "ETFTJournalMissionDataState": {
+  "NotLoaded": 0,
+  "Loading": 1,
+  "Available": 2,
+  "Failed": 3,
+  "ETFTJournalMissionDataState_MAX": 4
+ },
+ "ETFTJournalTileType": {
+  "Champion": 0,
+  "Trait": 1,
+  "Augment": 2,
+  "Count": 3,
+  "ETFTJournalTileType_MAX": 4
+ },
+ "ETFTJournalPassAvailability": {
+  "NotLoaded": 0,
+  "Loading": 1,
+  "Available": 2,
+  "Absent": 3,
+  "Failed": 4,
+  "ETFTJournalPassAvailability_MAX": 5
+ },
+ "ETFTJournalRoomVisualType": {
+  "Image": 0,
+  "Spine": 1,
+  "ETFTJournalRoomVisualType_MAX": 2
+ },
+ "ETFTLeaguesLeaderboardLoadState": {
+  "Idle": 0,
+  "Loading": 1,
+  "Ready": 2,
+  "Empty": 3,
+  "Failed": 4,
+  "ETFTLeaguesLeaderboardLoadState_MAX": 5
+ },
+ "ETFTLeaguesLeaderboardRankScope": {
+  "None": 0,
+  "SelectedApexTier": 1,
+  "PersonalLeague": 2,
+  "ETFTLeaguesLeaderboardRankScope_MAX": 3
+ },
+ "ETFTNewsImageState": {
+  "NoImage": 0,
+  "Loading": 1,
+  "Loaded": 2,
+  "ETFTNewsImageState_MAX": 3
+ },
+ "ETFTNewsLoadState": {
+  "NotLoaded": 0,
+  "Loading": 1,
+  "Loaded": 2,
+  "Failed": 3,
+  "ETFTNewsLoadState_MAX": 4
+ },
+ "ETFTNPEHubState": {
+  "ActiveHub": 0,
+  "GraduateHub": 1,
+  "Disabled": 2,
+  "ETFTNPEHubState_MAX": 3
+ },
+ "ETFTFrontendState": {
+  "None": 0,
+  "Ceremony": 1,
+  "CeremonyTransition": 2,
+  "CosmeticPreview": 3,
+  "Home": 4,
+  "Leaderboard": 5,
+  "Loadouts": 6,
+  "Lobby": 7,
+  "Login": 8,
+  "MatchStart": 9,
+  "PlayerProfile": 10,
+  "QueueSelect": 11,
+  "Store": 12,
+  "Transition": 13,
+  "BattlePassEmptyError": 14,
+  "BattlePassActive": 15,
+  "EventPass": 16,
+  "DailyPass": 17,
+  "NPEPass": 18,
+  "LoadoutsLanding": 19,
+  "LoadoutsCatalog": 20,
+  "PromotionCeremony": 21,
+  "EsportsHub": 22,
+  "Journal": 23,
+  "EventPage": 24,
+  "News": 25,
+  "Count": 26,
+  "ETFTFrontendState_MAX": 27
+ },
+ "ETFTHintConditionComparator": {
+  "Equals": 0,
+  "NotEquals": 1,
+  "Greater": 2,
+  "GreaterOrEqual": 3,
+  "Less": 4,
+  "LessOrEqual": 5,
+  "ETFTHintConditionComparator_MAX": 6
+ },
+ "ETFTHintInteractionTypes": {
+  "ShopItem1": 0,
+  "ShopItem2": 1,
+  "ShopItem3": 2,
+  "ShopItem4": 3,
+  "ShopItem5": 4,
+  "ShopItemFirst": 0,
+  "ShopItemLast": 4,
+  "ShopButtonOpen": 5,
+  "ShopButtonClose": 6,
+  "RerollButton": 7,
+  "BuyXPButton": 8,
+  "ModalShown": 9,
+  "ModalClosed": 10,
+  "TooltipShown": 11,
+  "TooltipClosed": 12,
+  "TraitItemToggle": 13,
+  "TraitMatch": 14,
+  "ChampionStarUp": 15,
+  "LootCollected": 16,
+  "RoundReadyCheckButton": 17,
+  "Count": 18,
+  "ActorDragDropAny": 19,
+  "ItemDragDropAny": 20,
+  "ShopItemAny": 21,
+  "TraitAny": 22,
+  "InspectPlacementHintHighlighted": 23,
+  "EndOfEnums": 24,
+  "ETFTHintInteractionTypes_MAX": 25
+ },
+ "ETFTHintAbilityTargetActorType": {
+  "None": 0,
+  "ArenaBlueprintActor": 1,
+  "ArmyChampion": 2,
+  "Champion": 3,
+  "Loot": 4,
+  "ETFTHintAbilityTargetActorType_MAX": 5
+ },
+ "ETFTHintArmySizeChampionCountType": {
+  "AllChampions": 0,
+  "DuplicateChampions": 1,
+  "UniqueChampions": 2,
+  "ETFTHintArmySizeChampionCountType_MAX": 3
+ },
+ "ETFTHintArmySizeTargetSizeType": {
+  "Declared": 0,
+  "CalculatedMaxTeamSize": 1,
+  "ETFTHintArmySizeTargetSizeType_MAX": 2
+ },
+ "ETFTHintCarouselParticipationType": {
+  "Waiting": 0,
+  "Released": 1,
+  "Count": 2,
+  "ETFTHintCarouselParticipationType_MAX": 3
+ },
+ "ETFTHintConditionStateForHintTaskResolution": {
+  "HintUseOnly": 0,
+  "Satisfied": 1,
+  "Unsatisfied": 2,
+  "Count": 3,
+  "ETFTHintConditionStateForHintTaskResolution_MAX": 4
+ },
+ "ETFTHintGameplayEffectEvent": {
+  "Applied": 0,
+  "Removed": 1,
+  "Executed": 2,
+  "Count": 3,
+  "ETFTHintGameplayEffectEvent_MAX": 4
+ },
+ "ETFTHintGoldCompareUsing": {
+  "Declared": 0,
+  "CalculatedToNextLevel": 1,
+  "CalculatedToFillArmy": 2,
+  "CalculatedToChampionsCost": 3,
+  "CalculatedToReroll": 4,
+  "ThresholdInterest": 5,
+  "ETFTHintGoldCompareUsing_MAX": 6
+ },
+ "ETFTHintInterestCompareUsing": {
+  "Declared": 0,
+  "Previous": 1,
+  "Maximum": 2,
+  "ETFTHintInterestCompareUsing_MAX": 3
+ },
+ "ETFTHintItemActorLocation": {
+  "Any": 0,
+  "Army": 1,
+  "Champion": 2,
+  "ETFTHintItemActorLocation_MAX": 3
+ },
+ "ETFTHintModalAction": {
+  "Shown": 0,
+  "Closed": 1,
+  "ETFTHintModalAction_MAX": 2
+ },
+ "ETFTHintShopPurchaseUnitType": {
+  "Champion": 0,
+  "Charm": 1,
+  "ETFTHintShopPurchaseUnitType_MAX": 2
+ },
+ "ETFTHintShopUnitCompareMethod": {
+  "UseHighestDupeCountInShop": 0,
+  "UseHighestDupeCountFromBench": 1,
+  "UseHighestDupeCountFromBoard": 2,
+  "UseHighestDupeCountFromBenchAndBoard": 3,
+  "UseHighestDupeCountFromBenchAvailableInShop": 4,
+  "UseHighestDupeCountFromBoardAvailableInShop": 5,
+  "UseHighestDupeCountFromBenchAndBoardAvailableInShop": 6,
+  "Count": 7,
+  "ETFTHintShopUnitCompareMethod_MAX": 8
+ },
+ "ETFTHintDismissReason": {
+  "InteractionResolved": 0,
+  "ConditionsUnsatisfied": 1,
+  "ETFTHintDismissReason_MAX": 2
+ },
+ "ETFTHintTraitConditionType": {
+  "Activation": 0,
+  "ActivationN": 1,
+  "Deactivation": 2,
+  "Breakpoint": 3,
+  "BreakpointN": 4,
+  "ETFTHintTraitConditionType_MAX": 5
+ },
+ "ETFTHintTraitEvaluationContextType": {
+  "Uninitialized": 0,
+  "Activation": 1,
+  "Breakpoint": 2,
+  "Tooltip": 3,
+  "ETFTHintTraitEvaluationContextType_MAX": 4
+ },
+ "ETFTHintTraitItemToggleSelection": {
+  "TraitTracker": 0,
+  "ItemBench": 1,
+  "ETFTHintTraitItemToggleSelection_MAX": 2
+ },
+ "ETFTEvtProto1EconomyRewardType": {
+  "None": 0,
+  "Gold": 1,
+  "XP": 2,
+  "ShopReroll": 3,
+  "ETFTEvtProto1EconomyRewardType_MAX": 4
+ },
+ "ERGIOPLeaderboardType": {
+  "ROSTER": 0,
+  "PLAYER": 1,
+  "ERGIOPLeaderboardType_MAX": 2
+ },
+ "ERGIOPLeaderboardsQueryOrder": {
+  "ASC": 0,
+  "DESC": 1,
+  "ERGIOPLeaderboardsQueryOrder_MAX": 2
+ },
+ "ERGIOPLeaderboardsQueryComparator": {
+  "before": 0,
+  "after": 1,
+  "ERGIOPLeaderboardsQueryComparator_MAX": 2
+ },
+ "ETFTLeaderboardErrorType": {
+  "UndefinedError": 0,
+  "InvalidLeaderboardID": 1,
+  "RetrievalError": 2,
+  "ETFTLeaderboardErrorType_MAX": 3
+ },
+ "ETFTLeaderboardType": {
+  "SetRevival": 0,
+  "Count": 1,
+  "ETFTLeaderboardType_MAX": 2
+ },
+ "ETFTLeaderboardRequestType": {
+  "Initial": 0,
+  "FirstPage": 1,
+  "PreviousPage": 2,
+  "NextPage": 3,
+  "LastPage": 4,
+  "Count": 5,
+  "ETFTLeaderboardRequestType_MAX": 6
+ },
+ "ETFTMarketDataPickReason": {
+  "Opening": 0,
+  "Refresh": 1,
+  "PurchaseRefill": 2,
+  "Reroll": 3,
+  "Count": 4,
+  "ETFTMarketDataPickReason_MAX": 5
+ },
+ "ETFTSetViewerState": {
+  "Overview": 0,
+  "Champions": 1,
+  "Traits": 2,
+  "Items": 3,
+  "Augments": 4,
+  "PerChampion": 5,
+  "PerTrait": 6,
+  "Count": 7,
+  "ETFTSetViewerState_MAX": 8
+ },
+ "ETFTVanguardWebhookType": {
+  "VanguardSessionJoined": 0,
+  "VanguardSessionExited": 1,
+  "VanguardCheaterDetected": 2,
+  "ACEPlayerDisruptive": 3,
+  "ACEPlayerAbnormalEnvironment": 4,
+  "ACEPlayerInappropriateBehavior": 5,
+  "ACEPlayerViolatedGameRules": 6,
+  "AntiAddictionPlayerKickout": 7,
+  "Count": 8,
+  "ETFTVanguardWebhookType_MAX": 9
+ },
+ "ERGIVoiceChatStatus": {
+  "Unknown": 0,
+  "AwaitingAuth": 1,
+  "PermissionUnknown": 2,
+  "PermissionDenied": 3,
+  "NetworkUnavailable": 4,
+  "Ready": 5,
+  "ERGIVoiceChatStatus_MAX": 6
+ },
+ "ERGIVoiceChatPushToTalkMode": {
+  "Exclusive": 0,
+  "Inclusive": 1,
+  "ERGIVoiceChatPushToTalkMode_MAX": 2
+ },
+ "ERGIVoiceChatCaptureDevicePermissionStatus": {
+  "PromptForPermission": 0,
+  "Granted": 1,
+  "Denied": 2,
+  "ERGIVoiceChatCaptureDevicePermissionStatus_MAX": 3
+ },
+ "ERGIVoiceChatParticipantStatus": {
+  "Unknown": 0,
+  "Speaking": 1,
+  "NotSpeaking": 2,
+  "Muted": 3,
+  "NotInChat": 4,
+  "ERGIVoiceChatParticipantStatus_MAX": 5
+ },
+ "ERGIWwiseEventCandidateMode": {
+  "PlayAll": 0,
+  "PlayFirst": 1,
+  "ERGIWwiseEventCandidateMode_MAX": 2
+ }
+}

@@ -1,0 +1,84 @@
+# DA_CognitiveOverload
+
+## Exports
+- 0: AbilityComponent (32 bytes)
+  - hex: `0202010301000000ffffffff0300000008000000070000000900000000000000`
+- 1: DA_CognitiveOverload (98 bytes)
+  - hex: `020607100102010500000000000000000a0000000000000000000000000308000000000000000100000007000000000000000c0000000d0000000b0000000f000000030000000a00000005000000060000000e000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (467 bytes)
+  - hex: `000300000000000100000000210000003131424336414645343734423943464234433139323239363545383132414344009a0100004761696e203c54465443757276655461626c6520726f773d224e756d476f6c64222f3e20676f6c642c203c54465443757276655461626c6520726f773d224e756d4368616d70222f3e203c54465443757276655461626c6520726f773d224368616d704c6576656c222f3e2d73746172203c54465443757276655461626c6520726f773d224368616d70436f7374222f3e2d636f7374206368616d70696f6e2c203c54465443757276655461626c6520726f773d224e756d4368616d7032222f3e203c54465443757276655461626c6520726f773d224368616d70436f737432222f3e2d636f7374206368616d70696f6e2c203c54465443757276655461626c6520726f773d224e756d4368616d7033222f3e203c54465443757276655461626c6520726f773d224368616d70436f737433222f3e2d636f7374206368616d70696f6e732c203c54465443757276655461626c6520726f773d224e756d5850222f3e2058502c20616e64203c54465443757276655461626c6520726f773d224e756d5265726f6c6c73222f3e2053686f70207265726f6c6c2e0000000000`
+  - ascii: `11BC6AFE474B9CFB4C1922965E812ACD`, `Gain <TFTCurveTable row="NumGold"/> gold, <TFTCurveTable row="NumChamp"/> <TFTCurveTable row="ChampLevel"/>-star <TFTCurveTable row="ChampCost"/>-cost champion, <TFTCurveTable row="NumChamp2"/> <TFTCurveTable row="ChampCost2"/>-cost champion, <TFTCurveTable row="NumChamp3"/> <TFTCurveTable row="ChampCost3"/>-cost champions, <TFTCurveTable row="NumXP"/> XP, and <TFTCurveTable row="NumRerolls"/> Shop reroll.`
+- 6: TFTGameplayAbilityRef (180 bytes)
+  - hex: `0004010303000000000000000c00000000000000000000000100000003000000e2ffffff0ca4d261515da744b180dd07af08df810f000000000000000b0000000000f0ffffff555a48909e7f584ca67d9eedca12443515000000000000000a0000000000d2ffffffc24e09dae636514996c1699c785191d713000000000000000a00000000001200000000070005f1ffffff11000000000000000101010000000ca4d261515da744b180dd07af08df8100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000301000000000000000b000000000000000000000000000000`
+- 8: TFTGameplayAbilityRef (119 bytes)
+  - hex: `0004010304000000000000000d00000000000000000000000100000001000000e1ffffffaaa8edbda917c648a0f8df1d284dc44c10000000000000000b000000000019000000000300070000803f0005f1ffffff120000000000000080030101000000aaa8edbda917c648a0f8df1d284dc44c00000000`
+- 9: TagsComponent (34 bytes)
+  - hex: `00030300000009000000000000000600000000000000050000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003020000000000000014000000000000000000000000000000`
+- 11: IdentifierComponent (41 bytes)
+  - hex: `00051500000044415f436f676e69746976654f7665726c6f61640000030e0000000000000000000000`
+  - ascii: `DA_CognitiveOverload`
+- 12: NameComponent (76 bytes)
+  - hex: `0003000000000001000000002100000039353041363943443437333936304236384333413641383544364639343233460013000000436f676e6974697665204f7665726c6f61640000000000`
+  - ascii: `950A69CD473960B68C3A6A85D6F9423F`, `Cognitive Overload`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Augment/CognitiveOverload/GE_CognitiveOverload_Exp)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 14: PkgImport(pkg=1 -> /Item_Shared/Augment/CognitiveOverload/CT_CognitiveOverload)
+- 15: ETFTLootCollectionTiming <- /Script/TFTLoot
+- 16: PkgImport(pkg=0 -> /Item_Shared/Augment/CognitiveOverload/GE_CognitiveOverload_Exp)
+- 17: Null
+- 18: Null
+- 19: /Script/Engine
+- 20: /Script/GameplayAbilities
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTAugment
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTLoot
+- 27: /Script/TFTTooltip
+- 28: Null
+- 29: CurveTableRowHandle <- /Script/Engine
+- 30: ScalableFloat <- /Script/GameplayAbilities
+- 31: GameplayTag <- /Script/GameplayTags
+- 32: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: Default__TFTAugmentData <- /Script/TFTAugment
+- 34: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 39: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: PkgImport(pkg=2 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

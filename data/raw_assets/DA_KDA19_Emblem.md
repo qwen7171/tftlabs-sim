@@ -1,0 +1,124 @@
+# DA_KDA19_Emblem
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddCarouselUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (726 bytes)
+  - hex: `0005040000008009020007100000004475726162696c69747943616c633100010000000a00000000000000f8fffffff8ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000a00000000000000f8fffffff8ffffff800b010007000080bf0005e6ffffff0c000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000f8fffffff8ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000500000000000000f8fffffff8ffffff800b0100070000803f0005e6ffffff0b000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301030000000000000006000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`, `AttackSpeedCalc1`, `AttackSpeedCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (90 bytes)
+  - hex: `000300000000000100000000210000004438464146343636343641424535354641393139414338334142354537353837002100000054686520686f6c646572206761696e7320746865204b2f44412074726169742e0000000000`
+  - ascii: `D8FAF46646ABE55FA919AC83AB5E7587`, `The holder gains the K/DA trait.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003020000000000000011000000000000000000000000000000`
+- 8: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f4b444131395f456d626c656d0000030d0000000000000000000000`
+  - ascii: `DA_KDA19_Emblem`
+- 9: DA_KDA19_Emblem (199 bytes)
+  - hex: `0206051a01020105030000000e000000000000000f000000000000001000000000000000010000000009020000000f0000000200000002000312000000000000000400000000000000070000000000000000000000010000000005010000000000000009000000000000000000000000000000000000000800000000000000000000000600000010000000090000000e000000080000001100000007000000130000000d00000003000000050000000b0000000c00000012000000010000000400000000000000`
+- 10: ItemEffectsComponent (40 bytes)
+  - hex: `000302000000800704fdffffff0100000015000000800704fcffffff010000001400000000000000`
+- 11: StatLineComponent (276 bytes)
+  - hex: `00030000000000010000000021000000353439304542364334384435423138463237453339424142433632393535413500db0000003c54465443757276655461626c6520726f773d22456d626c656d4865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22456d626c656d4144222069636f6e3d2269636f6e2e41442220747970653d22737461742220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d22456d626c656d4150222069636f6e3d2269636f6e2e41502220747970653d22737461742220666f726d61743d2270657263656e74222f3e0000000000`
+  - ascii: `5490EB6C48D5B18F27E39BABC62955A5`, `<TFTCurveTable row="EmblemHealth" icon="icon.Health" type="stat"/> <TFTCurveTable row="EmblemAD" icon="icon.AD" type="stat" format="percent"/> <TFTCurveTable row="EmblemAP" icon="icon.AP" type="stat" format="percent"/>`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000003334343341443941343346344230353736393535374541363946393235343535000c0000004b2f444120456d626c656d0000000000`
+  - ascii: `3443AD9A43F4B05769557EA69F925455`, `K/DA Emblem`
+- 14: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `0003bbffffff00000000`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000006000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 19: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+- 20: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=5 -> /Set_19/Traits/KDA/Trait/GameplayEffects/GE_KDA19_StarLevelContribution)
+- 1: PkgImport(pkg=3 -> /Set_19/Traits/KDA/Emblem/GA_KDA19_Emblem)
+- 2: PkgImport(pkg=2 -> /Set_19/Traits/KDA/Emblem/GE_KDA19_Emblem)
+- 3: PkgImport(pkg=5 -> /Set_19/Traits/KDA/Trait/GameplayEffects/GE_KDA19_StarLevelContribution)
+- 4: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)
+- 5: TFTAbilityDataComponent <- /Script/TFTAbility
+- 6: TFTCalcDataComponent <- /Script/TFTAbility
+- 7: TFTCalculationAttributes <- /Script/TFTAbility
+- 8: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 9: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 10: TFTCommentDataComponent <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTDragDataComponent <- /Script/TFTDrag
+- 16: TFTItemData <- /Script/TFTItem
+- 17: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 18: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 19: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 20: TFTShopDataComponent <- /Script/TFTShop
+- 21: TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 22: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 23: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 24: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 25: PkgImport(pkg=4 -> /Set_19/Traits/KDA/Emblem/CT_KDA19_Emblem)
+- 26: PkgImport(pkg=2 -> /Set_19/Traits/KDA/Emblem/GE_KDA19_Emblem)
+- 27: PkgImport(pkg=2 -> /Set_19/Traits/KDA/Emblem/GE_KDA19_Emblem)
+- 28: PkgImport(pkg=5 -> /Set_19/Traits/KDA/Trait/GameplayEffects/GE_KDA19_StarLevelContribution)
+- 29: /Script/GameplayAbilities
+- 30: /Script/GameplayTags
+- 31: /Script/TFTAbility
+- 32: /Script/TFTDamage
+- 33: /Script/TFTData
+- 34: /Script/TFTDrag
+- 35: /Script/TFTItem
+- 36: /Script/TFTShop
+- 37: /Script/TFTTarget
+- 38: /Script/TFTTooltip
+- 39: /Script/TFTView
+- 40: Null
+- 41: Null
+- 42: Null
+- 43: Null
+- 44: Null
+- 45: Null
+- 46: GameplayAttribute <- /Script/GameplayAbilities
+- 47: GameplayTag <- /Script/GameplayTags
+- 48: PkgImport(pkg=2 -> /Set_19/Traits/KDA/Emblem/GE_KDA19_Emblem)
+- 49: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 51: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: Default__TFTItemData <- /Script/TFTItem
+- 59: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 60: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 63: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 64: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 65: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 66: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 67: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 68: PkgImport(pkg=1 -> /Set_19/Traits/KDA/Trait/DA_KDA19)
+- 69: PkgImport(pkg=2 -> /Set_19/Traits/KDA/Emblem/GE_KDA19_Emblem)
+- 70: PkgImport(pkg=5 -> /Set_19/Traits/KDA/Trait/GameplayEffects/GE_KDA19_StarLevelContribution)
+- 71: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)

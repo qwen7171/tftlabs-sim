@@ -1,0 +1,86 @@
+# DA_Lillia19_HeroAugment
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003ff01000000000000`
+- 2: DA_Lillia19_HeroAugment (118 bytes)
+  - hex: `03060610010201050003050000000000000001000000040000000000000001000000801148010000000f000000ffffffff0000000080070180050380030103000000020000000b0000000c0000000a0000000e000000040000000900000006000000070000000d000000010000000500000000000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (191 bytes)
+  - hex: `00030000000000010000000021000000363038383632373734333144443545444431303832424137443633314335414400860000004761696e2061204c696c6c69612e20596f7572207374726f6e67657374204c696c6c6961206265636f6d65732061204d6167696320466967687465722074686174207072616e6365732061726f756e642074686520626f61726420616e64206465616c7320737461636b696e67206d616769632064616d616765206f7665722074696d652e0000000000`
+  - ascii: `60886277431DD5EDD1082BA7D631C5AD`, `Gain a Lillia. Your strongest Lillia becomes a Magic Fighter that prances around the board and deals stacking magic damage over time.`
+- 7: TFTGameplayAbilityRef (121 bytes)
+  - hex: `0004010302000000000000000900000000000000000000000100000001000000f5ffffff22928f9f48e19b46b7fb1d4ec399281708000000000000000d0101000000001a00000000030100000001000000000000000700000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 8: TagsComponent (26 bytes)
+  - hex: `0003020000000300000000000000060000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000300000000000000000b000000000000000000000000000000`
+- 10: IdentifierComponent (44 bytes)
+  - hex: `00051800000044415f4c696c6c696131395f4865726f4175676d656e740000030a0000000000000000000000`
+  - ascii: `DA_Lillia19_HeroAugment`
+- 11: NameComponent (77 bytes)
+  - hex: `000300000000000100000000210000003230443031453032343539424543323342303643363441363044324241323936001400000044616e63696e27206e27205072616e63696e270000000000`
+  - ascii: `20D01E02459BEC23B06C64A60D2BA296`, `Dancin' n' Prancin'`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 14: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103ddffffff0100000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Augments/Lillia19_HeroAugment/GE_Lillia19_HeroAugment)
+- 1: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTAugmentData <- /Script/TFTAugment
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTData <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 16: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 17: PkgImport(pkg=1 -> /Set_19/Augments/Lillia19_HeroAugment/GE_Lillia19_HeroAugment)
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTAugment
+- 21: /Script/TFTDamage
+- 22: /Script/TFTData
+- 23: /Script/TFTTarget
+- 24: /Script/TFTTooltip
+- 25: Null
+- 26: Null
+- 27: Null
+- 28: GameplayTag <- /Script/GameplayTags
+- 29: PkgImport(pkg=1 -> /Set_19/Augments/Lillia19_HeroAugment/GE_Lillia19_HeroAugment)
+- 30: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: Default__TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 32: Default__TFTAugmentData <- /Script/TFTAugment
+- 33: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: PkgImport(pkg=2 -> /Set_19/Champions/Lillia/DA_Lillia19)
+- 35: PkgImport(pkg=1 -> /Set_19/Augments/Lillia19_HeroAugment/GE_Lillia19_HeroAugment)
+- 36: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: PkgImport(pkg=1 -> /Set_19/Augments/Lillia19_HeroAugment/GE_Lillia19_HeroAugment)
+- 39: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 41: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 45: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)

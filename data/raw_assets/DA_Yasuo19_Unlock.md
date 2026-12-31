@@ -1,0 +1,58 @@
+# DA_Yasuo19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (196 bytes)
+  - hex: `000300000000000100000000210000004144464432353230344643384641363539433342354442323941333044313646008b0000003c54465443757276655461626c6520726f773d224e756d5374617273222f3e20756e697175652073746172206c6576656c73206f66203c696d672069643d2249636f6e2e5472756544616d616765222f3e20547275652044616d616765206f72203c696d672069643d2249636f6e2e536c61796572222f3e20536c61796572206368616d70696f6e732e0000000000`
+  - ascii: `ADFD25204FC8FA659C3B5DB29A30D16F`, `<TFTCurveTable row="NumStars"/> unique star levels of <img id="Icon.TrueDamage"/> True Damage or <img id="Icon.Slayer"/> Slayer champions.`
+- 2: TFTGameplayAbilityRef (265 bytes)
+  - hex: `0004010304000000000000000900000000000000000000000100000003000000f5ffffff3d729d012f37ab45b2470b0c01fd1dd60e000000000000000d010100000000f8fffffff30f3684b6559f4da335c367e6ab4c510d000000000000000d0000000000fcffffff3f2fa88eb1c50349ba20fe672ae1ea410c000000000000000d0000000000560000000007020000000300000000000000070000000000000000000000020000000000000006000000000000000000000001000000000000000800000000000000000000000a000000000000000a0000000000000000000000020000003d729d012f37ab45b2470b0c01fd1dd6f30f3684b6559f4da335c367e6ab4c5100000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Yasuo19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (177 bytes)
+  - hex: `0005010300050000803f0005f3ffffff0b000000000000000005020000000300000005000000080000000001000000002700000044415f596173756f31395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e004e0000007b56616c75657d2f7b526571756972656456616c75657d20756e697175652073746172206c6576656c73206f6620547275652044616d616765206f7220536c61796572204368616d70696f6e730000000000`
+  - ascii: `DA_Yasuo19_Unlock_MilestoneDescription`, `{Value}/{RequiredValue} unique star levels of True Damage or Slayer Champions`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTArmy <- /Script/TFTArmy
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTTraitData <- /Script/TFTTrait
+- 11: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 12: PkgImport(pkg=0 -> /Set_19/Champions/Yasuo/CT_Yasuo19_UnlockCurve)
+- 13: /Script/TFTAbility
+- 14: /Script/TFTArmy
+- 15: /Script/TFTData
+- 16: /Script/TFTQuest
+- 17: /Script/TFTTooltip
+- 18: /Script/TFTTrait
+- 19: /Script/TFTView
+- 20: Null
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

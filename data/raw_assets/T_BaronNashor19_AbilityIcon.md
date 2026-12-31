@@ -1,0 +1,11 @@
+# T_BaronNashor19_AbilityIcon
+
+## Exports
+- 0: T_BaronNashor19_AbilityIcon (2977 bytes)
+  - hex(head): `040409034000000040000000777cf25154163148b011e50e4aead7c42b000000000500050001000000010000000100000000000000640b000000000000000000000000000000000000000000004000000040000000010000000800000050465f4458543100000000000700000000000000a2088208aaaaaaaac0088308ffffffaf0111a108d5352d2fa121e110fdafaf2b003b2119adad2f0a604b4132ebea707841532132d5b5edc268bec03ad5b52d8b0ace248dfd9f370deadd29be890a0080a9d521b460785c5763c480bb555757172ade60bbd52d0b026bdee9cda9aaa87ec7dc2bd6d5b50f0a08d5c3cca0e87e57a208a1080000c0f00111a108b5ad0b`
+  - ascii: `PF_DXT1`, ``KA2`, `pxAS!2`, ``x\Wc`, `}@KzxX`, `zZ^^`, `@*--+`, `5-/.Q`, `\WUU`, `XUUU`, `a[@2`, `p\WU`, `b\ "`, `!|!S`, ` *U]`, `XTWUa`, `55-+`, ``VUU`, `^UU@`, `^UUB`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

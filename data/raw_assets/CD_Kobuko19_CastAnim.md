@@ -1,0 +1,74 @@
+# CD_Kobuko19_CastAnim
+
+## Exports
+- 0: CD_Kobuko19_CastAnim (56 bytes)
+  - hex: `010204030200000000050000000001000000050000000000000032e47e3f0100000080050101000000800502050000000000000000000000`
+- 1: root (77 bytes)
+  - hex: `0107010000008007010300000009000000060000000b000000120000000c0000000f0000000e0000000d0000000600000007000000040000000800000006000000050000000900000000000000`
+- 2: VO (22 bytes)
+  - hex: `02050100000010000000010000000a00000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 10: EventChronoModule (38 bytes)
+  - hex: `0a02040401030800000000000000800702016f51323f800702018a074c3f0700000000000000`
+  - ascii: `oQ2?`
+- 11: EventChronoModule (44 bytes)
+  - hex: `0702020204040103020000000a00000000000000800702013385743f800702010000803f0800000000000000`
+- 12: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e8ffffff0000000032e47e3f0400000080050201800702010000803f0500000000000000`
+- 13: TFTChronoModuleAnimation (84 bytes)
+  - hex: `000405021e02070401020503d43b6e3f53bc024000020303000000000200000006000000020000000000000001030103cdcccc3d03000000800502018007020123de1f3f06000000010000000300000000000000`
+  - ascii: `;n?S`
+- 14: TFTChronoModuleAnimation (90 bytes)
+  - hex: `000485061c020704010204030253bc024000481e4000020303000000000200000006000000020000000000000001030103cdcccc3d01030000008007020123de1f3f800702010000803f06000000010000000400000000000000`
+- 15: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030300000000000000000301000000000513000000010380050201800502010a00000000000000`
+- 16: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 17: TFTNiagaraChronoModule (108 bytes)
+  - hex: `0502020203028704060401030201000408030200000000000000070000000000000000000000000301000000800b120900000000000000cdcccc3d800502000900000000ffff7f7f04040100030703010100000080070201869a103f800702010000803f0400000000000000`
+- 18: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 12: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 13: TFTProbabilityCondition <- /Script/TFTChrono
+- 14: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 15: /Script/GameplayTags
+- 16: /Script/RGIChronoAudioRuntime
+- 17: /Script/RGIChronoRuntime
+- 18: /Script/TFTAudio
+- 19: /Script/TFTChrono
+- 20: Null
+- 21: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 22: GameplayTag <- /Script/GameplayTags
+- 23: PkgImport(pkg=0 -> /Set_19/Champions/Kobuko/Chrono/Audio/A_sfx_Kobuko18_Spell_Cast_Cue)
+- 24: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 25: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 26: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 27: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 28: Default__TFTProbabilityCondition <- /Script/TFTChrono

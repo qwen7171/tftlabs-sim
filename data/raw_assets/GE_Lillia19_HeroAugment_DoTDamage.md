@@ -1,0 +1,51 @@
+# GE_Lillia19_HeroAugment_DoTDamage
+
+## Exports
+- 0: GE_Lillia19_HeroAugment_DoTDamage_C (104 bytes)
+  - hex: `140100000000f8ffffff000000000000000000000000000000000000000000008400fdffffff08000000000000000000000000000000000000000a0000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__GE_Lillia19_HeroAugment_DoTDamage_C (121 bytes)
+  - hex: `00040102110203020b0302010300050000803f0005f4ffffff070000000000000000050000803f0005f4ffffff0c000000000000000005010000000b00000000000000010000000b00000000000000000301000000050000000000000005000000060000000500000004000000070000000300000000000000`
+- 2: TargetTagRequirementsGameplayEffectComponent (20 bytes)
+  - hex: `0203000301000000050000000000000000000000`
+- 3: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `00030005010000000b00000000000000010000000b0000000000000000000000`
+- 4: TFTChronoEffectComponent (10 bytes)
+  - hex: `0003feffffff00000000`
+- 5: TFTDamageEffectComponent (218 bytes)
+  - hex: `000501000000000b01000000800702000b018007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007060007110000004d6167696344616d61676543616c633100010000000900000000000000f9fffffff9ffffff8005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030102000000030000000000000004000000000000000003060000000000000000030200000000000000000301000000000000000100000000`
+  - ascii: `MagicDamageCalc1`
+- 6: TFTRestrictToPhaseGameplayEffectComponent (13 bytes)
+  - hex: `00020103000200000900000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=0 -> /Set_19/Champions/Lillia/HeroAugment/CD_Lillia19_HeroAugment_DoTTar)
+- 2: Object <- /Script/CoreUObject
+- 3: BlueprintGeneratedClass <- /Script/Engine
+- 4: TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 5: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 6: TFTCalculationAttributes <- /Script/TFTAbility
+- 7: TFTGameplayEffect <- /Script/TFTAbility
+- 8: TFTChronoEffectComponent <- /Script/TFTChrono
+- 9: TFTDamageEffectComponent <- /Script/TFTDamage
+- 10: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 11: PkgImport(pkg=1 -> /Set_19/Champions/Lillia/HeroAugment/CT_Lillia19_HeroAugment)
+- 12: /Script/CoreUObject
+- 13: /Script/Engine
+- 14: /Script/GameplayAbilities
+- 15: /Script/GameplayTags
+- 16: /Script/TFTAbility
+- 17: /Script/TFTChrono
+- 18: /Script/TFTDamage
+- 19: /Script/TFTRound
+- 20: Null
+- 21: Null
+- 22: GameplayAttribute <- /Script/GameplayAbilities
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: Default__TargetTagRequirementsGameplayEffectComponent <- /Script/GameplayAbilities
+- 25: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 26: Default__TFTChronoEffectComponent <- /Script/TFTChrono
+- 27: Default__TFTDamageEffectComponent <- /Script/TFTDamage
+- 28: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 29: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound

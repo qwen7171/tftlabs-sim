@@ -1,0 +1,11 @@
+# T_PetChibiIrelia_Skin2_Emote_ScentMult1
+
+## Exports
+- 0: T_PetChibiIrelia_Skin2_Emote_ScentMult1 (3001 bytes)
+  - hex(head): `0404090320000000400000004e7b08d0603f3c4687f84333d3a6834b300000000005000500010000000100000001000000000000007c0b000000000000000000000000000000000000000000002000000040000000010000000800000050465f44585435000000000007000000000000000104b66ddb36622f4d6b4c63aaaa0a0a0205b66ddbb09dda6d6b2c63baeaa8a800010000000000244d6b4c638aaa2aaa0102b66ddbb61ddb4d6b0c63aaaa080000010000000000000d6bac63aaaaaaaa00010000000000004d6b4c63aaaaaaaa00010000000000004d6b0c632a2a0a000102b66ddbb66d3b4d6b4c63aaaaaa0a0f01c9fb9f2f45098e736d6b5555ad`
+  - ascii: ``?<F`, `PF_DXT5`, `6b/MkLc`, `mk,c`, `$MkLc`, `MkLc`, `m;MkLc`, `smkUU`, `sMk_`, `{mkU`, `nsMkUUVV`, `MkLc`, `emkMkUU`, `sMkU`, `sU{b`, `sWWVV`, `smk%'`, `{mkUWT\`, `smkUU`, `/[aQ`
+
+## Imports
+- 0: Texture2D <- /Script/Engine
+- 1: /Script/Engine
+- 2: Default__Texture2D <- /Script/Engine

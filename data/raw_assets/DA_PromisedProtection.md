@@ -1,0 +1,98 @@
+# DA_PromisedProtection
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000900000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: TFTAddBenchUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: DA_PromisedProtection (176 bytes)
+  - hex: `0208040201100102010500000000000000000b0000000000000000000000000308000000000000000200000006000000000000000700000000000000010000008011c00400000002000000030000000e0000000f000000ffffffff000000000180070180050380030103000000010000000005010100000009000000000000000c0000000d0000000b00000011000000050000000a000000070000000800000010000000010000000600000000000000`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (265 bytes)
+  - hex: `00030000000000010000000021000000414541413645393934323434463431323441363246383845323045424245303400d00000004761696e20612050726f746563746f72277320566f772e2050726f746563746f72277320566f77206772616e74732069747320686f6c646572203c54465443757276655461626c6520726f773d22496e636f6d696e674d616e61496e63726561736550657263656e746167652220666f726d61743d2270657263656e74222f3e206164646974696f6e616c204d616e612066726f6d20616c6c20736f757263657320616e64203c54465443757276655461626c6520726f773d22466c61744850222f3e206d6178204865616c74682e0000000000`
+  - ascii: `AEAA6E994244F4124A62F88E20EBBE04`, `Gain a Protector's Vow. Protector's Vow grants its holder <TFTCurveTable row="IncomingManaIncreasePercentage" format="percent"/> additional Mana from all sources and <TFTCurveTable row="FlatHP"/> max Health.`
+- 8: TFTGameplayAbilityRef (282 bytes)
+  - hex: `0004010304000000000000000f00000000000000000000000100000005000000f6ffffff6b59d0aeda9d2d46bccf5eda722be37e0e000000000000000d010100000000f1ffffffeb518e1659cd25418cb19899d599229711000000000000000d0000000000ddffffff436325fd3c0f4147991f0dd9365f8ac212000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41300000000000000010000000000c8ffffff3624ad98a7ac8d449573279b84e34cef15000000000000000a000000000033000000800b080100000002000000000000000d000000000000000000000003000000000000000c000000000000000000000080050301010000006b59d0aeda9d2d46bccf5eda722be37e00000000`
+- 9: TagsComponent (26 bytes)
+  - hex: `0003020000000a00000000000000050000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `0003010000000000000014000000000000000000000000000000`
+- 11: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f50726f6d6973656450726f74656374696f6e000003100000000000000000000000`
+  - ascii: `DA_PromisedProtection`
+- 12: NameComponent (77 bytes)
+  - hex: `000300000000000100000000210000003745343743343433343130394538354238464646373139364534354332313343001400000050726f6d697365642050726f74656374696f6e0000000000`
+  - ascii: `7E47C4434109E85B8FFF7196E45C213C`, `Promised Protection`
+- 13: TFTRemoveIfNotHasSpecificItemsTargetRule (19 bytes)
+  - hex: `000502000000cfffffffceffffff0100000000`
+- 14: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 15: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 16: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=3 -> /Item_Shared/Augment/PromisedProtection/GE_PromisedProtection)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTData <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTLootData <- /Script/TFTLoot
+- 15: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 16: TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 17: TFTRemoveIfNotHasSpecificItemsTargetRule <- /Script/TFTTarget
+- 18: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: PkgImport(pkg=3 -> /Item_Shared/Augment/PromisedProtection/GE_PromisedProtection)
+- 21: Null
+- 22: Null
+- 23: Null
+- 24: /Script/Engine
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTAugment
+- 28: /Script/TFTDamage
+- 29: /Script/TFTData
+- 30: /Script/TFTLoot
+- 31: /Script/TFTTarget
+- 32: /Script/TFTTooltip
+- 33: Null
+- 34: CurveTableRowHandle <- /Script/Engine
+- 35: GameplayTag <- /Script/GameplayTags
+- 36: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 38: Default__TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 39: Default__TFTAugmentData <- /Script/TFTAugment
+- 40: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 45: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 48: PkgImport(pkg=0 -> /Item_Shared/Item/ProtectorsVow/Base/DA_ProtectorsVow)
+- 49: PkgImport(pkg=1 -> /Item_Shared/Item/ProtectorsVow/Radiant/DA_ProtectorsVowRadiant)
+- 50: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: Default__TFTRemoveIfNotHasSpecificItemsTargetRule <- /Script/TFTTarget
+- 52: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 53: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 54: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 55: PkgImport(pkg=2 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

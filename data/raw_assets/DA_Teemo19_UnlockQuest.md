@@ -1,0 +1,62 @@
+# DA_Teemo19_UnlockQuest
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (140 bytes)
+  - hex: `0003000000000001000000002100000044413633373530443442393546464342383437463445413641333439374234410053000000436f6c6c656374203c54465443757276655461626c6520726f773d224e756d48797065222f3e203c696d672069643d2249636f6e2e476c6974746572626f6d62222f3e204879706572706f7020487970652e0000000000`
+  - ascii: `DA63750D4B95FFCB847F4EA6A3497B4A`, `Collect <TFTCurveTable row="NumHype"/> <img id="Icon.Glitterbomb"/> Hyperpop Hype.`
+- 2: TFTGameplayAbilityRef (333 bytes)
+  - hex: `0004010303000000000000000800000000000000000000000100000004000000e9ffffffb775e4572f15914ea8ccbfda69d582360a000000000000000b0000000000f9ffffff17bf6235dd90544c8a477dc24f30ab1b0c000000000000000d0000000000f5ffffffc6cce2bf40396248a165501ea143900a0d000000000000000d0000000000e8ffffff5089aaa3b79f5a4dbb2cf6eb73f9dcb304000000000000000b00000000005900000000090005f3ffffff090000000000000001000000000000000700000000000000000000000200000000000000060000000000000000000000000707000000537461636b3200010000000b00000000000000f6fffffff6ffffff04000000b775e4572f15914ea8ccbfda69d5823617bf6235dd90544c8a477dc24f30ab1bc6cce2bf40396248a165501ea143900a5089aaa3b79f5a4dbb2cf6eb73f9dcb300000000`
+  - ascii: `@9bH`, `Stack2`, `@9bH`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Teemo19_UnlockQuest (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (156 bytes)
+  - hex: `0005010300050000803f0005f3ffffff0900000000000000000503000000c800000045010000f4010000000000000001000000002c00000044415f5465656d6f31395f556e6c6f636b51756573745f4d696c6573746f6e654465736372697074696f6e00300000007b56616c75657d2f7b526571756972656456616c75657d204879706572706f70204879706520636f6c6c65637465640000000000`
+  - ascii: `DA_Teemo19_UnlockQuest_MilestoneDescription`, `{Value}/{RequiredValue} Hyperpop Hype collected`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTTraitAttributes <- /Script/TFTTrait
+- 10: TFTTraitData <- /Script/TFTTrait
+- 11: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 12: PkgImport(pkg=0 -> /Set_19/Champions/Teemo/Champion/Unlock/CT_Teemo19_Unlock)
+- 13: /Script/Engine
+- 14: /Script/GameplayAbilities
+- 15: /Script/TFTAbility
+- 16: /Script/TFTData
+- 17: /Script/TFTQuest
+- 18: /Script/TFTTooltip
+- 19: /Script/TFTTrait
+- 20: /Script/TFTView
+- 21: Null
+- 22: CurveTableRowHandle <- /Script/Engine
+- 23: GameplayAttribute <- /Script/GameplayAbilities
+- 24: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 27: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: Default__TFTQuestData <- /Script/TFTQuest
+- 31: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 32: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 33: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

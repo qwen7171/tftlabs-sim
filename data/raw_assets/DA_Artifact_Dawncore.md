@@ -1,0 +1,105 @@
+# DA_Artifact_Dawncore
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000900000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (297 bytes)
+  - hex: `00030000000000010000000021000000393642393441384534463541463342314536324131413944464233353136334100f000000054686520686f6c6465722773204162696c697469657320636f7374203c54465443757276655461626c6520726f773d22466c61744d61784d616e61526564756374696f6e222f3e206c657373204d616e6120746f20636173742e2053756273657175656e74206361737473206d616b6520746865204162696c69747920636f7374203c54465443757276655461626c6520726f773d22526564756374696f6e4f6e5370656c6c6361737450657263656e74222f3e25206c6573732c20746f2061206d696e696d756d206f66203c54465443757276655461626c6520726f773d224d696e696d756d4d616e61222f3e2e0000000000`
+  - ascii: `96B94A8E4F5AF3B1E62A1A9DFB35163A`, `The holder's Abilities cost <TFTCurveTable row="FlatMaxManaReduction"/> less Mana to cast. Subsequent casts make the Ability cost <TFTCurveTable row="ReductionOnSpellcastPercent"/>% less, to a minimum of <TFTCurveTable row="MinimumMana"/>.`
+- 7: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 8: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003020000000000000007000000000000000000000000000000`
+- 10: IdentifierComponent (41 bytes)
+  - hex: `00051500000044415f41727469666163745f4461776e636f7265000003050000000000000000000000`
+  - ascii: `DA_Artifact_Dawncore`
+- 11: DA_Artifact_Dawncore (88 bytes)
+  - hex: `0202071a0102010501000000060000000000000007000000110000000b000000100000000a0000001200000008000000140000000f00000004000000060000000d0000000e00000013000000010000000500000000000000`
+- 12: ItemEffectsComponent (40 bytes)
+  - hex: `000302000000800704feffffff0100000002000000800704ffffffff010000000300000000000000`
+- 13: StatLineComponent (284 bytes)
+  - hex: `00030000000000010000000021000000323943364544424234433736353541384136454334433936324142333932453600e30000003c54465443757276655461626c6520726f773d2241747461636b44616d616765222069636f6e3d2269636f6e2e41442220666f726d61743d2270657263656e742220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224162696c697479506f776572222069636f6e3d2269636f6e2e41502220666f726d61743d2270657263656e742220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d224d616e61526567656e222069636f6e3d2269636f6e2e4d616e61526567656e2220747970653d2273746174222f3e0000000000`
+  - ascii: `29C6EDBB4C7655A8A6EC4C962AB392E6`, `<TFTCurveTable row="AttackDamage" icon="icon.AD" format="percent" type="stat"/> <TFTCurveTable row="AbilityPower" icon="icon.AP" format="percent" type="stat"/> <TFTCurveTable row="ManaRegen" icon="icon.ManaRegen" type="stat"/>`
+- 14: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 15: NameComponent (66 bytes)
+  - hex: `00030000000000010000000021000000343441464344464334423141373935313346383630394135333038353735383300090000004461776e636f72650000000000`
+  - ascii: `44AFCDFC4B1A79513F8609A530857583`, `Dawncore`
+- 16: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 17: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 18: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 19: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_Dawncore/GE_Artifact_Dawncore_FlatManaReduction)
+- 1: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_Dawncore/GE_Artifact_Dawncore_Stats)
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_Dawncore/GE_Artifact_Dawncore_FlatManaReduction)
+- 22: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_Dawncore/GE_Artifact_Dawncore_Stats)
+- 23: Null
+- 24: Null
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTDrag
+- 30: /Script/TFTItem
+- 31: /Script/TFTShop
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: /Script/TFTView
+- 35: GameplayTag <- /Script/GameplayTags
+- 36: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_Dawncore/GE_Artifact_Dawncore_FlatManaReduction)
+- 37: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 39: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 45: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: Default__TFTItemData <- /Script/TFTItem
+- 48: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

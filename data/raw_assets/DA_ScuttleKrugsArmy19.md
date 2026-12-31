@@ -1,0 +1,51 @@
+# DA_ScuttleKrugsArmy19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000400000000000000`
+- 1: DA_ScuttleKrugsArmy19 (1507 bytes)
+  - hex(head): `00048106010201050401000000040000000000000003000000000d020000000000000007000000000000000000000002000000000d0007060000005363616c6500010000000d00000000000000fafffffffaffffff06800b0100070000403f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030100070000000000000000800b010000000000000000000000000000000000070000000000000000800b010000000000`
+  - ascii: `Scale`, `HealthMax`, `Scale`, `HealthMax`, `Scale`, `HealthMax`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: TFTGameplayAbilityRef (186 bytes)
+  - hex: `00050300000000000000080000000000000000000000010000000300000000000000448eb1b9d8c61144b4d48297c164c1400e00000000000000050000000000ffffffffdf9c5e6a3c85484b8812331c051b8f8b0c000000000000000d0000000000ffffffff34597d0f9fb8d24b85e2d36da49e85540b000000000000000d00000000002e00000000079a99993e0000000000000000050000000000000000000000010000000000000006000000000000000000000000000000`
+- 4: ItemHolderDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 6: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: ChronoDef <- /Script/RGIChronoRuntime
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTArmyData <- /Script/TFTArmy
+- 5: TFTCharacterAttributes <- /Script/TFTCharacter
+- 6: TFTDamageAttributes <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTItemHolderDataComponent <- /Script/TFTItem
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: PkgImport(pkg=0 -> /Set_19/Minions/Minion_Scuttle19/CT_Minion_Scuttle19)
+- 11: /Script/GameplayAbilities
+- 12: /Script/GameplayTags
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTAbility
+- 15: /Script/TFTArmy
+- 16: /Script/TFTCharacter
+- 17: /Script/TFTDamage
+- 18: /Script/TFTData
+- 19: /Script/TFTItem
+- 20: /Script/TFTTooltip
+- 21: Null
+- 22: GameplayAttribute <- /Script/GameplayAbilities
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: AbilityComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 25: Default__TFTArmyData <- /Script/TFTArmy
+- 26: CommentComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 27: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 28: ItemHolderDataComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 29: TelemetryComponent <- Default__TFTArmyData <- /Script/TFTArmy
+- 30: TooltipComponent <- Default__TFTArmyData <- /Script/TFTArmy

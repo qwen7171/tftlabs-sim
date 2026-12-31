@@ -1,0 +1,105 @@
+# DA_MysticInstrument19
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: CalculationDataComponent (6 bytes)
+  - hex: `040100000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (313 bytes)
+  - hex: `0003000000000001000000002100000033394139313233313445334336383638363439373041423637364546423243370080ffffff43006f006c006c00650063007400200061006c006c002000660069007600650020004d007900730074006900630061006c00200069006e0073007400720075006d0065006e0074007300200074006f0020007700720069007400650020004d0061006c007a0061006800610072001920730020006d006100730074006500720070006900650063006500200061006e006400200075006e006c006f0063006b0020004200610072006f006e0020004e006100730068006f007200210020000d000a000d000a00430061006e006e006f00740020006200650020006600690065006c00640065006400200069006e00200063006f006d006200610074002e00000000000000`
+  - ascii: `39A912314E3C686864970AB676EFB2C7`
+- 5: IconComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 6: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f4d7973746963496e737472756d656e743139000003010000000000000000000000`
+  - ascii: `DA_MysticInstrument19`
+- 7: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 8: NameComponent (77 bytes)
+  - hex: `00030000000000010000000021000000313546423746324534413244323736393032374334424245314133454531303700140000004d7973746963616c20496e737472756d656e740000000000`
+  - ascii: `15FB7F2E4A2D2769027C4BBE1A3EE107`, `Mystical Instrument`
+- 9: RichTextCurveTableComponent (6 bytes)
+  - hex: `030100000000`
+- 10: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 11: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 12: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 13: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 14: DA_MysticInstrument19 (107 bytes)
+  - hex: `002802020105010000000400000000000000070000000900000006000000050000001000000014000000130000000a000000020000001600000015000000110000000c0000000d000000120000000e0000000400000008000000020b000000010000000300000000000000`
+- 15: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 16: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 17: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 18: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 19: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 20: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 21: TiersComponent (69 bytes)
+  - hex: `0003010000008017e00101020000000000000002000000000000000000000000000000ff0000000000000000ff0000000000000000000000002c0100000000000000000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 3: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 4: TFTCommentDataComponent <- /Script/TFTData
+- 5: TFTDescriptionDataComponent <- /Script/TFTData
+- 6: TFTIconDataComponent <- /Script/TFTData
+- 7: TFTIdentifierDataComponent <- /Script/TFTData
+- 8: TFTNameDataComponent <- /Script/TFTData
+- 9: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 10: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 11: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 12: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 13: TFTTraitData <- /Script/TFTTrait
+- 14: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 15: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 16: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 17: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 18: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 19: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 20: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTMusic
+- 27: /Script/TFTTooltip
+- 28: /Script/TFTTrait
+- 29: /Script/TFTView
+- 30: GameplayTag <- /Script/GameplayTags
+- 31: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 32: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 33: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 34: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 35: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 36: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 37: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 38: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 39: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 40: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 41: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 42: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 43: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 44: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 45: Default__TFTTraitData <- /Script/TFTTrait
+- 46: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 47: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 48: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 50: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

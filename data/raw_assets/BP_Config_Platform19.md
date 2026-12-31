@@ -1,0 +1,20 @@
+# BP_Config_Platform19
+
+## Exports
+- 0: BP_Config_Platform19_C (104 bytes)
+  - hex: `140100000000fcffffff000000000000000000000000000000000000000000000400feffffff07000000000000000000000000000000000000000b0000000000000001000000020000000100000003000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__BP_Config_Platform19_C (108 bytes)
+  - hex: `010500030c000000000000000000000003000000080000000000000000000000000000000400000000000000000000000a0000000000000002000000000000000600000000000000000000000900000000000000010000000000000005000000000000000000000000000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: Object <- /Script/CoreUObject
+- 2: BlueprintGeneratedClass <- /Script/Engine
+- 3: TFTPlatformConfig <- /Script/TFTPlatform
+- 4: /Script/CoreUObject
+- 5: /Script/Engine
+- 6: /Script/GameplayTags
+- 7: /Script/TFTPlatform
+- 8: GameplayTag <- /Script/GameplayTags
+- 9: Default__TFTPlatformConfig <- /Script/TFTPlatform

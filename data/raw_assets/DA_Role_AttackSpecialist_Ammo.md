@@ -1,0 +1,28 @@
+# DA_Role_AttackSpecialist_Ammo
+
+## Exports
+- 0: TFTIconDataComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 1: TFTNameDataComponent (75 bytes)
+  - hex: `000300000000000100000000210000003635424346443445343042354443434443324539353641454432454443463436001200000041747461636b205370656369616c6973740000000000`
+  - ascii: `65BCFD4E40B5DCCDC2E956AED2EDCF46`, `Attack Specialist`
+- 2: RecommendedItemsComponent (6 bytes)
+  - hex: `050100000000`
+- 3: DA_Role_AttackSpecialist_Ammo (156 bytes)
+  - hex: `010f0200000002000000000000000300000000000000000301000000000000000000000000010000000021000000334638303235434234413341343237424339333044384133343635323046333300310000005370656369616c697374732067656e6572617465207265736f757263657320696e206120756e69717565207761792e2000010000000000000002000000010000000300000000000000`
+  - ascii: `3F8025CB4A3A427BC930D8A346520F33`, `Specialists generate resources in a unique way. `
+
+## Imports
+- 0: TFTIconDataComponent <- /Script/TFTData
+- 1: TFTNameDataComponent <- /Script/TFTData
+- 2: TFTRecommendedItemsDataComponent <- /Script/TFTItem
+- 3: TFTRoleData <- /Script/TFTRole
+- 4: /Script/GameplayTags
+- 5: /Script/TFTData
+- 6: /Script/TFTItem
+- 7: /Script/TFTRole
+- 8: GameplayTag <- /Script/GameplayTags
+- 9: TFTIconDataComponent_0 <- Default__TFTRoleData <- /Script/TFTRole
+- 10: TFTNameDataComponent_0 <- Default__TFTRoleData <- /Script/TFTRole
+- 11: RecommendedItemsComponent <- Default__TFTRoleData <- /Script/TFTRole
+- 12: Default__TFTRoleData <- /Script/TFTRole

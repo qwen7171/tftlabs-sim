@@ -1,0 +1,111 @@
+# CD_Ezreal19_CastAnim
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003daffffff00000000`
+- 1: CD_Ezreal19_CastAnim (56 bytes)
+  - hex: `0102040303000000000500000000010000000e0000000000000002654c3f01000000800501010000008005020e0000000000000000000000`
+- 2: root (108 bytes)
+  - hex: `0107020000008007010400000007000000800701050000000c000000080000001b0000001c0000001a0000001000000017000000140000001500000011000000090000000d0000000e0000000b0000000900000008000000060000000a000000070000000c00000000000000`
+- 3: SecondCast (19 bytes)
+  - hex: `00030003010000000005120000000100000000`
+- 4: VO (22 bytes)
+  - hex: `02050100000016000000010000000f00000000000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003ecffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f0ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003edffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003edffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 15: EventChronoModule (44 bytes)
+  - hex: `070202020404010303000000160000000000000080070201d8a5553f80070201dd86603f0900000000000000`
+- 16: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005dbffffff0000000002654c3f0600000080050201800702010000803f0a00000000000000`
+- 17: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103000301000000130000000000000000000000`
+- 18: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030103010000000d0000000000000000000000`
+- 19: TFTChronoModuleAnimation (97 bytes)
+  - hex: `0102050204021902070401020503abaaaa3e00020303000000000000000006000000000000000000000001030103cdcccc3d0100000080090a01000000cdcc4c3e050000008005020180070201675fb93e06000000010000000600000000000000`
+- 20: TFTChronoModuleAnimation (74 bytes)
+  - hex: `010205021e02070401020403a29d243f000301000000000000000700000000000000000000000500000080070201675fb93e8007020109237a3f06000000010000000500000000000000`
+- 21: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b080003080000000000000000030100000000051d000000010380050201800502010f00000000000000`
+- 22: TFTChronoModuleProjectile (150 bytes)
+  - hex: `020402020104070202020704010301030a0000000200000001030b0000000000000001020e02010206031500000000000000010300000000000000000000000000003ec00000000000000000040000000000000012000000000000000000000019000000010e000000000000000003010000000005130000000104000000800702015519c53e800702010000803f0800000000000000`
+- 23: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `000302000000000000000c000000000000000000000000000000`
+- 24: TFTFixedSpeedMovement (10 bytes)
+  - hex: `00030000e14400000000`
+- 25: TFTNiagaraChronoModule (116 bytes)
+  - hex: `08020302070207040103000207070300000000000000110000000000000000000000010101000302040303f431381f83f355c017467a51bb12514045ed4ad4ae445d405d6df9e552b9144033cecde6f0b541c044ad71659da618c0010200000080050201800702010000803f0b00000000000000`
+  - ascii: `D]@]m`
+- 26: TFTNiagaraDataChannelChronoModule (198 bytes)
+  - hex: `00041004010300060a0202030500000000000000100000000000000000000000eaffffff0101000000000514000000000000008013e2010007010180030146d1031f83f355c00000000000000000000000000000544000000000000014400000000000804bc000000000000024c0000000000000f03f000000000000f03f000000000000f03f01000000800b160f00000000000000800502000900000000ffff7f7f040401030900000000000000800702010041803e800702010000803f0d00000000000000`
+- 27: TFTNiagaraDataChannelChronoModule (208 bytes)
+  - hex: `000408020704010300060a0202030500000000000000100000000000000000000000eaffffff0101000000000514000000000000008013e2010007010180030146d1031f83f355c00000000000000000000000000000544000000000000014400000000000804bc000000000000024c0000000000000f03f000000000000f03f000000000000f03f01000000800b120f0000000000000001000000800502000900000000ffff7f7f0404010309000000000000000100000080070201675fb93e800702010000803f0e00000000000000`
+- 28: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: ChronoGroup <- /Script/RGIChronoRuntime
+- 9: ChronoTrack <- /Script/RGIChronoRuntime
+- 10: EventChronoModule <- /Script/RGIChronoRuntime
+- 11: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 12: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 13: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 14: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 15: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 16: TFTProbabilityCondition <- /Script/TFTChrono
+- 17: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 18: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 19: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 20: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 21: PkgImport(pkg=0 -> /Set_19/Champions/Ezreal/VFX/NDC_HeartSteel_Ezreal_Champions_Cas01)
+- 22: /Script/Engine
+- 23: /Script/GameplayTags
+- 24: /Script/RGIChronoAudioRuntime
+- 25: /Script/RGIChronoRuntime
+- 26: /Script/TFTAudio
+- 27: /Script/TFTChrono
+- 28: /Script/TFTMovement
+- 29: /Script/TFTNiagara
+- 30: /Script/TFTProjectile
+- 31: Null
+- 32: Null
+- 33: Null
+- 34: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 35: GameplayTag <- /Script/GameplayTags
+- 36: PkgImport(pkg=2 -> /Set_19/Champions/Ezreal/Chrono/Audio/A_sfx_Ezreal19_Spell_Mark_Cast_Cue)
+- 37: PkgImport(pkg=1 -> /Set_19/Champions/Ezreal/Chrono/Audio/A_sfx_Ezreal19_Spell_Mark_Missile_Cue)
+- 38: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 39: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 40: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 41: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 42: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 43: Default__TFTFixedSpeedMovement <- /Script/TFTMovement
+- 44: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 45: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 46: Default__TFTProbabilityCondition <- /Script/TFTChrono

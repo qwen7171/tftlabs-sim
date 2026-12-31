@@ -1,0 +1,59 @@
+# CD_Sett19_Punch2
+
+## Exports
+- 0: CD_Sett19_Punch2 (56 bytes)
+  - hex: `0102040302000000000500000000010000000600000000000000d42d9b3f0100000080050101000000800502060000000000000000000000`
+- 1: root (58 bytes)
+  - hex: `020506000000080000000b0000000c000000090000000d0000000a00000005000000040000000700000006000000050000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: EventChronoModule (47 bytes)
+  - hex: `000201020702830b0803d4cccc3d07000000000000000380070201b2826e3e80070201b2826e3e0400000000000000`
+- 8: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b08030ad7233c0200000008000000000000000380070201dc757d3f80070201dc757d3f0600000000000000`
+- 9: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ecffffff0000000054c21f3f04000000800502018007020124c7033f0300000000000000`
+- 10: TFTChronoModuleAnimation (90 bytes)
+  - hex: `0004020202021e02030203040102050360da9f3ec513733f0100020303000000000000000003000000000000000000000001030103cdcccc3d010000000180050201800702017eecf93e07000000010000000200000000000000`
+- 11: TFTChronoModuleAnimation (76 bytes)
+  - hex: `010285061c02070401020403022158823f000301000000000000000400000000000000000000000101000000800702017eecf93e80070201dc757d3f07000000010000000100000000000000`
+- 12: TFTChronoModuleFacing (39 bytes)
+  - hex: `01028202080207040103010f000000030000008005020180070201dc757d3f0500000000000000`
+- 13: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000005000000000000000000000000000000`
+- 14: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoModuleFacing <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTFaceTargetMovement <- /Script/TFTMovement
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: /Script/RGIChronoAudioRuntime
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTChrono
+- 16: /Script/TFTMovement
+- 17: Null
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: PkgImport(pkg=0 -> /Set_19/Champions/Sett/ChronoDefs/Audio/A_sfx_Sett19_Spell_Attack_Cast_Cue)
+- 20: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 21: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 22: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 23: Default__TFTFaceTargetMovement <- /Script/TFTMovement

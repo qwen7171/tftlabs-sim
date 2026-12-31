@@ -1,0 +1,224 @@
+# DA_Mode_Standard19
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: DA_Mode_Standard19 (302 bytes)
+  - hex: `0006010201030b0000005374616e64617264313900090000005374616e6461726400cfffffff3f000000edfffffffbfffffffaffffffecffffffebffffffeaffffffe9ffffffceffffffe8fffffff9ffffffe7ffffffe6ffffffe5ffffffccffffffcdffffffcbffffffcafffffff8ffffffe4fffffff7ffffffe3ffffffc9ffffffc1ffffffe2ffffffc8fffffff6ffffffe1ffffffe0ffffffdfffffffdeffffffddffffffdcffffffc7ffffffdbffffffdafffffffeffffffc0ffffffd9ffffffd8ffffffc6fffffff5fffffff4ffffffeefffffffdfffffff3ffffffffffffffd7ffffffc5ffffffd6ffffffc4ffffffd5ffffffd4fffffff2ffffffc3fffffff1ffffffc2fffffff0ffffffbfffffffefffffffd3ffffffd2ffffffd1ffffffd0ffffff0100000000000000`
+  - ascii: `Standard19`, `Standard`
+
+## Imports
+- 0: PkgImport(pkg=55 -> /Item_Shared/Role/BP_Config_Roles)
+- 1: PkgImport(pkg=50 -> /Mode_Match/Config/BP_Config_Pause)
+- 2: PkgImport(pkg=3 -> /Mode_Match/Config/BP_Config_Reconnect)
+- 3: PkgImport(pkg=37 -> /Mode_Match/MatchEnd/GA_MatchEnd_ArmyPosition)
+- 4: PkgImport(pkg=58 -> /Mode_Shared/Config/BP_Config_AnimationPriority)
+- 5: PkgImport(pkg=44 -> /Mode_Shared/Config/BP_Config_AntiAddiction)
+- 6: PkgImport(pkg=60 -> /Mode_Shared/Config/BP_Config_Camera)
+- 7: PkgImport(pkg=62 -> /Mode_Shared/Config/BP_Config_Cursor)
+- 8: PkgImport(pkg=46 -> /Mode_Shared/Config/BP_Config_DeviceData)
+- 9: PkgImport(pkg=23 -> /Mode_Shared/Config/BP_Config_Input)
+- 10: PkgImport(pkg=22 -> /Mode_Shared/Config/BP_Config_PlayerNames)
+- 11: PkgImport(pkg=39 -> /Mode_Shared/Config/BP_Config_Popup)
+- 12: PkgImport(pkg=13 -> /Mode_Shared/Config/BP_Config_Region)
+- 13: PkgImport(pkg=63 -> /Mode_Shared/Config/BP_Config_StreamerMode)
+- 14: PkgImport(pkg=43 -> /Mode_Shared/Config/BP_Config_Tactician)
+- 15: PkgImport(pkg=14 -> /Mode_Shared/Config/BP_Config_Tick)
+- 16: PkgImport(pkg=54 -> /Mode_Shared/Config/BP_Config_Tooltip)
+- 17: PkgImport(pkg=56 -> /Portal_Shared/BP_Config_Portal)
+- 18: PkgImport(pkg=19 -> /Set_19/Config/BP_Config_Actor19)
+- 19: PkgImport(pkg=52 -> /Set_19/Config/BP_Config_Arena19)
+- 20: PkgImport(pkg=33 -> /Set_19/Config/BP_Config_Army19)
+- 21: PkgImport(pkg=25 -> /Set_19/Config/BP_Config_AudioChannels19)
+- 22: PkgImport(pkg=38 -> /Set_19/Config/BP_Config_Augment19)
+- 23: PkgImport(pkg=49 -> /Set_19/Config/BP_Config_Bots19)
+- 24: PkgImport(pkg=9 -> /Set_19/Config/BP_Config_Carousel19)
+- 25: PkgImport(pkg=16 -> /Set_19/Config/BP_Config_Champions19)
+- 26: PkgImport(pkg=1 -> /Set_19/Config/BP_Config_Characters19)
+- 27: PkgImport(pkg=11 -> /Set_19/Config/BP_Config_Data19)
+- 28: PkgImport(pkg=59 -> /Set_19/Config/BP_Config_Drag19)
+- 29: PkgImport(pkg=32 -> /Set_19/Config/BP_Config_Encounter19)
+- 30: PkgImport(pkg=10 -> /Set_19/Config/BP_Config_Inspect19)
+- 31: PkgImport(pkg=17 -> /Set_19/Config/BP_Config_Items19)
+- 32: PkgImport(pkg=21 -> /Set_19/Config/BP_Config_LifetimeStats19)
+- 33: PkgImport(pkg=57 -> /Set_19/Config/BP_Config_Loadouts19)
+- 34: PkgImport(pkg=29 -> /Set_19/Config/BP_Config_Loot19)
+- 35: PkgImport(pkg=35 -> /Set_19/Config/BP_Config_Match19)
+- 36: PkgImport(pkg=24 -> /Set_19/Config/BP_Config_Missions19)
+- 37: PkgImport(pkg=28 -> /Set_19/Config/BP_Config_ModeMusic19)
+- 38: PkgImport(pkg=7 -> /Set_19/Config/BP_Config_PlannerStandard19)
+- 39: PkgImport(pkg=2 -> /Set_19/Config/BP_Config_Platform19)
+- 40: PkgImport(pkg=41 -> /Set_19/Config/BP_Config_Rounds19)
+- 41: PkgImport(pkg=51 -> /Set_19/Config/BP_Config_Set19)
+- 42: PkgImport(pkg=36 -> /Set_19/Config/BP_Config_SharedArena19)
+- 43: PkgImport(pkg=42 -> /Set_19/Config/BP_Config_Shop19)
+- 44: PkgImport(pkg=53 -> /Set_19/Config/BP_Config_TopCeremony19)
+- 45: PkgImport(pkg=48 -> /Set_19/Config/BP_Config_Trait19)
+- 46: PkgImport(pkg=20 -> /Set_19/Config/BP_Config_Unlocks19)
+- 47: PkgImport(pkg=47 -> /Set_19/Config/BP_Config_View19)
+- 48: PkgImport(pkg=61 -> /Set_19/Modes/BP_Mode_Standard)
+- 49: PkgImport(pkg=6 -> /Set_Shared/Boom/BP_Config_Boom)
+- 50: PkgImport(pkg=45 -> /Set_Shared/CheatAndDebug/BP_Config_Cheat_Shared)
+- 51: PkgImport(pkg=18 -> /Set_Shared/Config/BP_Config_ChatMatch)
+- 52: PkgImport(pkg=34 -> /Set_Shared/Config/BP_Config_Combat)
+- 53: PkgImport(pkg=15 -> /Set_Shared/Config/BP_Config_CombatText)
+- 54: PkgImport(pkg=64 -> /Set_Shared/Config/BP_Config_Elimination)
+- 55: PkgImport(pkg=40 -> /Set_Shared/Config/BP_Config_Income)
+- 56: PkgImport(pkg=4 -> /Set_Shared/Config/BP_Config_MenuMatch)
+- 57: PkgImport(pkg=5 -> /Set_Shared/Config/BP_Config_PlayerAFK)
+- 58: PkgImport(pkg=0 -> /Set_Shared/Config/BP_Config_Scoreboard)
+- 59: PkgImport(pkg=26 -> /Set_Shared/Config/BP_Config_SettingsSet)
+- 60: PkgImport(pkg=12 -> /Set_Shared/Config/BP_Config_Surrender)
+- 61: PkgImport(pkg=30 -> /Set_Shared/Config/BP_Config_Team)
+- 62: PkgImport(pkg=27 -> /Set_Shared/Emote/BP_Config_Emote)
+- 63: PkgImport(pkg=31 -> /Set_Shared/Ping/BP_Config_Ping)
+- 64: PkgImport(pkg=8 -> /Set_Shared/Toast/BP_Config_Toast)
+- 65: PkgImport(pkg=19 -> /Set_19/Config/BP_Config_Actor19)
+- 66: PkgImport(pkg=58 -> /Mode_Shared/Config/BP_Config_AnimationPriority)
+- 67: PkgImport(pkg=44 -> /Mode_Shared/Config/BP_Config_AntiAddiction)
+- 68: PkgImport(pkg=52 -> /Set_19/Config/BP_Config_Arena19)
+- 69: PkgImport(pkg=33 -> /Set_19/Config/BP_Config_Army19)
+- 70: PkgImport(pkg=25 -> /Set_19/Config/BP_Config_AudioChannels19)
+- 71: PkgImport(pkg=38 -> /Set_19/Config/BP_Config_Augment19)
+- 72: PkgImport(pkg=6 -> /Set_Shared/Boom/BP_Config_Boom)
+- 73: PkgImport(pkg=49 -> /Set_19/Config/BP_Config_Bots19)
+- 74: PkgImport(pkg=60 -> /Mode_Shared/Config/BP_Config_Camera)
+- 75: PkgImport(pkg=9 -> /Set_19/Config/BP_Config_Carousel19)
+- 76: PkgImport(pkg=16 -> /Set_19/Config/BP_Config_Champions19)
+- 77: PkgImport(pkg=1 -> /Set_19/Config/BP_Config_Characters19)
+- 78: PkgImport(pkg=18 -> /Set_Shared/Config/BP_Config_ChatMatch)
+- 79: PkgImport(pkg=45 -> /Set_Shared/CheatAndDebug/BP_Config_Cheat_Shared)
+- 80: PkgImport(pkg=34 -> /Set_Shared/Config/BP_Config_Combat)
+- 81: PkgImport(pkg=15 -> /Set_Shared/Config/BP_Config_CombatText)
+- 82: PkgImport(pkg=62 -> /Mode_Shared/Config/BP_Config_Cursor)
+- 83: PkgImport(pkg=11 -> /Set_19/Config/BP_Config_Data19)
+- 84: PkgImport(pkg=46 -> /Mode_Shared/Config/BP_Config_DeviceData)
+- 85: PkgImport(pkg=59 -> /Set_19/Config/BP_Config_Drag19)
+- 86: PkgImport(pkg=64 -> /Set_Shared/Config/BP_Config_Elimination)
+- 87: PkgImport(pkg=27 -> /Set_Shared/Emote/BP_Config_Emote)
+- 88: PkgImport(pkg=32 -> /Set_19/Config/BP_Config_Encounter19)
+- 89: PkgImport(pkg=40 -> /Set_Shared/Config/BP_Config_Income)
+- 90: PkgImport(pkg=23 -> /Mode_Shared/Config/BP_Config_Input)
+- 91: PkgImport(pkg=10 -> /Set_19/Config/BP_Config_Inspect19)
+- 92: PkgImport(pkg=17 -> /Set_19/Config/BP_Config_Items19)
+- 93: PkgImport(pkg=21 -> /Set_19/Config/BP_Config_LifetimeStats19)
+- 94: PkgImport(pkg=57 -> /Set_19/Config/BP_Config_Loadouts19)
+- 95: PkgImport(pkg=29 -> /Set_19/Config/BP_Config_Loot19)
+- 96: PkgImport(pkg=35 -> /Set_19/Config/BP_Config_Match19)
+- 97: PkgImport(pkg=4 -> /Set_Shared/Config/BP_Config_MenuMatch)
+- 98: PkgImport(pkg=24 -> /Set_19/Config/BP_Config_Missions19)
+- 99: PkgImport(pkg=28 -> /Set_19/Config/BP_Config_ModeMusic19)
+- 100: PkgImport(pkg=50 -> /Mode_Match/Config/BP_Config_Pause)
+- 101: PkgImport(pkg=31 -> /Set_Shared/Ping/BP_Config_Ping)
+- 102: PkgImport(pkg=7 -> /Set_19/Config/BP_Config_PlannerStandard19)
+- 103: PkgImport(pkg=2 -> /Set_19/Config/BP_Config_Platform19)
+- 104: PkgImport(pkg=5 -> /Set_Shared/Config/BP_Config_PlayerAFK)
+- 105: PkgImport(pkg=22 -> /Mode_Shared/Config/BP_Config_PlayerNames)
+- 106: PkgImport(pkg=39 -> /Mode_Shared/Config/BP_Config_Popup)
+- 107: PkgImport(pkg=56 -> /Portal_Shared/BP_Config_Portal)
+- 108: PkgImport(pkg=3 -> /Mode_Match/Config/BP_Config_Reconnect)
+- 109: PkgImport(pkg=13 -> /Mode_Shared/Config/BP_Config_Region)
+- 110: PkgImport(pkg=55 -> /Item_Shared/Role/BP_Config_Roles)
+- 111: PkgImport(pkg=41 -> /Set_19/Config/BP_Config_Rounds19)
+- 112: PkgImport(pkg=0 -> /Set_Shared/Config/BP_Config_Scoreboard)
+- 113: PkgImport(pkg=51 -> /Set_19/Config/BP_Config_Set19)
+- 114: PkgImport(pkg=26 -> /Set_Shared/Config/BP_Config_SettingsSet)
+- 115: PkgImport(pkg=36 -> /Set_19/Config/BP_Config_SharedArena19)
+- 116: PkgImport(pkg=42 -> /Set_19/Config/BP_Config_Shop19)
+- 117: PkgImport(pkg=63 -> /Mode_Shared/Config/BP_Config_StreamerMode)
+- 118: PkgImport(pkg=12 -> /Set_Shared/Config/BP_Config_Surrender)
+- 119: PkgImport(pkg=43 -> /Mode_Shared/Config/BP_Config_Tactician)
+- 120: PkgImport(pkg=30 -> /Set_Shared/Config/BP_Config_Team)
+- 121: PkgImport(pkg=14 -> /Mode_Shared/Config/BP_Config_Tick)
+- 122: PkgImport(pkg=8 -> /Set_Shared/Toast/BP_Config_Toast)
+- 123: PkgImport(pkg=54 -> /Mode_Shared/Config/BP_Config_Tooltip)
+- 124: PkgImport(pkg=53 -> /Set_19/Config/BP_Config_TopCeremony19)
+- 125: PkgImport(pkg=48 -> /Set_19/Config/BP_Config_Trait19)
+- 126: PkgImport(pkg=20 -> /Set_19/Config/BP_Config_Unlocks19)
+- 127: PkgImport(pkg=47 -> /Set_19/Config/BP_Config_View19)
+- 128: PkgImport(pkg=61 -> /Set_19/Modes/BP_Mode_Standard)
+- 129: TFTAbilityDataComponent <- /Script/TFTAbility
+- 130: TFTGameModeData <- /Script/TFTBase
+- 131: PkgImport(pkg=35 -> /Set_19/Config/BP_Config_Match19)
+- 132: Null
+- 133: Null
+- 134: Null
+- 135: Null
+- 136: Null
+- 137: Null
+- 138: Null
+- 139: Null
+- 140: Null
+- 141: Null
+- 142: Null
+- 143: Null
+- 144: Null
+- 145: Null
+- 146: Null
+- 147: Null
+- 148: Null
+- 149: Null
+- 150: /Script/TFTAbility
+- 151: /Script/TFTBase
+- 152: Null
+- 153: Null
+- 154: Null
+- 155: Null
+- 156: Null
+- 157: Null
+- 158: Null
+- 159: Null
+- 160: Null
+- 161: Null
+- 162: Null
+- 163: Null
+- 164: Null
+- 165: Null
+- 166: Null
+- 167: Null
+- 168: Null
+- 169: Null
+- 170: Null
+- 171: Null
+- 172: Null
+- 173: Null
+- 174: Null
+- 175: Null
+- 176: Null
+- 177: Null
+- 178: Null
+- 179: Null
+- 180: Null
+- 181: Null
+- 182: Null
+- 183: Null
+- 184: Null
+- 185: Null
+- 186: Null
+- 187: Null
+- 188: Null
+- 189: Null
+- 190: Null
+- 191: Null
+- 192: Null
+- 193: Null
+- 194: Null
+- 195: Null
+- 196: Null
+- 197: Null
+- 198: Null
+- 199: PkgImport(pkg=61 -> /Set_19/Modes/BP_Mode_Standard)
+- 200: AbilityComponent <- Default__TFTGameModeData <- /Script/TFTBase
+- 201: PkgImport(pkg=42 -> /Set_19/Config/BP_Config_Shop19)
+- 202: PkgImport(pkg=38 -> /Set_19/Config/BP_Config_Augment19)
+- 203: PkgImport(pkg=38 -> /Set_19/Config/BP_Config_Augment19)
+- 204: PkgImport(pkg=38 -> /Set_19/Config/BP_Config_Augment19)
+- 205: PkgImport(pkg=38 -> /Set_19/Config/BP_Config_Augment19)
+- 206: PkgImport(pkg=38 -> /Set_19/Config/BP_Config_Augment19)
+- 207: PkgImport(pkg=38 -> /Set_19/Config/BP_Config_Augment19)
+- 208: PkgImport(pkg=38 -> /Set_19/Config/BP_Config_Augment19)
+- 209: PkgImport(pkg=38 -> /Set_19/Config/BP_Config_Augment19)
+- 210: Default__TFTGameModeData <- /Script/TFTBase
+- 211: PkgImport(pkg=41 -> /Set_19/Config/BP_Config_Rounds19)
+- 212: PkgImport(pkg=61 -> /Set_19/Modes/BP_Mode_Standard)
+- 213: PkgImport(pkg=42 -> /Set_19/Config/BP_Config_Shop19)

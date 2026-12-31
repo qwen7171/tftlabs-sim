@@ -1,0 +1,54 @@
+# CD_Taric19_Shield
+
+## Exports
+- 0: CD_Taric19_Shield (59 bytes)
+  - hex: `010204030200000000050000000001000000040000000000000007f37f40010000008005010100000000050400000000000000ffffffff00000000`
+- 1: root (57 bytes)
+  - hex: `0107010000008007010300000004000000030000000b0000000c00000009000000040000000500000006000000070000000400000000000000`
+- 2: VO (22 bytes)
+  - hex: `0205010000000a000000010000000800000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ecffffff0000000007f37f400200000080050201800702010000803f0700000000000000`
+- 9: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b080003020000000000000000030100000000050d000000010380050201800502010800000000000000`
+- 10: TFTNiagaraChronoModule (113 bytes)
+  - hex: `080203020f0401030003000000000000000005000000000000000000000000030106030303000000000000000000000000000080a915a6ef35944fc000000000000000000000000000000000000000000000000000000000008056400180050201800702010000803f0500000000000000`
+- 11: TFTNiagaraChronoModule (119 bytes)
+  - hex: `080203020702070401030003010000000000000006000000000000000000000000030106030303000000000000000000000000000080a915a6ef35944fc00000000000000000000000000000000000000000000000000000000000805640010100000080050201800702010000803f0600000000000000`
+- 12: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 9: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 10: TFTProbabilityCondition <- /Script/TFTChrono
+- 11: /Script/GameplayTags
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTAudio
+- 15: /Script/TFTChrono
+- 16: Null
+- 17: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 18: GameplayTag <- /Script/GameplayTags
+- 19: PkgImport(pkg=0 -> /Set_19/Champions/Taric/Chronos/Audio/A_sfx_Taric19_Spell_Shield_Activate_Cue)
+- 20: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 21: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 22: Default__TFTProbabilityCondition <- /Script/TFTChrono

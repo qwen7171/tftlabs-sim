@@ -1,0 +1,115 @@
+# DA_Seraphine19_SuperstarTrait
+
+## Exports
+- 0: AbilityComponent (22 bytes)
+  - hex: `020303000000fdfffffffffffffffeffffff00000000`
+- 1: CalculationDataComponent (26 bytes)
+  - hex: `0103000000000000000002000000000000000000000000000000`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (380 bytes)
+  - hex: `0003000000000001000000002100000036454437423532383433434636303535304633454646384646444545453139450043010000416674657220636f6d6261742c20536572617068696e65206174747261637473206e657720666f6c6c6f776572732c206772616e74696e6720796f7520612072616e646f6d206368616d70696f6e2e200d0a200d0a5768656e20796f7520332d737461722061206368616d70696f6e2c20736865206265636f6d6573206120526973696e6720537461722c20757067726164696e6720686572204162696c69747920616e64206772616e74696e6720796f752061207370656369616c2073756273637269626572207265776172642e200d0a0d0a416674657220332d7374617272696e67203c54465443757276655461626c6520726f773d2252657761726473466f725365636f6e64557067726164652220636f6c756d6e3d2231222f3e206368616d70696f6e732c20736865206265636f6d6573206120537570657273746172210000000000`
+  - ascii: `6ED7B52843CF60550F3EFF8FFDEEE19E`, `After combat, Seraphine attracts new followers, granting you a random champion. `, `When you 3-star a champion, she becomes a Rising Star, upgrading her Ability and granting you a special subscriber reward. `, `After 3-starring <TFTCurveTable row="RewardsForSecondUpgrade" column="1"/> champions, she becomes a Superstar!`
+- 5: IconComponent (26 bytes)
+  - hex: `0003010000000000000005000000000000000000000000000000`
+- 6: IdentifierComponent (50 bytes)
+  - hex: `00051e00000044415f536572617068696e6531395f5375706572737461725472616974000003030000000000000000000000`
+  - ascii: `DA_Seraphine19_SuperstarTrait`
+- 7: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 8: NameComponent (67 bytes)
+  - hex: `000300000000000100000000210000003537443541423243343534394133344337313146443541384246304231384442000a0000005375706572737461720000000000`
+  - ascii: `57D5AB2C4549A34C711FD5A8BF0B18DB`, `Superstar`
+- 9: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 10: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 11: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 12: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 13: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 14: DA_Seraphine19_SuperstarTrait (106 bytes)
+  - hex: `002603020105010000000600000000000000070000000900000006000000050000001000000014000000130000000a000000020000001600000015000000110000000c0000000d000000120000000e00000004000000080000000b000000010000000300000000000000`
+- 15: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 16: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 17: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 18: PostTierDescriptionComponent (179 bytes)
+  - hex: `000300000000000100000000210000003731413044383043344335443931354135383744374542324230373530433743007a0000003c72756c65733e4e756d626572206f6620332d73746172733a3c2f3e203c5446544174747269627574652061747472696275746549443d225446545472616974417474726962757465732e537461636b3322207374796c653d2272756c6573222f3e203c696d672069643d2249636f6e2e3373746172222f3e0000000000`
+  - ascii: `71A0D80C4C5D915A587D7EB2B0750C7C`, `<rules>Number of 3-stars:</> <TFTAttribute attributeID="TFTTraitAttributes.Stack3" style="rules"/> <img id="Icon.3star"/>`
+- 19: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 20: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 21: TiersComponent (73 bytes)
+  - hex: `0003010000008017e00003040000000000000004000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c0100000000000000000000`
+
+## Imports
+- 0: PkgImport(pkg=1 -> /Set_19/Champions/Seraphine/UniqueTraits/GE_Seraphine19_MirrorStack2ToSeraphines)
+- 1: PkgImport(pkg=0 -> /Set_19/Champions/Seraphine/UniqueTraits/GE_Seraphine19_MirrorStack3ToSeraphines)
+- 2: PkgImport(pkg=2 -> /Set_19/Champions/Seraphine/UniqueTraits/GE_Seraphine19_MirrorStackToSeraphines)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 13: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 14: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 15: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 16: TFTTraitData <- /Script/TFTTrait
+- 17: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 18: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 19: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 20: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 21: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 22: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 23: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 24: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 25: PkgImport(pkg=1 -> /Set_19/Champions/Seraphine/UniqueTraits/GE_Seraphine19_MirrorStack2ToSeraphines)
+- 26: PkgImport(pkg=0 -> /Set_19/Champions/Seraphine/UniqueTraits/GE_Seraphine19_MirrorStack3ToSeraphines)
+- 27: PkgImport(pkg=2 -> /Set_19/Champions/Seraphine/UniqueTraits/GE_Seraphine19_MirrorStackToSeraphines)
+- 28: /Script/GameplayTags
+- 29: /Script/TFTAbility
+- 30: /Script/TFTDamage
+- 31: /Script/TFTData
+- 32: /Script/TFTMusic
+- 33: /Script/TFTTooltip
+- 34: /Script/TFTTrait
+- 35: /Script/TFTView
+- 36: Null
+- 37: Null
+- 38: Null
+- 39: GameplayTag <- /Script/GameplayTags
+- 40: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 41: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 42: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 43: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 44: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 45: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 46: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 47: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 48: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 50: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: Default__TFTTraitData <- /Script/TFTTrait
+- 55: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 58: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 59: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

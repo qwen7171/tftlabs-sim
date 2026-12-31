@@ -1,0 +1,79 @@
+# DA_19_IonicSparkCrown
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: DA_19_IonicSparkCrown (105 bytes)
+  - hex: `03040102030201100102010500030a00000000000000010000000900000000000000d7ffffff01000000000501010000000b000000000000000b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (127 bytes)
+  - hex: `00030000000000010000000021000000324238424437453234324243374430343235384134383946444631353745373100460000004761696e20616e20496f6e696320537061726b20456d626c656d2c2061204e65676174726f6e20436c6f616b2c20616e20456c6973652c20616e6420616e20416e6e69652e0000000000`
+  - ascii: `2B8BD7E242BC7D04258A489FDF157E71`, `Gain an Ionic Spark Emblem, a Negatron Cloak, an Elise, and an Annie.`
+- 6: TFTGameplayAbilityRef (302 bytes)
+  - hex: `0004010306000000000000001400000000000000000000000100000005000000f7ffffff6b59d0aeda9d2d46bccf5eda722be37e13000000000000000d010100000000f2ffffffeb518e1659cd25418cb19899d599229717000000000000000d0000000000e6ffffff436325fd3c0f4147991f0dd9365f8ac218000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41900000000000000010000000000d6ffffff3624ad98a7ac8d449573279b84e34cef1b000000000000000a000000000047000000800b0802000000040000000000000011000000000000000000000000000000000000000f000000000000000000000005000000000000000e000000000000000000000080050301010000006b59d0aeda9d2d46bccf5eda722be37e00000000`
+- 7: TFTGameplayAbilityRef_BenchGrant (176 bytes)
+  - hex: `0004010307000000000000001500000000000000000000000100000002000000f7ffffff22928f9f48e19b46b7fb1d4ec399281712000000000000000d010100000000d6ffffff23ed4574b19fef4b9f6c6e5772d33d321b000000000000000a00000000002f000000000502000000020000000000000010000000000000000000000001000000000000000d0000000000000000000000010100000022928f9f48e19b46b7fb1d4ec399281700000000`
+  - ascii: `lnWr`
+- 8: TagsComponent (26 bytes)
+  - hex: `00030200000008000000000000000c0000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000303000000000000001a000000000000000000000000000000`
+- 10: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f31395f496f6e6963537061726b43726f776e000003160000000000000000000000`
+  - ascii: `DA_19_IonicSparkCrown`
+- 11: NameComponent (75 bytes)
+  - hex: `0003080000000001000000002100000031334134324542363642433845354632414644384641363146414435454631340012000000496f6e696320537061726b2043726f776e0000000000`
+  - ascii: `13A42EB66BC8E5F2AFD8FA61FAD5EF14`, `Ionic Spark Crown`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTLootData <- /Script/TFTLoot
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: /Script/Engine
+- 16: /Script/GameplayTags
+- 17: /Script/TFTAbility
+- 18: /Script/TFTAugment
+- 19: /Script/TFTDamage
+- 20: /Script/TFTData
+- 21: /Script/TFTLoot
+- 22: /Script/TFTTooltip
+- 23: Null
+- 24: Null
+- 25: CurveTableRowHandle <- /Script/Engine
+- 26: GameplayTag <- /Script/GameplayTags
+- 27: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: Default__TFTAugmentData <- /Script/TFTAugment
+- 29: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 34: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: PkgImport(pkg=1 -> /Set_19/Traits/IonicSpark/Trait/DA_IonicSpark19)
+- 41: PkgImport(pkg=0 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

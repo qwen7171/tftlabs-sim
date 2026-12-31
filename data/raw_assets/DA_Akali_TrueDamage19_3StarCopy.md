@@ -1,0 +1,177 @@
+# DA_Akali_TrueDamage19_3StarCopy
+
+## Exports
+- 0: AbilityComponent (418 bytes)
+  - hex: `00030005000000000500000000070600000041726d6f7200010000000d00000000000000ecffffffecffffff0000824200070c00000041747461636b537065656400010000000f00000000000000ecffffffecffffff6666663f00070a0000004865616c74684d617800010000001700000000000000ecffffffecffffff0000964400070c0000004d6167696352657369737400010000001d00000000000000ecffffffecffffff000082420007080000004d616e614d617800010000001e00000000000000eeffffffeeffffff000048420000000001000000000712000000426173696341747461636b44616d61676500010000001100000000000000ecffffffecffffff000b018007018005038003018013600000070000803f0005dbffffff100000000000000080030180070180050380030180070180050380030180070600070d00000041747461636b44616d61676500010000000e00000000000000ecffffffecffffff8005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100000000`
+  - ascii: `Armor`, `AttackSpeed`, `fff?`, `HealthMax`, `MagicResist`, `ManaMax`, `BasicAttackDamage`, `AttackDamage`
+- 1: RoleDataComponent (46 bytes)
+  - hex: `00050200000000000000130000000000000000000000020000002000000000000000210000000000000000000000`
+- 2: ArmyActorComponent (6 bytes)
+  - hex: `040100000000`
+- 3: AudioEventDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: CalcComponent (1153 bytes)
+  - hex(head): `00050600000000090007110000004d6167696344616d61676543616c633100010000001a00000000000000fdfffffffdffffff03000b018007018005038003018013600000070000803f0005dbffffff240000000000000080030180070180050380030180070180050380030180070600070d0000004162696c697479506f77657200010000000a00000000000000ecffffffecffffff8005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007110000004d6167696344616d61676543616c633200010000001b00000000000000fdfffffffdffffff000b01`
+  - ascii: `MagicDamageCalc1`, `AbilityPower`, `MagicDamageCalc2`, `MagicDamageCalc1`, `MagicDamageCalc2`, `DurabilityCalc1`, `DurabilityCalc1`, `MagicDamageCalc3`, `AbilityPower`
+- 5: DA_Akali_TrueDamage19_3StarCopy (164 bytes)
+  - hex: `013c010201051400000018000000020000001a000000150000001b0000001c00000005000000200000001d000000130000000800000009000000030000000f000000110000000c0000000a00000021000000040000001700000007000000160000000203000000000000fc3f000000000000fc3f000000000000fc3f0e00000012000000100000000b0000001f000000190000001e000000010000000d00000000000000`
+- 6: HistoryDataComponent (6 bytes)
+  - hex: `030100000000`
+- 7: ChampionIconComponent (26 bytes)
+  - hex: `0003080000000000000029000000000000000000000000000000`
+- 8: ChampionPlacementComponent (6 bytes)
+  - hex: `030100000000`
+- 9: TeamPlannerComponent (52 bytes)
+  - hex: `00040103080000000000000029000000000000000000000009000000000000002a0000000000000000000000ea03000000000000`
+- 10: MeshComponent (102 bytes)
+  - hex: `000201040102030300000000000000000b0000000000000000000000c3f5a83e01000000000000002300000000000000000000000203333333333333ef3f333333333333ef3f333333333333ef3f020000000c00000000000000190000000000000000000000`
+  - ascii: `333333`, `?333333`, `?333333`
+- 11: CombatScoreDataComponent (6 bytes)
+  - hex: `020100000000`
+- 12: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 13: CustomSpatialWidgetComponent (6 bytes)
+  - hex: `030100000000`
+- 14: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 15: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 16: GameplayTagsComponent (6 bytes)
+  - hex: `030100000000`
+- 17: TFTHealthBarDataComponent (41 bytes)
+  - hex: `82020105012b0000000000000000000000000059c00000000000000000000000000040604000000000`
+- 18: IconComponent (26 bytes)
+  - hex: `0003080000000000000029000000000000000000000000000000`
+- 19: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f416b616c695f5472756544616d6167653139000003180000000000000000000000`
+  - ascii: `DA_Akali_TrueDamage19`
+- 20: ItemHolderDataComponent (6 bytes)
+  - hex: `070100000000`
+- 21: MergeAttributeRulesComponent (6 bytes)
+  - hex: `030100000000`
+- 22: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 23: NameComponent (63 bytes)
+  - hex: `0003000000000001000000002100000044463735324634433432413835343634453838353231413838374131333134350006000000416b616c690000000000`
+  - ascii: `DF752F4C42A85464E88521A887A13145`, `Akali`
+- 24: NiagaraDataComponent (6 bytes)
+  - hex: `030100000000`
+- 25: RecommendedItemsComponent (6 bytes)
+  - hex: `050100000000`
+- 26: ShopComponent (69 bytes)
+  - hex: `01060103050000000000000025000000000000000000000007000000000000002800000000000000000000000500050000803f0005daffffff160000000000000000000000`
+- 27: ChampionSpellDataComponent (501 bytes)
+  - hex: `000904000000000000002700000000000000000000000000000000010000000021000000364331323239453934314544423445303435443131424131344330464437314100140000004b696c6c696e27206c696b6520446f6d696e6f000200000000090005dbffffff240000000000000000000000000100000000210000004530463946444636343642423246383132373632423841354141374234363138007200000044616d6167653a203c544654417474726962757465207374796c653d22636f6c6f724d61676963222069636f6e3d2269636f6e2e4150222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e4d6167696344616d61676543616c6331222f3e008007070100090005dbffffff150000000000000000000000000100000000210000004146463535374232343243374444424435333039323438423931373538323537007c0000004578706c6f73696f6e2044616d6167653a203c544654417474726962757465207374796c653d22636f6c6f724d61676963222069636f6e3d2269636f6e2e4150222061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e4d6167696344616d61676543616c6333222f3e0080070701030000000000000012000000000000000000000000000000`
+  - ascii: `6C1229E941EDB4E045D11BA14C0FD71A`, `Killin' like Domino`, `E0F9FDF646BB2F812762B8A5AA7B4618`, `Damage: <TFTAttribute style="colorMagic" icon="icon.AP" attributeID="TFTCalculationAttributes.MagicDamageCalc1"/>`, `AFF557B242C7DDBD5309248B91758257`, `Explosion Damage: <TFTAttribute style="colorMagic" icon="icon.AP" attributeID="TFTCalculationAttributes.MagicDamageCalc3"/>`
+- 28: SpellDescriptionComponent (1078 bytes)
+  - hex(head): `00030000000000010000000021000000374245373943464434323836363636313732314236443836384637454332304200fd0300003c4272696768743e422d5369646520506173736976653a3c2f3e204166746572206576657279203c54465443757276655461626c6520726f773d2241536964655061737369766554616b65646f776e526571222f3e2074616b65646f776e732c206761696e203c54465443757276655461626c6520726f773d22415369646554616b65646f776e4865616c7468526577617264222f3e20506c61796572204865616c74682e203c52756c65733e283c2f3e3c544654417474726962757465207374796c653d2272756c6573`
+  - ascii: `7BE79CFD42866661721B6D868F7EC20B`, `<Bright>B-Side Passive:</> After every <TFTCurveTable row="ASidePassiveTakedownReq"/> takedowns, gain <TFTCurveTable row="ASideTakedownHealthReward"/> Player Health. <Rules>(</><TFTAttribute style="rules" attributeID="TFTSpellAttributes.Stack"/><Rules>/</><TFTCurveTable row="ASidePassiveTakedownReq" style="rules"/><Rules>)</>`, `<Bright>Active:</> Rapidly slash through the current target, dealing <TFTAttribute style="colorMagic" icon="icon.AP" attributeID="TFTCalculationAttributes.MagicDamageCalc1"/> magic damage, increased by <TFTCurveTable row="TankDamageIncrease" format="percentMinusOne"/> against Tanks. While casting, gain <TFTCurveTable row="ShroudDurability" style="colorStat" format="percent"/> Durability and become untargetable by attacks. `, `Afterwards, blink over the target and throw a bomb that deals <TFTAttribute style="colorMagic" icon="icon.AP" attributeID="TFTCalculationAttributes.MagicDamageCalc3"/> magic damage split amongst all enemies within <TFTCurveTable row="ShroudHexRadius"/> hexes.`
+- 29: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 30: TooltipDataComponent (6 bytes)
+  - hex: `080100000000`
+- 31: TraitDataComponent (32 bytes)
+  - hex: `000302000000800704a0ffffff01000000800704a1ffffff0100000000000000`
+- 32: UnlockDataComponent (167 bytes)
+  - hex: `00050103050005000000000001000000002100000042434139384634343442433636464344333735303838424442324542424238430006000000416b616c690006000000000000002600000000000000000000000005000000000001000000002100000033424138304232413438453143394238344644324539423243363445323036320006000000416b616c690009000000000000002a000000000000000000000000000000`
+  - ascii: `BCA98F444BC66FCD375088BDB2EBBB8C`, `Akali`, `3BA80B2A48E1C9B84FD2E9B2C64E2062`, `Akali`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTCalculationAttributes <- /Script/TFTAbility
+- 3: TFTCustomSpatialWidgetDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTMergeAttributeRulesDataComponent <- /Script/TFTAbility
+- 6: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 7: TFTArmyActorDataComponent <- /Script/TFTArmy
+- 8: TFTAudioEventDataComponent <- /Script/TFTAudio
+- 9: TFTChampionData <- /Script/TFTChampion
+- 10: TFTChampionHistoryDataComponent <- /Script/TFTChampion
+- 11: TFTChampionIconDataComponent <- /Script/TFTChampion
+- 12: TFTChampionTeamPlannerDataComponent <- /Script/TFTChampion
+- 13: TFTSpellDataComponent <- /Script/TFTChampion
+- 14: TFTSpellDescriptionDataComponent <- /Script/TFTChampion
+- 15: TFTCharacterDataComponent <- /Script/TFTCharacter
+- 16: TFTHealthBarDataComponent <- /Script/TFTCharacter
+- 17: TFTSpellAttributes <- /Script/TFTCharacter
+- 18: TFTCombatScoreDataComponent <- /Script/TFTCombat
+- 19: TFTDamageAttributes <- /Script/TFTDamage
+- 20: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 21: TFTChampionPlacementDataComponent <- /Script/TFTData
+- 22: TFTCommentDataComponent <- /Script/TFTData
+- 23: TFTIconDataComponent <- /Script/TFTData
+- 24: TFTIdentifierDataComponent <- /Script/TFTData
+- 25: TFTNameDataComponent <- /Script/TFTData
+- 26: TFTDragDataComponent <- /Script/TFTDrag
+- 27: TFTItemHolderDataComponent <- /Script/TFTItem
+- 28: TFTRecommendedItemsDataComponent <- /Script/TFTItem
+- 29: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 30: TFTNiagaraDataComponent <- /Script/TFTNiagara
+- 31: TFTActorRoleDataComponent <- /Script/TFTRole
+- 32: TFTShopDataComponent <- /Script/TFTShop
+- 33: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 34: TFTTraitDataComponent <- /Script/TFTTrait
+- 35: TFTUnlockDataComponent <- /Script/TFTUnlock
+- 36: PkgImport(pkg=2 -> /Set_19/Champions/Akali_TrueDamage/CT_Akali_TrueDamage19)
+- 37: PkgImport(pkg=1 -> /Set_Shared/UnitLevelUp/CT_UnitCost)
+- 38: /Script/GameplayAbilities
+- 39: /Script/GameplayTags
+- 40: /Script/TFTAbility
+- 41: /Script/TFTArmy
+- 42: /Script/TFTAudio
+- 43: /Script/TFTChampion
+- 44: /Script/TFTCharacter
+- 45: /Script/TFTCombat
+- 46: /Script/TFTDamage
+- 47: /Script/TFTData
+- 48: /Script/TFTDrag
+- 49: /Script/TFTItem
+- 50: /Script/TFTMusic
+- 51: /Script/TFTNiagara
+- 52: /Script/TFTRole
+- 53: /Script/TFTShop
+- 54: /Script/TFTTooltip
+- 55: /Script/TFTTrait
+- 56: /Script/TFTUnlock
+- 57: Null
+- 58: Null
+- 59: Null
+- 60: Null
+- 61: GameplayAttribute <- /Script/GameplayAbilities
+- 62: GameplayTag <- /Script/GameplayTags
+- 63: AbilityComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 64: RoleDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 65: ArmyActorComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 66: AudioEventDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 67: CalcComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 68: Default__TFTChampionData <- /Script/TFTChampion
+- 69: HistoryDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 70: ChampionIconComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 71: ChampionPlacementComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 72: TeamPlannerComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 73: MeshComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 74: CombatScoreDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 75: CommentComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 76: CustomSpatialWidgetComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 77: DamageTrackingDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 78: DragComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 79: GameplayTagsComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 80: TFTHealthBarDataComponent_0 <- Default__TFTChampionData <- /Script/TFTChampion
+- 81: IconComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 82: IdentifierComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 83: ItemHolderDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 84: MergeAttributeRulesComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 85: MusicGenreComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 86: NameComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 87: NiagaraDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 88: RecommendedItemsComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 89: ShopComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 90: ChampionSpellDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 91: SpellDescriptionComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 92: TelemetryComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 93: TooltipDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 94: PkgImport(pkg=3 -> /Set_19/Champions/Akali_TrueDamage/UniqueTrait/DA_Akali_TrueDamage19_UniqueTrait)
+- 95: PkgImport(pkg=0 -> /Set_19/Traits/TrueDamage/Trait/DA_TrueDamage19)
+- 96: TraitDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 97: UnlockDataComponent <- Default__TFTChampionData <- /Script/TFTChampion

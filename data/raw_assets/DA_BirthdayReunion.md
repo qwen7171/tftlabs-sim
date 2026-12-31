@@ -1,0 +1,76 @@
+# DA_BirthdayReunion
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_BirthdayReunion (98 bytes)
+  - hex: `020607100102010500000000000000000a0000000000000000000000000308000000000000000100000007000000000000000a0000000b000000090000000f000000030000000800000005000000060000000e000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (460 bytes)
+  - hex: `00030000000000010000000021000000334242374331313834373046304443434341373136394139333134393535434400930100004761696e20612072616e646f6d203c54465443757276655461626c6520726f773d224368616d704c6576656c222f3e2d73746172203c54465443757276655461626c6520726f773d22466972737452657761726453686f7054696572222f3e2d636f7374206368616d70696f6e2e204174204c6576656c203c54465443757276655461626c6520726f773d224d6964646c655265776172644c6576656c222f3e2c206761696e20612072616e646f6d206974656d20636f6d706f6e656e742e204174204c6576656c203c54465443757276655461626c6520726f773d224c6173745265776172644c6576656c222f3e2c206761696e20612072616e646f6d203c54465443757276655461626c6520726f773d224368616d704c6576656c222f3e2d73746172203c54465443757276655461626c6520726f773d224c61737452657761726453686f7054696572222f3e2d636f7374206368616d70696f6e2e0d0a0d0a3c52756c65733e496e6b626f726e204661626c65732054616374696369616e27732043726f776e2c20323032343c2f3e0000000000`
+  - ascii: `3BB7C118470F0DCCCA7169A9314955CD`, `Gain a random <TFTCurveTable row="ChampLevel"/>-star <TFTCurveTable row="FirstRewardShopTier"/>-cost champion. At Level <TFTCurveTable row="MiddleRewardLevel"/>, gain a random item component. At Level <TFTCurveTable row="LastRewardLevel"/>, gain a random <TFTCurveTable row="ChampLevel"/>-star <TFTCurveTable row="LastRewardShopTier"/>-cost champion.`, `<Rules>Inkborn Fables Tactician's Crown, 2024</>`
+- 6: TFTGameplayAbilityRef (234 bytes)
+  - hex: `0004010301000000000000000e00000000000000000000000100000003000000f7ffffff054c441b4f043f41a56bb388874ca82c10000000000000000d0000000000f6ffffffda33d0aad6a34c43a52e233db83b2da404000000000000000c010100000000f6ffffff0397f1198400d340b658f50c776e76bb05000000000000000c01010000000026000000000703000000000000000b0000000000000000000000010000000d000000010000000c00000003000000054c441b4f043f41a56bb388874ca82cda33d0aad6a34c43a52e233db83b2da40397f1198400d340b658f50c776e76bb00000000`
+- 7: TagsComponent (26 bytes)
+  - hex: `0003020000000900000000000000060000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000011000000000000000000000000000000`
+- 9: IdentifierComponent (39 bytes)
+  - hex: `00051300000044415f42697274686461795265756e696f6e0000030f0000000000000000000000`
+  - ascii: `DA_BirthdayReunion`
+- 10: NameComponent (74 bytes)
+  - hex: `00030000000000010000000021000000414542314635454134333934374530453539383034433838453844444532374600110000004269727468646179205265756e696f6e0000000000`
+  - ascii: `AEB1F5EA43947E0E59804C88E8DDE27F`, `Birthday Reunion`
+- 11: TFTShopTierDataTableFilter (18 bytes)
+  - hex: `0003010000000c0000000000000000000000`
+- 12: TFTShopTierDataTableFilter (18 bytes)
+  - hex: `0003010000000d0000000000000000000000`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDataTableFilter <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTShopTierDataTableFilter <- /Script/TFTShop
+- 15: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 16: /Script/GameplayTags
+- 17: /Script/TFTAbility
+- 18: /Script/TFTAugment
+- 19: /Script/TFTDamage
+- 20: /Script/TFTData
+- 21: /Script/TFTShop
+- 22: /Script/TFTTooltip
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 25: Default__TFTAugmentData <- /Script/TFTAugment
+- 26: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 31: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: Default__TFTShopTierDataTableFilter <- /Script/TFTShop
+- 36: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

@@ -1,0 +1,59 @@
+# DA_Samira19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (223 bytes)
+  - hex: `00030000000000010000000021000000393537443842413234434536434438373144443841444139453730443945414100a60000003c54465443757276655461626c6520726f773d224e756d4974656d73222f3e206974656d73206f6e2061203c696d672069643d2249636f6e2e56697274756f736f222f3e20436c6173736963616c2c203c696d672069643d2249636f6e2e52656e6567616465222f3e2052656e65676164652c206f72203c696d672069643d2249636f6e2e547269636b73686f74222f3e20547269636b73686f74206368616d70696f6e2e0000000000`
+  - ascii: `957D8BA24CE6CD871DD8ADA9E70D9EAA`, `<TFTCurveTable row="NumItems"/> items on a <img id="Icon.Virtuoso"/> Classical, <img id="Icon.Renegade"/> Renegade, or <img id="Icon.Trickshot"/> Trickshot champion.`
+- 2: TFTGameplayAbilityRef (330 bytes)
+  - hex: `0004010306000000000000000c00000000000000000000000100000004000000ebffffff4bc34b8077686a49ab9bd6ddd828bf3d0e000000000000000b0000000000f6ffffff42271b6e3a6dca4e8f4c84737510d3fb11000000000000000d010100000000f9ffffff7622235d64faaf4dafc4b854e0e504c210000000000000000d00000000000000000096b6f6b5bf272445a63bd53fbc1b681d0d00000000000000030000000000650000008009080005f4ffffff0e000000000000000300000005000000000000000b0000000000000000000000030000000000000008000000000000000000000004000000000000000a00000000000000000000000100000000000000090000000000000000000000030000004bc34b8077686a49ab9bd6ddd828bf3d42271b6e3a6dca4e8f4c84737510d3fb7622235d64faaf4dafc4b854e0e504c200000000`
+  - ascii: `whjI`, `v"#]d`, `whjI`, `v"#]d`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (26 bytes)
+  - hex: `000302000000000000000f000000000000000000000000000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Samira19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (174 bytes)
+  - hex: `0005010300050000803f0005f4ffffff0e0000000000000000050100000002000000080000000001000000002800000044415f53616d69726131395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e004e0000007b56616c75657d2f7b526571756972656456616c75657d206974656d73206f6e206120436c6173736963616c2c2052656e65676164652c206f7220547269636b73686f74204368616d70696f6e0000000000`
+  - ascii: `DA_Samira19_Unlock_MilestoneDescription`, `{Value}/{RequiredValue} items on a Classical, Renegade, or Trickshot Champion`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000007000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTTraitData <- /Script/TFTTrait
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/Samira/CT_Samira19_UnlockCurve)
+- 12: /Script/Engine
+- 13: /Script/TFTAbility
+- 14: /Script/TFTData
+- 15: /Script/TFTQuest
+- 16: /Script/TFTTooltip
+- 17: /Script/TFTTrait
+- 18: /Script/TFTView
+- 19: Null
+- 20: CurveTableRowHandle <- /Script/Engine
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

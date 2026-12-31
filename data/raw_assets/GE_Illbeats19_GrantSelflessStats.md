@@ -1,0 +1,70 @@
+# GE_Illbeats19_GrantSelflessStats
+
+## Exports
+- 0: GE_Illbeats19_GrantSelflessStats_C (104 bytes)
+  - hex: `140100000000efffffff000000000000000000000000000000000000000000008400f2ffffff0100000000000000000000000000000000000000020000000000000001000000060000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: GA_Illbeats19_UpdateStat_C (65 bytes)
+  - hex: `080402060105fbfffffff9fffffffaffffff0005ecffffff06000000000000000005edffffff0b000000000000000005edffffff07000000000000000100000000`
+- 2: GA_Illbeats19_UpdateStat_C (94 bytes)
+  - hex: `070602060105000507000000537461636b3300010000000900000000000000eefffffffdfffffff5fffffff6ffffff0005ecffffff04000000000000000005edffffff0b000000000000000005edffffff07000000000000000100000000`
+  - ascii: `Stack3`
+- 3: GA_Illbeats19_UpdateStat_C (94 bytes)
+  - hex: `070602060105000507000000537461636b3200010000000800000000000000eefffffffcfffffff7fffffff8ffffff0005ecffffff03000000000000000005edffffff0b000000000000000005edffffff07000000000000000100000000`
+  - ascii: `Stack2`
+- 4: GA_Illbeats19_UpdateStat_C (92 bytes)
+  - hex: `0702010202060105000507000000537461636b3400010000000a00000000000000eefffffff3fffffff4ffffff0005ecffffff05000000000000000005edffffff0b000000000000000005edffffff07000000000000000100000000`
+  - ascii: `Stack4`
+- 5: Default__GE_Illbeats19_GrantSelflessStats_C (17 bytes)
+  - hex: `0002240301010000000700000000000000`
+- 6: TFTAbilitiesEffectComponent (94 bytes)
+  - hex: `000304000000800b100200000080070180050380030101ffffffff800b100400000080070180050380030101ffffffff800b100300000080070180050380030101ffffffff800b100500000080070180050380030101ffffffff00000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=10 -> /Set_19/Traits/IllBeats/Trait/Abilities/GA_Illbeats19_UpdateStat)
+- 2: PkgImport(pkg=6 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_PercentAbilityPower)
+- 3: PkgImport(pkg=12 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_PercentAttackDamage)
+- 4: PkgImport(pkg=11 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_PercentHealth)
+- 5: PkgImport(pkg=13 -> /Set_19/Traits/IllBeats/Trait/Chronos/CD_Illbeats19_Stat1Decrease)
+- 6: PkgImport(pkg=7 -> /Set_19/Traits/IllBeats/Trait/Chronos/CD_Illbeats19_Stat1Increase)
+- 7: PkgImport(pkg=3 -> /Set_19/Traits/IllBeats/Trait/Chronos/CD_Illbeats19_Stat2Decrease)
+- 8: PkgImport(pkg=5 -> /Set_19/Traits/IllBeats/Trait/Chronos/CD_Illbeats19_Stat2Increase)
+- 9: PkgImport(pkg=9 -> /Set_19/Traits/IllBeats/Trait/Chronos/CD_Illbeats19_Stat3Decrease)
+- 10: PkgImport(pkg=8 -> /Set_19/Traits/IllBeats/Trait/Chronos/CD_Illbeats19_Stat3Increase)
+- 11: PkgImport(pkg=2 -> /Set_19/Traits/IllBeats/Trait/Chronos/CD_Illbeats19_Stat4Decrease)
+- 12: PkgImport(pkg=1 -> /Set_19/Traits/IllBeats/Trait/Chronos/CD_Illbeats19_Stat4Increase)
+- 13: Object <- /Script/CoreUObject
+- 14: BlueprintGeneratedClass <- /Script/Engine
+- 15: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 16: TFTGameplayEffect <- /Script/TFTAbility
+- 17: TFTTraitAttributes <- /Script/TFTTrait
+- 18: PkgImport(pkg=4 -> /Set_19/Traits/IllBeats/Trait/CT_Illbeats19)
+- 19: PkgImport(pkg=0 -> /Set_19/Traits/IllBeats/Trait/CT_Illbeats19_PercentAtEachTick)
+- 20: PkgImport(pkg=10 -> /Set_19/Traits/IllBeats/Trait/Abilities/GA_Illbeats19_UpdateStat)
+- 21: PkgImport(pkg=6 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_PercentAbilityPower)
+- 22: PkgImport(pkg=12 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_PercentAttackDamage)
+- 23: PkgImport(pkg=11 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_PercentHealth)
+- 24: /Script/CoreUObject
+- 25: /Script/Engine
+- 26: /Script/GameplayAbilities
+- 27: /Script/TFTAbility
+- 28: /Script/TFTTrait
+- 29: Null
+- 30: Null
+- 31: Null
+- 32: Null
+- 33: Null
+- 34: Null
+- 35: Null
+- 36: Null
+- 37: Null
+- 38: Null
+- 39: Null
+- 40: Null
+- 41: Null
+- 42: Null
+- 43: GameplayAttribute <- /Script/GameplayAbilities
+- 44: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 45: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 46: PkgImport(pkg=11 -> /Set_19/Traits/IllBeats/Trait/Effects/GE_Illbeats19_PercentHealth)

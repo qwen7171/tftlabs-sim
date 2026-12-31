@@ -1,0 +1,98 @@
+# DA_Renekton19_HeroAugment
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000900000000000000`
+- 1: TFTAddAllAlliesTargetRule (6 bytes)
+  - hex: `050100000000`
+- 2: TFTAllowOnlyInPhaseTargetEffectRefreshRule (10 bytes)
+  - hex: `0003ff00000000000000`
+- 3: DA_Renekton19_HeroAugment (150 bytes)
+  - hex: `030606100102010500030500000000000000010000000400000000000000020000008011480100000010000000feffffff0000000080070180050380030103000000030000008011c80100000002000000fdffffff00000000800701800503800301030000000c0000000d0000000b0000000f000000050000000a00000007000000080000000e000000010000000600000000000000`
+- 4: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (200 bytes)
+  - hex: `000300000000000100000000210000003345353036364339344146443235354531453438313741444544363541413543008f0000004761696e20612052656e656b746f6e2e20596f7572207374726f6e676573742052656e656b746f6e206265636f6d657320616e2041747461636b20466967687465722077686f2073746172747320636f6d6261742073756e62617468696e672c20646976696e6720696e746f20616374696f6e207768656e20616e20616c6c7920697320696e2064616e6765722e0000000000`
+  - ascii: `3E5066C94AFD255E1E4817ADED65AA5C`, `Gain a Renekton. Your strongest Renekton becomes an Attack Fighter who starts combat sunbathing, diving into action when an ally is in danger.`
+- 8: TFTGameplayAbilityRef (121 bytes)
+  - hex: `0004010302000000000000000900000000000000000000000100000001000000f3ffffff22928f9f48e19b46b7fb1d4ec399281708000000000000000d0101000000001a00000000030100000001000000000000000700000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 9: TagsComponent (26 bytes)
+  - hex: `0003020000000300000000000000060000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `000300000000000000000b000000000000000000000000000000`
+- 11: IdentifierComponent (46 bytes)
+  - hex: `00051a00000044415f52656e656b746f6e31395f4865726f4175676d656e740000030a0000000000000000000000`
+  - ascii: `DA_Renekton19_HeroAugment`
+- 12: NameComponent (75 bytes)
+  - hex: `00030000000000010000000021000000324536463739323534453143324534413536354230464236364643463846343700120000004c6966656775617264206f6e20447574790000000000`
+  - ascii: `2E6F79254E1C2E4A565B0FB66FCF8F47`, `Lifeguard on Duty`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 15: TR_Add_StrongestOfSpecificSkin_C (13 bytes)
+  - hex: `01020103d4ffffff0100000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Set_19/Augments/Renekton19_HeroAugment/GA_Renekton19_HeroAugment_AllyTrackHealthGA)
+- 1: PkgImport(pkg=3 -> /Set_19/Augments/Renekton19_HeroAugment/GE_Renekton19_HeroAugment)
+- 2: PkgImport(pkg=1 -> /Set_19/Augments/Renekton19_HeroAugment/GE_Renekton19_HeroAugment_ApplyAllyHealthTrackerGA)
+- 3: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 7: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 8: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 9: TFTAugmentData <- /Script/TFTAugment
+- 10: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 11: TFTCommentDataComponent <- /Script/TFTData
+- 12: TFTData <- /Script/TFTData
+- 13: TFTDescriptionDataComponent <- /Script/TFTData
+- 14: TFTIconDataComponent <- /Script/TFTData
+- 15: TFTIdentifierDataComponent <- /Script/TFTData
+- 16: TFTNameDataComponent <- /Script/TFTData
+- 17: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 18: TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: PkgImport(pkg=1 -> /Set_19/Augments/Renekton19_HeroAugment/GE_Renekton19_HeroAugment_ApplyAllyHealthTrackerGA)
+- 21: PkgImport(pkg=1 -> /Set_19/Augments/Renekton19_HeroAugment/GE_Renekton19_HeroAugment_ApplyAllyHealthTrackerGA)
+- 22: PkgImport(pkg=3 -> /Set_19/Augments/Renekton19_HeroAugment/GE_Renekton19_HeroAugment)
+- 23: /Script/GameplayTags
+- 24: /Script/TFTAbility
+- 25: /Script/TFTAugment
+- 26: /Script/TFTDamage
+- 27: /Script/TFTData
+- 28: /Script/TFTTarget
+- 29: /Script/TFTTooltip
+- 30: Null
+- 31: Null
+- 32: Null
+- 33: Null
+- 34: Null
+- 35: GameplayTag <- /Script/GameplayTags
+- 36: PkgImport(pkg=3 -> /Set_19/Augments/Renekton19_HeroAugment/GE_Renekton19_HeroAugment)
+- 37: PkgImport(pkg=1 -> /Set_19/Augments/Renekton19_HeroAugment/GE_Renekton19_HeroAugment_ApplyAllyHealthTrackerGA)
+- 38: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 40: Default__TFTAllowOnlyInPhaseTargetEffectRefreshRule <- /Script/TFTTarget
+- 41: Default__TFTAugmentData <- /Script/TFTAugment
+- 42: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: PkgImport(pkg=4 -> /Set_19/Champions/Renekton/DA_Renekton19)
+- 44: PkgImport(pkg=3 -> /Set_19/Augments/Renekton19_HeroAugment/GE_Renekton19_HeroAugment)
+- 45: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 46: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 47: PkgImport(pkg=3 -> /Set_19/Augments/Renekton19_HeroAugment/GE_Renekton19_HeroAugment)
+- 48: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 49: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 50: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 51: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 52: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 53: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 54: PkgImport(pkg=1 -> /Set_19/Augments/Renekton19_HeroAugment/GE_Renekton19_HeroAugment_ApplyAllyHealthTrackerGA)
+- 55: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 56: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 57: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestOfSpecificSkin)

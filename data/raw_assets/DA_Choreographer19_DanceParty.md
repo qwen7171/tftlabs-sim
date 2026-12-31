@@ -1,0 +1,84 @@
+# DA_Choreographer19_DanceParty
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000080000000900000000000000`
+- 1: TFTArmyHasTraitAtTierDataTableFilter (18 bytes)
+  - hex: `0003010000000007d3ffffff050100000000`
+- 2: DA_Choreographer19_DanceParty (283 bytes)
+  - hex: `01080102010203100102010500000000000100000000210000004631383436314645343533333339423637343236313239433433463834423845005a00000043757272656e74204368616e63653a203c5446544174747269627574652061747472696275746549443d225446544175676d656e74417474726962757465732e537461636b2220666f726d61743d2270657263656e74222f3e00020000000000000010000000000000000000000000030a00000000000000010000000900000000000000d3ffffff0100000000070000000000000000020000000005000000000100000008000000000000000c0000000d0000000b0000000f000000040000000a00000006000000070000000e000000010000000500000000000000`
+  - ascii: `F18461FE453339B67426129C43F84B8E`, `Current Chance: <TFTAttribute attributeID="TFTAugmentAttributes.Stack" format="percent"/>`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (379 bytes)
+  - hex: `00030000000000010000000021000000433846313744453134463542453230303432393046463939424436364437443800420100005768656e20796f752077696e20636f6d6261742c206561636820737572766976696e67206368616d70696f6e206861732061203c54465443757276655461626c6520726f773d22426173654368616e63652220666f726d61743d2270657263656e74222f3e206368616e636520746f2064726f70203c54465443757276655461626c6520726f773d22476f6c6450657244726f702220707265636973696f6e3d2230222f3e20676f6c642e20546865206368616e636520696e63726561736573206279203c54465443757276655461626c6520726f773d224368616e636550657243686f72656f677261706865722220666f726d61743d2270657263656e74222f3e20666f7220656163682043686f72656f6772617068657220796f75277265206669656c64696e672e204761696e20322043686f72656f67726170686572732e0000000000`
+  - ascii: `C8F17DE14F5BE2004290FF99BD66D7D8`, `When you win combat, each surviving champion has a <TFTCurveTable row="BaseChance" format="percent"/> chance to drop <TFTCurveTable row="GoldPerDrop" precision="0"/> gold. The chance increases by <TFTCurveTable row="ChancePerChoreographer" format="percent"/> for each Choreographer you're fielding. Gain 2 Choreographers.`
+- 7: TFTGameplayAbilityRef (286 bytes)
+  - hex: `000503000000000000001500000000000000000000000100000005000000f0ffffffaeef3e80208b3f46aaf7baccb9de3be10f000000000000000d0000000000e3ffffff8ead46808ac03e40b17c6035e4fe2f250c000000000000000b0000000000e3ffffff2544176b9832fa4086cd7e2e620470890e000000000000000b0000000000e3fffffff0db1791a00bc24a930b217fa0ecf1ad1b000000000000000b0000000000e3fffffff549f0a0fe903b469121a545f84958a418000000000000000b00000000004e000000000b05000000000000001100000000000000000000000005efffffff0b000000000000000005efffffff0d000000000000000005efffffff1a000000000000000005efffffff170000000000000000000000`
+- 8: TFTGameplayAbilityRef_Bench (141 bytes)
+  - hex: `0004010306000000000000001600000000000000000000000100000001000000f6ffffff22928f9f48e19b46b7fb1d4ec399281714000000000000000d0101000000002e000000000302000000000000000000000012000000000000000000000001000000000000001300000000000000000000000100000022928f9f48e19b46b7fb1d4ec399281700000000`
+- 9: TagsComponent (18 bytes)
+  - hex: `000301000000070000000000000000000000`
+- 10: IconComponent (26 bytes)
+  - hex: `000304000000000000001c000000000000000000000000000000`
+- 11: IdentifierComponent (50 bytes)
+  - hex: `00051e00000044415f43686f72656f6772617068657231395f44616e63655061727479000003190000000000000000000000`
+  - ascii: `DA_Choreographer19_DanceParty`
+- 12: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000004241313541373844344243393842393730464535323239383935363230363642000c00000044616e63652050617274790000000000`
+  - ascii: `BA15A78D4BC98B970FE522989562066B`, `Dance Party`
+- 13: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 14: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTData <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: TFTTraitData <- /Script/TFTTrait
+- 16: PkgImport(pkg=0 -> /Set_19/Traits/Choreographer/Augment/DanceParty/CT_Choreographer19_DanceParty)
+- 17: /Script/Engine
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTArmy
+- 21: /Script/TFTAugment
+- 22: /Script/TFTDamage
+- 23: /Script/TFTData
+- 24: /Script/TFTTooltip
+- 25: /Script/TFTTrait
+- 26: Null
+- 27: Null
+- 28: CurveTableRowHandle <- /Script/Engine
+- 29: GameplayTag <- /Script/GameplayTags
+- 30: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: Default__TFTArmyHasTraitAtTierDataTableFilter <- /Script/TFTArmy
+- 32: Default__TFTAugmentData <- /Script/TFTAugment
+- 33: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 38: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 40: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 41: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 42: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 43: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 44: PkgImport(pkg=1 -> /Set_19/Traits/Choreographer/Trait/DA_Choreographer19)

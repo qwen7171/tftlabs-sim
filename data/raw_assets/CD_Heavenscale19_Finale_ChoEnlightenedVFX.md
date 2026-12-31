@@ -1,0 +1,50 @@
+# CD_Heavenscale19_Finale_ChoEnlightenedVFX
+
+## Exports
+- 0: CD_Heavenscale19_Finale_ChoEnlightenedVFX (59 bytes)
+  - hex: `0102040302000000000500000000010000000400000000000000f7792a40010000008005010100000000050400000000000000ffffffff00000000`
+- 1: root (70 bytes)
+  - hex: `0205070000000a0000000f0000000e0000000d0000000c0000000b00000010000000070000000900000008000000070000000600000005000000040000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 9: TFTChronoModuleMaterialParam (40 bytes)
+  - hex: `020205021804010300000000000000000000803f80050201800702010000803f0900000000000000`
+- 10: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d02070401030108000000000000005055793fbce9623fab42c33d0000803f0500000080050201800702010000803f0400000000000000`
+  - ascii: `PUy?`
+- 11: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d0207040103010700000000000000e067dc3cd7855f3d2a8ebb3e0000803f0400000080050201800702010000803f0500000000000000`
+- 12: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `0202050210020704010309000000000000000000403f0300000080050201800702010000803f0600000000000000`
+- 13: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `0202050210020704010306000000000000000000803f0200000080050201800702010000803f0700000000000000`
+- 14: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `0202050210020704010301000000000000000000803f0100000080050201800702010000803f0800000000000000`
+- 15: TFTNiagaraChronoModule (77 bytes)
+  - hex: `08020302070207040103000207070200000000000000050000000000000000000000010101000301020405030000000000000001010600000080050201800702010000803f0300000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: ChronoDef <- /Script/RGIChronoRuntime
+- 4: ChronoGroup <- /Script/RGIChronoRuntime
+- 5: ChronoTrack <- /Script/RGIChronoRuntime
+- 6: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 7: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 8: /Script/RGIChronoRuntime
+- 9: /Script/TFTChrono
+- 10: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 11: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

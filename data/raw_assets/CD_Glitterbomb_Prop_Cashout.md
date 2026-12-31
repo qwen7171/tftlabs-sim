@@ -1,0 +1,57 @@
+# CD_Glitterbomb_Prop_Cashout
+
+## Exports
+- 0: CD_Glitterbomb_Prop_Cashout (64 bytes)
+  - hex: `01020405020000000005000000000100000003000000000000002c25723f01000000800501010000008005020300000000000000010000000300000000000000`
+  - ascii: `,%r?`
+- 1: root (50 bytes)
+  - hex: `0205050000000c0000000a000000090000000b00000008000000040000000400000005000000070000000600000000000000`
+- 2: ChronoParameterDefComponent (61 bytes)
+  - hex: `00030100000080112e05000000000000000000803f0000803f0000803f0000803f07000000000000000700000000000000000000000000000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 7: RGIChronoAudioModule (63 bytes)
+  - hex: `02020102010207020602070401030003010000000005e9ffffff00000000019a99993e2c25723f0300000080050201800702010000803f0600000000000000`
+  - ascii: `>,%r?`
+- 8: TFTChronoModuleAnimation (85 bytes)
+  - hex: `000405021e02070401020403ffa9553f8cd1713f000203030000000000000000020000000000000000000000010381030101000000800702010e04623f8007020145cc7f3f05000000010000000100000000000000`
+- 9: TFTChronoModuleAnimation (70 bytes)
+  - hex: `010205021e02070401020503ffa9553f000300000000000000000200000000000000000000000100000080050201800702010e04623f05000000010000000200000000000000`
+- 10: TFTChronoModuleGameplayTag (44 bytes)
+  - hex: `00020a02070401030100000008000000000000000200000080050201800702010ebf613f0700000000000000`
+- 11: TFTNiagaraDataChannelChronoModule (112 bytes)
+  - hex: `00021104010300060a030100000000000000060000000000000000000000f3ffffff0101000000000509000000000000008013ec01000701018003010400000000000000000000000000f03f000000000000f03f000000000000f03f80050201800702010000803f0400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoParameterDefComponent <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 11: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 12: PkgImport(pkg=0 -> /Set_19/Traits/GlitterBomb/Trait/VFX/NS_NDC_TFT19_Glitterbomb_CashOut)
+- 13: /Script/GameplayTags
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: /Script/TFTNiagara
+- 18: Null
+- 19: Null
+- 20: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 21: GameplayTag <- /Script/GameplayTags
+- 22: PkgImport(pkg=1 -> /Set_19/Traits/GlitterBomb/Trait/Prop/Chronos/Audio/A_sfx_GlitterBomb_Prop_Cashout_Cue)
+- 23: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 24: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 25: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara

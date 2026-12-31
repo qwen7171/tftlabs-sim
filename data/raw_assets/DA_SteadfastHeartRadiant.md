@@ -1,0 +1,101 @@
+# DA_SteadfastHeartRadiant
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (205 bytes)
+  - hex: `00050100000080090200070c0000004865616c746843616c633100010000000400000000000000fcfffffffcffffff800b0100070000803f0005ebffffff02000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301000000000000000003000000000000000000000000000000`
+  - ascii: `HealthCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (345 bytes)
+  - hex: `00030000000000010000000021000000373846413136343134393031333239353645433245304138354536453638353000200100004761696e203c54465443757276655461626c6520726f773d224c6f774865616c7468496e63446d674d6f6422207374796c653d22636f6c6f7252616469616e74222f3e25204475726162696c6974792e205768696c652061626f7665203c54465443757276655461626c6520726f773d224d61784865616c74685468726573686f6c642220666f726d61743d2270657263656e74222f3e204865616c74682c20696e7374656164206761696e203c54465443757276655461626c6520726f773d22486967684865616c7468496e63446d674d6f6422207374796c653d22636f6c6f7252616469616e74222f3e25204475726162696c6974792e7b4175676d656e742e56617269616e742e48656172746f66537465656c2e546f6f6c7469707d0000000000`
+  - ascii: `78FA1641490132956EC2E0A85E6E6850`, `Gain <TFTCurveTable row="LowHealthIncDmgMod" style="colorRadiant"/>% Durability. While above <TFTCurveTable row="MaxHealthThreshold" format="percent"/> Health, instead gain <TFTCurveTable row="HighHealthIncDmgMod" style="colorRadiant"/>% Durability.{Augment.Variant.HeartofSteel.Tooltip}`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003010000000000000009000000000000000000000000000000`
+- 8: IdentifierComponent (45 bytes)
+  - hex: `00051900000044415f537465616466617374486561727452616469616e74000003050000000000000000000000`
+  - ascii: `DA_SteadfastHeartRadiant`
+- 9: DA_SteadfastHeartRadiant (104 bytes)
+  - hex: `0202071a0102010503000000070000000000000008000000000000000600000000000000060000000f000000090000000e000000080000001000000007000000120000000d00000003000000050000000b0000000c00000011000000010000000400000000000000`
+- 10: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 11: StatLineComponent (336 bytes)
+  - hex: `00030000000000010000000021000000303033453736463134383745324646353745343041343934463535453145363200170100003c5446544174747269627574652061747472696275746549643d2254465443616c63756c6174696f6e417474726962757465732e4865616c746843616c6331222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222066616c6c6261636b526f773d22426173655f4865616c7468222f3e203c54465443757276655461626c6520726f773d22426173655f41726d6f72222069636f6e3d2269636f6e2e41726d6f722220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22426173655f437269744368616e6365222069636f6e3d2269636f6e2e437269744368616e63652220747970653d22737461742220666f726d61743d2270657263656e74222f3e0000000000`
+  - ascii: `003E76F1487E2FF57E40A494F55E1E62`, `<TFTAttribute attributeId="TFTCalculationAttributes.HealthCalc1" icon="icon.Health" type="stat" fallbackRow="Base_Health"/> <TFTCurveTable row="Base_Armor" icon="icon.Armor" type="stat"/> <TFTCurveTable row="Base_CritChance" icon="icon.CritChance" type="stat" format="percent"/>`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (81 bytes)
+  - hex: `000300000000000100000000210000004331323534383630344137463338463937413844353838344339344338433546001800000052616469616e74205374656164666173742048656172740000000000`
+  - ascii: `C12548604A7F38F97A8D5884C94C8C5F`, `Radiant Steadfast Heart`
+- 14: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 15: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/SteadfastHeart/Radiant/GE_SteadfastHeart_Radiant)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTCalculationAttributes <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=1 -> /Item_Shared/Item/SteadfastHeart/Radiant/CT_SteadfastHeartRadiant)
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/SteadfastHeart/Radiant/GE_SteadfastHeart_Radiant)
+- 22: Null
+- 23: Null
+- 24: /Script/GameplayAbilities
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTDrag
+- 30: /Script/TFTItem
+- 31: /Script/TFTShop
+- 32: /Script/TFTTarget
+- 33: /Script/TFTTooltip
+- 34: /Script/TFTView
+- 35: GameplayAttribute <- /Script/GameplayAbilities
+- 36: GameplayTag <- /Script/GameplayTags
+- 37: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 39: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: Default__TFTItemData <- /Script/TFTItem
+- 47: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

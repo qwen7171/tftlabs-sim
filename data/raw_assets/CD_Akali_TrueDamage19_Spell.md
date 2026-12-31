@@ -1,0 +1,83 @@
+# CD_Akali_TrueDamage19_Spell
+
+## Exports
+- 0: CD_Akali_TrueDamage19_Spell (56 bytes)
+  - hex: `01020403020000000005000000000100000003000000000000006409ff3e0100000080050101000000800502030000000000000000000000`
+- 1: root (81 bytes)
+  - hex: `0107010000008007010300000004000000060000000c000000120000000e000000100000000f0000000d000000070000000600000005000000080000000a00000007000000090000000400000000000000`
+- 2: VO (22 bytes)
+  - hex: `02050100000011000000010000000b00000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f2ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 11: EventChronoModule (47 bytes)
+  - hex: `000201020702830b0803d0cccc3d05000000000000000380070201e751a43e80070201e751a43e0600000000000000`
+- 12: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e4ffffff000000006409ff3e0500000080050201800702010000803f0900000000000000`
+- 13: TFTChronoModuleAnimation (67 bytes)
+  - hex: `010205021e020704010314ae073f00020303000000000000000001000000000000000000000001038103010200000080050201800702010000803f0800000000000000`
+- 14: TFTChronoModuleFacing (36 bytes)
+  - hex: `01020b0207040103130000000400000080050201800702010000803f0700000000000000`
+- 15: TFTChronoModuleMovement (42 bytes)
+  - hex: `0302820202021102070401030114000000010300000080050201800702010000803f0a00000000000000`
+- 16: TFTChronoModulePlayAudioFromTag (53 bytes)
+  - hex: `0002010203020302850b08000302000000000000000100030100000000051500000001010380050201800502010b00000000000000`
+- 17: TFTChronoModuleSubmeshVisibility (45 bytes)
+  - hex: `82040b0207040103020100000004000000000000000100000080050201800702010000803f0500000000000000`
+- 18: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 19: TFTFixedTimeMovement (6 bytes)
+  - hex: `010100000000`
+- 20: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoModuleFacing <- /Script/TFTChrono
+- 12: TFTChronoModuleMovement <- /Script/TFTChrono
+- 13: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 14: TFTProbabilityCondition <- /Script/TFTChrono
+- 15: TFTFaceTargetMovement <- /Script/TFTMovement
+- 16: TFTFixedTimeMovement <- /Script/TFTMovement
+- 17: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 18: /Script/GameplayTags
+- 19: /Script/RGIChronoAudioRuntime
+- 20: /Script/RGIChronoRuntime
+- 21: /Script/TFTAudio
+- 22: /Script/TFTChrono
+- 23: /Script/TFTMovement
+- 24: Null
+- 25: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 26: GameplayTag <- /Script/GameplayTags
+- 27: PkgImport(pkg=0 -> /Set_19/Champions/Akali_TrueDamage/Chronos/Audio/A_sfx_Akali_TrueDamage19_Spell_Cast_Cue)
+- 28: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 29: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 30: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 31: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 32: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 33: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 34: Default__TFTFixedTimeMovement <- /Script/TFTMovement
+- 35: Default__TFTProbabilityCondition <- /Script/TFTChrono

@@ -1,0 +1,141 @@
+# DA_Nunu19_UniqueTrait
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: TFTAddAllAlliesTargetRule (7 bytes)
+  - hex: `01030100000000`
+- 2: CalculationDataComponent (26 bytes)
+  - hex: `0103030000000000000008000000000000000000000000000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (337 bytes)
+  - hex: `0003000000000001000000002100000042393531454133393438304346393733393536323345413542343237343946300018010000596f7572207465616d206865616c7320666f72203c54465443757276655461626c6520726f773d2250657263656e744865616c74685065725365636f6e642220666f726d61743d2270657263656e74222f3e206d6178204865616c746820706572207365636f6e642e200d0a0d0a456e74657220446973636f2046657665722061667465722063617374696e67203c54465443757276655461626c6520726f773d2243617374526571756972656d656e74222f3e2074696d65732c206772616e74696e6720796f7572207465616d203c54465443757276655461626c6520726f773d2250657263656e7441747461636b53706565642220666f726d61743d2270657263656e74222f3e2041747461636b2053706565642e0000000000`
+  - ascii: `B951EA39480CF97395623EA5B42749F0`, `Your team heals for <TFTCurveTable row="PercentHealthPerSecond" format="percent"/> max Health per second. `, `Enter Disco Fever after casting <TFTCurveTable row="CastRequirement"/> times, granting your team <TFTCurveTable row="PercentAttackSpeed" format="percent"/> Attack Speed.`
+- 6: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000301000000000000000a000000000000000000000000000000`
+- 7: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010305000000000000000b00000000000000000000000100000001000000fbffffff04f1568b1f0e034ab32124f6c48572cd06000000000000000d000000000016000000000302000000000000000700000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 8: IconComponent (26 bytes)
+  - hex: `000304000000000000000e000000000000000000000000000000`
+- 9: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f4e756e7531395f556e6971756554726169740000030c0000000000000000000000`
+  - ascii: `DA_Nunu19_UniqueTrait`
+- 10: MusicGenreComponent (26 bytes)
+  - hex: `0003000000000000000009000000000000000000000000000000`
+- 11: NameComponent (63 bytes)
+  - hex: `0003000000000001000000002100000032313133324335413437373433333543313634463841384235334145463634440006000000446973636f0000000000`
+  - ascii: `21132C5A4774335C164F8A8B53AEF64D`, `Disco`
+- 12: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 13: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003030000000000000008000000000000000000000000000000`
+- 14: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 15: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 16: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 17: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 18: DA_Nunu19_UniqueTrait (106 bytes)
+  - hex: `002603020105010000000f000000000000000a0000000c00000009000000060000001400000018000000170000000e000000030000001a000000190000001500000010000000110000001600000012000000050000000b0000000f000000010000000400000000000000`
+- 19: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 20: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 21: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 22: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 23: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 24: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 25: TiersComponent (142 bytes)
+  - hex: `0003010000008017e000030d000000000000000d000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c010000020000008011c802000000020000000d000000feffffff00000000800701800503800301030000008011c0010000001b000000fdffffff00000000018007018005038003010300000000000000`
+- 26: TR_Add_StrongestUnits_C (21 bytes)
+  - hex: `000605031300000001000000caffffff0100000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Set_19/Champions/Nunu/UniqueTrait/Abilities/GA_Nunu19_UniqueTrait_TakedownTracker)
+- 1: PkgImport(pkg=1 -> /Set_19/Champions/Nunu/UniqueTrait/Effects/GE_Nunu19_UniqueTrait_Heal)
+- 2: PkgImport(pkg=3 -> /Set_19/Champions/Nunu/UniqueTrait/Effects/GE_Nunu19_UniqueTrait_TakedownTracker)
+- 3: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestUnits)
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: TFTAbilityDataComponent <- /Script/TFTAbility
+- 6: TFTCalcDataComponent <- /Script/TFTAbility
+- 7: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 8: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 9: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 10: TFTCommentDataComponent <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 16: TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 17: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 20: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 21: TFTTraitData <- /Script/TFTTrait
+- 22: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 23: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 24: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 25: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 26: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 27: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 28: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 29: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 30: PkgImport(pkg=3 -> /Set_19/Champions/Nunu/UniqueTrait/Effects/GE_Nunu19_UniqueTrait_TakedownTracker)
+- 31: PkgImport(pkg=1 -> /Set_19/Champions/Nunu/UniqueTrait/Effects/GE_Nunu19_UniqueTrait_Heal)
+- 32: PkgImport(pkg=3 -> /Set_19/Champions/Nunu/UniqueTrait/Effects/GE_Nunu19_UniqueTrait_TakedownTracker)
+- 33: /Script/GameplayTags
+- 34: /Script/RGIChronoRuntime
+- 35: /Script/TFTAbility
+- 36: /Script/TFTDamage
+- 37: /Script/TFTData
+- 38: /Script/TFTMusic
+- 39: /Script/TFTTarget
+- 40: /Script/TFTTooltip
+- 41: /Script/TFTTrait
+- 42: /Script/TFTView
+- 43: Null
+- 44: Null
+- 45: Null
+- 46: Null
+- 47: Null
+- 48: GameplayTag <- /Script/GameplayTags
+- 49: PkgImport(pkg=3 -> /Set_19/Champions/Nunu/UniqueTrait/Effects/GE_Nunu19_UniqueTrait_TakedownTracker)
+- 50: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: Default__TFTAddAllAlliesTargetRule <- /Script/TFTTarget
+- 52: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: PkgImport(pkg=4 -> /Set_19/Champions/Nunu/DA_Nunu19)
+- 54: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 58: PkgImport(pkg=1 -> /Set_19/Champions/Nunu/UniqueTrait/Effects/GE_Nunu19_UniqueTrait_Heal)
+- 59: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 64: PkgImport(pkg=1 -> /Set_19/Champions/Nunu/UniqueTrait/Effects/GE_Nunu19_UniqueTrait_Heal)
+- 65: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 66: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 67: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 68: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 69: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 70: Default__TFTTraitData <- /Script/TFTTrait
+- 71: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 72: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 73: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 74: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 75: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 76: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 77: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 78: PkgImport(pkg=0 -> /Set_Shared/TargetRule/TR_Add/TR_Add_StrongestUnits)

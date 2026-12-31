@@ -1,0 +1,61 @@
+# CD_BaronNashor19_Attack
+
+## Exports
+- 0: CD_BaronNashor19_Attack (59 bytes)
+  - hex: `0102040302000000000500000000010000000400000000000000abaaaa3f010000008005010100000000050400000000000000ffffffff00000000`
+- 1: root (41 bytes)
+  - hex: `010701000000800701030000000b000000010000000c000000020000000b0000000a00000000000000`
+- 2: AttackGroup (44 bytes)
+  - hex: `0004010300030100000000051000000001010000008007010400000006000000010000000600000000000000`
+- 3: NormalAttack (31 bytes)
+  - hex: `01020103010000008007010500000007000000010000000700000000000000`
+- 4: Sequencer (45 bytes)
+  - hex: `0002010500030100000000051100000001020000000d0000000e00000002000000080000000900000000000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 11: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005eeffffff00000000abaaaa3f0100000080050201800702010000803f0a00000000000000`
+- 12: TFTChronoModuleAnimation (96 bytes)
+  - hex: `01020202020203021e0203040103abaaaa3f0100030000000000000000020000000000000000000000020000008007040500000000000000643ed83e80070406000000000000005c8f423f0180050201800702010000803f0800000000000000`
+- 13: TFTChronoModuleAnimation (102 bytes)
+  - hex: `01020202020203021a02030203040103abaaaa3f0100030000000000000000020000000000000000000000020000008007040500000000000000643ed83e80070406000000000000005c8f423f010000000180050201800702010000803f0900000000000000`
+- 14: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000003000000000000000000000000000000`
+- 15: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 16: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 10: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 11: TFTSequenceCondition <- /Script/TFTChrono
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: Null
+- 16: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 17: PkgImport(pkg=0 -> /Set_19/Champions/BaronNashor/Audio/A_sfx_Baron19_Attack_Cast_Cue)
+- 18: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 19: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 20: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 21: Default__TFTSequenceCondition <- /Script/TFTChrono

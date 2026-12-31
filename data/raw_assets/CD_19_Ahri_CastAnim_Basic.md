@@ -1,0 +1,69 @@
+# CD_19_Ahri_CastAnim_Basic
+
+## Exports
+- 0: CD_19_Ahri_CastAnim_Basic (56 bytes)
+  - hex: `01020403020000000005000000000100000004000000000000000713943f0100000080050101000000800502040000000000000000000000`
+- 1: root (73 bytes)
+  - hex: `0107010000008007010300000004000000050000000b0000000e0000000c0000000d000000100000000600000007000000060000000800000005000000090000000400000000000000`
+- 2: VO (22 bytes)
+  - hex: `0205010000000f000000010000000a00000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 10: EventChronoModule (47 bytes)
+  - hex: `000201020702830b0803c0c14e3c0800000000000000038007020161e25c3f8007020161e25c3f0700000000000000`
+- 11: EventChronoModule (44 bytes)
+  - hex: `070202020404010302000000070000000000000080070201c293f73d80070201888f7b3e0800000000000000`
+- 12: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e6ffffff000000004ccf933f030000008005020180070201e78a7f3f0500000000000000`
+- 13: TFTChronoModuleAnimation (72 bytes)
+  - hex: `010285061c020704010302abaaaa3f00020303000000000000000002000000000000000000000001030103cdcccc3d0101000000800502018007020164945f3f0600000000000000`
+- 14: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b0800030300000000000000000301000000000511000000010380050201800502010a00000000000000`
+- 15: TFTNiagaraDataChannelChronoModule (110 bytes)
+  - hex: `000209020704010300060a030100000000000000050000000000000000000000f1ffffff0101000000000506000000000000008013ee0100070101800301000000000000f03f000000000000f03f000000000000f03f0400000080050201800702010000803f0900000000000000`
+- 16: TFTProbabilityCondition (10 bytes)
+  - hex: `00030a00000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTProbabilityCondition <- /Script/TFTChrono
+- 12: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 13: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 14: PkgImport(pkg=1 -> /Set_19/Champions/Ahri/VFX/NS_NDC_Set19_Ahri_Cast)
+- 15: /Script/GameplayTags
+- 16: /Script/RGIChronoAudioRuntime
+- 17: /Script/RGIChronoRuntime
+- 18: /Script/TFTAudio
+- 19: /Script/TFTChrono
+- 20: /Script/TFTNiagara
+- 21: Null
+- 22: Null
+- 23: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: PkgImport(pkg=0 -> /Set_19/Champions/Ahri/Chronos/Audio/A_sfx_Ahri19_Spell_Cast_Cue)
+- 26: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 27: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 28: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 29: Default__TFTProbabilityCondition <- /Script/TFTChrono

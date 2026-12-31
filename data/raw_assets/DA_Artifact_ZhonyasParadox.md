@@ -1,0 +1,99 @@
+# DA_Artifact_ZhonyasParadox
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (295 bytes)
+  - hex: `00030000000000010000000021000000433346414230443034383534334430383243313139344242433136363542423300ee0000004f6e63652070657220636f6d626174206174203c54465443757276655461626c6520726f773d224865616c7468526174696f5468726573686f6c642220666f726d61743d2270657263656e74222f3e204865616c74682c206265636f6d6520696e76756c6e657261626c652c20756e73746f707061626c652c20616e6420756e74617267657461626c6520666f72203c54465443757276655461626c6520726f773d22496e76756c6e657261626c654475726174696f6e222f3e207365636f6e64732e0d0a0d0a3c72756c65733e556e69717565202d206f6e6c79203120706572206368616d70696f6e3c2f3e0000000000`
+  - ascii: `C3FAB0D048543D082C1194BBC1665BB3`, `Once per combat at <TFTCurveTable row="HealthRatioThreshold" format="percent"/> Health, become invulnerable, unstoppable, and untargetable for <TFTCurveTable row="InvulnerableDuration"/> seconds.`, `<rules>Unique - only 1 per champion</>`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003030000000000000009000000000000000000000000000000`
+- 9: IdentifierComponent (47 bytes)
+  - hex: `00051b00000044415f41727469666163745f5a686f6e79617350617261646f78000003070000000000000000000000`
+  - ascii: `DA_Artifact_ZhonyasParadox`
+- 10: DA_Artifact_ZhonyasParadox (114 bytes)
+  - hex: `02020202041a0102010501000000080000000000000001000000010000000000000005000000000000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (258 bytes)
+  - hex: `00030000000000010000000021000000464635433041303334334232444445424132363131364231304230324432353500c90000003c54465443757276655461626c6520726f773d224162696c697479506f7765722220747970653d2273746174222069636f6e3d2269636f6e2e41502220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d2241726d6f722220747970653d2273746174222069636f6e3d2269636f6e2e41726d6f72222f3e203c54465443757276655461626c6520726f773d224d616769635265736973742220747970653d2273746174222069636f6e3d2269636f6e2e4d52222f3e0000000000`
+  - ascii: `FF5C0A0343B2DDEBA26116B10B02D255`, `<TFTCurveTable row="AbilityPower" type="stat" icon="icon.AP" format="percent"/> <TFTCurveTable row="Armor" type="stat" icon="icon.Armor"/> <TFTCurveTable row="MagicResist" type="stat" icon="icon.MR"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (74 bytes)
+  - hex: `00030000000000010000000021000000423041364636433834394537303930423235343646304236323444393331413200110000005a686f6e796127732050617261646f780000000000`
+  - ascii: `B0A6F6C849E7090B2546F0B624D931A2`, `Zhonya's Paradox`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_ZhonyasParadox/GE_Artifact_ZhonyasParadox_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 6: TFTCommentDataComponent <- /Script/TFTData
+- 7: TFTDescriptionDataComponent <- /Script/TFTData
+- 8: TFTIconDataComponent <- /Script/TFTData
+- 9: TFTIdentifierDataComponent <- /Script/TFTData
+- 10: TFTNameDataComponent <- /Script/TFTData
+- 11: TFTDragDataComponent <- /Script/TFTDrag
+- 12: TFTItemData <- /Script/TFTItem
+- 13: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 14: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 15: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 16: TFTShopDataComponent <- /Script/TFTShop
+- 17: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 18: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 19: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 20: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_ZhonyasParadox/GE_Artifact_ZhonyasParadox_Stats)
+- 21: Null
+- 22: /Script/GameplayTags
+- 23: /Script/TFTAbility
+- 24: /Script/TFTDamage
+- 25: /Script/TFTData
+- 26: /Script/TFTDrag
+- 27: /Script/TFTItem
+- 28: /Script/TFTShop
+- 29: /Script/TFTTarget
+- 30: /Script/TFTTooltip
+- 31: /Script/TFTView
+- 32: GameplayTag <- /Script/GameplayTags
+- 33: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 34: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 35: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 41: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: Default__TFTItemData <- /Script/TFTItem
+- 44: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

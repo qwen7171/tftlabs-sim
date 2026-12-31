@@ -1,0 +1,56 @@
+# GE_RnB19_Mel
+
+## Exports
+- 0: GE_RnB19_Mel_C (104 bytes)
+  - hex: `140100000000f7ffffff000000000000000000000000000000000000000000008400fbffffff0100000000000000000000000000000000000000030000000000000001000000030000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: GA_RnB19_StrongestMel_C (14 bytes)
+  - hex: `0f03010000000600000000000000`
+- 2: Default__GE_RnB19_Mel_C (53 bytes)
+  - hex: `000214020f030100050100000004000000000000000100000004000000000000000300000005000000040000000800000000000000`
+- 3: TargetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000040000000000000001000000040000000000000000000000`
+- 4: TFTAbilitiesEffectComponent (44 bytes)
+  - hex: `000301000000800b140200000000070000803f0005f4ffffff0200000000000000800301ffffffff00000000`
+- 5: TFTAddAllEnemiesTargetRule (6 bytes)
+  - hex: `030100000000`
+- 6: TFTAddAllEnemiesTargetRule (6 bytes)
+  - hex: `030100000000`
+- 7: TFTTargetEffectEffectComponent (28 bytes)
+  - hex: `0007000403030100000007000000fdffffff33000000010100000000`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=2 -> /Set_19/Traits/RnB/Trait/DamageRedirect/GA_RnB19_DamageRedirectAbility_UsedByEnemy)
+- 2: PkgImport(pkg=3 -> /Set_19/Traits/RnB/Trait/DamageRedirect/GE_RnB19_RedirectDamage_AppliesOnEnemy)
+- 3: PkgImport(pkg=0 -> /Set_19/Traits/RnB/Trait/GA_RnB19_StrongestMel)
+- 4: Object <- /Script/CoreUObject
+- 5: BlueprintGeneratedClass <- /Script/Engine
+- 6: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 7: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 8: TFTGameplayEffect <- /Script/TFTAbility
+- 9: TFTAddAllEnemiesTargetRule <- /Script/TFTTarget
+- 10: TFTTargetEffectEffectComponent <- /Script/TFTTarget
+- 11: PkgImport(pkg=1 -> /Set_19/Traits/RnB/Trait/CT_RnB19)
+- 12: PkgImport(pkg=3 -> /Set_19/Traits/RnB/Trait/DamageRedirect/GE_RnB19_RedirectDamage_AppliesOnEnemy)
+- 13: PkgImport(pkg=0 -> /Set_19/Traits/RnB/Trait/GA_RnB19_StrongestMel)
+- 14: PkgImport(pkg=3 -> /Set_19/Traits/RnB/Trait/DamageRedirect/GE_RnB19_RedirectDamage_AppliesOnEnemy)
+- 15: /Script/CoreUObject
+- 16: /Script/Engine
+- 17: /Script/GameplayAbilities
+- 18: /Script/GameplayTags
+- 19: /Script/TFTAbility
+- 20: /Script/TFTTarget
+- 21: Null
+- 22: Null
+- 23: Null
+- 24: Null
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 27: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 28: PkgImport(pkg=3 -> /Set_19/Traits/RnB/Trait/DamageRedirect/GE_RnB19_RedirectDamage_AppliesOnEnemy)
+- 29: Default__TFTAddAllEnemiesTargetRule <- /Script/TFTTarget
+- 30: PkgImport(pkg=0 -> /Set_19/Traits/RnB/Trait/GA_RnB19_StrongestMel)
+- 31: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 32: PkgImport(pkg=3 -> /Set_19/Traits/RnB/Trait/DamageRedirect/GE_RnB19_RedirectDamage_AppliesOnEnemy)
+- 33: Default__TFTTargetEffectEffectComponent <- /Script/TFTTarget

@@ -1,0 +1,59 @@
+# DA_IonicSpark19_Quest_PrismaticQuestFansign
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (138 bytes)
+  - hex: `0003000000000001000000002100000043413630453238313431464238433736393032373037414530384334434432320051000000436f6c6c656374203c54465443757276655461626c6520726f773d22526571556e697175655369676e6174757265732220636f6c756d6e3d2231222f3e20756e69717565207369676e617475726573200000000000`
+  - ascii: `CA60E28141FB8C76902707AE08C4CD22`, `Collect <TFTCurveTable row="ReqUniqueSignatures" column="1"/> unique signatures `
+- 2: TFTGameplayAbilityRef (311 bytes)
+  - hex: `0004010302000000000000000500000000000000000000000100000004000000f9fffffff0ccca143501844185eee1ec1b1274d60a000000000000000d0000000000e9fffffffc6ce0615bda67468e8809fa687e169206000000000000000b0000000000eaffffff121e4281401b0642b91d65e19f5aec090b000000000000000b0000000000ebffffffc163a84f638688448c2889e37ca5114207000000000000000b00000000004300000000090100000000000000040000000000000000000000800502010000000005f5ffffff080000000000000000000000000084c00000000000408ac0000000000000594004000000f0ccca143501844185eee1ec1b1274d6c163a84f638688448c2889e37ca51142fc6ce0615bda67468e8809fa687e1692121e4281401b0642b91d65e19f5aec0900000000`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_IonicSpark19_Quest_PrismaticQuestFansign (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (28 bytes)
+  - hex: `0003010300050000803f0005f5ffffff090000000000000000000000`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 10: PkgImport(pkg=0 -> /Set_19/Traits/IonicSpark/Trait/PrismaticQuest/CT_IonicSpark19_PrismaticQuest)
+- 11: /Script/CoreUObject
+- 12: /Script/Engine
+- 13: /Script/TFTAbility
+- 14: /Script/TFTData
+- 15: /Script/TFTGrid
+- 16: /Script/TFTQuest
+- 17: /Script/TFTTooltip
+- 18: /Script/TFTView
+- 19: Null
+- 20: Vector <- /Script/CoreUObject
+- 21: CurveTableRowHandle <- /Script/Engine
+- 22: TFTGridCoord <- /Script/TFTGrid
+- 23: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 24: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 26: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: Default__TFTQuestData <- /Script/TFTQuest
+- 30: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 31: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 32: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

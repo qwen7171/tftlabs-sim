@@ -1,0 +1,59 @@
+# DA_Aphelios19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (110 bytes)
+  - hex: `00030000000000010000000021000000424133383446384134303641304535353045453133314243374141463039383300350000003c54465443757276655461626c6520726f773d22537461724c6576656c222f3e2d7374617220416c756e65206f7220596f6e652e0000000000`
+  - ascii: `BA384F8A406A0E550EE131BC7AAF0983`, `<TFTCurveTable row="StarLevel"/>-star Alune or Yone.`
+- 2: TFTGameplayAbilityRef (284 bytes)
+  - hex: `0004010304000000000000000a00000000000000000000000100000003000000f8ffffff39716eea8034f04f8b3448071bb996640e000000000000000d0000000000ebffffff681fbcd3ec219c468b24601907b25b300b000000000000000b0000000000fcffffff30ba84f57625764cacf65b28d823195505000000000000000d010100000000590000000007020000000000000008000000000000000000000000070000803f0005f4ffffff0d0000000000000080030102000000000000000000000007000000000000000000000003000000000000000900000000000000000000000300000039716eea8034f04f8b3448071bb99664681fbcd3ec219c468b24601907b25b3030ba84f57625764cacf65b28d823195500000000`
+  - ascii: `v%vL`, `v%vL`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Aphelios19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (143 bytes)
+  - hex: `0005010300050000803f0005f4ffffff0c0000000000000000050100000001000000080000000001000000002a00000044415f417068656c696f7331395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e002d0000007b56616c75657d2f7b526571756972656456616c75657d20322d7374617220416c756e65206f7220596f6e650000000000`
+  - ascii: `DA_Aphelios19_Unlock_MilestoneDescription`, `{Value}/{RequiredValue} 2-star Alune or Yone`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000006000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTCharacterData <- /Script/TFTCharacter
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/Aphelios/CT_Aphelios19_UnlockCurve)
+- 12: /Script/GameplayAbilities
+- 13: /Script/TFTAbility
+- 14: /Script/TFTCharacter
+- 15: /Script/TFTData
+- 16: /Script/TFTQuest
+- 17: /Script/TFTTooltip
+- 18: /Script/TFTView
+- 19: Null
+- 20: ScalableFloat <- /Script/GameplayAbilities
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

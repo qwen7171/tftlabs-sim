@@ -1,0 +1,111 @@
+# DA_IonicSpark
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 4: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 5: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 6: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 7: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 8: DescriptionComponent (367 bytes)
+  - hex: `00030000000000010000000021000000324438323643353734373142433334433943374343393937444145444135363100360100003c54465443757276655461626c6520726f773d22536872656450657263656e742220666f726d61743d2270657263656e74222f3e203c4b6579776f72643e53687265643c2f3e20656e656d6965732077697468696e203c54465443757276655461626c6520726f773d2248657852616e6765222f3e2068657865732e205768656e20656e656d696573206361737420616e204162696c6974792c206465616c206d616769632064616d61676520657175616c20746f203c54465443757276655461626c6520726f773d22456e656d79436173744d616e61417344616d61676550657263656e742220666f726d61743d2270657263656e74222f3e206f6620746865204d616e61207370656e742e0d0a0d0a3c72756c65733e53687265643a20526564756365204d61676963205265736973743c2f3e0000000000`
+  - ascii: `2D826C57471BC34C9C7CC997DAEDA561`, `<TFTCurveTable row="ShredPercent" format="percent"/> <Keyword>Shred</> enemies within <TFTCurveTable row="HexRange"/> hexes. When enemies cast an Ability, deal magic damage equal to <TFTCurveTable row="EnemyCastManaAsDamagePercent" format="percent"/> of the Mana spent.`, `<rules>Shred: Reduce Magic Resist</>`
+- 9: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 10: IconComponent (26 bytes)
+  - hex: `000304000000000000000c000000000000000000000000000000`
+- 11: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f496f6e6963537061726b000003090000000000000000000000`
+  - ascii: `DA_IonicSpark`
+- 12: DA_IonicSpark (166 bytes)
+  - hex: `020201020102031a01020105020000000b000000000000000a0000000000000001000000000500000000000000000600000000000000000000000100000000000000070000000000000000000000030000000000000008000000000000000000000009000000120000000c000000110000000b000000130000000a000000150000001000000006000000080000000e0000000f00000014000000010000000700000000000000`
+- 13: ItemEffectsComponent (40 bytes)
+  - hex: `000302000000800704ffffffff0100000003000000800704fdffffff010000000200000000000000`
+- 14: StatLineComponent (256 bytes)
+  - hex: `00030000000000010000000021000000443946393746334534333737303535344433303146464137323638443639364100c70000003c54465443757276655461626c6520726f773d22426173655f4865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22426173655f4150222069636f6e3d2269636f6e2e41502220666f726d61743d2270657263656e742220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22426173655f4d52222069636f6e3d2269636f6e2e4d522220747970653d2273746174222f3e0000000000`
+  - ascii: `D9F97F3E43770554D301FFA7268D696A`, `<TFTCurveTable row="Base_Health" icon="icon.Health" type="stat"/> <TFTCurveTable row="Base_AP" icon="icon.AP" format="percent" type="stat"/> <TFTCurveTable row="Base_MR" icon="icon.MR" type="stat"/>`
+- 15: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 16: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000003437443441333234343030463235373437313230353641323039343544394439000c000000496f6e696320537061726b0000000000`
+  - ascii: `47D4A324400F2574712056A20945D9D9`, `Ionic Spark`
+- 17: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000005000000000000000000000000000000`
+- 18: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 19: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 20: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=2 -> /Item_Shared/Item/IonicSpark/Base/AppliedOverrideAssets/GE_IonicSpark_Stats)
+- 1: PkgImport(pkg=1 -> /Item_Shared/Item/IonicSpark/GA_IonicSpark)
+- 2: PkgImport(pkg=0 -> /Item_Shared/Item/IonicSpark/GE_IonicSpark_ApplyGA)
+- 3: TFTAbilityDataComponent <- /Script/TFTAbility
+- 4: TFTCalcDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=0 -> /Item_Shared/Item/IonicSpark/GE_IonicSpark_ApplyGA)
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/IonicSpark/GE_IonicSpark_ApplyGA)
+- 23: PkgImport(pkg=2 -> /Item_Shared/Item/IonicSpark/Base/AppliedOverrideAssets/GE_IonicSpark_Stats)
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: /Script/GameplayTags
+- 28: /Script/TFTAbility
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTDrag
+- 32: /Script/TFTItem
+- 33: /Script/TFTShop
+- 34: /Script/TFTTarget
+- 35: /Script/TFTTooltip
+- 36: /Script/TFTView
+- 37: GameplayTag <- /Script/GameplayTags
+- 38: PkgImport(pkg=0 -> /Item_Shared/Item/IonicSpark/GE_IonicSpark_ApplyGA)
+- 39: PkgImport(pkg=0 -> /Item_Shared/Item/IonicSpark/GE_IonicSpark_ApplyGA)
+- 40: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: PkgImport(pkg=0 -> /Item_Shared/Item/IonicSpark/GE_IonicSpark_ApplyGA)
+- 42: PkgImport(pkg=0 -> /Item_Shared/Item/IonicSpark/GE_IonicSpark_ApplyGA)
+- 43: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 44: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: Default__TFTItemData <- /Script/TFTItem
+- 52: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

@@ -1,0 +1,113 @@
+# CD_Sona19_ChangeFormOut
+
+## Exports
+- 0: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e9ffffff00000000`
+- 1: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e8ffffff00000000`
+- 2: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e7ffffff00000000`
+- 3: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e6ffffff00000000`
+- 4: AnimNotify_PlaySound (10 bytes)
+  - hex: `0003e5ffffff00000000`
+- 5: CD_Sona19_ChangeFormOut (56 bytes)
+  - hex: `0102040307000000000500000000010000000a00000000000000189e993f01000000800501010000008005020a0000000000000000000000`
+- 6: root (31 bytes)
+  - hex: `0102010301000000800701080000000f000000010000000f00000000000000`
+- 7: Group (119 bytes)
+  - hex: `0004010300030100000000052700000001060000008007010d000000100000008007010b000000110000008007010e000000120000008007010c000000130000008007010a0000001400000080070109000000150000000600000010000000110000001200000013000000140000001500000000000000`
+- 8: Default (22 bytes)
+  - hex: `02050100000021000000010000001600000000000000`
+- 9: Heartsteel (37 bytes)
+  - hex: `0002010500030100000000051c000000010100000022000000010000001700000000000000`
+- 10: IonicSpark (37 bytes)
+  - hex: `0002010500030100000000051d000000010100000023000000010000001800000000000000`
+- 11: KDA (37 bytes)
+  - hex: `0002010500030100000000051e000000010100000024000000010000001900000000000000`
+- 12: Pentakill (37 bytes)
+  - hex: `0002010500030100000000051f000000010100000025000000010000001a00000000000000`
+- 13: TrueDamage (37 bytes)
+  - hex: `00020105000301000000000520000000010100000026000000010000001b00000000000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 16: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 17: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 18: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 19: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 20: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 21: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 22: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 23: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 24: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 25: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 26: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 27: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000b0000000000000000000000`
+- 28: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000c0000000000000000000000`
+- 29: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000d0000000000000000000000`
+- 30: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000e0000000000000000000000`
+- 31: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000f0000000000000000000000`
+- 32: TFTChronoModuleAnimation (61 bytes)
+  - hex: `01020502260401036666a63f000203030200000000000000090000000000000000000000010381030180050201800702010000803f1600000000000000`
+- 33: TFTChronoModuleAnimation (81 bytes)
+  - hex: `010205020402210401036666a63f000207030200000000000000090000000000000000000000010301039a99193f0100000080090a01000000cdcccc3d80050201800702010000803f1700000000000000`
+- 34: TFTChronoModuleAnimation (81 bytes)
+  - hex: `010205020402210401033d0a973f000207030300000000000000050000000000000000000000010301039a99193f0100000080090a02000000cdcccc3d80050201800702010000803f1800000000000000`
+- 35: TFTChronoModuleAnimation (81 bytes)
+  - hex: `010205020402210401036666a63f000207030100000000000000080000000000000000000000010301039a99193f0100000080090a03000000cdcccc3d80050201800702010000803f1900000000000000`
+- 36: TFTChronoModuleAnimation (89 bytes)
+  - hex: `01020502040221040103d450383f000203020303040000000000000006000000000000000000000001030203080103810502cdcccc3e0100000080090a04000000cdcccc3d80050201800702010000803f1a00000000000000`
+- 37: TFTChronoModuleAnimation (81 bytes)
+  - hex: `010205020402210401036666a63f000207030000000000000000070000000000000000000000010301039a99193f0100000080090a05000000cdcccc3d80050201800702010000803f1b00000000000000`
+- 38: TFTFirstActiveGroupCondition (6 bytes)
+  - hex: `010100000000`
+
+## Imports
+- 0: Default__AnimNotify_PlaySound <- /Script/Engine
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotify_PlaySound <- /Script/Engine
+- 6: ChronoDef <- /Script/RGIChronoRuntime
+- 7: ChronoGroup <- /Script/RGIChronoRuntime
+- 8: ChronoTrack <- /Script/RGIChronoRuntime
+- 9: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 12: /Script/Engine
+- 13: /Script/GameplayTags
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTChrono
+- 16: Null
+- 17: Null
+- 18: Null
+- 19: Null
+- 20: Null
+- 21: GameplayTag <- /Script/GameplayTags
+- 22: PkgImport(pkg=1 -> /Set_19/Champions/Sona/Trait/Audio/A_sfx_Sona19_Transform_Heartsteel_Cast_Cue)
+- 23: PkgImport(pkg=0 -> /Set_19/Champions/Sona/Trait/Audio/A_sfx_Sona19_Transform_IonicSpark_Cast_Cue)
+- 24: PkgImport(pkg=3 -> /Set_19/Champions/Sona/Trait/Audio/A_sfx_Sona19_Transform_KDA_Cast_Cue)
+- 25: PkgImport(pkg=4 -> /Set_19/Champions/Sona/Trait/Audio/A_sfx_Sona19_Transform_Pentakill_Cast_Cue)
+- 26: PkgImport(pkg=2 -> /Set_19/Champions/Sona/Trait/Audio/A_sfx_Sona19_Transform_TrueDamage_Cast_Cue)
+- 27: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 28: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 29: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono

@@ -1,0 +1,63 @@
+# CD_ExpectedUnexpectednessDieRoll1
+
+## Exports
+- 0: CD_ExpectedUnexpectednessDieRoll1 (56 bytes)
+  - hex: `0102040302000000000500000000010000000400000000000000000000400100000080050101000000800502040000000000000000000000`
+- 1: root (31 bytes)
+  - hex: `01020103010000008007010300000008000000010000000800000000000000`
+- 2: ChronoGroup (61 bytes)
+  - hex: `0002010500030100000000050e0000000104000000090000000a0000000f00000010000000040000000400000005000000060000000700000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: RGIChronoAudioModule (48 bytes)
+  - hex: `02020b020e0401030003010000000005ecffffff000000000000004080050201800702010000803f0400000000000000`
+- 9: RGIChronoAudioModule (61 bytes)
+  - hex: `0202070203020602070401030003010000000005edffffff00000000002094d73e01000000800702016766263f800702016f4b5c3f0500000000000000`
+  - ascii: `gf&?`, `oK\?`
+- 10: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 11: TFTChronoScreenSpaceTransform (10 bytes)
+  - hex: `01030000964300000000`
+- 12: TFTChronoScreenSpaceTransform (10 bytes)
+  - hex: `01030000964300000000`
+- 13: TFTLocallyOwnedCondition (6 bytes)
+  - hex: `010100000000`
+- 14: TFTNiagaraChronoModule (65 bytes)
+  - hex: `080203020702070401030003010000000000000005000000000000000000000000030705010c000000020000008005020180070201feff7f3f0600000000000000`
+- 15: TFTNiagaraChronoModule (69 bytes)
+  - hex: `080203020702070401030003020000000000000006000000000000000000000000030705010d0000000300000080070201c9a4ce3d800702014255703f0700000000000000`
+  - ascii: `BUp?`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 9: TFTChronoScreenSpaceTransform <- /Script/TFTChrono
+- 10: TFTLocallyOwnedCondition <- /Script/TFTChrono
+- 11: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 12: Null
+- 13: Null
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 18: PkgImport(pkg=1 -> /Item_Shared/Augment/MagicRoll/Audio/A_sfx_dice_roll_single_Cue)
+- 19: PkgImport(pkg=0 -> /Item_Shared/Augment/MagicRoll/Audio/A_sfx_dice_roll_start_Cue)
+- 20: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 21: Default__TFTChronoScreenSpaceTransform <- /Script/TFTChrono
+- 22: Default__TFTLocallyOwnedCondition <- /Script/TFTChrono
+- 23: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

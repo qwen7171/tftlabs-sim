@@ -1,0 +1,61 @@
+# DA_Wukong19_Unlock_DealDamageWithGufengUnits
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (133 bytes)
+  - hex: `000300000000000100000000210000004130313134434438343137334144433745333545383339393744343538303732004c000000416c6c696573206465616c203c54465443757276655461626c6520726f773d2244616d6167654465616c74222f3e2064616d616765207768696c65206669656c64696e672058617961682e0000000000`
+  - ascii: `A0114CD84173ADC7E35E83997D458072`, `Allies deal <TFTCurveTable row="DamageDealt"/> damage while fielding Xayah.`
+- 2: TFTGameplayAbilityRef (368 bytes)
+  - hex: `0004010303000000000000000b00000000000000000000000100000006000000e9ffffffee4fb44c646c9c4397bc342e53ee755f0a000000000000000b000000000000000000c3944986819d6544801c5ed62fa328b00400000000000000010000000000f5ffffff8ef4a31c1393f443bd3cf890411071300d000000000000000d010100000000fcffffff66f8b3323afe5440af72f2332bd449c905000000000000000d010100000000f8ffffff6136a46cac5214469849573d444c8fb60e000000000000000d0000000000fcfffffff8114ce8fe4cc245a2a7c27d8063d1490c000000000000000d01010000000045000000800d020005f3ffffff09000000000000000000000000000000010000000000000007000000000000000000000001000000020000000000000008000000000000000000000003000000ee4fb44c646c9c4397bc342e53ee755f6136a46cac5214469849573d444c8fb6f8114ce8fe4cc245a2a7c27d8063d14900000000`
+  - ascii: `IW=DL`, `u_a6`, `IW=DL`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Wukong19_Unlock_DealDamageWithGufengUnits (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (155 bytes)
+  - hex: `0005010300050000803f0005f3ffffff0900000000000000000501000000a00f0000000000000001000000002800000044415f57756b6f6e6731395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e003b00000044616d616765204465616c74205768696c65204669656c64696e672058617961683a207b56616c75657d2f7b526571756972656456616c75657d0000000000`
+  - ascii: `DA_Wukong19_Unlock_MilestoneDescription`, `Damage Dealt While Fielding Xayah: {Value}/{RequiredValue}`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000006000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTCharacterData <- /Script/TFTCharacter
+- 4: TFTDescriptionDataComponent <- /Script/TFTData
+- 5: TFTIconDataComponent <- /Script/TFTData
+- 6: TFTNameDataComponent <- /Script/TFTData
+- 7: TFTQuestData <- /Script/TFTQuest
+- 8: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 9: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 10: TFTTraitData <- /Script/TFTTrait
+- 11: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 12: PkgImport(pkg=0 -> /Set_19/Champions/Wukong/CT_Wukong19_UnlockCurve)
+- 13: /Script/Engine
+- 14: /Script/TFTAbility
+- 15: /Script/TFTCharacter
+- 16: /Script/TFTData
+- 17: /Script/TFTQuest
+- 18: /Script/TFTTooltip
+- 19: /Script/TFTTrait
+- 20: /Script/TFTView
+- 21: Null
+- 22: CurveTableRowHandle <- /Script/Engine
+- 23: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 24: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 26: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 28: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: Default__TFTQuestData <- /Script/TFTQuest
+- 30: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 31: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 32: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

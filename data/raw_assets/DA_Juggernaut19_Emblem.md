@@ -1,0 +1,129 @@
+# DA_Juggernaut19_Emblem
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddCarouselUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: EmblemSelf_Ability (6 bytes)
+  - hex: `030100000000`
+- 3: EmblemSelf_HealthDamageAmp (6 bytes)
+  - hex: `030100000000`
+- 4: CalcComponent (726 bytes)
+  - hex: `0005040000008009020007100000004475726162696c69747943616c633100010000000600000000000000f8fffffff8ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003018009020007100000004475726162696c69747943616c633100010000000600000000000000f8fffffff8ffffff800b010007000080bf0005e5ffffff08000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000300000000000000f8fffffff8ffffff800b0100070000803f8005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200071100000041747461636b537065656443616c633100010000000300000000000000f8fffffff8ffffff800b0100070000803f0005e5ffffff07000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301010000000000000004000000000000000000000000000000`
+  - ascii: `DurabilityCalc1`, `DurabilityCalc1`, `AttackSpeedCalc1`, `AttackSpeedCalc1`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (277 bytes)
+  - hex: `00030000000000010000000021000000434238393143354634453034353941353144324339433939433533344131453900dc00000054686520686f6c646572206761696e7320746865204a75676765726e61757420747261697420616e64206265636f6d657320756e73746f707061626c652e200d0a0d0a5468657920616c736f206761696e203c54465443757276655461626c6520726f773d2244616d616765416d70506572313030304865616c74682220666f726d61743d2270657263656e74222f3e2044616d61676520416d702070657220312c303030206d6178204865616c74682e0d0a0d0a3c52756c65733e456c7573697665202d2043616e6e6f7420626520637261667465642e3c2f3e0000000000`
+  - ascii: `CB891C5F4E0459A51D2C9C99C534A1E9`, `The holder gains the Juggernaut trait and becomes unstoppable. `, `They also gain <TFTCurveTable row="DamageAmpPer1000Health" format="percent"/> Damage Amp per 1,000 max Health.`, `<Rules>Elusive - Cannot be crafted.</>`
+- 8: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000300000000000000000c000000000000000000000000000000`
+- 10: IdentifierComponent (43 bytes)
+  - hex: `00051700000044415f4a75676765726e61757431395f456d626c656d000003090000000000000000000000`
+  - ascii: `DA_Juggernaut19_Emblem`
+- 11: DA_Juggernaut19_Emblem (145 bytes)
+  - hex: `0204061a01020105020000000a000000000000000b000000000000000100000000090200000011000000020000000200030d00000000000000020000000000000005000000000000000000000008000000120000000b000000100000000a0000001300000009000000150000000f00000005000000070000000d0000000e00000014000000010000000600000000000000`
+- 12: ItemEffectsComponent (55 bytes)
+  - hex: `000303000000800704feffffff0100000016000000800704fcffffff0100000004000000800704fdffffff010000000300000000000000`
+- 13: StatLineComponent (124 bytes)
+  - hex: `00030000000000010000000021000000304542454138323534433539303836373744323532463832373733344438393300430000003c54465443757276655461626c6520726f773d22456d626c656d4865616c7468222069636f6e3d2249636f6e2e4865616c74682220747970653d2273746174222f3e0000000000`
+  - ascii: `0EBEA8254C5908677D252F827734D893`, `<TFTCurveTable row="EmblemHealth" icon="Icon.Health" type="stat"/>`
+- 14: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 15: NameComponent (75 bytes)
+  - hex: `00030000000000010000000021000000374134393345463234313838373846354341463443414246363146373536374200120000004a75676765726e61757420456d626c656d0000000000`
+  - ascii: `7A493EF2418878F5CAF4CABF61F7567B`, `Juggernaut Emblem`
+- 16: TFTRemoveIfHasTraitTargetRule (10 bytes)
+  - hex: `0003b7ffffff00000000`
+- 17: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 18: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 19: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 20: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 21: TR_Add_SelfIfNotArmy_C (6 bytes)
+  - hex: `030100000000`
+
+## Imports
+- 0: PkgImport(pkg=4 -> /Set_19/Traits/Juggernaut/Emblem/GA_Juggernaut19_Emblem)
+- 1: PkgImport(pkg=6 -> /Set_19/Traits/Juggernaut/Emblem/GE_Juggernaut19_Emblem)
+- 2: PkgImport(pkg=2 -> /Set_19/Traits/Juggernaut/Emblem/GE_Juggernaut19_Emblem_Ability)
+- 3: PkgImport(pkg=0 -> /Set_19/Traits/Juggernaut/Emblem/GE_Juggernaut19_Emblem_HealthDamageAmp)
+- 4: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)
+- 5: TFTAbilityDataComponent <- /Script/TFTAbility
+- 6: TFTCalcDataComponent <- /Script/TFTAbility
+- 7: TFTCalculationAttributes <- /Script/TFTAbility
+- 8: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 9: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 10: TFTCommentDataComponent <- /Script/TFTData
+- 11: TFTDescriptionDataComponent <- /Script/TFTData
+- 12: TFTIconDataComponent <- /Script/TFTData
+- 13: TFTIdentifierDataComponent <- /Script/TFTData
+- 14: TFTNameDataComponent <- /Script/TFTData
+- 15: TFTDragDataComponent <- /Script/TFTDrag
+- 16: TFTItemData <- /Script/TFTItem
+- 17: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 18: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 19: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 20: TFTShopDataComponent <- /Script/TFTShop
+- 21: TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 22: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 23: TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 24: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 25: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 26: PkgImport(pkg=3 -> /Set_19/Traits/Juggernaut/Emblem/CT_Juggernaut19_Emblem)
+- 27: PkgImport(pkg=2 -> /Set_19/Traits/Juggernaut/Emblem/GE_Juggernaut19_Emblem_Ability)
+- 28: PkgImport(pkg=2 -> /Set_19/Traits/Juggernaut/Emblem/GE_Juggernaut19_Emblem_Ability)
+- 29: PkgImport(pkg=6 -> /Set_19/Traits/Juggernaut/Emblem/GE_Juggernaut19_Emblem)
+- 30: PkgImport(pkg=0 -> /Set_19/Traits/Juggernaut/Emblem/GE_Juggernaut19_Emblem_HealthDamageAmp)
+- 31: /Script/GameplayAbilities
+- 32: /Script/GameplayTags
+- 33: /Script/TFTAbility
+- 34: /Script/TFTDamage
+- 35: /Script/TFTData
+- 36: /Script/TFTDrag
+- 37: /Script/TFTItem
+- 38: /Script/TFTShop
+- 39: /Script/TFTTarget
+- 40: /Script/TFTTooltip
+- 41: /Script/TFTView
+- 42: Null
+- 43: Null
+- 44: Null
+- 45: Null
+- 46: Null
+- 47: Null
+- 48: Null
+- 49: GameplayAttribute <- /Script/GameplayAbilities
+- 50: GameplayTag <- /Script/GameplayTags
+- 51: PkgImport(pkg=2 -> /Set_19/Traits/Juggernaut/Emblem/GE_Juggernaut19_Emblem_Ability)
+- 52: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: Default__TFTAddCarouselUnitsTargetRule <- /Script/TFTTarget
+- 54: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 55: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 60: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: Default__TFTItemData <- /Script/TFTItem
+- 63: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 64: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 65: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 66: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 67: Default__TFTRemoveIfHasTraitTargetRule <- /Script/TFTTarget
+- 68: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 69: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 70: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 71: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 72: PkgImport(pkg=5 -> /Set_19/Traits/Juggernaut/Trait/DA_Juggernaut19)
+- 73: PkgImport(pkg=6 -> /Set_19/Traits/Juggernaut/Emblem/GE_Juggernaut19_Emblem)
+- 74: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Add/TR_Add_SelfIfNotArmy)

@@ -1,0 +1,78 @@
+# CD_Heavenscale19_Finale_ChoBecomesEnlightened
+
+## Exports
+- 0: CD_Heavenscale19_Finale_ChoBecomesEnlightened (56 bytes)
+  - hex: `0102040302000000000500000000010000000a00000000000000bcbb3b3f01000000800501010000008005020a0000000000000000000000`
+- 1: root (102 bytes)
+  - hex: `02050b00000011000000160000001500000014000000130000001200000018000000100000000e0000000f000000170000000b000000090000000800000007000000060000000500000004000000030000000b0000000a0000000d0000000c00000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 13: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803c08fde3c080000000c00000000000000038007020127a27e3f8007020127a27e3f0a00000000000000`
+- 14: RGIChronoAudioModule (57 bytes)
+  - hex: `0202070203020602070401030003010000000005ecffffff0000000000bcbb3b3f0900000080050201800702010000803f0d00000000000000`
+- 15: TFTChronoModuleAnimation (60 bytes)
+  - hex: `010205021e0207040103bcbb3b3f0003030000000000000008000000000000000000000007000000800502018007020127a27e3f0b00000000000000`
+- 16: TFTChronoModuleMaterialParam (40 bytes)
+  - hex: `020205021804010300000000000000000000803f800502018007020127a27e3f0900000000000000`
+- 17: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d0207040103010f000000000000005055793fbce9623fab42c33d0000803f05000000800502018007020127a27e3f0400000000000000`
+  - ascii: `PUy?`
+- 18: TFTChronoModuleMaterialParam (59 bytes)
+  - hex: `010408020d0207040103010e00000000000000e067dc3cd7855f3d2a8ebb3e0000803f04000000800502018007020127a27e3f0500000000000000`
+- 19: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `0202050210020704010310000000000000000000403f03000000800502018007020127a27e3f0600000000000000`
+- 20: TFTChronoModuleMaterialParam (52 bytes)
+  - hex: `0202050205020a02070401030d000000000000000000803f0000003f02000000800502018007020127a27e3f0700000000000000`
+- 21: TFTChronoModuleMaterialParam (46 bytes)
+  - hex: `0202050210020704010301000000000000000000803f01000000800502018007020127a27e3f0800000000000000`
+- 22: TFTChronoModulePlayAudio (68 bytes)
+  - hex: `00040802860b08040000000000000006000000000000000000000002000000000000000700000000000000000000000a0000000380050201800502010c00000000000000`
+- 23: TFTNiagaraChronoModule (77 bytes)
+  - hex: `080203020702070401030002070705000000000000000b00000000000000000000000101010003010204050900000000000000010106000000800502018007020127a27e3f0300000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModulePlayAudio <- /Script/TFTAudio
+- 9: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 10: TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 11: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: /Script/RGIChronoAudioRuntime
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTAudio
+- 16: /Script/TFTChrono
+- 17: Null
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: PkgImport(pkg=0 -> /Set_19/Traits/Heavenscale/Trait/Chronos/Finale/Audio/A_sfx_Gufeng19_Finale_ChoGath_Enlightened_Cue)
+- 20: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 21: Default__TFTChronoModuleMaterialParam <- /Script/TFTChrono
+- 22: Default__TFTChronoModulePlayAudio <- /Script/TFTAudio
+- 23: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

@@ -1,0 +1,69 @@
+# CD_BaronNashor19_PassiveLevel
+
+## Exports
+- 0: CD_BaronNashor19_PassiveLevel (56 bytes)
+  - hex: `0102040302000000000500000000010000000600000000000000be826f420100000080050101000000800502060000000000000000000000`
+- 1: root (62 bytes)
+  - hex: `0205060000000b0000000c0000001200000011000000090000000d0000000600000006000000070000000300000005000000080000000400000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 8: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ebffffff000000005555f5400400000080050201800702010000803f0800000000000000`
+- 9: TFTAttachedMovement (7 bytes)
+  - hex: `00030100000000`
+- 10: TFTChronoModuleFacing (42 bytes)
+  - hex: `0106020205020804010310000000020003000301010180050201800702010000803f0600000000000000`
+- 11: TFTChronoModuleMovement (61 bytes)
+  - hex: `000401020302010201020e06060401030200030003010a000000cdcc4c3e010000404001010000000180050201800702010000803f0700000000000000`
+- 12: TFTChronoModuleScale (34 bytes)
+  - hex: `0c020704010305000000800702017f495d3e800702014cff5e3e0400000000000000`
+- 13: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003030000000000000005000000000000000000000000000000`
+- 14: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 15: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 16: TFTNiagaraChronoModule (71 bytes)
+  - hex: `08020302070207040103000207070100000000000000070000000000000000000000010101000300020603000302010300000080050201800702010000803f0500000000000000`
+- 17: TFTNiagaraChronoModule (67 bytes)
+  - hex: `080203020604070401030003020000000000000008000000000000000000000000030002060300030201010200000080050201800702010000803f0300000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleFacing <- /Script/TFTChrono
+- 8: TFTChronoModuleMovement <- /Script/TFTChrono
+- 9: TFTChronoModuleScale <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 12: TFTAttachedMovement <- /Script/TFTMovement
+- 13: TFTFaceTargetMovement <- /Script/TFTMovement
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTChrono
+- 17: /Script/TFTMovement
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: PkgImport(pkg=0 -> /Set_19/Champions/BaronNashor/Audio/A_sfx_Instrument19_Spell_Loop_Cue)
+- 21: Default__TFTAttachedMovement <- /Script/TFTMovement
+- 22: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 23: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 24: Default__TFTChronoModuleScale <- /Script/TFTChrono
+- 25: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 26: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 27: Default__TFTNiagaraChronoModule <- /Script/TFTChrono

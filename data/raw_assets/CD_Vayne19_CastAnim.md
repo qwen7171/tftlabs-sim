@@ -1,0 +1,58 @@
+# CD_Vayne19_CastAnim
+
+## Exports
+- 0: CD_Vayne19_CastAnim (56 bytes)
+  - hex: `01020403020000000005000000000100000006000000000000005f44333f0100000080050101000000800502060000000000000000000000`
+  - ascii: `_D3?`
+- 1: root (62 bytes)
+  - hex: `0205060000000c0000000d0000000e000000090000000a0000000b0000000600000003000000040000000800000006000000070000000500000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 8: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cecccc3d030000000f000000000000000380070201a14bd43d80070201a14bd43d0600000000000000`
+- 9: EventChronoModule (47 bytes)
+  - hex: `000206020202830b08030400000012000000000000000380070201f6ba7e3f80070201f6ba7e3f0700000000000000`
+- 10: RGIChronoAudioModule (63 bytes)
+  - hex: `02020102010207020602070401030003010000000005eeffffff0000000001cdcc4c3e5f44333f0500000080050201800702010000803f0500000000000000`
+  - ascii: `L>_D3?`
+- 11: TFTChronoModuleAnimation (56 bytes)
+  - hex: `010285062404010302abaaaa3f000300000000000000000200000000000000000000000180050201800702010000803f0300000000000000`
+- 12: TFTChronoModuleSubmeshVisibility (120 bytes)
+  - hex: `02020c02070401030a00000004000000000000000700000000000000080000000000000009000000000000000a000000000000000b000000000000000c000000000000000d000000000000000e0000000000000011000000000000000100000080070201a14bd43d800702010000803f0400000000000000`
+- 13: TFTChronoModuleSubmeshVisibility (57 bytes)
+  - hex: `82040b02070401030202000000030000000000000010000000000000000200000080070201a14bd43d800702010000803f0800000000000000`
+- 14: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000005000000000000000000000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: Null
+- 16: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 17: PkgImport(pkg=0 -> /Set_19/Champions/Vayne/Chronos/Audio/A_sfx_Vayne19_Spell_Cast_Cue)
+- 18: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 19: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 20: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono

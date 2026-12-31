@@ -1,0 +1,132 @@
+# DA_Mosher19
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000900000000000000`
+- 1: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105011600000000000000`
+- 2: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105011600000000000000`
+- 3: TFTAddAlliesWithTraitRule (11 bytes)
+  - hex: `0105011600000000000000`
+- 4: CalculationDataComponent (6 bytes)
+  - hex: `040100000000`
+- 5: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 6: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 7: DescriptionComponent (234 bytes)
+  - hex: `00030000000000010000000021000000384543333142384134384543353041323139313946463943353442433646313500b1000000536c6179657273206761696e2041747461636b20537065656420616e64204f6d6e6976616d702c20776869636820696e6372656173657320757020746f203c54465443757276655461626c6520726f773d22496e6372656173654d617842617365644f6e4d697373696e674865616c74682220636f6c756d6e3d22312220666f726d61743d2270657263656e74222f3e2c206261736564206f6e207468656972206d697373696e67204865616c74682e0000000000`
+  - ascii: `8EC31B8A48EC50A21919FF9C54BC6F15`, `Slayers gain Attack Speed and Omnivamp, which increases up to <TFTCurveTable row="IncreaseMaxBasedOnMissingHealth" column="1" format="percent"/>, based on their missing Health.`
+- 8: TFTGameplayAbilityRef (116 bytes)
+  - hex: `0004010303000000000000000700000000000000000000000100000001000000feffffff04f1568b1f0e034ab32124f6c48572cd04000000000000000d000000000016000000000301000000000000000500000000000000000000000100000004f1568b1f0e034ab32124f6c48572cd00000000`
+- 9: IconComponent (26 bytes)
+  - hex: `000300000000000000000a000000000000000000000000000000`
+- 10: IdentifierComponent (32 bytes)
+  - hex: `00050c00000044415f4d6f736865723139000003080000000000000000000000`
+  - ascii: `DA_Mosher19`
+- 11: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 12: NameComponent (64 bytes)
+  - hex: `0003000000000001000000002100000039413638453241333437393838323845373138413135414145314245343938450007000000536c617965720000000000`
+  - ascii: `9A68E2A34798828E718A15AAE1BE498E`, `Slayer`
+- 13: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 14: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 15: TFTRemoveIfNotInArmy (6 bytes)
+  - hex: `010100000000`
+- 16: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 19: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 20: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 21: DA_Mosher19 (106 bytes)
+  - hex: `002603020105010000000b000000000000000b0000000d0000000a00000008000000170000001b0000001a00000011000000050000001d0000001c0000001800000013000000140000001900000015000000070000000c00000012000000010000000600000000000000`
+- 22: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 23: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 24: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 25: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 26: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 27: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 28: TiersComponent (925 bytes)
+  - hex: `0003030000008017e0000109000000000000000900000000000000000000000000000000010000000021000000393135383841303334413433324234453343304243324246343442364445434300a4000000283229203c54465443757276655461626c6520726f773d2241747461636b53706565642220636f6c756d6e3d22312220666f726d61743d2270657263656e74222069636f6e3d2249636f6e2e4153222f3e2c203c54465443757276655461626c6520726f773d224f6d6e6976616d702220636f6c756d6e3d22312220666f726d61743d2270657263656e74222069636f6e3d2249636f6e2e4f6d6e6976616d70222f3e0000000000ff0000000000000000000000000200000003000000010000008011c802000000030000000e000000ffffffff00000000800701800503800301030000008017e0000209000000000000000900000000000000000000000000000000010000000021000000343838393936343834443836333146434630443138453837384245423433303400a4000000283429203c54465443757276655461626c6520726f773d2241747461636b53706565642220636f6c756d6e3d22322220666f726d61743d2270657263656e74222069636f6e3d2249636f6e2e4153222f3e2c203c54465443757276655461626c6520726f773d224f6d6e6976616d702220636f6c756d6e3d22322220666f726d61743d2270657263656e74222069636f6e3d2249636f6e2e4f6d6e6976616d70222f3e0000000000ff0000000000000000000000000400000005000000010000008011c802000000040000000f000000ffffffff00000000800701800503800301030000008017e0000409000000000000000900000000000000000000000000000000010000000021000000324134343234453334433645454338364442443436423831374335394237463400a4000000283629203c54465443757276655461626c6520726f773d2241747461636b53706565642220636f6c756d6e3d22332220666f726d61743d2270657263656e74222069636f6e3d2249636f6e2e4153222f3e2c203c54465443757276655461626c6520726f773d224f6d6e6976616d702220636f6c756d6e3d22332220666f726d61743d2270657263656e74222069636f6e3d2249636f6e2e4f6d6e6976616d70222f3e0000000000ff00000000000000000000000006000000e8030000010000008011c8020000000200000010000000ffffffff000000008007018005038003010300000000000000`
+  - ascii: `91588A034A432B4E3C0BC2BF44B6DECC`, `(2) <TFTCurveTable row="AttackSpeed" column="1" format="percent" icon="Icon.AS"/>, <TFTCurveTable row="Omnivamp" column="1" format="percent" icon="Icon.Omnivamp"/>`, `488996484D8631FCF0D18E878BEB4304`, `(4) <TFTCurveTable row="AttackSpeed" column="2" format="percent" icon="Icon.AS"/>, <TFTCurveTable row="Omnivamp" column="2" format="percent" icon="Icon.Omnivamp"/>`, `2A4424E34C6EEC86DBD46B817C59B7F4`, `(6) <TFTCurveTable row="AttackSpeed" column="3" format="percent" icon="Icon.AS"/>, <TFTCurveTable row="Omnivamp" column="3" format="percent" icon="Icon.Omnivamp"/>`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/Mosher/Trait/GE_Mosher19)
+- 1: ChronoDef <- /Script/RGIChronoRuntime
+- 2: TFTAbilityDataComponent <- /Script/TFTAbility
+- 3: TFTCalcDataComponent <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 13: TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 14: TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 15: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 16: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 17: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 18: TFTTraitData <- /Script/TFTTrait
+- 19: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 20: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 21: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 22: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 23: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 24: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 25: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 26: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 27: PkgImport(pkg=0 -> /Set_19/Traits/Mosher/Trait/GE_Mosher19)
+- 28: /Script/GameplayTags
+- 29: /Script/RGIChronoRuntime
+- 30: /Script/TFTAbility
+- 31: /Script/TFTDamage
+- 32: /Script/TFTData
+- 33: /Script/TFTMusic
+- 34: /Script/TFTTarget
+- 35: /Script/TFTTooltip
+- 36: /Script/TFTTrait
+- 37: /Script/TFTView
+- 38: Null
+- 39: GameplayTag <- /Script/GameplayTags
+- 40: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 41: Default__TFTAddAlliesWithTraitRule <- /Script/TFTTarget
+- 42: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 43: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 44: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 45: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 46: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 47: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 48: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 50: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 51: Default__TFTRemoveIfNotInArmy <- /Script/TFTTarget
+- 52: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: Default__TFTTraitData <- /Script/TFTTrait
+- 58: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 59: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 60: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 61: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 62: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 63: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 64: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

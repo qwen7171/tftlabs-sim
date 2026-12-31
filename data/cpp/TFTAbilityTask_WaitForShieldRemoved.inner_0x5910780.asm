@@ -1,0 +1,220 @@
+# WaitForShieldRemoved inner 0x5910780
+## FUNC 0x5910780 size=0x336
+  0x5910780 push   rbx
+  0x5910782 push   rbp
+  0x5910783 push   rsi
+  0x5910784 push   rdi
+  0x5910785 push   r14
+  0x5910787 push   r15
+  0x5910789 sub    rsp, 0x118
+  0x5910790 mov    rax, qword ptr [rip + 0x4eaf9a9]
+  0x5910797 xor    rax, rsp
+  0x591079a mov    qword ptr [rsp + 0x100], rax
+  0x59107a2 mov    r14, r9
+  0x59107a5 mov    r15, r8
+  0x59107a8 mov    rbx, rdx
+  0x59107ab mov    rbp, rcx
+  0x59107ae call   0x4719110
+  0x59107b3 xor    esi, esi
+  0x59107b5 mov    rdi, rax
+  0x59107b8 test   rax, rax
+  0x59107bb je     0x59107e0
+  0x59107bd call   0x55d08f0  ; FN 0x55d08f0 size=0xae
+  0x59107c2 mov    rdx, qword ptr [rdi + 0x10]
+  0x59107c6 lea    r8, [rax + 0x30]
+  0x59107ca movsxd rax, dword ptr [rax + 0x38]
+  0x59107ce cmp    eax, dword ptr [rdx + 0x38]
+  0x59107d1 jg     0x59107e0
+  0x59107d3 mov    rcx, rax
+  0x59107d6 mov    rax, qword ptr [rdx + 0x30]
+  0x59107da cmp    qword ptr [rax + rcx*8], r8
+  0x59107de je     0x59107e3
+  0x59107e0 mov    rdi, rsi
+  0x59107e3 test   rbx, rbx
+  0x59107e6 je     0x5910820
+  0x59107e8 mov    dl, 1
+  0x59107ea mov    rcx, rbx
+  0x59107ed call   0x4758000  ; FN 0x4758000 size=0x65
+  0x59107f2 mov    rdi, rax
+  0x59107f5 test   rax, rax
+  0x59107f8 je     0x591081d
+  0x59107fa call   0x55d08f0  ; FN 0x55d08f0 size=0xae
+  0x59107ff mov    rdx, qword ptr [rdi + 0x10]
+  0x5910803 lea    r8, [rax + 0x30]
+  0x5910807 movsxd rax, dword ptr [rax + 0x38]
+  0x591080b cmp    eax, dword ptr [rdx + 0x38]
+  0x591080e jg     0x591081d
+  0x5910810 mov    rcx, rax
+  0x5910813 mov    rax, qword ptr [rdx + 0x30]
+  0x5910817 cmp    qword ptr [rax + rcx*8], r8
+  0x591081b je     0x5910820
+  0x591081d mov    rdi, rsi
+  0x5910820 test   rdi, rdi
+  0x5910823 je     0x5910969
+  0x5910829 mov    rcx, rdi
+  0x591082c call   0x57eba30  ; FN 0x57eba30 size=0x6f
+  0x5910831 test   rax, rax
+  0x5910834 je     0x5910969
+  0x591083a mov    qword ptr [rsp + 0x50], rsi
+  0x591083f call   0x136ce40
+  0x5910844 lea    rdx, [rip + 0x2314045]
+  0x591084b mov    rcx, rax
+  0x591084e mov    rbx, rax
+  0x5910851 call   0x1400880  ; FN 0x1400880 size=0x65
+  0x5910856 call   0x58ed960  ; FN 0x58ed960 size=0xae
+  0x591085b mov    rdx, rax
+  0x591085e lea    rcx, [rsp + 0x80]
+  0x5910866 call   0x13fbc30  ; FN 0x13fbc30 size=0x47
+  0x591086b lea    rcx, [rsp + 0x80]
+  0x5910873 mov    qword ptr [rsp + 0x88], rbx
+  0x591087b call   0x141a8c0  ; FN 0x141a8c0 size=0x2b
+  0x5910880 cmp    qword ptr [rsp + 0xc0], 0
+  0x5910889 mov    rsi, rax
+  0x591088c je     0x59108ab
+  0x591088e mov    rdx, qword ptr [rsp + 0xe8]
+  0x5910896 lea    rcx, [rsp + 0xd0]
+  0x591089e test   rdx, rdx
+  0x59108a1 cmovne rcx, rdx
+  0x59108a5 mov    rdx, qword ptr [rcx]
+  0x59108a8 call   qword ptr [rdx + 0x10]
+  0x59108ab mov    rax, qword ptr [rbp + 0x28]
+  0x59108af lea    rcx, [rbp + 0x28]
+  0x59108b3 call   qword ptr [rax + 0x28]
+  0x59108b6 lea    rdx, [rbp + 0x28]
+  0x59108ba mov    rcx, rsi
+  0x59108bd movzx  r8d, al
+  0x59108c1 call   0x4162ad0  ; FN 0x4162ad0 size=0x133
+  0x59108c6 mov    rcx, rbp
+  0x59108c9 call   0x4714d60  ; FN 0x4714d60 size=0x132
+  0x59108ce mov    rax, qword ptr [rsp + 0x50]
+  0x59108d3 lea    rcx, [rip + 0x4d31136]  ; float=105.537
+  0x59108da mov    r8, rbp
+  0x59108dd mov    qword ptr [rsi + 0x30], rax
+  0x59108e1 mov    rdx, rsi
+  0x59108e4 call   0x104a820  ; FN 0x104a820 size=0x18
+  0x59108e9 cmp    byte ptr [rip + 0x4fd7fc9], 0
+  0x59108f0 je     0x59108fa
+  0x59108f2 mov    rcx, rbp
+  0x59108f5 call   0x133abd0
+  0x59108fa lea    rcx, [rsi + 0xc8]
+  0x5910901 mov    qword ptr [rsi + 0x68], rbp
+  0x5910905 mov    rdx, r15
+  0x5910908 call   0x338bcc0  ; FN 0x338bcc0 size=0xb4
+  0x591090d lea    rcx, [rsi + 0xe8]
+  0x5910914 mov    rdx, r14
+  0x5910917 call   0x338bcc0  ; FN 0x338bcc0 size=0xb4
+  0x591091c and    dword ptr [rsi + 0x3c], 0xfffffffe
+  0x5910920 mov    rdx, rdi
+  0x5910923 mov    rcx, rsi
+  0x5910926 call   0x4724370  ; FN 0x4724370 size=0x38
+  0x591092b mov    rcx, qword ptr [r15 + 0x10]
+  0x591092f test   rcx, rcx
+  0x5910932 je     0x5910939
+  0x5910934 call   0x10abbb0  ; FN 0x10abbb0 size=0x34
+  0x5910939 mov    rcx, qword ptr [r15]
+  0x591093c test   rcx, rcx
+  0x591093f je     0x5910946
+  0x5910941 call   0x10abbb0  ; FN 0x10abbb0 size=0x34
+  0x5910946 mov    rcx, qword ptr [r14 + 0x10]
+  0x591094a test   rcx, rcx
+  0x591094d je     0x5910954
+  0x591094f call   0x10abbb0  ; FN 0x10abbb0 size=0x34
+  0x5910954 mov    rcx, qword ptr [r14]
+  0x5910957 test   rcx, rcx
+  0x591095a je     0x5910961
+  0x591095c call   0x10abbb0  ; FN 0x10abbb0 size=0x34
+  0x5910961 mov    rax, rsi
+  0x5910964 jmp    0x5910a76
+  0x5910969 lea    rcx, [rip + 0x520c3c0]
+  0x5910970 call   0x4290990  ; FN 0x4290990 size=0x1c
+  0x5910975 mov    rbx, rax
+  0x5910978 test   rax, rax
+  0x591097b je     0x5910a3e
+  0x5910981 mov    rdx, rax
+  0x5910984 mov    cl, 5
+  0x5910986 call   0x4291ab0  ; FN 0x4291ab0 size=0x1dc
+  0x591098b test   al, al
+  0x591098d je     0x5910a3e
+  0x5910993 mov    rcx, rbp
+  0x5910996 call   0x4719230
+  0x591099b test   rax, rax
+  0x591099e jne    0x59109b3
+  0x59109a0 lea    rdx, [rip + 0x22a2431]
+  0x59109a7 lea    rcx, [rsp + 0x58]
+  0x59109ac call   0x1046910  ; FN 0x1046910 size=0xb8
+  0x59109b1 jmp    0x59109cb
+  0x59109b3 mov    rax, qword ptr [rax + 0x18]
+  0x59109b7 lea    rdx, [rsp + 0x58]
+  0x59109bc lea    rcx, [rsp + 0x50]
+  0x59109c1 mov    qword ptr [rsp + 0x50], rax
+  0x59109c6 call   0x11fe460  ; FN 0x11fe460 size=0x15b
+  0x59109cb cmp    dword ptr [rsp + 0x60], esi
+  0x59109cf lea    r8, [rip + 0x229d8ba]
+  0x59109d6 lea    rdx, [rip + 0x38fa8e3]
+  0x59109dd cmovne r8, qword ptr [rsp + 0x58]
+  0x59109e3 lea    rcx, [rsp + 0x68]
+  0x59109e8 call   0x105d5f0  ; FN 0x105d5f0 size=0x127
+  0x59109ed mov    rcx, qword ptr [rsp + 0x58]
+  0x59109f2 test   rcx, rcx
+  0x59109f5 je     0x59109fc
+  0x59109f7 call   0x10abbb0  ; FN 0x10abbb0 size=0x34
+  0x59109fc movss  xmm0, dword ptr [rip + 0x22b7d40]  ; float=-1
+  0x5910a04 lea    r8, [rsp + 0x68]
+  0x5910a09 mov    dword ptr [rsp + 0x40], esi
+  0x5910a0d mov    r9, rbp
+  0x5910a10 mov    qword ptr [rsp + 0x38], rsi
+  0x5910a15 mov    rdx, rbx
+  0x5910a18 mov    qword ptr [rsp + 0x30], rsi
+  0x5910a1d mov    cl, 5
+  0x5910a1f mov    qword ptr [rsp + 0x28], rsi
+  0x5910a24 movss  dword ptr [rsp + 0x20], xmm0
+  0x5910a2a call   0x4290f30  ; FN 0x4290f30 size=0x25
+  0x5910a2f mov    rcx, qword ptr [rsp + 0x68]
+  0x5910a34 test   rcx, rcx
+  0x5910a37 je     0x5910a3e
+  0x5910a39 call   0x10abbb0  ; FN 0x10abbb0 size=0x34
+  0x5910a3e mov    rcx, qword ptr [r15 + 0x10]
+  0x5910a42 test   rcx, rcx
+  0x5910a45 je     0x5910a4c
+  0x5910a47 call   0x10abbb0  ; FN 0x10abbb0 size=0x34
+  0x5910a4c mov    rcx, qword ptr [r15]
+  0x5910a4f test   rcx, rcx
+  0x5910a52 je     0x5910a59
+  0x5910a54 call   0x10abbb0  ; FN 0x10abbb0 size=0x34
+  0x5910a59 mov    rcx, qword ptr [r14 + 0x10]
+  0x5910a5d test   rcx, rcx
+  0x5910a60 je     0x5910a67
+  0x5910a62 call   0x10abbb0  ; FN 0x10abbb0 size=0x34
+  0x5910a67 mov    rcx, qword ptr [r14]
+  0x5910a6a test   rcx, rcx
+  0x5910a6d je     0x5910a74
+  0x5910a6f call   0x10abbb0  ; FN 0x10abbb0 size=0x34
+  0x5910a74 xor    eax, eax
+  0x5910a76 mov    rcx, qword ptr [rsp + 0x100]
+  0x5910a7e xor    rcx, rsp
+  0x5910a81 call   0x7a8f580  ; FN 0x7a8f580 size=0x1e
+  0x5910a86 add    rsp, 0x118
+  0x5910a8d pop    r15
+  0x5910a8f pop    r14
+  0x5910a91 pop    rdi
+  0x5910a92 pop    rsi
+  0x5910a93 pop    rbp
+  0x5910a94 pop    rbx
+  0x5910a95 ret    
+  0x5910a96 int3   
+  0x5910a97 int3   
+  0x5910a98 int3   
+  0x5910a99 int3   
+  0x5910a9a int3   
+  0x5910a9b int3   
+  0x5910a9c int3   
+  0x5910a9d int3   
+  0x5910a9e int3   
+  0x5910a9f int3   
+  0x5910aa0 push   rbx
+  0x5910aa2 push   rbp
+  0x5910aa3 push   rsi
+  0x5910aa4 push   r14
+  0x5910aa6 push   r15
+  0x5910aa8 sub    rsp, 0x120
+  0x5910aaf mov    rax, qword ptr [rip + 0x4eaf68a]

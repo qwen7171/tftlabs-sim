@@ -1,0 +1,52 @@
+# CD_IonicSpark19_GiveLetter
+
+## Exports
+- 0: CD_IonicSpark19_GiveLetter (56 bytes)
+  - hex: `0102040302000000000500000000010000000400000000000000a68d403f0100000080050101000000800502040000000000000000000000`
+- 1: root (46 bytes)
+  - hex: `020504000000080000000a0000000900000007000000040000000400000005000000030000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 6: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ebffffff00000000a68d403f0300000080050201800702010000803f0600000000000000`
+- 7: TFTChronoModuleAnimation (76 bytes)
+  - hex: `010285062404010302abaaaa3e000203020303000000000000000002000000000000000000000001030103cdcccc3d01030103cdcccc3d018005020180070201d4e6e23e0400000000000000`
+- 8: TFTChronoModuleGameplayTag (44 bytes)
+  - hex: `00020a0207040103010000000700000000000000020000008005020180070201c817e93e0300000000000000`
+- 9: TFTChronoModuleProjectile (143 bytes)
+  - hex: `020402020d020704010302030000000000000000000000000000000000000000000059400103030000000000000001020e0201028102040301050000000000000002039a9999999999d93f9a9999999999d93f9a9999999999d93f01000000000000000600000000000000000000000b00000001000000800702012def483e80070201c0cb7f3f0500000000000000`
+- 10: TFTFixedTimeWithHeightMovement (10 bytes)
+  - hex: `00030000964300000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 8: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 9: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 10: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 11: /Script/GameplayTags
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: /Script/TFTMovement
+- 16: /Script/TFTProjectile
+- 17: Null
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: GameplayTag <- /Script/GameplayTags
+- 20: PkgImport(pkg=0 -> /Set_19/Traits/IonicSpark/Trait/Fans/Chronos/Audio/A_sfx_IonicSpark19_Fans_Cheer_Cue)
+- 21: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 22: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 23: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 24: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement

@@ -1,0 +1,36 @@
+# GE_Sett19_Heartsteel_Heal
+
+## Exports
+- 0: GE_Sett19_Heartsteel_Heal_C (104 bytes)
+  - hex: `140100000000faffffff000000000000000000000000000000000000000000008400fdffffff0100000000000000000000000000000000000000050000000000000001000000020000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 1: Default__GE_Sett19_Heartsteel_Heal_C (18 bytes)
+  - hex: `250302000000030000000400000000000000`
+- 2: TFTChronoEffectComponent (10 bytes)
+  - hex: `0003feffffff00000000`
+- 3: TFTHealEffectComponent (307 bytes)
+  - hex: `80050201000000000702000000800702000b018007018005038003018013600000070000803f80050380030180070180050380030180070180050380030180070600070c0000004865616c746843616c633200010000000400000000000000fbfffffffbffffff8005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005018003010003010007000b038007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f8005038003018007018005038003018007018005038003018005038005010003020000000000000001000301000000000003030000000000000000000000`
+  - ascii: `HealthCalc2`
+
+## Imports
+- 0: Default__BlueprintGeneratedClass <- /Script/Engine
+- 1: PkgImport(pkg=0 -> /Set_19/Champions/Sett/ChronoDefs/CD_Sett19_Heartsteel_Heal)
+- 2: Object <- /Script/CoreUObject
+- 3: BlueprintGeneratedClass <- /Script/Engine
+- 4: TFTCalculationAttributes <- /Script/TFTAbility
+- 5: TFTGameplayEffect <- /Script/TFTAbility
+- 6: TFTChronoEffectComponent <- /Script/TFTChrono
+- 7: TFTHealEffectComponent <- /Script/TFTDamage
+- 8: /Script/CoreUObject
+- 9: /Script/Engine
+- 10: /Script/GameplayAbilities
+- 11: /Script/GameplayTags
+- 12: /Script/TFTAbility
+- 13: /Script/TFTChrono
+- 14: /Script/TFTDamage
+- 15: Null
+- 16: GameplayAttribute <- /Script/GameplayAbilities
+- 17: GameplayTag <- /Script/GameplayTags
+- 18: Default__TFTChronoEffectComponent <- /Script/TFTChrono
+- 19: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 20: Default__TFTHealEffectComponent <- /Script/TFTDamage

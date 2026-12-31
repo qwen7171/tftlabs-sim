@@ -1,0 +1,69 @@
+# CD_Annie19_HeroAugment_RunOverAndAttach
+
+## Exports
+- 0: CD_Annie19_HeroAugment_RunOverAndAttach (110 bytes)
+  - hex: `000404030300000007000000000000000900000000000000080000000000000002000000000500000000020000000700000000000000322d003f0900000000000000b93cc23f0100000080050102000000800502070000000000000000050900000000000000ffffffff00000000`
+- 1: root (54 bytes)
+  - hex: `0205050000000b0000000c0000000d0000000a0000000800000005000000060000000300000005000000070000000400000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: RGIChronoAudioModule (57 bytes)
+  - hex: `0202020208020602070401030003010000000005e9ffffff0000000001182b003f040000008005020180070201cdfb7f3f0400000000000000`
+- 8: TFTAttachedMovement (7 bytes)
+  - hex: `00030100000000`
+- 9: TFTChronoModuleFacing (67 bytes)
+  - hex: `01020102810207020704010301100000000203000000000000594000000000000000000000000000000000030000008005020180070201cdfb7f3f0700000000000000`
+- 10: TFTChronoModuleGameplayTag (41 bytes)
+  - hex: `00021204010301000000040000000000000080050201000701010000000000803f0600000000000000`
+- 11: TFTChronoModuleMovement (71 bytes)
+  - hex: `010201028202020203020d02070401030101030200000000000000090000000107000000000000000100000080070201cdfb7f3f000701010000000000803f0300000000000000`
+- 12: TFTChronoModuleMovement (91 bytes)
+  - hex: `0102010282020202030201040a020704010301020300000000000000000000000000000000000000000000694011000000010700000000000000010300000000000000020000008005020180070201cdfb7f3f0500000000000000`
+- 13: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000005000000000000000000000000000000`
+- 14: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000006000000000000000000000000000000`
+- 15: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 16: TFTFixedTimeWithHeightMovement (6 bytes)
+  - hex: `040100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleFacing <- /Script/TFTChrono
+- 8: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 9: TFTChronoModuleMovement <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTAttachedMovement <- /Script/TFTMovement
+- 12: TFTFaceTargetMovement <- /Script/TFTMovement
+- 13: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 14: /Script/GameplayTags
+- 15: /Script/RGIChronoAudioRuntime
+- 16: /Script/RGIChronoRuntime
+- 17: /Script/TFTChrono
+- 18: /Script/TFTMovement
+- 19: Null
+- 20: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 21: GameplayTag <- /Script/GameplayTags
+- 22: PkgImport(pkg=0 -> /Set_19/Champions/Tibbers/Audio/VO/A_VO_Tibbers19_AnnieHeroAugment_Cue)
+- 23: Default__TFTAttachedMovement <- /Script/TFTMovement
+- 24: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 25: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 26: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 27: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 28: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 29: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement

@@ -1,0 +1,107 @@
+# DA_Artifact_LichBane
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (186 bytes)
+  - hex: `000301000000000900070d00000047656e6572696343616c633100010000000500000000000000fcfffffffcffffff03000b028007018005038003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000000beeffffff00070000803f8005038003018007018005038003018007018005038003010005e9ffffff080000000000000080050180030100030100000000`
+  - ascii: `GenericCalc1`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (437 bytes)
+  - hex: `0003000000000001000000002100000033344142454332393445353444363735424531383930424443463531364233370042ffffff540068006500200068006f006c00640065007200192073002000660069007200730074002000610074007400610063006b002000610066007400650072002000650061006300680020004100620069006c006900740079002000630061007300740020006400650061006c00730020003c005400460054004100740074007200690062007500740065002000610074007400720069006200750074006500490044003d002200540046005400430061006c00630075006c006100740069006f006e0041007400740072006900620075007400650073002e00470065006e006500720069006300430061006c006300310022002f003e00200062006f006e007500730020006d0061006700690063002000640061006d006100670065002e000d000a000d000a003c00520075006c00650073003e00440061006d00610067006500200069006e00630072006500610073006500730020006200610073006500640020006f006e002000530074006100670065002e003c002f003e00000000000000`
+  - ascii: `34ABEC294E54D675BE1890BDCF516B37`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003020000000000000009000000000000000000000000000000`
+- 9: IdentifierComponent (41 bytes)
+  - hex: `00051500000044415f41727469666163745f4c69636842616e65000003060000000000000000000000`
+  - ascii: `DA_Artifact_LichBane`
+- 10: DA_Artifact_LichBane (88 bytes)
+  - hex: `0202071a0102010501000000070000000000000006000000100000000a0000000f000000090000001100000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (224 bytes)
+  - hex: `00030000000000010000000021000000443742363834423134463235414243363334393336414145443943334545383700a70000003c54465443757276655461626c6520726f773d224162696c697479506f7765722220747970653d22737461742220666f726d61743d2270657263656e74222069636f6e3d2249636f6e2e4150222f3e203c54465443757276655461626c6520726f773d2241747461636b53706565642220747970653d2273746174222069636f6e3d2249636f6e2e41532220666f726d61743d2270657263656e744d696e75734f6e65222f3e0000000000`
+  - ascii: `D7B684B14F25ABC634936AAED9C3EE87`, `<TFTCurveTable row="AbilityPower" type="stat" format="percent" icon="Icon.AP"/> <TFTCurveTable row="AttackSpeed" type="stat" icon="Icon.AS" format="percentMinusOne"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (67 bytes)
+  - hex: `000300000000000100000000210000004146434330413531343941414531354645463031453338353245383034434130000a0000004c6963682042616e650000000000`
+  - ascii: `AFCC0A5149AAE15FEF01E3852E804CA0`, `Lich Bane`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000003000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_LichBane/GE_Artifact_LichBane_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTCalculationAttributes <- /Script/TFTAbility
+- 4: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTStageMagnitude <- /Script/TFTRound
+- 18: TFTShopDataComponent <- /Script/TFTShop
+- 19: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 20: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 21: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 22: PkgImport(pkg=1 -> /Item_Shared/Item/Artifact_LichBane/CT_Artifact_LichBane)
+- 23: PkgImport(pkg=0 -> /Item_Shared/Item/Artifact_LichBane/GE_Artifact_LichBane_Stats)
+- 24: Null
+- 25: Null
+- 26: /Script/GameplayAbilities
+- 27: /Script/GameplayTags
+- 28: /Script/TFTAbility
+- 29: /Script/TFTDamage
+- 30: /Script/TFTData
+- 31: /Script/TFTDrag
+- 32: /Script/TFTItem
+- 33: /Script/TFTRound
+- 34: /Script/TFTShop
+- 35: /Script/TFTTarget
+- 36: /Script/TFTTooltip
+- 37: /Script/TFTView
+- 38: GameplayAttribute <- /Script/GameplayAbilities
+- 39: GameplayTag <- /Script/GameplayTags
+- 40: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 42: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 48: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: Default__TFTItemData <- /Script/TFTItem
+- 51: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

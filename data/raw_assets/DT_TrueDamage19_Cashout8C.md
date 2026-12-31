@@ -1,0 +1,22 @@
+# DT_TrueDamage19_Cashout8C
+
+## Exports
+- 0: DF_ChampionDataOfCost_C (14 bytes)
+  - hex: `0003010000000500000000000000`
+- 1: DT_TrueDamage19_Cashout8C (159 bytes)
+  - hex: `030304000000800d12020000000000000006000000000000000000000002000000010000000100000001000000800d120000000000000000040000000000000000000000010000000100000000000000800d1003000000000000000700000000000000000000000201000000010000000100000003000000800d12010000000000000005000000000000000000000001000000010000000000000000000000`
+- 2: TFTItemTagDataTableFilter (18 bytes)
+  - hex: `000301000000080000000000000000000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_Shared/DataFilters/DF_ChampionDataOfCost)
+- 1: TFTDataTable <- /Script/TFTData
+- 2: TFTItemTagDataTableFilter <- /Script/TFTItem
+- 3: PkgImport(pkg=0 -> /Set_Shared/DataFilters/DF_ChampionDataOfCost)
+- 4: /Script/GameplayTags
+- 5: /Script/TFTData
+- 6: /Script/TFTItem
+- 7: Null
+- 8: GameplayTag <- /Script/GameplayTags
+- 9: Default__TFTDataTable <- /Script/TFTData
+- 10: Default__TFTItemTagDataTableFilter <- /Script/TFTItem

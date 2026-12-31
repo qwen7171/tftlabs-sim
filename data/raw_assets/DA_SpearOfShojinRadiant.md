@@ -1,0 +1,95 @@
+# DA_SpearOfShojinRadiant
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (158 bytes)
+  - hex: `000300000000000100000000210000003831414643343536343436393533414435324641383541413734463945444241006500000041747461636b73206772616e74203c54465443757276655461626c6520726f773d224d616e6150657241747461636b22207374796c653d22636f6c6f7252616469616e74222f3e203c636f6c6f7252616469616e743e626f6e7573204d616e613c2f3e2e0000000000`
+  - ascii: `81AFC456446953AD52FA85AA74F9EDBA`, `Attacks grant <TFTCurveTable row="ManaPerAttack" style="colorRadiant"/> <colorRadiant>bonus Mana</>.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: IconComponent (26 bytes)
+  - hex: `0003010000000000000008000000000000000000000000000000`
+- 8: IdentifierComponent (44 bytes)
+  - hex: `00051800000044415f53706561724f6653686f6a696e52616469616e74000003030000000000000000000000`
+  - ascii: `DA_SpearOfShojinRadiant`
+- 9: DA_SpearOfShojinRadiant (112 bytes)
+  - hex: `0202071a01020105040000000600000000000000040000000000000005000000000000000700000000000000060000000f000000090000000e000000080000001000000007000000120000000d00000003000000050000000b0000000c00000011000000010000000400000000000000`
+- 10: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 11: StatLineComponent (288 bytes)
+  - hex: `00030000000000010000000021000000344531453339373734353738464341333135323634333935323430393336363400e70000003c54465443757276655461626c6520726f773d2241747461636b44616d6167652220747970653d2273746174222069636f6e3d2249636f6e2e41442220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d224162696c697479506f7765722220747970653d2273746174222069636f6e3d2249636f6e2e41502220666f726d61743d2270657263656e74222f3e203c54465443757276655461626c6520726f773d224d616e615065725365636f6e642220747970653d2273746174222069636f6e3d2249636f6e2e4d616e61526567656e222f3e0000000000`
+  - ascii: `4E1E39774578FCA31526439524093664`, `<TFTCurveTable row="AttackDamage" type="stat" icon="Icon.AD" format="percent"/> <TFTCurveTable row="AbilityPower" type="stat" icon="Icon.AP" format="percent"/> <TFTCurveTable row="ManaPerSecond" type="stat" icon="Icon.ManaRegen"/>`
+- 12: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 13: NameComponent (81 bytes)
+  - hex: `000300000000000100000000210000004234424131443842343646303935364442374331423438413937423131324232001800000052616469616e74205370656172206f662053686f6a696e0000000000`
+  - ascii: `B4BA1D8B46F0956DB7C1B48A97B112B2`, `Radiant Spear of Shojin`
+- 14: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 15: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 16: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 17: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/SpearOfShojin/Radiant/GE_SpearOfShojinRadiant)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 5: TFTCommentDataComponent <- /Script/TFTData
+- 6: TFTDescriptionDataComponent <- /Script/TFTData
+- 7: TFTIconDataComponent <- /Script/TFTData
+- 8: TFTIdentifierDataComponent <- /Script/TFTData
+- 9: TFTNameDataComponent <- /Script/TFTData
+- 10: TFTDragDataComponent <- /Script/TFTDrag
+- 11: TFTItemData <- /Script/TFTItem
+- 12: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 13: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 14: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 15: TFTShopDataComponent <- /Script/TFTShop
+- 16: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 17: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 18: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 19: PkgImport(pkg=0 -> /Item_Shared/Item/SpearOfShojin/Radiant/GE_SpearOfShojinRadiant)
+- 20: Null
+- 21: /Script/GameplayTags
+- 22: /Script/TFTAbility
+- 23: /Script/TFTDamage
+- 24: /Script/TFTData
+- 25: /Script/TFTDrag
+- 26: /Script/TFTItem
+- 27: /Script/TFTShop
+- 28: /Script/TFTTarget
+- 29: /Script/TFTTooltip
+- 30: /Script/TFTView
+- 31: GameplayTag <- /Script/GameplayTags
+- 32: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 33: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 34: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 35: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 36: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 37: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 38: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 40: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: Default__TFTItemData <- /Script/TFTItem
+- 42: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 46: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem

@@ -1,0 +1,58 @@
+# CD_Aphelios19_Heartsteel_Selected
+
+## Exports
+- 0: CD_Aphelios19_Heartsteel_Selected (56 bytes)
+  - hex: `0102040302000000000500000000010000000500000000000000777777400100000080050101000000800502050000000000000000000000`
+  - ascii: `www@`
+- 1: root (46 bytes)
+  - hex: `020504000000080000000a0000000900000007000000040000000600000003000000050000000400000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005ebffffff0000000027bd8d3f0300000080050201800702010000803f0400000000000000`
+- 7: TFTChronoModuleAnimation (61 bytes)
+  - hex: `010205022604010377777740000203030000000000000000020000000000000000000000010381030180050201800702010000803f0600000000000000`
+  - ascii: `www@`
+- 8: TFTChronoModulePlayAudioFromTag (54 bytes)
+  - hex: `000205020204850b080003030000000000000000030100000000050c0000000102000000010380050201800502010500000000000000`
+- 9: TFTChronoModuleSubmeshVisibility (56 bytes)
+  - hex: `02020c020704010302000000060000000000000007000000000000000100000080070201acd50c3d800702014d3d713f0300000000000000`
+  - ascii: `M=q?`
+- 10: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003010000000000000004000000000000000000000000000000`
+- 11: TFTOwnerRelationshipCondition (10 bytes)
+  - hex: `00030100000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 10: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 11: TFTOwnerRelationshipCondition <- /Script/TFTChrono
+- 12: /Script/GameplayTags
+- 13: /Script/RGIChronoAudioRuntime
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTAudio
+- 16: /Script/TFTChrono
+- 17: Null
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: GameplayTag <- /Script/GameplayTags
+- 20: PkgImport(pkg=0 -> /Set_19/Champions/Aphelios/Chronos/Audio/A_sfx_Aphelios19_Spell_HeartsteelSelected_Cast_Cue)
+- 21: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 22: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 23: Default__TFTChronoModuleSubmeshVisibility <- /Script/TFTChrono
+- 24: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 25: Default__TFTOwnerRelationshipCondition <- /Script/TFTChrono

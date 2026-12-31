@@ -1,0 +1,76 @@
+# DA_CookingPot
+
+## Exports
+- 0: AbilityComponent (18 bytes)
+  - hex: `040302000000070000000800000000000000`
+- 1: DA_CookingPot (151 bytes)
+  - hex: `0206050201100102010500000000000000000f00000000000000000000000003080000000000000001000000070000000000000001000000000501050000000e000000000000000d000000000000000c000000000000000a000000000000000b000000000000000b0000000c0000000a0000000e000000030000000900000005000000060000000d000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (235 bytes)
+  - hex: `00030000000000010000000021000000313138394230344134423843433141314533433842333939343038463341423300b2000000417420746865207374617274206f66206561636820726f756e642c20616c6c20616c6c69657320686f6c64696e67206120467279696e672050616e206f722053706174756c61206974656d206772616e7420746865206e656172657374206368616d70696f6e203c54465443757276655461626c6520726f773d224865616c7468496e637265617365222f3e207065726d616e656e74204865616c74682e204761696e206120467279696e672050616e2e0000000000`
+  - ascii: `1189B04A4B8CC1A1E3C8B399408F3AB3`, `At the start of each round, all allies holding a Frying Pan or Spatula item grant the nearest champion <TFTCurveTable row="HealthIncrease"/> permanent Health. Gain a Frying Pan.`
+- 6: TFTGameplayAbilityRef (282 bytes)
+  - hex: `0004010305000000000000001400000000000000000000000100000005000000f7ffffff6b59d0aeda9d2d46bccf5eda722be37e12000000000000000d010100000000f2ffffffeb518e1659cd25418cb19899d599229716000000000000000d0000000000e7ffffff436325fd3c0f4147991f0dd9365f8ac217000000000000000b000000000000000000061a20d81192754881d2536a4cf534a41800000000000000010000000000d8ffffff3624ad98a7ac8d449573279b84e34cef1a000000000000000a000000000033000000800b08010000000100000000000000110000000000000000000000040000000000000010000000000000000000000080050301010000006b59d0aeda9d2d46bccf5eda722be37e00000000`
+- 7: TFTGameplayAbilityRef (26 bytes)
+  - hex: `0003020000000000000013000000000000000000000000000000`
+- 8: TagsComponent (26 bytes)
+  - hex: `0003020000000900000000000000060000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003030000000000000019000000000000000000000000000000`
+- 10: IdentifierComponent (34 bytes)
+  - hex: `00050e00000044415f436f6f6b696e67506f74000003150000000000000000000000`
+  - ascii: `DA_CookingPot`
+- 11: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000004433454335383435343438393738373041434439313441393944304542314135000c000000436f6f6b696e6720506f740000000000`
+  - ascii: `D3EC584544897870ACD914A99D0EB1A5`, `Cooking Pot`
+- 12: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 13: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 3: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 4: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 5: TFTAugmentData <- /Script/TFTAugment
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTData <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTLootData <- /Script/TFTLoot
+- 14: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 15: /Script/Engine
+- 16: /Script/GameplayTags
+- 17: /Script/TFTAbility
+- 18: /Script/TFTAugment
+- 19: /Script/TFTDamage
+- 20: /Script/TFTData
+- 21: /Script/TFTLoot
+- 22: /Script/TFTTooltip
+- 23: Null
+- 24: CurveTableRowHandle <- /Script/Engine
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: Default__TFTAugmentData <- /Script/TFTAugment
+- 28: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 29: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 33: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 35: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 36: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 37: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 38: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 39: PkgImport(pkg=0 -> /Set_Shared/Loot/E_LocationToSpawnLootFrom)

@@ -1,0 +1,111 @@
+# DA_Rell19_UniqueTrait
+
+## Exports
+- 0: AbilityComponent (6 bytes)
+  - hex: `070100000000`
+- 1: CalculationDataComponent (382 bytes)
+  - hex: `00050200000080090200070d00000047656e6572696343616c633100010000000300000000000000fdfffffffdffffff800b0100070000c8420005e8ffffff09000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030100030180090200070d00000047656e6572696343616c633200010000000400000000000000fdfffffffdffffff800b0100070000c8420005e8ffffff0a000000000000008003018013600000070000803f8005038003018007018005038003018007018005038003018007068007040000000000000000000000008005030000000000000000800b0100070000803f800503800301800701800503800301800701800503800301800503800501800301000301000000000000000002000000000000000000000000000000`
+  - ascii: `GenericCalc1`, `GenericCalc2`
+- 2: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 3: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 4: DescriptionComponent (606 bytes)
+  - hex: `00030000000000010000000021000000453535303935313634353041463639384541323434454236444242304341393500250200004174203c54465443757276655461626c6520726f773d2254726169745f50657263656e744865616c74685472616e73666f726d2220666f726d61743d2270222f3e204865616c74682c2052656c6c206d6f756e747320757020616e642066756c6c79206865616c73206f766572203c54465443757276655461626c6520726f773d2254726169745f52657669766554696d65222f3e207365636f6e64732e0d0a0d0a5768696c65206d6f756e7465642c20686572206d6178204d616e612069732072656475636564206279203c54465443757276655461626c6520726f773d2254726169745f4d61784d616e61526564756374696f6e222f3e20616e64206576657279203372642061747461636b206465616c73203c5446544174747269627574652061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6331222f3e2f3c5446544174747269627574652061747472696275746549443d2254465443616c63756c6174696f6e417474726962757465732e47656e6572696343616c6332222f3e2f3c54465443757276655461626c6520726f773d2254726169745f4c696e6544616d61676550657263656e7441726d6f724d525f4c6576656c332220666f726d61743d2270222f3e206f662068657220746f74616c2041726d6f7220616e64204d6167696320526573697374206173206d616769632064616d61676520696e2061206c696e652e200000000000`
+  - ascii: `E5509516450AF698EA244EB6DBB0CA95`, `At <TFTCurveTable row="Trait_PercentHealthTransform" format="p"/> Health, Rell mounts up and fully heals over <TFTCurveTable row="Trait_ReviveTime"/> seconds.`, `While mounted, her max Mana is reduced by <TFTCurveTable row="Trait_MaxManaReduction"/> and every 3rd attack deals <TFTAttribute attributeID="TFTCalculationAttributes.GenericCalc1"/>/<TFTAttribute attributeID="TFTCalculationAttributes.GenericCalc2"/>/<TFTCurveTable row="Trait_LineDamagePercentArmorMR_Level3" format="p"/> of her total Armor and Magic Resist as magic damage in a line. `
+- 5: IconComponent (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 6: IdentifierComponent (42 bytes)
+  - hex: `00051600000044415f52656c6c31395f556e697175655472616974000003050000000000000000000000`
+  - ascii: `DA_Rell19_UniqueTrait`
+- 7: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 8: NameComponent (69 bytes)
+  - hex: `000300000000000100000000210000003244423145433046343143323435324233384645323241323437343144363941000c00000042656174204d61737465720000000000`
+  - ascii: `2DB1EC0F41C2452B38FE22A24741D69A`, `Beat Master`
+- 9: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000002000000000000000000000000000000`
+- 10: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 11: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 12: ClientEditableAttributeComponent (6 bytes)
+  - hex: `030100000000`
+- 13: CustomButtonComponent (6 bytes)
+  - hex: `040100000000`
+- 14: DA_Rell19_UniqueTrait (106 bytes)
+  - hex: `002603020105010000000800000000000000070000000900000006000000050000001000000014000000130000000a000000020000001600000015000000110000000c0000000d000000120000000e00000004000000080000000b000000010000000300000000000000`
+- 15: DescriptionIconComponent (6 bytes)
+  - hex: `030100000000`
+- 16: EffectDataComponent (6 bytes)
+  - hex: `030100000000`
+- 17: TraitFunctionPanelWidgetComponent (6 bytes)
+  - hex: `070100000000`
+- 18: PostTierDescriptionComponent (6 bytes)
+  - hex: `040100000000`
+- 19: PreTierDescriptionComponent (6 bytes)
+  - hex: `050100000000`
+- 20: PrismaticQuestComponent (6 bytes)
+  - hex: `040100000000`
+- 21: TiersComponent (73 bytes)
+  - hex: `0003010000008017e00003060000000000000006000000000000000000000000000000ff0000000000000000ff000000000000000000000000010000002c0100000000000000000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTCalcDataComponent <- /Script/TFTAbility
+- 2: TFTCalculationAttributes <- /Script/TFTAbility
+- 3: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 4: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 5: TFTCommentDataComponent <- /Script/TFTData
+- 6: TFTDescriptionDataComponent <- /Script/TFTData
+- 7: TFTIconDataComponent <- /Script/TFTData
+- 8: TFTIdentifierDataComponent <- /Script/TFTData
+- 9: TFTNameDataComponent <- /Script/TFTData
+- 10: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 11: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 12: TFTTraitClientEditableAttributeDataComponent <- /Script/TFTTrait
+- 13: TFTTraitCustomButtonDataComponent <- /Script/TFTTrait
+- 14: TFTTraitData <- /Script/TFTTrait
+- 15: TFTTraitDescriptionIconDataComponent <- /Script/TFTTrait
+- 16: TFTTraitEffectDataComponent <- /Script/TFTTrait
+- 17: TFTTraitFunctionPanelDataComponent <- /Script/TFTTrait
+- 18: TFTTraitPostTierDescriptionDataComponent <- /Script/TFTTrait
+- 19: TFTTraitPreTierDescriptionDataComponent <- /Script/TFTTrait
+- 20: TFTTraitPrismaticQuestDataComponent <- /Script/TFTTrait
+- 21: TFTTraitTierDataComponent <- /Script/TFTTrait
+- 22: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 23: PkgImport(pkg=0 -> /Set_19/Champions/Rell/CT_Rell19)
+- 24: /Script/GameplayAbilities
+- 25: /Script/GameplayTags
+- 26: /Script/TFTAbility
+- 27: /Script/TFTDamage
+- 28: /Script/TFTData
+- 29: /Script/TFTMusic
+- 30: /Script/TFTTooltip
+- 31: /Script/TFTTrait
+- 32: /Script/TFTView
+- 33: Null
+- 34: GameplayAttribute <- /Script/GameplayAbilities
+- 35: GameplayTag <- /Script/GameplayTags
+- 36: AbilityComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 37: CalculationDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 38: CommentComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 39: DamageTrackingDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 40: DescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 41: IconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 42: IdentifierComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 43: MusicGenreComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 44: NameComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 45: RichTextCurveTableComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 46: TelemetryComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 47: TooltipComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 48: ClientEditableAttributeComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 49: CustomButtonComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 50: Default__TFTTraitData <- /Script/TFTTrait
+- 51: DescriptionIconComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 52: EffectDataComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 53: TraitFunctionPanelWidgetComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 54: PostTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 55: PreTierDescriptionComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 56: PrismaticQuestComponent <- Default__TFTTraitData <- /Script/TFTTrait
+- 57: TiersComponent <- Default__TFTTraitData <- /Script/TFTTrait

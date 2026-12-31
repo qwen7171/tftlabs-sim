@@ -1,0 +1,102 @@
+# CD_Renekton19_HeroAugment_GrantShieldAndDive
+
+## Exports
+- 0: CD_Renekton19_HeroAugment_GrantShieldAndDive (56 bytes)
+  - hex: `0102040302000000000500000000010000000a000000000000008516b13f01000000800501010000008005020a0000000000000000000000`
+- 1: root (113 bytes)
+  - hex: `01070100000080070103000000050000000a0000001c0000001300000015000000160000001700000011000000100000001900000012000000140000000b0000000b0000000c00000006000000040000000a000000070000000d0000000e00000008000000090000000500000000000000`
+- 2: VO (22 bytes)
+  - hex: `02050100000018000000010000000f00000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f0ffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 15: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803c0cccc3d0600000010000000000000000380070201034c7f3f80070201034c7f3f0d00000000000000`
+- 16: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d050000000700000000000000038007020168dee23e8007020168dee23e0700000000000000`
+- 17: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803cccccc3d080000000f000000000000000380070201be95573e80070201be95573e0800000000000000`
+- 18: RGIChronoAudioModule (61 bytes)
+  - hex: `0202020208020602070401030003010000000005e3ffffff00000000014b44443f010000008007020168dee23e80070201034c7f3f0c00000000000000`
+  - ascii: `KDD?`
+- 19: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e2ffffff000000008516b13f0900000080050201800702010000803f0900000000000000`
+- 20: TFTChronoModuleAnimation (76 bytes)
+  - hex: `010285061c02070401020403024444443f0003000000000000000005000000000000000000000001020000008007020168dee23e80070201034c7f3f06000000010000000300000000000000`
+  - ascii: `DDD?`
+- 21: TFTChronoModuleAnimation (84 bytes)
+  - hex: `000405021e02070401020503c615a040e449be400002030301000000000000000e000000000000000000000001030103cdcccc3d03000000800502018007020168dee23e04000000010000000200000000000000`
+- 22: TFTChronoModuleMovement (55 bytes)
+  - hex: `0304040205040a02070401031a000000050101040000000000000004000000800702015edee23e800702012cac5e3f0a00000000000000`
+- 23: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b080003060000000000000000030100000000051d000000010380050201800502010f00000000000000`
+- 24: TFTChronoModuleProjectile (97 bytes)
+  - hex: `020402020c040704010301030d0000000000000001030900000000000000010210020603080000000000000002000000000000000c00000000000000000000001b000000010700000080070201be95573e80070201f22e0b3f0e00000000000000`
+- 25: TFTFixedTimeWithHeightMovement (10 bytes)
+  - hex: `00030000c84300000000`
+- 26: TFTFixedTimeWithHeightMovement (6 bytes)
+  - hex: `040100000000`
+- 27: TFTNiagaraChronoModule (85 bytes)
+  - hex: `080203020f040103000303000000000000000b00000000000000000000000003020204031f84807c09ed494000000000000000000000000000000000018007020168dee23e80070201034c7f3f0b00000000000000`
+- 28: TFTProbabilityCondition (10 bytes)
+  - hex: `00033200000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTChronoModuleMovement <- /Script/TFTChrono
+- 12: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 13: TFTProbabilityCondition <- /Script/TFTChrono
+- 14: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 15: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 16: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 17: /Script/GameplayTags
+- 18: /Script/RGIChronoAudioRuntime
+- 19: /Script/RGIChronoRuntime
+- 20: /Script/TFTAudio
+- 21: /Script/TFTChrono
+- 22: /Script/TFTMovement
+- 23: /Script/TFTProjectile
+- 24: Null
+- 25: Null
+- 26: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 27: GameplayTag <- /Script/GameplayTags
+- 28: PkgImport(pkg=1 -> /Set_19/Champions/Renekton/Chronos/Audio/A_sfx_Renekton19_Dash_Cast_Cue)
+- 29: PkgImport(pkg=0 -> /Set_19/Champions/Renekton/Chronos/Audio/A_sfx_Renekton19_Grow_Cast_Cue)
+- 30: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 31: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 32: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 33: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 34: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 35: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 36: Default__TFTProbabilityCondition <- /Script/TFTChrono

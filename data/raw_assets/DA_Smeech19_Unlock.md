@@ -1,0 +1,59 @@
+# DA_Smeech19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (126 bytes)
+  - hex: `00030000000000010000000021000000393745313942364434433632393544334233374533394230453836453338394300450000004163746976617465203c54465443757276655461626c6520726f773d224e756d547261697473222f3e206f72206d6f7265206e6f6e2d756e69717565207472616974732e0000000000`
+  - ascii: `97E19B6D4C6295D3B37E39B0E86E389C`, `Activate <TFTCurveTable row="NumTraits"/> or more non-unique traits.`
+- 2: TFTGameplayAbilityRef (284 bytes)
+  - hex: `0004010302000000000000000600000000000000000000000100000004000000ecfffffffcc2e44f9557034fa1a91aa17c64305f07000000000000000b0000000000ebffffff2210d72b7829924893e5e0767910edb603000000000000000b010100000000ebffffff1cb860d550de8443b69f3473206e320308000000000000000b010100000000f9ffffff8f91a86c4a5f3e41a471d5d6074e375309000000000000000d00000000003600000000090005f5ffffff07000000000000000100000000030a0000000000000000000000010000000000000005000000000000000000000003000000fcc2e44f9557034fa1a91aa17c64305f8f91a86c4a5f3e41a471d5d6074e37532210d72b7829924893e5e0767910edb600000000`
+  - ascii: `|d0_`, `4s n2`, `lJ_>A`, `|d0_`, `lJ_>A`, `N7S"`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Smeech19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (149 bytes)
+  - hex: `0005010300050000803f0005f5ffffff07000000000000000005020000000600000008000000080000000001000000002800000044415f536d6565636831395f556e6c6f636b5f4d696c6573746f6e654465736372697074696f6e00310000007b56616c75657d2f7b526571756972656456616c75657d206e6f6e2d756e6971756520747261697473206163746976650000000000`
+  - ascii: `DA_Smeech19_Unlock_MilestoneDescription`, `{Value}/{RequiredValue} non-unique traits active`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 10: PkgImport(pkg=0 -> /Set_19/Champions/Smeech/CT_Smeech19_UnlockCurve)
+- 11: /Script/Engine
+- 12: /Script/GameplayTags
+- 13: /Script/TFTAbility
+- 14: /Script/TFTData
+- 15: /Script/TFTQuest
+- 16: /Script/TFTTooltip
+- 17: /Script/TFTView
+- 18: Null
+- 19: CurveTableRowHandle <- /Script/Engine
+- 20: GameplayTag <- /Script/GameplayTags
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

@@ -1,0 +1,121 @@
+# DA_Consumable_GoldenItemRemover
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000900000000000000`
+- 1: TFTAddBenchUnitsTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: TFTAddOwnArmyTargetRule (6 bytes)
+  - hex: `030100000000`
+- 3: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 4: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 5: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 6: DescriptionComponent (258 bytes)
+  - hex: `00030000000000010000000021000000363246423731353134323341353638343244323041443941424532384142374600c9000000557365206f6e2061206368616d70696f6e20746f20756e657175697020616c6c206974656d73206173206d616e792074696d657320617320796f752077616e742e20436f6e766572747320616c6c20667574757265204d61676e657469632052656d6f7665727320746f205265666f72676572732e200d0a0d0a3c52756c65733e43616e6e6f742062652075736564206f6e206368616d70696f6e7320696e20636f6d6261742e20446f6573206e6f7420646973617070656172207768656e20757365642e3c2f3e0000000000`
+  - ascii: `62FB7151423A56842D20AD9ABE28AB7F`, `Use on a champion to unequip all items as many times as you want. Converts all future Magnetic Removers to Reforgers. `, `<Rules>Cannot be used on champions in combat. Does not disappear when used.</>`
+- 7: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 8: TFTGameplayAbilityRef (26 bytes)
+  - hex: `000301000000000000000c000000000000000000000000000000`
+- 9: IconComponent (26 bytes)
+  - hex: `0003020000000000000012000000000000000000000000000000`
+- 10: IdentifierComponent (52 bytes)
+  - hex: `00052000000044415f436f6e73756d61626c655f476f6c64656e4974656d52656d6f7665720000030d0000000000000000000000`
+  - ascii: `DA_Consumable_GoldenItemRemover`
+- 11: DA_Consumable_GoldenItemRemover (209 bytes)
+  - hex: `02048402011a01020105010400000011000000000000000e000000000000000f0000000000000010000000000000000200000000090200000017000000020000000200031300000000000000030000000000000005000000000000000000000000090200000011000000160000000200031300000000000000000000000000000004000000000000000000000007000000120000000b000000100000000a0000001300000008000000150000000f00000004000000060000000d0000000e00000014000000010000000500000000000000`
+- 12: ItemEffectsComponent (25 bytes)
+  - hex: `0003010000000007feffffff01000000030000000100000000`
+- 13: StatLineComponent (6 bytes)
+  - hex: `030100000000`
+- 14: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 15: NameComponent (77 bytes)
+  - hex: `0003000000000001000000002100000033343037384242453431364432334237454235354443423541303333444144440014000000476f6c64656e204974656d2052656d6f7665720000000000`
+  - ascii: `34078BBE416D23B7EB55DCB5A033DADD`, `Golden Item Remover`
+- 16: TFTRemoveSourceTargetRule (6 bytes)
+  - hex: `010100000000`
+- 17: RichTextCurveTableComponent (6 bytes)
+  - hex: `030100000000`
+- 18: ShopComponent (77 bytes)
+  - hex: `0003000000000001000000002100000034463336314444383446314336373943314143463131413446373844343739330014000000476f6c64656e204974656d2052656d6f7665720000000000`
+  - ascii: `4F361DD84F1C679C1ACF11A4F78D4793`, `Golden Item Remover`
+- 19: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 20: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+- 21: TR_Get_RemoverableAllies_C (6 bytes)
+  - hex: `040100000000`
+- 22: TR_Remove_ALLUnitsIfPhaseIs_C (58 bytes)
+  - hex: `0003060000000b0000000000000007000000000000000600000000000000080000000000000009000000000000000a0000000000000000000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/Consumable_ItemRemover/GoldenItemRemover/GA_GoldenRemover_ConvertRemoversToReforgers)
+- 1: PkgImport(pkg=2 -> /Item_Shared/Item/Consumable_ItemRemover/GoldenItemRemover/GE_GoldenRemover_Army)
+- 2: PkgImport(pkg=3 -> /Item_Shared/Item/Consumable_ItemRemover/TR_Add_RemoverableAllies)
+- 3: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_ALLUnitsIfPhaseIs)
+- 4: TFTAbilityDataComponent <- /Script/TFTAbility
+- 5: TFTCalcDataComponent <- /Script/TFTAbility
+- 6: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 7: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 8: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 9: TFTCommentDataComponent <- /Script/TFTData
+- 10: TFTDescriptionDataComponent <- /Script/TFTData
+- 11: TFTIconDataComponent <- /Script/TFTData
+- 12: TFTIdentifierDataComponent <- /Script/TFTData
+- 13: TFTNameDataComponent <- /Script/TFTData
+- 14: TFTDragDataComponent <- /Script/TFTDrag
+- 15: TFTItemData <- /Script/TFTItem
+- 16: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 17: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 18: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 19: TFTShopDataComponent <- /Script/TFTShop
+- 20: TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 21: TFTAddOwnArmyTargetRule <- /Script/TFTTarget
+- 22: TFTRemoveSourceTargetRule <- /Script/TFTTarget
+- 23: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 24: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 25: PkgImport(pkg=2 -> /Item_Shared/Item/Consumable_ItemRemover/GoldenItemRemover/GE_GoldenRemover_Army)
+- 26: PkgImport(pkg=2 -> /Item_Shared/Item/Consumable_ItemRemover/GoldenItemRemover/GE_GoldenRemover_Army)
+- 27: Null
+- 28: Null
+- 29: Null
+- 30: /Script/GameplayTags
+- 31: /Script/TFTAbility
+- 32: /Script/TFTDamage
+- 33: /Script/TFTData
+- 34: /Script/TFTDrag
+- 35: /Script/TFTItem
+- 36: /Script/TFTShop
+- 37: /Script/TFTTarget
+- 38: /Script/TFTTooltip
+- 39: /Script/TFTView
+- 40: Null
+- 41: GameplayTag <- /Script/GameplayTags
+- 42: PkgImport(pkg=2 -> /Item_Shared/Item/Consumable_ItemRemover/GoldenItemRemover/GE_GoldenRemover_Army)
+- 43: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: Default__TFTAddBenchUnitsTargetRule <- /Script/TFTTarget
+- 45: Default__TFTAddOwnArmyTargetRule <- /Script/TFTTarget
+- 46: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 49: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 52: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: Default__TFTItemData <- /Script/TFTItem
+- 55: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 57: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 58: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 59: Default__TFTRemoveSourceTargetRule <- /Script/TFTTarget
+- 60: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 61: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 62: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 63: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 64: PkgImport(pkg=3 -> /Item_Shared/Item/Consumable_ItemRemover/TR_Add_RemoverableAllies)
+- 65: PkgImport(pkg=1 -> /Set_Shared/TargetRule/TR_Remove/TR_Remove_ALLUnitsIfPhaseIs)

@@ -1,0 +1,73 @@
+# lost-target helper 0x5da7070
+## FUNC 0x5da7070 size=0x103
+  0x5da7070 mov    qword ptr [rsp + 8], rbx
+  0x5da7075 mov    qword ptr [rsp + 0x18], rsi
+  0x5da707a push   rdi
+  0x5da707b sub    rsp, 0x20
+  0x5da707f mov    rdi, r8
+  0x5da7082 mov    rbx, rdx
+  0x5da7085 mov    rsi, rcx
+  0x5da7088 cmp    edx, -1
+  0x5da708b je     0x5da7161
+  0x5da7091 mov    rax, rdx
+  0x5da7094 shr    rax, 0x20
+  0x5da7098 test   eax, eax
+  0x5da709a je     0x5da7161
+  0x5da70a0 test   r8, r8
+  0x5da70a3 je     0x5da7161
+  0x5da70a9 mov    eax, dword ptr [r8 + 8]
+  0x5da70ad shr    eax, 0x1e
+  0x5da70b0 test   al, 1
+  0x5da70b2 jne    0x5da7161
+  0x5da70b8 call   0x5619910  ; FN 0x5619910 size=0xae
+  0x5da70bd mov    rdx, qword ptr [rdi + 0x10]
+  0x5da70c1 lea    r8, [rax + 0x30]
+  0x5da70c5 movsxd rax, dword ptr [rax + 0x38]
+  0x5da70c9 cmp    eax, dword ptr [rdx + 0x38]
+  0x5da70cc jg     0x5da70e4
+  0x5da70ce mov    rcx, rax
+  0x5da70d1 mov    rax, qword ptr [rdx + 0x30]
+  0x5da70d5 cmp    qword ptr [rax + rcx*8], r8
+  0x5da70d9 jne    0x5da70e4
+  0x5da70db cmp    byte ptr [rdi + 0x578], 1
+  0x5da70e2 je     0x5da7161
+  0x5da70e4 mov    rcx, rsi
+  0x5da70e7 mov    byte ptr [rsp + 0x38], 0
+  0x5da70ec call   0x5da67d0  ; FN 0x5da67d0 size=0x7e
+  0x5da70f1 cmp    byte ptr [rip + 0x4b417c1], 0
+  0x5da70f8 mov    qword ptr [rsp + 0x48], rax
+  0x5da70fd je     0x5da710c
+  0x5da70ff test   rax, rax
+  0x5da7102 je     0x5da710c
+  0x5da7104 mov    rcx, rax
+  0x5da7107 call   0x133abd0
+  0x5da710c lea    rcx, [rsp + 0x48]
+  0x5da7111 call   0x57418e0  ; FN 0x57418e0 size=0x3d
+  0x5da7116 test   al, al
+  0x5da7118 jne    0x5da7129
+  0x5da711a lea    rdx, [rsp + 0x38]
+  0x5da711f lea    rcx, [rsp + 0x48]
+  0x5da7124 call   0x5741d00  ; FN 0x5741d00 size=0x4
+  0x5da7129 lea    rcx, [rsp + 0x48]
+  0x5da712e call   0x5d9e150  ; FN 0x5d9e150 size=0x94
+  0x5da7133 test   rax, rax
+  0x5da7136 je     0x5da7161
+  0x5da7138 mov    ecx, dword ptr [rax + 8]
+  0x5da713b shr    ecx, 0x1e
+  0x5da713e test   cl, 1
+  0x5da7141 jne    0x5da7161
+  0x5da7143 mov    r8, rdi
+  0x5da7146 mov    rdx, rbx
+  0x5da7149 mov    rcx, rax
+  0x5da714c call   0x5da7180  ; FN 0x5da7180 size=0xe0
+  0x5da7151 mov    rbx, qword ptr [rsp + 0x30]
+  0x5da7156 mov    rsi, qword ptr [rsp + 0x40]
+  0x5da715b add    rsp, 0x20
+  0x5da715f pop    rdi
+  0x5da7160 ret    
+  0x5da7161 mov    rbx, qword ptr [rsp + 0x30]
+  0x5da7166 xor    al, al
+  0x5da7168 mov    rsi, qword ptr [rsp + 0x40]
+  0x5da716d add    rsp, 0x20
+  0x5da7171 pop    rdi
+  0x5da7172 ret    

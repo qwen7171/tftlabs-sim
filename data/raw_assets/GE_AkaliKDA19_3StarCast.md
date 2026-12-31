@@ -1,0 +1,51 @@
+# GE_AkaliKDA19_3StarCast
+
+## Exports
+- 0: AssetTagsGameplayEffectComponent (32 bytes)
+  - hex: `0003000501000000040000000000000001000000040000000000000000000000`
+- 1: GE_AkaliKDA19_3StarCast_C (104 bytes)
+  - hex: `140100000000f6ffffff000000000000000000000000000000000000000000008400fbffffff0100000000000000000000000000000000000000030000000000000001000000040000000100000000000000000000000e0000004250545950455f4e6f726d616c00`
+  - ascii: `BPTYPE_Normal`
+- 2: GA_AkaliKDA19_3StarSpell_C (14 bytes)
+  - hex: `0903010000000700000000000000`
+- 3: Default__GE_AkaliKDA19_3StarCast_C (115 bytes)
+  - hex: `0002090209040f0301010000000005fcffffff000000000005010000000400000000000000010000000400000000000000000502000000040000000000000002000000000000000200000004000000000000000200000000000000040000000800000006000000050000000100000000000000`
+- 4: TargetTagsGameplayEffectComponent (48 bytes)
+  - hex: `000300050200000004000000000000000200000000000000020000000400000000000000020000000000000000000000`
+- 5: TFTAbilitiesEffectComponent (33 bytes)
+  - hex: `000301000000800b140300000000070000803f800503800301ffffffff00000000`
+- 6: TFTAddAllEnemiesTargetRule (6 bytes)
+  - hex: `030100000000`
+- 7: TFTRestrictToPhaseGameplayEffectComponent (13 bytes)
+  - hex: `00020103001e00000900000000`
+
+## Imports
+- 0: Default__AssetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 1: Default__BlueprintGeneratedClass <- /Script/Engine
+- 2: PkgImport(pkg=1 -> /Set_19/Champions/Akali_KDA/Abilities/3Star/GA_AkaliKDA19_3StarSpell)
+- 3: PkgImport(pkg=0 -> /Set_Shared/Utility/3Star5CostHelpers/ReduceOutgoingDamage/GE_Reduce3StarDamageBy50Percent)
+- 4: Object <- /Script/CoreUObject
+- 5: BlueprintGeneratedClass <- /Script/Engine
+- 6: AssetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 7: TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 8: TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 9: TFTGameplayEffect <- /Script/TFTAbility
+- 10: TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound
+- 11: TFTAddAllEnemiesTargetRule <- /Script/TFTTarget
+- 12: PkgImport(pkg=1 -> /Set_19/Champions/Akali_KDA/Abilities/3Star/GA_AkaliKDA19_3StarSpell)
+- 13: PkgImport(pkg=0 -> /Set_Shared/Utility/3Star5CostHelpers/ReduceOutgoingDamage/GE_Reduce3StarDamageBy50Percent)
+- 14: /Script/CoreUObject
+- 15: /Script/Engine
+- 16: /Script/GameplayAbilities
+- 17: /Script/GameplayTags
+- 18: /Script/TFTAbility
+- 19: /Script/TFTRound
+- 20: /Script/TFTTarget
+- 21: Null
+- 22: Null
+- 23: GameplayTag <- /Script/GameplayTags
+- 24: Default__TargetTagsGameplayEffectComponent <- /Script/GameplayAbilities
+- 25: Default__TFTAbilitiesEffectComponent <- /Script/TFTAbility
+- 26: PkgImport(pkg=1 -> /Set_19/Champions/Akali_KDA/Abilities/3Star/GA_AkaliKDA19_3StarSpell)
+- 27: Default__TFTGameplayEffect <- /Script/TFTAbility
+- 28: Default__TFTRestrictToPhaseGameplayEffectComponent <- /Script/TFTRound

@@ -1,0 +1,69 @@
+# CD_StarupMissile
+
+## Exports
+- 0: CD_StarupMissile (56 bytes)
+  - hex: `01020403020000000005000000000100000003000000000000009db2233f0100000080050101000000800502030000000000000000000000`
+- 1: root (61 bytes)
+  - hex: `01020103030000008007010300000006000000800701040000000700000080070105000000080000000300000006000000070000000800000000000000`
+- 2: Tier2 (37 bytes)
+  - hex: `0002010500030100000000050c00000001010000000f000000010000000900000000000000`
+- 3: Tier3 (37 bytes)
+  - hex: `0002010500030100000000050d000000010100000010000000010000000a00000000000000`
+- 4: Tier4 (37 bytes)
+  - hex: `0002010500030100000000050e000000010100000011000000010000000b00000000000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003faffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 11: TFTAttributeCondition (52 bytes)
+  - hex: `000502000401050007060000004c6576656c00010000000400000000000000f8fffffff8ffffff05000000400000004000000000`
+  - ascii: `Level`
+- 12: TFTAttributeCondition (55 bytes)
+  - hex: `000502000201070007060000004c6576656c00010000000400000000000000f8fffffff8ffffff00004040000020410000404000000000`
+  - ascii: `Level`
+- 13: TFTAttributeCondition (47 bytes)
+  - hex: `000502000203030007060000004c6576656c00010000000400000000000000f8fffffff8ffffff0000804000000000`
+  - ascii: `Level`
+- 14: TFTChronoModuleProjectile (83 bytes)
+  - hex: `020402021504010301030200000000000000010302000000000000001202810204030100000000000000000500000000000000000000001200000080070201f3171f3e800702010000803f0900000000000000`
+- 15: TFTChronoModuleProjectile (83 bytes)
+  - hex: `020402021504010301030200000000000000010302000000000000001202810204030101000000000000000600000000000000000000001300000080070201f3171f3e800702010000803f0a00000000000000`
+- 16: TFTChronoModuleProjectile (83 bytes)
+  - hex: `020402021504010301030200000000000000010302000000000000001202810204030101000000000000000600000000000000000000001400000080070201f3171f3e800702010000803f0b00000000000000`
+- 17: TFTFixedTimeWithHeightMovement (10 bytes)
+  - hex: `00030000a04100000000`
+- 18: TFTFixedTimeWithHeightMovement (10 bytes)
+  - hex: `00030000a04100000000`
+- 19: TFTFixedTimeWithHeightMovement (10 bytes)
+  - hex: `00030000a04100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTLevelAttributes <- /Script/TFTActor
+- 8: TFTAttributeCondition <- /Script/TFTChrono
+- 9: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 10: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 11: /Script/GameplayAbilities
+- 12: /Script/RGIChronoRuntime
+- 13: /Script/TFTActor
+- 14: /Script/TFTChrono
+- 15: /Script/TFTMovement
+- 16: /Script/TFTProjectile
+- 17: GameplayAttribute <- /Script/GameplayAbilities
+- 18: Default__TFTAttributeCondition <- /Script/TFTChrono
+- 19: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 20: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement

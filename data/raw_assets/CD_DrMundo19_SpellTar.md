@@ -1,0 +1,41 @@
+# CD_DrMundo19_SpellTar
+
+## Exports
+- 0: CD_DrMundo19_SpellTar (56 bytes)
+  - hex: `01020403020000000005000000000100000006000000000000000912003f0100000080050101000000800502060000000000000000000000`
+- 1: root (38 bytes)
+  - hex: `0205030000000700000008000000060000000300000004000000050000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 5: RGIChronoAudioModule (63 bytes)
+  - hex: `02020102010207020602070401030003010000000005eeffffff00000000010000003f0912003f0200000080050201800702010000803f0300000000000000`
+- 6: TFTNiagaraChronoModule (175 bytes)
+  - hex: `0004060203020f04010302000000000502000000000000008013ec01000702018003010500000000000000000000000000f03f000000000000f03f000000000000f03f000503000000000000008013ec01000701018003010400000000000000000000000000f03f000000000000f03f000000000000f03f0100020704020300000000000000000800000000000000000000000101010003070301800502018007020177f7363f0400000000000000`
+- 7: TFTNiagaraDataChannelChronoModule (118 bytes)
+  - hex: `000209020704010300060a030100000000000000070000000000000000000000f6ffffff0101000000000509000000000000008013ec01000702018003010500000000000000000000000000f03f000000000000f03f000000000000f03f01000000800502018007020177f7363f0500000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 8: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 9: PkgImport(pkg=1 -> /Set_19/Champions/DrMundo/VFX/NS_NDC_TFT19_DrMundo_SpellTar)
+- 10: /Script/RGIChronoAudioRuntime
+- 11: /Script/RGIChronoRuntime
+- 12: /Script/TFTChrono
+- 13: /Script/TFTNiagara
+- 14: Null
+- 15: Null
+- 16: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 17: PkgImport(pkg=0 -> /Set_19/Champions/DrMundo/Chronos/Audio/A_sfx_DrMundo19_Spell_Hit_Cue)
+- 18: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 19: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara

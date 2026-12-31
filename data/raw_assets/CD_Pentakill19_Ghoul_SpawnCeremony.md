@@ -1,0 +1,82 @@
+# CD_Pentakill19_Ghoul_SpawnCeremony
+
+## Exports
+- 0: CD_Pentakill19_Ghoul_SpawnCeremony (56 bytes)
+  - hex: `0102040302000000000500000000010000000b0000000000000091f27f3f01000000800501010000008005020b0000000000000000000000`
+- 1: root (78 bytes)
+  - hex: `0205080000000f00000013000000100000000c0000000b0000000e0000000d0000001400000008000000040000000900000005000000070000000a00000006000000080000000300000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f1ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f3ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 10: EventChronoModule (47 bytes)
+  - hex: `000206020202830b080304000000110000000000000003800702015d3d363f800702015d3d363f0a00000000000000`
+  - ascii: `]=6?`, `]=6?`
+- 11: EventChronoModule (47 bytes)
+  - hex: `000206020202830b080303000000100000000000000003800702015a857e3e800702015a857e3e0700000000000000`
+- 12: RGIChronoAudioModule (63 bytes)
+  - hex: `02020102010207020602070401030003010000000005e4ffffff0000000001cdcc4c3e91f27f3f0600000080050201800702010000803f0800000000000000`
+- 13: TFTChronoModuleAnimation (60 bytes)
+  - hex: `010205021e02070401034444443f00030000000000000000040000000000000000000000050000008005020180070201bb943b3f0600000000000000`
+  - ascii: `DDD?`
+- 14: TFTChronoModuleGameplayTag (38 bytes)
+  - hex: `00021204010301000000090000000000000080050201800702016bee053f0400000000000000`
+- 15: TFTChronoModuleMovement (50 bytes)
+  - hex: `0302050205040a02070401031200000001010c000000000000000200000080050201800702016bee053f0500000000000000`
+- 16: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `000301000000000000000a000000000000000000000000000000`
+- 17: TFTFixedTimeWithHeightMovement (10 bytes)
+  - hex: `00030000964300000000`
+- 18: TFTNiagaraChronoModule (311 bytes)
+  - hex: `08020302070207040103000502000000000000000e0000000000000000000000020303000000800b1206000000000000004c38f43d541d923e0000803f0000803f800b10000900000000ffff7f7f0404000900000000ffff7f7f0404000900000000ffff7f7f0404000900000000ffff7f7f0404800b120700000000000000a2d5713fe371893e0000803f0000803f800b10000900000000ffff7f7f0404000900000000ffff7f7f0404000900000000ffff7f7f0404000900000000ffff7f7f0404800b120800000000000000a7afff3e90da6c3f0000803f560d1e3f800b10000900000000ffff7f7f0404000900000000ffff7f7f0404000900000000ffff7f7f0404000900000000ffff7f7f04040003010205030500000000000000010100000080050201800702016bee053f0900000000000000`
+- 19: TFTNiagaraDataChannelChronoModule (115 bytes)
+  - hex: `000209040604010300060a0303000000000000000d0000000000000000000000efffffff010100000000050f000000000000008013ee0100070101800301000000000000f03f000000000000f03f000000000000f03f0700000001800702016bee053f800702010000803f0300000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: EventChronoModule <- /Script/RGIChronoRuntime
+- 8: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 9: TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 10: TFTChronoModuleMovement <- /Script/TFTChrono
+- 11: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 12: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 13: TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 14: TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara
+- 15: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 16: PkgImport(pkg=1 -> /Set_19/Traits/Pentakill/Trait/Ghoul/VFX/NS_NDC_Pentakill_Set19_Ghoul_ImpactBG)
+- 17: /Script/GameplayTags
+- 18: /Script/RGIChronoAudioRuntime
+- 19: /Script/RGIChronoRuntime
+- 20: /Script/TFTChrono
+- 21: /Script/TFTMovement
+- 22: /Script/TFTNiagara
+- 23: Null
+- 24: Null
+- 25: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 26: GameplayTag <- /Script/GameplayTags
+- 27: PkgImport(pkg=0 -> /Set_19/Traits/Pentakill/Trait/Audio/A_sfx_Pentakill19_Ghoul_Spawn_Cue)
+- 28: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 29: Default__TFTChronoModuleGameplayTag <- /Script/TFTChrono
+- 30: Default__TFTChronoModuleMovement <- /Script/TFTChrono
+- 31: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 32: Default__TFTFixedTimeWithHeightMovement <- /Script/TFTMovement
+- 33: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 34: Default__TFTNiagaraDataChannelChronoModule <- /Script/TFTNiagara

@@ -1,0 +1,107 @@
+# CD_TwistedFate19_Attack
+
+## Exports
+- 0: CD_TwistedFate19_Attack (59 bytes)
+  - hex: `01020403020000000005000000000100000009000000000000004009803f010000008005010100000000050900000000000000f401000000000000`
+- 1: root (41 bytes)
+  - hex: `0107010000008007010300000014000000010000001700000002000000140000001300000000000000`
+- 2: AttackGroup (59 bytes)
+  - hex: `0004010300030100000000052100000001020000008007010400000009000000800701070000000800000002000000090000000800000000000000`
+- 3: EmpoweredAttack - We have to cut the animation in two so it looks good at high AS (59 bytes)
+  - hex: `0004010300030100000000051a0000000102000000800701060000000b000000800701050000000a000000020000000b0000000a00000000000000`
+- 4: Group (53 bytes)
+  - hex: `0002010500030100000080050218000000030000001c0000001b00000015000000030000000c0000000e0000000d00000000000000`
+- 5: Group (49 bytes)
+  - hex: `0002010500030100000000051900000001030000001d0000001e0000001600000002000000100000000f00000000000000`
+- 6: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000052200000001020000001f0000002000000002000000110000001200000000000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 16: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 17: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 18: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 19: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 20: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803e00a973d020000000800000000000000038007020101206d3f8007020101206d3f0d00000000000000`
+- 21: EventChronoModule (53 bytes)
+  - hex: `0002010204020202830b0803a80a973d01000000080000000000000003800702012b814f3f800702012b814f3f0f00000000000000`
+- 22: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e5ffffff000000004009803f0100000080050201800702010000803f1300000000000000`
+- 23: TFTAttributeCondition (57 bytes)
+  - hex: `01030006010300070c00000041747461636b537065656400010000000600000000000000f1fffffff1ffffff02000000400000004000000000`
+  - ascii: `AttackSpeed`
+- 24: TFTAttributeCondition (51 bytes)
+  - hex: `0103000700070c00000041747461636b537065656400010000000600000000000000f1fffffff1ffffff020000004000000000`
+  - ascii: `AttackSpeed`
+- 25: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103000301000000070000000000000000000000`
+- 26: TFTChronoModuleAnimation (116 bytes)
+  - hex: `00040302010203021a020302030401020403bbed523ecadfb53ecdcc4c3f000203030200000000000000050000000000000000000000010381050101010000008007040800000000000000c3f5a83e010000000180070201a572143f800702010000803f0e000000010000000400000000000000`
+- 27: TFTChronoModuleAnimation (83 bytes)
+  - hex: `0102030201022202030401020503bbed523ecdcc4c3f000203030200000000000000050000000000000000000000010301039a99993e018005020180070201a572143f0c000000010000000500000000000000`
+- 28: TFTChronoModuleAnimation (83 bytes)
+  - hex: `0102030201022202030401020503e6e8713ecdcc4c3f000203030200000000000000050000000000000000000000010301030000803e0180050201800702018892dd3e10000000010000000200000000000000`
+- 29: TFTChronoModuleAnimation (89 bytes)
+  - hex: `0004030201022202030401020403e6e8713ecadfb53ecdcc4c3f00020303020000000000000005000000000000000000000001038105010101800702018892dd3e800702010000803f10000000010000000100000000000000`
+- 30: TFTChronoModuleAnimation (96 bytes)
+  - hex: `01020202020203021e02030401039a99d93f0100030000000000000000030000000000000000000000020000008007040c000000000000007b142e3f8007040a000000000000004ca9933e0180050201800702010000803f1100000000000000`
+- 31: TFTChronoModuleAnimation (102 bytes)
+  - hex: `01020202020203021a020302030401039a99d93f0100030100000000000000040000000000000000000000020000008007040c000000000000007b142e3f8007040b000000000000004ca9933e010000000180050201800702010000803f1200000000000000`
+- 32: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 33: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTAttributeCondition <- /Script/TFTChrono
+- 10: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 11: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 12: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 13: TFTSequenceCondition <- /Script/TFTChrono
+- 14: TFTDamageAttributes <- /Script/TFTDamage
+- 15: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 16: /Script/GameplayAbilities
+- 17: /Script/GameplayTags
+- 18: /Script/RGIChronoAudioRuntime
+- 19: /Script/RGIChronoRuntime
+- 20: /Script/TFTChrono
+- 21: /Script/TFTDamage
+- 22: Null
+- 23: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 24: GameplayAttribute <- /Script/GameplayAbilities
+- 25: GameplayTag <- /Script/GameplayTags
+- 26: PkgImport(pkg=0 -> /Set_19/Champions/Twisted_Fate/Chronos/Audio/A_sfx_TwistedFate19_Attack_Cast_Cue)
+- 27: Default__TFTAttributeCondition <- /Script/TFTChrono
+- 28: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 29: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 30: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 31: Default__TFTSequenceCondition <- /Script/TFTChrono

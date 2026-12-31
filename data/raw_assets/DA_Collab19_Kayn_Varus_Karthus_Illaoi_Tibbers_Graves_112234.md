@@ -1,0 +1,51 @@
+# DA_Collab19_Kayn_Varus_Karthus_Illaoi_Tibbers_Graves_112234
+
+## Exports
+- 0: DA_Collab19_Kayn_Varus_Karthus_Illaoi_Tibbers_Graves (190 bytes)
+  - hex: `000306000000000503000000000000000900000000000000000000000100000005000000000505000000000000000b00000000000000000000000100000007000000000502000000000000000800000000000000000000000100000004000000000501000000000000000700000000000000000000000100000003000000000504000000000000000a0000000000000000000000010000000600000000050000000000000000060000000000000000000000010000000200000000000000`
+- 1: RedesignTraits_DA_Graves19 (43 bytes)
+  - hex: `000303000000800704e3ffffff01000000800704e1ffffff01000000800704ebffffff0100000000000000`
+- 2: RedesignTraits_DA_Illaoi19 (43 bytes)
+  - hex: `000303000000800704e6ffffff01000000800704e8ffffff01000000800704ebffffff0100000000000000`
+- 3: RedesignTraits_DA_Karthus19 (43 bytes)
+  - hex: `000303000000800704e2ffffff01000000800704edffffff01000000800704ebffffff0100000000000000`
+- 4: RedesignTraits_DA_Kayn19 (43 bytes)
+  - hex: `000303000000800704e7ffffff01000000800704e4ffffff01000000800704ebffffff0100000000000000`
+- 5: RedesignTraits_DA_Tibbers19 (43 bytes)
+  - hex: `000303000000800704e5ffffff01000000800704ecffffff01000000800704ebffffff0100000000000000`
+- 6: RedesignTraits_DA_Varus19 (43 bytes)
+  - hex: `000303000000800704eaffffff01000000800704e9ffffff01000000800704ebffffff0100000000000000`
+
+## Imports
+- 0: TFTDataComponentOverrideListData <- /Script/TFTData
+- 1: TFTTraitDataComponent <- /Script/TFTTrait
+- 2: /Script/TFTData
+- 3: /Script/TFTTrait
+- 4: Null
+- 5: Null
+- 6: Null
+- 7: Null
+- 8: Null
+- 9: Null
+- 10: Null
+- 11: Null
+- 12: Null
+- 13: Null
+- 14: Null
+- 15: Null
+- 16: Null
+- 17: Default__TFTDataComponentOverrideListData <- /Script/TFTData
+- 18: PkgImport(pkg=12 -> /Set_19/Traits/Arcanist/Trait/DA_Arcanist19)
+- 19: PkgImport(pkg=5 -> /Set_19/Traits/Bodyguard/Trait/DA_Bodyguard19)
+- 20: PkgImport(pkg=10 -> /Set_19/Traits/Collab/Trait/DA_Collab19)
+- 21: PkgImport(pkg=7 -> /Set_19/Traits/DemonVision/Trait/DA_DemonVision19)
+- 22: PkgImport(pkg=9 -> /Set_19/Traits/Encore/Trait/DA_Encore19)
+- 23: PkgImport(pkg=11 -> /Set_19/Traits/Frontman/Trait/DA_Frontman19)
+- 24: PkgImport(pkg=1 -> /Set_19/Traits/Heartsteel/Trait/DA_Heartsteel19)
+- 25: PkgImport(pkg=6 -> /Set_19/Traits/IllBeats/Trait/DA_Illbeats19)
+- 26: PkgImport(pkg=8 -> /Set_19/Traits/IonicSpark/Trait/DA_IonicSpark19)
+- 27: PkgImport(pkg=4 -> /Set_19/Traits/Mosher/Trait/DA_Mosher19)
+- 28: PkgImport(pkg=2 -> /Set_19/Traits/OceanSong/Trait/DA_OceanSong19)
+- 29: PkgImport(pkg=3 -> /Set_19/Traits/Pentakill/Trait/DA_Pentakill19)
+- 30: PkgImport(pkg=0 -> /Set_19/Traits/Renegade/Trait/DA_Renegade19)
+- 31: Default__TFTTraitDataComponent <- /Script/TFTTrait

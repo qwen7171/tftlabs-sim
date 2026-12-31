@@ -1,0 +1,197 @@
+# DA_TheTower_TrainingDummy
+
+## Exports
+- 0: AbilityComponent (598 bytes)
+  - hex: `0002010201030005000000000800000000070e0000004d6f76656d656e74537065656400010000002800000000000000e9ffffffe9ffffff0000000000070600000041726d6f7200010000001000000000000000e4ffffffe4ffffff0000f04100070c00000041747461636b537065656400010000001300000000000000e4ffffffe4ffffffcdcccc3e00070a0000004865616c74684d617800010000002300000000000000e4ffffffe4ffffff0000164400070c0000004d6167696352657369737400010000002500000000000000e4ffffffe4ffffff0000f04100070b000000437269744368616e636500010000001b00000000000000e4ffffffe4ffffff000000000007150000005465616d53697a65436f6e747269627574696f6e00010000002f00000000000000e4ffffffe4ffffff0000000000071000000054616374696369616e44616d61676500010000002e00000000000000e6ffffffe6ffffff000000000000000001000000000712000000426173696341747461636b44616d61676500010000001500000000000000e4ffffffe4ffffff000b018007018005038003018013600000070000803f0005d2ffffff140000000000000080030180070180050380030180070180050380030180070600070d00000041747461636b44616d61676500010000001200000000000000e4ffffffe4ffffff8005030000000000000000800b0100070000803f80050380030180070180050380030180070180050380030180050380050180030104000000fbfffffffcfffffffdfffffffeffffff02000000110000001200000000000000`
+  - ascii: `MovementSpeed`, `Armor`, `AttackSpeed`, `HealthMax`, `MagicResist`, `CritChance`, `TeamSizeContribution`, `TacticianDamage`, `BasicAttackDamage`, `AttackDamage`
+- 1: RoleDataComponent (46 bytes)
+  - hex: `00050c000000000000001d0000000000000000000000020000002a000000000000002b0000000000000000000000`
+- 2: ArmyActorComponent (10 bytes)
+  - hex: `00030200000000000000`
+- 3: AudioEventDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: CalcComponent (26 bytes)
+  - hex: `010307000000000000001c000000000000000000000000000000`
+- 5: DA_TheTower_TrainingDummy (168 bytes)
+  - hex: `003e0102010563000000160000001a000000020000001c000000170000001d0000001e00000005000000220000001f000000150000000800000009000000030000000f000000130000000c0000000a00000023000000040000001900000007000000180000000203666666666666fa3f666666666666fa3f666666666666fa3f0e00000014000000100000000b000000210000001b00000020000000010000000d00000000000000`
+  - ascii: `ffffff`, `?ffffff`, `?ffffff`
+- 6: HistoryDataComponent (7 bytes)
+  - hex: `80030100000000`
+- 7: ChampionIconComponent (26 bytes)
+  - hex: `0003030000000000000030000000000000000000000000000000`
+- 8: ChampionPlacementComponent (6 bytes)
+  - hex: `030100000000`
+- 9: TeamPlannerComponent (46 bytes)
+  - hex: `00050400000000000000310000000000000000000000050000000000000032000000000000000000000000000000`
+- 10: MeshComponent (68 bytes)
+  - hex: `0004010300000000000000000f0000000000000000000000010000000000000011000000000000000000000002000000000000002c000000000000000000000000000000`
+- 11: CombatScoreDataComponent (6 bytes)
+  - hex: `020100000000`
+- 12: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 13: CustomSpatialWidgetComponent (6 bytes)
+  - hex: `030100000000`
+- 14: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 15: DragComponent (18 bytes)
+  - hex: `0103010000001e0000000000000000000000`
+- 16: TFTGameplayAbilityRef (308 bytes)
+  - hex: `0004010308000000000000002100000000000000000000000100000004000000b2ffffff30e376095c016940afe8cdc529723be629000000000000000b0000000000b2ffffff1f47f19fae8c4b4f85d565103716e12024000000000000000b0000000000b2ffffffe825c23caaafd6438a446c0845f061a827000000000000000b0000000000f5ffffff386cdcb8db98b84db8f464afa7fe82e036000000000000000f00000000004000000000090005d3ffffff35000000000000000005d3ffffff34000000000000000005d3ffffff2600000000000000090000000000000022000000000000000000000004000000386cdcb8db98b84db8f464afa7fe82e0e825c23caaafd6438a446c0845f061a81f47f19fae8c4b4f85d565103716e12030e376095c016940afe8cdc529723be600000000`
+- 17: TFTGameplayAbilityRef (186 bytes)
+  - hex: `000401030e000000000000002000000000000000000000000100000002000000faffffff66e043a43d1e434e8fa313d91309f7571a000000000000000d0000000000faffffff312506059e8f3a4d96400104a4ee876d1f000000000000000d00000000002a00000000050b000000000000001800000000000000000000000d000000000000001700000000000000000000000200000066e043a43d1e434e8fa313d91309f757312506059e8f3a4d96400104a4ee876d00000000`
+- 18: GameplayTagsComponent (18 bytes)
+  - hex: `000301000000190000000000000000000000`
+- 19: TFTHealthBarDataComponent (14 bytes)
+  - hex: `0403160000000000000000000000`
+- 20: IconComponent (26 bytes)
+  - hex: `0003030000000000000030000000000000000000000000000000`
+- 21: IdentifierComponent (36 bytes)
+  - hex: `00031a00000044415f546865546f7765725f547261696e696e6744756d6d790000000000`
+  - ascii: `DA_TheTower_TrainingDummy`
+- 22: ItemHolderDataComponent (13 bytes)
+  - hex: `80020203010000000000000000`
+- 23: MergeAttributeRulesComponent (6 bytes)
+  - hex: `030100000000`
+- 24: MusicGenreComponent (6 bytes)
+  - hex: `030100000000`
+- 25: NameComponent (67 bytes)
+  - hex: `000300000000000100000000210000003144393837313345344532393237393834323832344442374641354636443633000a00000054686520546f7765720000000000`
+  - ascii: `1D98713E4E29279842824DB7FA5F6D63`, `The Tower`
+- 26: NiagaraDataComponent (6 bytes)
+  - hex: `030100000000`
+- 27: RecommendedItemsComponent (6 bytes)
+  - hex: `050100000000`
+- 28: ShopComponent (47 bytes)
+  - hex: `8107040500000000000000320000000000000000000000060000000000000033000000000000000000000000000000`
+- 29: ChampionSpellDataComponent (116 bytes)
+  - hex: `000401030a000000000000002d00000000000000000000000000000000010000000021000000433930393744434634463930424241413430323635384143443034444245423400110000004c696768746e696e6720537472696b650007000000000000001c000000000000000000000000000000`
+  - ascii: `C9097DCF4F90BBAA402658ACD04DBEB4`, `Lightning Strike`
+- 30: SpellDescriptionComponent (272 bytes)
+  - hex: `00030000000000010000000021000000343143443342414634454631443631433231384631423931464545364533304400d70000004576657279203c54465443757276655461626c6520726f773d22546f77657241747461636b496e74657276616c222f3e207365636f6e64732c206465616c203c54465443757276655461626c6520666f726d61743d2270657263656e742220726f773d224d61784865616c746844616d6167654d756c7469706c696572222f3e206d6178204865616c746820747275652064616d61676520746f20746865203c54465443757276655461626c6520726f773d22546f7765724e756d54617267657473222f3e206e65617265737420656e656d6965732e0000000000`
+  - ascii: `41CD3BAF4EF1D61C218F1B91FEE6E30D`, `Every <TFTCurveTable row="TowerAttackInterval"/> seconds, deal <TFTCurveTable format="percent" row="MaxHealthDamageMultiplier"/> max Health true damage to the <TFTCurveTable row="TowerNumTargets"/> nearest enemies.`
+- 31: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 32: TooltipDataComponent (6 bytes)
+  - hex: `080100000000`
+- 33: TraitDataComponent (6 bytes)
+  - hex: `060100000000`
+- 34: UnlockDataComponent (6 bytes)
+  - hex: `040100000000`
+
+## Imports
+- 0: PkgImport(pkg=5 -> /Set_Shared/UnitInitialization/GE_GlobalChampion)
+- 1: PkgImport(pkg=0 -> /Item_Shared/Augment/TheTower/GE_TheTower_GrantHalo)
+- 2: PkgImport(pkg=1 -> /Item_Shared/Character/TrainingDummy/GE_TrainingDummy_Level)
+- 3: PkgImport(pkg=3 -> /Set_Shared/UnitInitialization/GE_CannotBeSold)
+- 4: PkgImport(pkg=5 -> /Set_Shared/UnitInitialization/GE_GlobalChampion)
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: TFTAbilityDataComponent <- /Script/TFTAbility
+- 7: TFTCalcDataComponent <- /Script/TFTAbility
+- 8: TFTCustomSpatialWidgetDataComponent <- /Script/TFTAbility
+- 9: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 10: TFTGameplayEffect <- /Script/TFTAbility
+- 11: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 12: TFTMergeAttributeRulesDataComponent <- /Script/TFTAbility
+- 13: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 14: TFTArmyActorDataComponent <- /Script/TFTArmy
+- 15: TFTAudioEventDataComponent <- /Script/TFTAudio
+- 16: TFTChampionData <- /Script/TFTChampion
+- 17: TFTChampionHistoryDataComponent <- /Script/TFTChampion
+- 18: TFTChampionIconDataComponent <- /Script/TFTChampion
+- 19: TFTChampionTeamPlannerDataComponent <- /Script/TFTChampion
+- 20: TFTSpellDataComponent <- /Script/TFTChampion
+- 21: TFTSpellDescriptionDataComponent <- /Script/TFTChampion
+- 22: TFTCharacterAttributes <- /Script/TFTCharacter
+- 23: TFTCharacterDataComponent <- /Script/TFTCharacter
+- 24: TFTHealthBarDataComponent <- /Script/TFTCharacter
+- 25: TFTCombatAttributes <- /Script/TFTCombat
+- 26: TFTCombatScoreDataComponent <- /Script/TFTCombat
+- 27: TFTDamageAttributes <- /Script/TFTDamage
+- 28: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 29: TFTChampionPlacementDataComponent <- /Script/TFTData
+- 30: TFTCommentDataComponent <- /Script/TFTData
+- 31: TFTIconDataComponent <- /Script/TFTData
+- 32: TFTIdentifierDataComponent <- /Script/TFTData
+- 33: TFTNameDataComponent <- /Script/TFTData
+- 34: TFTDragDataComponent <- /Script/TFTDrag
+- 35: TFTItemHolderDataComponent <- /Script/TFTItem
+- 36: TFTRecommendedItemsDataComponent <- /Script/TFTItem
+- 37: TFTMusicGenreDataComponent <- /Script/TFTMusic
+- 38: TFTNiagaraDataComponent <- /Script/TFTNiagara
+- 39: TFTActorRoleDataComponent <- /Script/TFTRole
+- 40: TFTShopDataComponent <- /Script/TFTShop
+- 41: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 42: TFTTraitDataComponent <- /Script/TFTTrait
+- 43: TFTUnlockDataComponent <- /Script/TFTUnlock
+- 44: PkgImport(pkg=2 -> /Item_Shared/Augment/TheTower/CT_TheTower)
+- 45: PkgImport(pkg=4 -> /Item_Shared/Character/TrainingDummy/CT_TrainingDummy)
+- 46: PkgImport(pkg=3 -> /Set_Shared/UnitInitialization/GE_CannotBeSold)
+- 47: PkgImport(pkg=5 -> /Set_Shared/UnitInitialization/GE_GlobalChampion)
+- 48: PkgImport(pkg=0 -> /Item_Shared/Augment/TheTower/GE_TheTower_GrantHalo)
+- 49: PkgImport(pkg=1 -> /Item_Shared/Character/TrainingDummy/GE_TrainingDummy_Level)
+- 50: Null
+- 51: Null
+- 52: Null
+- 53: Null
+- 54: /Script/Engine
+- 55: /Script/GameplayAbilities
+- 56: /Script/GameplayTags
+- 57: /Script/RGIChronoRuntime
+- 58: /Script/TFTAbility
+- 59: /Script/TFTArmy
+- 60: /Script/TFTAudio
+- 61: /Script/TFTChampion
+- 62: /Script/TFTCharacter
+- 63: /Script/TFTCombat
+- 64: /Script/TFTDamage
+- 65: /Script/TFTData
+- 66: /Script/TFTDrag
+- 67: /Script/TFTItem
+- 68: /Script/TFTMusic
+- 69: /Script/TFTNiagara
+- 70: /Script/TFTRole
+- 71: /Script/TFTShop
+- 72: /Script/TFTTooltip
+- 73: /Script/TFTTrait
+- 74: /Script/TFTUnlock
+- 75: Null
+- 76: Null
+- 77: CurveTableRowHandle <- /Script/Engine
+- 78: GameplayAttribute <- /Script/GameplayAbilities
+- 79: GameplayTag <- /Script/GameplayTags
+- 80: PkgImport(pkg=3 -> /Set_Shared/UnitInitialization/GE_CannotBeSold)
+- 81: AbilityComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 82: RoleDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 83: ArmyActorComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 84: AudioEventDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 85: CalcComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 86: Default__TFTChampionData <- /Script/TFTChampion
+- 87: HistoryDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 88: ChampionIconComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 89: ChampionPlacementComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 90: TeamPlannerComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 91: MeshComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 92: PkgImport(pkg=0 -> /Item_Shared/Augment/TheTower/GE_TheTower_GrantHalo)
+- 93: CombatScoreDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 94: CommentComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 95: CustomSpatialWidgetComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 96: DamageTrackingDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 97: DragComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 98: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 99: GameplayTagsComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 100: TFTHealthBarDataComponent_0 <- Default__TFTChampionData <- /Script/TFTChampion
+- 101: IconComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 102: IdentifierComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 103: ItemHolderDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 104: MergeAttributeRulesComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 105: MusicGenreComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 106: NameComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 107: NiagaraDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 108: RecommendedItemsComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 109: ShopComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 110: ChampionSpellDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 111: SpellDescriptionComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 112: TelemetryComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 113: TooltipDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 114: TraitDataComponent <- Default__TFTChampionData <- /Script/TFTChampion
+- 115: UnlockDataComponent <- Default__TFTChampionData <- /Script/TFTChampion

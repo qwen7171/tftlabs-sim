@@ -1,0 +1,69 @@
+# DA_SoloLeveling
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000700000000000000`
+- 1: DA_SoloLeveling (98 bytes)
+  - hex: `020607100102010500000000000000000b0000000000000000000000000309000000000000000100000008000000000000000a0000000b000000090000000d000000030000000800000005000000060000000c000000010000000400000000000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (362 bytes)
+  - hex: `0003000000000001000000002100000045424445363338393444454637353641424131373939424632353332423844440031010000466f7220746865206e657874203c54465443757276655461626c6520726f773d224e756d436f6d62617473222f3e20636f6d626174732c20796f7572207465616d2073697a65206973203c54465443757276655461626c6520726f773d224d61785465616d53697a65222f3e2c2062757420746865206368616d70696f6e20796f75206669656c6420686173206d6173736976656c7920696e637265617365642073746174732e204761696e203c54465443757276655461626c6520726f773d2258505065724b696c6c222f3e20585020666f72206576657279206b696c6c2074686579206765742e20416674657277617264732c206761696e203c54465443757276655461626c6520726f773d224e756d436f6d706f6e656e7473222f3e206974656d20636f6d706f6e656e74732e0000000000`
+  - ascii: `EBDE63894DEF756ABA1799BF2532B8DD`, `For the next <TFTCurveTable row="NumCombats"/> combats, your team size is <TFTCurveTable row="MaxTeamSize"/>, but the champion you field has massively increased stats. Gain <TFTCurveTable row="XPPerKill"/> XP for every kill they get. Afterwards, gain <TFTCurveTable row="NumComponents"/> item components.`
+- 6: TFTGameplayAbilityRef (186 bytes)
+  - hex: `0004010301000000000000000c00000000000000000000000100000002000000fffffffff989fc8c63adc64e8eeead1a3d5c939711000000000000000f0000000000ffffffff31f9e1237f64a44e95739b5f65380be210000000000000000f00000000002a000000000503000000000000000e000000000000000000000002000000000000000d000000000000000000000002000000f989fc8c63adc64e8eeead1a3d5c939731f9e1237f64a44e95739b5f65380be200000000`
+- 7: TagsComponent (42 bytes)
+  - hex: `0003040000000a0000000000000005000000000000000700000000000000060000000000000000000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003040000000000000012000000000000000000000000000000`
+- 9: IdentifierComponent (36 bytes)
+  - hex: `00051000000044415f536f6c6f4c6576656c696e670000030f0000000000000000000000`
+  - ascii: `DA_SoloLeveling`
+- 10: NameComponent (71 bytes)
+  - hex: `000300000000000100000000210000003432333445314534344235424531414335353145353441393442374645393130000e000000536f6c6f204c6576656c696e670000000000`
+  - ascii: `4234E1E44B5BE1AC551E54A94B7FE910`, `Solo Leveling`
+- 11: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 12: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: GameplayEffect <- /Script/GameplayAbilities
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTAugmentData <- /Script/TFTAugment
+- 7: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 8: TFTCommentDataComponent <- /Script/TFTData
+- 9: TFTDescriptionDataComponent <- /Script/TFTData
+- 10: TFTIconDataComponent <- /Script/TFTData
+- 11: TFTIdentifierDataComponent <- /Script/TFTData
+- 12: TFTNameDataComponent <- /Script/TFTData
+- 13: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 14: /Script/GameplayAbilities
+- 15: /Script/GameplayTags
+- 16: /Script/TFTAbility
+- 17: /Script/TFTAugment
+- 18: /Script/TFTDamage
+- 19: /Script/TFTData
+- 20: /Script/TFTTooltip
+- 21: GameplayTag <- /Script/GameplayTags
+- 22: AbilityComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 23: Default__TFTAugmentData <- /Script/TFTAugment
+- 24: CalcComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 25: CommentComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 26: DamageTrackingComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 27: DescriptionComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 28: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 29: TagsComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 30: IconComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 31: IdentifierComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 32: NameComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 33: TelemetryComponent <- Default__TFTAugmentData <- /Script/TFTAugment
+- 34: TooltipComponent <- Default__TFTAugmentData <- /Script/TFTAugment

@@ -1,0 +1,109 @@
+# CD_InfernalIdol19_Attack
+
+## Exports
+- 0: AnimNotifyState_TimedNiagaraEffect (47 bytes)
+  - hex: `000401020103efffffff07000000000000000000000000805640000000000000000000000000008056c00100000000`
+- 1: AnimNotifyState_TimedNiagaraEffect (69 bytes)
+  - hex: `00080103f1ffffff070000000000000000000000000049404759bf99180661c037fb03e5b66d3fc0cfa2772ae02e4b405342b0aa5e2a594099f4f752781240400100000000`
+  - ascii: `I@GY`, `.K@SB`, `^*Y@`
+- 2: AnimNotifyState_TimedNiagaraEffect (69 bytes)
+  - hex: `00080103f0ffffff0700000000000000000000000000344000000000008041c000000000000024c000000000008051405342b0aa5e2a594099f4f752781240400100000000`
+  - ascii: `Q@SB`, `^*Y@`
+- 3: CD_InfernalIdol19_Attack (59 bytes)
+  - hex: `0102040305000000000500000000010000000e00000000000000faedba3f010000008005010100000000050e00000000000000ffffffff00000000`
+- 4: root (56 bytes)
+  - hex: `010702000000800701070000000d000000800701060000000e0000000100000018000000030000000d0000000e0000000c00000000000000`
+- 5: Attack3 (45 bytes)
+  - hex: `0002010500030100000000051900000001020000001c00000015000000020000000a0000000b00000000000000`
+- 6: PickFirstActiveGroup (59 bytes)
+  - hex: `0004010300030100000000052000000001020000008007010800000014000000800701090000001300000002000000140000001300000000000000`
+- 7: Attack1 (45 bytes)
+  - hex: `0002010500030100000000051a00000001020000001d00000016000000020000000f0000001000000000000000`
+- 8: Attack2 (45 bytes)
+  - hex: `0002010500030100000000051b0000000102000000170000001e00000002000000120000001100000000000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 16: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 17: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 18: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 19: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 20: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005dfffffff0000000089b4b13f010000008005020180070201025e733f0b00000000000000`
+- 21: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e0ffffff00000000d3f5773f0100000080050201800702016dca293f1000000000000000`
+- 22: RGIChronoAudioModule (48 bytes)
+  - hex: `02020b020e0401030003010000000005e0ffffff00000000d3f5773f80050201800702016dca293f1200000000000000`
+- 23: RGIChronoAudioModule (62 bytes)
+  - hex: `02020b020602070401030005010000000005e1ffffff000000000f000000cecccc3d02000000800702011602b13a80070201a5008f3d0c00000000000000`
+- 24: TFTChronoActorTagCondition (20 bytes)
+  - hex: `01030003010000000a0000000000000000000000`
+- 25: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103000301000000080000000000000000000000`
+- 26: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103000301000000090000000000000000000000`
+- 27: TFTChronoModuleAnimation (130 bytes)
+  - hex: `01020204010203041d02030401037777b73f01ae63243f00030200000000000000060000000000000000000000030000008007040c000000000000003333333f8007041000000000000000e6916b3f8007060b0000000000000001000000800901010000006666263f46440440018005020180070201116a753f0a00000000000000`
+  - ascii: `333?`, `ff&?FD`
+- 28: TFTChronoModuleAnimation (115 bytes)
+  - hex: `01020202020203041d0203040103bcbbfb3f0100030000000000000000040000000000000000000000020000008007040f000000000000006666e63e80070410000000000000008fc2753f01000000800901020000003d0ad73e46440440018005020180070201116a753f0f00000000000000`
+- 29: TFTChronoModuleAnimation (121 bytes)
+  - hex: `01020202020203041902030203040103000020400100030100000000000000050000000000000000000000020000008007040f00000000000000cdcccc3e80070410000000000000000000803f01000000800901030000005c8fc23e4644044001000000018005020180070201116a753f1100000000000000`
+- 30: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `000303000000000000000d000000000000000000000000000000`
+- 31: TFTFirstActiveGroupCondition (6 bytes)
+  - hex: `010100000000`
+
+## Imports
+- 0: Default__AnimNotifyState_TimedNiagaraEffect <- /Script/NiagaraAnimNotifies
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotifyState_TimedNiagaraEffect <- /Script/NiagaraAnimNotifies
+- 6: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: ChronoGroup <- /Script/RGIChronoRuntime
+- 9: ChronoTrack <- /Script/RGIChronoRuntime
+- 10: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 11: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 12: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 13: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 14: PkgImport(pkg=4 -> /Set_19/Traits/DemonVision/Trait/Summon/VFX/Compressed/NS_InfernalIdol19_Swipe01)
+- 15: PkgImport(pkg=5 -> /Set_19/Traits/DemonVision/Trait/Summon/VFX/Compressed/NS_InfernalIdol19_Swipe02)
+- 16: PkgImport(pkg=2 -> /Set_19/Traits/DemonVision/Trait/Summon/VFX/Compressed/NS_InfernalIdol19_Swipe03)
+- 17: /Script/GameplayTags
+- 18: /Script/NiagaraAnimNotifies
+- 19: /Script/RGIChronoAudioRuntime
+- 20: /Script/RGIChronoRuntime
+- 21: /Script/TFTChrono
+- 22: Null
+- 23: Null
+- 24: Null
+- 25: Null
+- 26: Null
+- 27: Null
+- 28: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 29: GameplayTag <- /Script/GameplayTags
+- 30: PkgImport(pkg=3 -> /Set_19/Traits/DemonVision/Trait/Audio/VO/A_VO_Aatrox19_Spell_Cue)
+- 31: PkgImport(pkg=0 -> /Set_19/Traits/DemonVision/Trait/Summon/Chronos/Audio/A_sfx_InfernalDoll19_Attack_Cast_Cue)
+- 32: PkgImport(pkg=1 -> /Set_19/Traits/DemonVision/Trait/Summon/Chronos/Audio/A_sfx_InfernalDoll19_AttackSpin_Cast_Cue)
+- 33: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 34: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 35: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 36: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono

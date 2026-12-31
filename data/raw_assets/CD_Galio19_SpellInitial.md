@@ -1,0 +1,59 @@
+# CD_Galio19_SpellInitial
+
+## Exports
+- 0: CD_Galio19_SpellInitial (56 bytes)
+  - hex: `0102040302000000000500000000010000000300000000000000fc8e733f0100000080050101000000800502030000000000000000000000`
+- 1: root (61 bytes)
+  - hex: `0107010000008007010300000005000000040000000c000000090000000a0000000b000000040000000400000007000000060000000500000000000000`
+- 2: VO (22 bytes)
+  - hex: `0205010000000d000000010000000800000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f5ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 8: EventChronoModule (40 bytes)
+  - hex: `070202020404010301000000040000000000000080050201800702014b5ac13d0700000000000000`
+- 9: EventChronoModule (44 bytes)
+  - hex: `070202020404010301000000050000000000000080070201e3aa703f80070201b8a57a3f0700000000000000`
+- 10: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005eaffffff00000000fc8e733f0200000080050201800702010000803f0600000000000000`
+- 11: TFTChronoModuleAnimation (56 bytes)
+  - hex: `0102850624040103026666663f00030000000000000000010000000000000000000000018005020180070201572b723f0400000000000000`
+  - ascii: `fff?`, `W+r?`
+- 12: TFTChronoModulePlayAudioFromTag (47 bytes)
+  - hex: `00020502890b080003020000000000000000030100000000050e000000010380050201800502010800000000000000`
+- 13: TFTProbabilityCondition (10 bytes)
+  - hex: `00031400000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: EventChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 11: TFTProbabilityCondition <- /Script/TFTChrono
+- 12: Default__EventChronoModule <- /Script/RGIChronoRuntime
+- 13: /Script/GameplayTags
+- 14: /Script/RGIChronoAudioRuntime
+- 15: /Script/RGIChronoRuntime
+- 16: /Script/TFTAudio
+- 17: /Script/TFTChrono
+- 18: Null
+- 19: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 20: GameplayTag <- /Script/GameplayTags
+- 21: PkgImport(pkg=0 -> /Set_19/Champions/Galio/Chronos/Audio/A_sfx_Galio19_Spell_Cast_Cue)
+- 22: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 23: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 24: Default__TFTProbabilityCondition <- /Script/TFTChrono

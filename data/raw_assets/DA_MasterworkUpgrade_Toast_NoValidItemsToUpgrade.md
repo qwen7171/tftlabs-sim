@@ -1,0 +1,11 @@
+# DA_MasterworkUpgrade_Toast_NoValidItemsToUpgrade
+
+## Exports
+- 0: DA_MasterworkUpgrade_Toast_NoValidItemsToUpgrade (100 bytes)
+  - hex: `800202030100000000000100000000210000004239344644313231344235424633423638343839464242383642353638383531002800000054686973206368616d70696f6e20686173206e6f207570677261646561626c65206974656d732e0000000000`
+  - ascii: `B94FD1214B5BF3B68489FBB86B568851`, `This champion has no upgradeable items.`
+
+## Imports
+- 0: TFTToastData <- /Script/TFTToast
+- 1: /Script/TFTToast
+- 2: Default__TFTToastData <- /Script/TFTToast

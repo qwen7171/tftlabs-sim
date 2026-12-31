@@ -1,0 +1,307 @@
+# DA_19_ItemsTable
+
+## Exports
+- 0: DF_GlitterbombEmblemFilter_C (6 bytes)
+  - hex: `000100000000`
+- 1: DA_19_ItemsTable (6606 bytes)
+  - hex(head): `0303ac000000800d022e00000000000000da000000000000000000000001000000010000008700000000000000800d023200000000000000de000000000000000000000001000000010000008800000000000000800d02660000000000000032010000000000000000000001000000010000008900000000000000800d023300000000000000df000000000000000000000001000000010000008a00000000000000800d023100000000000000dd000000000000000000000001000000010000008b00000000000000800d023700000000000000e3000000000000000000000001000000010000008c00000000000000800d023400000000000000e000000000`
+- 2: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 3: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 4: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 5: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 6: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 7: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 8: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 9: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 10: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 11: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 12: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 13: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 14: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 15: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 16: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 17: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 18: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 19: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 20: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 21: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 22: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 23: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 24: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 25: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 26: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 27: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 28: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 29: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 30: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 31: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 32: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 33: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 34: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 35: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 36: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 37: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 38: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 39: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 40: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 41: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 42: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 43: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 44: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 45: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 46: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 47: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 48: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 49: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 50: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 51: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 52: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 53: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 54: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 55: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 56: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 57: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 58: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 59: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 60: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 61: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 62: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 63: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 64: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 65: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 66: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 67: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 68: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 69: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 70: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 71: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 72: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 73: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 74: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 75: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 76: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 77: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 78: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 79: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 80: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 81: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 82: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 83: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 84: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 85: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 86: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 87: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 88: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 89: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 90: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 91: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 92: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 93: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 94: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 95: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 96: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 97: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 98: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 99: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 100: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 101: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 102: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 103: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 104: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 105: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 106: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 107: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 108: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 109: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 110: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 111: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 112: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 113: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 114: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 115: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 116: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 117: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 118: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 119: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 120: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 121: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 122: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 123: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 124: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 125: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 126: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 127: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 128: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 129: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 130: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 131: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 132: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 133: TFTDefaultWeightCalculation (14 bytes)
+  - hex: `0003000000000000f03f00000000`
+- 134: TFTLootItemPoolWeightCalculation (6 bytes)
+  - hex: `010100000000`
+- 135: TFTLootItemPoolWeightCalculation (6 bytes)
+  - hex: `010100000000`
+- 136: TFTLootItemPoolWeightCalculation (6 bytes)
+  - hex: `010100000000`
+- 137: TFTLootItemPoolWeightCalculation (6 bytes)
+  - hex: `010100000000`
+- 138: TFTLootItemPoolWeightCalculation (6 bytes)
+  - hex: `010100000000`
+- 139: TFTLootItemPoolWeightCalculation (6 bytes)
+  - hex: `010100000000`
+- 140: TFTLootItemPoolWeightCalculation (6 bytes)
+  - hex: `010100000000`
+- 141: TFTLootItemPoolWeightCalculation (6 bytes)
+  - hex: `010100000000`
+- 142: TFTLootItemPoolWeightCalculation (6 bytes)
+  - hex: `010100000000`
+- 143: TFTRoundStageDataTableFilter (24 bytes)
+  - hex: `000300050300000001000000630000006300000000000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Set_19/Traits/GlitterBomb/Emblem/DF_GlitterbombEmblemFilter)
+- 1: TFTDataTable <- /Script/TFTData
+- 2: TFTDefaultWeightCalculation <- /Script/TFTData
+- 3: TFTLootItemPoolWeightCalculation <- /Script/TFTLoot
+- 4: TFTRoundStageDataTableFilter <- /Script/TFTRound
+- 5: PkgImport(pkg=0 -> /Set_19/Traits/GlitterBomb/Emblem/DF_GlitterbombEmblemFilter)
+- 6: /Script/TFTData
+- 7: /Script/TFTLoot
+- 8: /Script/TFTRound
+- 9: Null
+- 10: Default__TFTDataTable <- /Script/TFTData
+- 11: Default__TFTDefaultWeightCalculation <- /Script/TFTData
+- 12: Default__TFTLootItemPoolWeightCalculation <- /Script/TFTLoot
+- 13: Default__TFTRoundStageDataTableFilter <- /Script/TFTRound

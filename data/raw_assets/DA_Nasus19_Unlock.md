@@ -1,0 +1,59 @@
+# DA_Nasus19_Unlock
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000300000000000000`
+- 1: DescriptionDataComponent (148 bytes)
+  - hex: `000300000000000100000000210000003544383735414538344133323430373934454336424442463933383141393734005b00000041203c696d672069643d2249636f6e2e56697274756f736f222f3e20436c6173736963616c204368616d70696f6e2077697468203c54465443757276655461626c6520726f773d224e756d4974656d73222f3e206974656d732e0000000000`
+  - ascii: `5D875AE84A3240794EC6BDBF9381A974`, `A <img id="Icon.Virtuoso"/> Classical Champion with <TFTCurveTable row="NumItems"/> items.`
+- 2: TFTGameplayAbilityRef (290 bytes)
+  - hex: `0004010303000000000000000700000000000000000000000100000004000000ebffffff4bc34b8077686a49ab9bd6ddd828bf3d09000000000000000b0000000000f6ffffff42271b6e3a6dca4e8f4c84737510d3fb0b000000000000000d010100000000f9ffffff7622235d64faaf4dafc4b854e0e504c20a000000000000000d00000000000000000096b6f6b5bf272445a63bd53fbc1b681d08000000000000000300000000003d0000008009080005f4ffffff09000000000000000100000002000000000000000600000000000000000000000100000000000000050000000000000000000000030000004bc34b8077686a49ab9bd6ddd828bf3d42271b6e3a6dca4e8f4c84737510d3fb7622235d64faaf4dafc4b854e0e504c200000000`
+  - ascii: `whjI`, `v"#]d`, `whjI`, `v"#]d`
+- 3: TagsDataComponent (6 bytes)
+  - hex: `030100000000`
+- 4: IconDataComponent (6 bytes)
+  - hex: `030100000000`
+- 5: NameDataComponent (6 bytes)
+  - hex: `030100000000`
+- 6: DA_Nasus19_Unlock (38 bytes)
+  - hex: `001106000000020000000900000005000000040000000a000000080000000100000000000000`
+- 7: QuestProgressComponent (143 bytes)
+  - hex: `0005010300050000803f0005f4ffffff0900000000000000000501000000020000000000000000010000000021000000343338443346433634333935413538433130363143443844444546363434463600360000007b56616c75657d2f7b526571756972656456616c75657d206974656d73206f6e206120436c6173736963616c204368616d70696f6e0000000000`
+  - ascii: `438D3FC64395A58C1061CD8DDEF644F6`, `{Value}/{RequiredValue} items on a Classical Champion`
+- 8: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 9: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: TFTAbilityDataComponent <- /Script/TFTAbility
+- 1: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 2: TFTGameplayTagsDataComponent <- /Script/TFTAbility
+- 3: TFTDescriptionDataComponent <- /Script/TFTData
+- 4: TFTIconDataComponent <- /Script/TFTData
+- 5: TFTNameDataComponent <- /Script/TFTData
+- 6: TFTQuestData <- /Script/TFTQuest
+- 7: TFTQuestProgressDataComponent <- /Script/TFTQuest
+- 8: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 9: TFTTraitData <- /Script/TFTTrait
+- 10: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 11: PkgImport(pkg=0 -> /Set_19/Champions/Nasus/CT_Nasus19_UnlockCurve)
+- 12: /Script/Engine
+- 13: /Script/TFTAbility
+- 14: /Script/TFTData
+- 15: /Script/TFTQuest
+- 16: /Script/TFTTooltip
+- 17: /Script/TFTTrait
+- 18: /Script/TFTView
+- 19: Null
+- 20: CurveTableRowHandle <- /Script/Engine
+- 21: AbilityComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 22: DescriptionDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 23: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 24: TagsDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 25: IconDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 26: NameDataComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 27: Default__TFTQuestData <- /Script/TFTQuest
+- 28: QuestProgressComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 29: RichTextCurveTableComponent <- Default__TFTQuestData <- /Script/TFTQuest
+- 30: TooltipComponent <- Default__TFTQuestData <- /Script/TFTQuest

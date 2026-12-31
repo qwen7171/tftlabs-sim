@@ -1,0 +1,55 @@
+# CD_StarupCeremony4Star
+
+## Exports
+- 0: CD_StarupCeremony4Star (76 bytes)
+  - hex: `00040403020000000400000000000000050000000000000002000000000500000000010000000400000000000000000080400100000080050101000000800502040000000000000000000000`
+- 1: root (57 bytes)
+  - hex: `0107010000008007010300000005000000030000000b0000000c00000009000000040000000400000006000000070000000500000000000000`
+- 2: Self (37 bytes)
+  - hex: `0002010500030100000000050d00000001010000000a000000010000000800000000000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003fbffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003f6ffffff00000000`
+- 8: RGIChronoAudioModule (61 bytes)
+  - hex: `0202020407020602070401030003010000000005ebffffff00000000010000803e000080400200000080050201800702010000803f0700000000000000`
+- 9: TFTChronoModulePlayAudioFromTag (43 bytes)
+  - hex: `000201028d0b08000302000000000000000103800702013333b33d800702015e51003e0800000000000000`
+- 10: TFTNiagaraChronoModule (73 bytes)
+  - hex: `0502020203020f0401030100020705000000000000000006000000000000000000000001010003010204050300000000000000010180050201800702010000803f0400000000000000`
+- 11: TFTNiagaraChronoModule (98 bytes)
+  - hex: `050202020302070207040103010002070501000000000000000700000000000000000000000101000302020403000000000000000000000000000000000000000000406f400101000000800702013792d33e800702010000803f0600000000000000`
+- 12: TFTOwnerRelationshipCondition (10 bytes)
+  - hex: `00030100000000000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 3: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 4: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 5: ChronoDef <- /Script/RGIChronoRuntime
+- 6: ChronoGroup <- /Script/RGIChronoRuntime
+- 7: ChronoTrack <- /Script/RGIChronoRuntime
+- 8: NiagaraChronoModule <- /Script/RGIChronoRuntime
+- 9: TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 10: TFTNiagaraChronoModule <- /Script/TFTChrono
+- 11: TFTOwnerRelationshipCondition <- /Script/TFTChrono
+- 12: /Script/GameplayTags
+- 13: /Script/RGIChronoAudioRuntime
+- 14: /Script/RGIChronoRuntime
+- 15: /Script/TFTAudio
+- 16: /Script/TFTChrono
+- 17: Null
+- 18: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 19: GameplayTag <- /Script/GameplayTags
+- 20: PkgImport(pkg=0 -> /Set_Shared/UnitCeremony/Audio/A_sfx_unit_starup_3star_Cue)
+- 21: Default__TFTChronoModulePlayAudioFromTag <- /Script/TFTAudio
+- 22: Default__TFTNiagaraChronoModule <- /Script/TFTChrono
+- 23: Default__TFTOwnerRelationshipCondition <- /Script/TFTChrono

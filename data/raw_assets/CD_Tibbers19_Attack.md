@@ -1,0 +1,95 @@
+# CD_Tibbers19_Attack
+
+## Exports
+- 0: AnimNotifyState_TimedNiagaraEffect (66 bytes)
+  - hex: `0009f0ffffff0500000000000000000000000000000000000000000069c0000000000000000000000000008056400000000000000000000000000080564000000000`
+- 1: AnimNotifyState_TimedNiagaraEffect (66 bytes)
+  - hex: `0009f0ffffff050000000000000000000000000039400000000000000000000000000000000000000000008046400000000000805640000000000080464000000000`
+- 2: AnimNotifyState_TimedNiagaraEffect (66 bytes)
+  - hex: `0009f0ffffff0500000000000000000000000000000000000000000069c0000000000000000000000000008056400000000000000000000000000080564000000000`
+- 3: AnimNotifyState_TimedNiagaraEffect (44 bytes)
+  - hex: `00040103f0ffffff050000000000000000000000008046400000000000805640000000000080464000000000`
+- 4: CD_Tibbers19_Attack (59 bytes)
+  - hex: `01020403060000000005000000000100000007000000000000000000c03f010000008005010100000000050700000000000000ffffffff00000000`
+- 5: root (41 bytes)
+  - hex: `0107010000008007010700000013000000010000001400000002000000130000001200000000000000`
+- 6: AttackGroup (59 bytes)
+  - hex: `0004010300030100000000051b0000000102000000800701080000000c0000008007010a0000000b000000020000000c0000000b00000000000000`
+- 7: EnragedAttacks (44 bytes)
+  - hex: `000401030003010000000005150000000101000000800701090000000d000000010000000d00000000000000`
+- 8: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000051c00000001020000001700000016000000020000000e0000000f00000000000000`
+- 9: SequentialAttack (45 bytes)
+  - hex: `0002010500030100000000051d0000000102000000190000001800000002000000100000001100000000000000`
+- 10: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 11: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 12: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 13: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 14: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 15: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 16: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 17: ChronoTrack (10 bytes)
+  - hex: `0003f9ffffff00000000`
+- 18: ChronoTrack (10 bytes)
+  - hex: `0003f7ffffff00000000`
+- 19: RGIChronoAudioModule (54 bytes)
+  - hex: `02020b020602070401030003010000000005e6ffffff0000000010714b3f010000008005020180070201b5a0073f1200000000000000`
+- 20: TFTChronoActorTagCondition (20 bytes)
+  - hex: `0103000301000000090000000000000000000000`
+- 21: TFTChronoModuleAnimation (121 bytes)
+  - hex: `010202020202030419020302030401030000c03f01000301000000000000000400000000000000000000000200000080070408000000000000006b10be3e8007040a000000000000009a99193f0100000080090101000000cdcccc3ecdcccc3e010000000180050201800702010000803f0f00000000000000`
+- 22: TFTChronoModuleAnimation (119 bytes)
+  - hex: `01020204010203041d02030401030000c03f010000003f000300000000000000000300000000000000000000000200000080070408000000000000008b33f63e8007040a000000000000003333333f01000000800901020000006666e63ecdcccc3e0180050201800702010000803f0e00000000000000`
+  - ascii: `333?`
+- 23: TFTChronoModuleAnimation (121 bytes)
+  - hex: `010202020202030419020302030401030000c03f01000301000000000000000400000000000000000000000200000080070408000000000000006b10be3e8007040a000000000000009a99193f0100000080090103000000cdcccc3ecdcccc3e010000000180050201800702010000803f1100000000000000`
+- 24: TFTChronoModuleAnimation (115 bytes)
+  - hex: `01020202020203041d02030401030000c03f0100030000000000000000030000000000000000000000020000008007040800000000000000a69cc73e8007040a000000000000009a99193f0100000080090104000000cdcccc3ecdcccc3e0180050201800702010000803f1000000000000000`
+- 25: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003020000000000000006000000000000000000000000000000`
+- 26: TFTOneOfGroupCondition (6 bytes)
+  - hex: `010100000000`
+- 27: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+- 28: TFTSequenceCondition (6 bytes)
+  - hex: `020100000000`
+
+## Imports
+- 0: Default__AnimNotifyState_TimedNiagaraEffect <- /Script/NiagaraAnimNotifies
+- 1: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 3: Default__ChronoGroup <- /Script/RGIChronoRuntime
+- 4: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 5: AnimNotifyState_TimedNiagaraEffect <- /Script/NiagaraAnimNotifies
+- 6: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 7: ChronoDef <- /Script/RGIChronoRuntime
+- 8: ChronoGroup <- /Script/RGIChronoRuntime
+- 9: ChronoTrack <- /Script/RGIChronoRuntime
+- 10: TFTChronoActorTagCondition <- /Script/TFTChrono
+- 11: TFTChronoModuleAnimation <- /Script/TFTChrono
+- 12: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 13: TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 14: TFTSequenceCondition <- /Script/TFTChrono
+- 15: PkgImport(pkg=1 -> /Set_19/Champions/Tibbers/VFX/NS_Tibbers19_Swipe)
+- 16: /Script/GameplayTags
+- 17: /Script/NiagaraAnimNotifies
+- 18: /Script/RGIChronoAudioRuntime
+- 19: /Script/RGIChronoRuntime
+- 20: /Script/TFTChrono
+- 21: Null
+- 22: Null
+- 23: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 24: GameplayTag <- /Script/GameplayTags
+- 25: PkgImport(pkg=0 -> /Set_19/Champions/Tibbers/Chronos/Audio/A_sfx_Tibbers19_Attack_Cast_Cue)
+- 26: Default__TFTChronoActorTagCondition <- /Script/TFTChrono
+- 27: Default__TFTChronoModuleAnimation <- /Script/TFTChrono
+- 28: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 29: Default__TFTFirstActiveGroupCondition <- /Script/TFTChrono
+- 30: Default__TFTSequenceCondition <- /Script/TFTChrono

@@ -1,0 +1,80 @@
+# CD_Bard19_MeepProjectile
+
+## Exports
+- 0: CD_Bard19_MeepProjectile (56 bytes)
+  - hex: `01020403020000000005000000000100000005000000000000009a69993e0100000080050101000000800502050000000000000000000000`
+- 1: root (78 bytes)
+  - hex: `0205080000001100000012000000100000000f0000000c0000000d0000000e0000000b0000000800000003000000090000000a000000070000000500000004000000080000000600000000000000`
+- 2: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 3: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 4: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 5: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 6: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 7: ChronoTrack (10 bytes)
+  - hex: `0003fcffffff00000000`
+- 8: ChronoTrack (10 bytes)
+  - hex: `0003f4ffffff00000000`
+- 9: ChronoTrack (10 bytes)
+  - hex: `0003f8ffffff00000000`
+- 10: RGIChronoAudioModule (67 bytes)
+  - hex: `0202010607020604060401030003010000000005e9ffffff000000000101000000400a17a33d07000000018007020179f63b3f800702010000803f0600000000000000`
+- 11: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005e7ffffff000000009042743d0400000080070201e10c4d3f800702010000803f0500000000000000`
+- 12: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005e7ffffff0000000030da023d0500000080070201afb4643f800702010000803f0400000000000000`
+- 13: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005e6ffffff000000000a17a33d060000008007020179f63b3f800702010000803f0800000000000000`
+- 14: RGIChronoAudioModule (58 bytes)
+  - hex: `02020b020602070401030003010000000005e8ffffff0000000050a9183d03000000800702011c28603f800702010000803f0700000000000000`
+- 15: TFTChronoModuleFacing (36 bytes)
+  - hex: `01020b0207040103140000000200000080050201800702010000803f0a00000000000000`
+- 16: TFTChronoModuleProjectile (152 bytes)
+  - hex: `06021504010301020e0201020505060000000000000000020103cc3b7f669ea0e63fd78e03bea0f588bccd3b7f669ea0e63fd88e03bea0f5883c00000000000024400000000000002a4000000000000014400200000000000000080000000000000000000000010300000000000049400000000000c072400000000000c072401500000080050201800702010000803f0300000000000000`
+- 17: TFTChronoModuleProjectile (118 bytes)
+  - hex: `020402020d020704010301030300000000000000010303000000000000001002010206030003000000000000000000000000000000800000000000000000000000000000f03f0100000000000000070000000000000000000000160000000100000080050201800702010000803f0900000000000000`
+- 18: TFTChronoPreviewActorProvider (26 bytes)
+  - hex: `0003000000000000000004000000000000000000000000000000`
+- 19: TFTFaceTargetMovement (7 bytes)
+  - hex: `82030100000000`
+- 20: TFTFixedSpeedMovement (10 bytes)
+  - hex: `000300007a4400000000`
+- 21: TFTFixedSpeedMovement (10 bytes)
+  - hex: `000300007a4400000000`
+
+## Imports
+- 0: Default__ChronoDef <- /Script/RGIChronoRuntime
+- 1: root <- Default__ChronoDef <- /Script/RGIChronoRuntime
+- 2: Default__ChronoTrack <- /Script/RGIChronoRuntime
+- 3: RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 4: ChronoDef <- /Script/RGIChronoRuntime
+- 5: ChronoGroup <- /Script/RGIChronoRuntime
+- 6: ChronoTrack <- /Script/RGIChronoRuntime
+- 7: TFTChronoModuleFacing <- /Script/TFTChrono
+- 8: TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 9: TFTFaceTargetMovement <- /Script/TFTMovement
+- 10: TFTFixedSpeedMovement <- /Script/TFTMovement
+- 11: TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 12: /Script/RGIChronoAudioRuntime
+- 13: /Script/RGIChronoRuntime
+- 14: /Script/TFTChrono
+- 15: /Script/TFTMovement
+- 16: /Script/TFTProjectile
+- 17: Null
+- 18: Null
+- 19: Null
+- 20: Null
+- 21: Default__RGIChronoAudioModule <- /Script/RGIChronoAudioRuntime
+- 22: PkgImport(pkg=1 -> /Set_19/Champions/Bard/Chronos/Audio/A_sfx_Bard19_Meep_Stampede_Cue)
+- 23: PkgImport(pkg=2 -> /Set_19/Champions/Bard/Chronos/Audio/A_sfx_Bard19_Meeps_Hit_Cue)
+- 24: PkgImport(pkg=3 -> /Set_19/Champions/Bard/Chronos/Audio/A_sfx_Bard19_Meeps_Voice_Cue)
+- 25: PkgImport(pkg=0 -> /Set_19/Champions/Bard/Chronos/Audio/A_sfx_Bard19_MeepsSpawn_Cue)
+- 26: Default__TFTChronoModuleFacing <- /Script/TFTChrono
+- 27: Default__TFTChronoModuleProjectile <- /Script/TFTProjectile
+- 28: Default__TFTChronoPreviewActorProvider <- /Script/TFTChrono
+- 29: Default__TFTFaceTargetMovement <- /Script/TFTMovement
+- 30: Default__TFTFixedSpeedMovement <- /Script/TFTMovement

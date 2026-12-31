@@ -1,0 +1,104 @@
+# DA_StrikersFlailRadiant
+
+## Exports
+- 0: AbilityComponent (14 bytes)
+  - hex: `0403010000000800000000000000`
+- 1: TFTAddSelfTargetRule (6 bytes)
+  - hex: `030100000000`
+- 2: CalcComponent (6 bytes)
+  - hex: `040100000000`
+- 3: CommentComponent (6 bytes)
+  - hex: `020100000000`
+- 4: DamageTrackingDataComponent (6 bytes)
+  - hex: `070100000000`
+- 5: DescriptionComponent (263 bytes)
+  - hex: `00030000000000010000000021000000454437464642443234424142444445334532394530333945393632443746383600ce000000437269746963616c20537472696b6573206772616e74203c54465443757276655461626c6520726f773d224441427566662220666f726d61743d2270657263656e7422207374796c653d22636f6c6f7252616469616e74222f3e2044616d61676520416d7020666f72203c54465443757276655461626c6520726f773d22427566664475726174696f6e222f3e207365636f6e64732c20737461636b696e6720757020746f203c54465443757276655461626c6520726f773d224d6178537461636b73222f3e2074696d65732e0000000000`
+  - ascii: `ED7FFBD24BABDDE3E29E039E962D7F86`, `Critical Strikes grant <TFTCurveTable row="DABuff" format="percent" style="colorRadiant"/> Damage Amp for <TFTCurveTable row="BuffDuration"/> seconds, stacking up to <TFTCurveTable row="MaxStacks"/> times.`
+- 6: DragComponent (6 bytes)
+  - hex: `070100000000`
+- 7: TFTGameplayAbilityRef (244 bytes)
+  - hex: `0004010300000000000000000800000000000000000000000100000003000000dbffffffa6eae227aa94d84c8b59df2612be68f20f000000000000000b0000000000dbffffff37c809e1e2a00b42aa3ab5ad6b00e8e705000000000000000b0000000000fbffffff3fc69ee1b652414eb5ad4ed3e01cb34206000000000000000f00000000003200000000070005eaffffff0e000000000000000005eaffffff0400000000000000020000000000000009000000000000000000000003000000a6eae227aa94d84c8b59df2612be68f237c809e1e2a00b42aa3ab5ad6b00e8e73fc69ee1b652414eb5ad4ed3e01cb34200000000`
+- 8: IconComponent (26 bytes)
+  - hex: `0003030000000000000010000000000000000000000000000000`
+- 9: IdentifierComponent (44 bytes)
+  - hex: `00051800000044415f537472696b657273466c61696c52616469616e740000030a0000000000000000000000`
+  - ascii: `DA_StrikersFlailRadiant`
+- 10: DA_StrikersFlailRadiant (102 bytes)
+  - hex: `0202871a010201052000030000000d000000000000000b000000000000000c0000000000000006000000100000000a0000000f0000000900000007000000130000000e00000003000000050000000c0000000d00000012000000010000000400000000000000`
+- 11: ItemEffectsComponent (25 bytes)
+  - hex: `000301000000800704ffffffff010000000200000000000000`
+- 12: StatLineComponent (395 bytes)
+  - hex: `00030000000000010000000021000000463041453043323234444438334446304345384430443932344638343031433300520100003c54465443757276655461626c6520726f773d22426173655f4865616c7468222069636f6e3d2269636f6e2e4865616c74682220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22426173655f41747461636b5370656564222069636f6e3d2269636f6e2e41532220666f726d61743d2270657263656e744d696e75734f6e652220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22426173655f437269744368616e6365222069636f6e3d2269636f6e2e437269744368616e63652220666f726d61743d2270657263656e742220747970653d2273746174222f3e203c54465443757276655461626c6520726f773d22426173655f44616d616765416d70222069636f6e3d2269636f6e2e44616d616765416d702220666f726d61743d2270657263656e742220747970653d2273746174222f3e0000000000`
+  - ascii: `F0AE0C224DD83DF0CE8D0D924F8401C3`, `<TFTCurveTable row="Base_Health" icon="icon.Health" type="stat"/> <TFTCurveTable row="Base_AttackSpeed" icon="icon.AS" format="percentMinusOne" type="stat"/> <TFTCurveTable row="Base_CritChance" icon="icon.CritChance" format="percent" type="stat"/> <TFTCurveTable row="Base_DamageAmp" icon="icon.DamageAmp" format="percent" type="stat"/>`
+- 13: ItemTooltipComponent (6 bytes)
+  - hex: `030100000000`
+- 14: NameComponent (81 bytes)
+  - hex: `000300000000000100000000210000003534454136343438344135443446363846314334353641343135374145334638001800000052616469616e7420537472696b6572277320466c61696c0000000000`
+  - ascii: `54EA64484A5D4F68F1C456A4157AE3F8`, `Radiant Striker's Flail`
+- 15: RichTextCurveTableComponent (26 bytes)
+  - hex: `0003010000000000000007000000000000000000000000000000`
+- 16: ShopComponent (6 bytes)
+  - hex: `0c0100000000`
+- 17: TelemetryComponent (6 bytes)
+  - hex: `040100000000`
+- 18: TooltipComponent (22 bytes)
+  - hex: `020301000000800f7007000000010780090f00000000`
+
+## Imports
+- 0: PkgImport(pkg=0 -> /Item_Shared/Item/StrikersFlail/Radiant/GE_StrikersFlailRadiant_Stats)
+- 1: TFTAbilityDataComponent <- /Script/TFTAbility
+- 2: TFTCalcDataComponent <- /Script/TFTAbility
+- 3: TFTGameplayAbilityRef <- /Script/TFTAbility
+- 4: TFTGameplayEffect <- /Script/TFTAbility
+- 5: TFTTelemetryDataComponent <- /Script/TFTAbility
+- 6: TFTDamageTrackingDataComponent <- /Script/TFTDamage
+- 7: TFTCommentDataComponent <- /Script/TFTData
+- 8: TFTDescriptionDataComponent <- /Script/TFTData
+- 9: TFTIconDataComponent <- /Script/TFTData
+- 10: TFTIdentifierDataComponent <- /Script/TFTData
+- 11: TFTNameDataComponent <- /Script/TFTData
+- 12: TFTDragDataComponent <- /Script/TFTDrag
+- 13: TFTItemData <- /Script/TFTItem
+- 14: TFTItemEffectsDataComponent <- /Script/TFTItem
+- 15: TFTItemStatLineDataComponent <- /Script/TFTItem
+- 16: TFTItemTooltipDataComponent <- /Script/TFTItem
+- 17: TFTShopDataComponent <- /Script/TFTShop
+- 18: TFTAddSelfTargetRule <- /Script/TFTTarget
+- 19: TFTTooltipDataComponent <- /Script/TFTTooltip
+- 20: TFTRichTextCurveTableDataComponent <- /Script/TFTView
+- 21: PkgImport(pkg=1 -> /Item_Shared/Item/StrikersFlail/Radiant/CT_StrikersFlailRadiant)
+- 22: PkgImport(pkg=0 -> /Item_Shared/Item/StrikersFlail/Radiant/GE_StrikersFlailRadiant_Stats)
+- 23: Null
+- 24: Null
+- 25: /Script/Engine
+- 26: /Script/GameplayTags
+- 27: /Script/TFTAbility
+- 28: /Script/TFTDamage
+- 29: /Script/TFTData
+- 30: /Script/TFTDrag
+- 31: /Script/TFTItem
+- 32: /Script/TFTShop
+- 33: /Script/TFTTarget
+- 34: /Script/TFTTooltip
+- 35: /Script/TFTView
+- 36: CurveTableRowHandle <- /Script/Engine
+- 37: GameplayTag <- /Script/GameplayTags
+- 38: AbilityComponent <- Default__TFTItemData <- /Script/TFTItem
+- 39: Default__TFTAddSelfTargetRule <- /Script/TFTTarget
+- 40: CalcComponent <- Default__TFTItemData <- /Script/TFTItem
+- 41: CommentComponent <- Default__TFTItemData <- /Script/TFTItem
+- 42: DamageTrackingDataComponent <- Default__TFTItemData <- /Script/TFTItem
+- 43: DescriptionComponent <- Default__TFTItemData <- /Script/TFTItem
+- 44: DragComponent <- Default__TFTItemData <- /Script/TFTItem
+- 45: Default__TFTGameplayAbilityRef <- /Script/TFTAbility
+- 46: IconComponent <- Default__TFTItemData <- /Script/TFTItem
+- 47: IdentifierComponent <- Default__TFTItemData <- /Script/TFTItem
+- 48: Default__TFTItemData <- /Script/TFTItem
+- 49: ItemEffectsComponent <- Default__TFTItemData <- /Script/TFTItem
+- 50: StatLineComponent <- Default__TFTItemData <- /Script/TFTItem
+- 51: ItemTooltipComponent <- Default__TFTItemData <- /Script/TFTItem
+- 52: NameComponent <- Default__TFTItemData <- /Script/TFTItem
+- 53: RichTextCurveTableComponent <- Default__TFTItemData <- /Script/TFTItem
+- 54: ShopComponent <- Default__TFTItemData <- /Script/TFTItem
+- 55: TelemetryComponent <- Default__TFTItemData <- /Script/TFTItem
+- 56: TooltipComponent <- Default__TFTItemData <- /Script/TFTItem
